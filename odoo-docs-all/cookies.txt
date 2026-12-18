@@ -1,0 +1,5 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+www.odoo.com	TRUE	/	FALSE	1999999999	frontend_lang	en_US
+www.odoo.com	TRUE	/	FALSE	1999999999	session_id	GWAVCjf4TU8-xvT-Zayit0TquuJI7LCMfPbz5kpxjdIYNQcxZ94S9weU7orm0OejJ6Zv_QfZEZTStkrhIg6Ugg
+
