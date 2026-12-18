@@ -1,0 +1,1535 @@
+<!DOCTYPE html>
+<html phx-r lang="en">
+  
+<!-- Mirrored from craftinteractive.ae/processes/plan-to-produce by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 07 Dec 2026 17:43:30 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="csrf-token" content="IAYPAz8sQxsfMTArGTsvEFpcBDwHHjMHsdkHTe0opUvEnsFz07aKk-_M">
+    <script>
+      document.documentElement.classList.add("js")
+    </script>
+
+    <title>Plan to produce process in ERPNext, step by step | Craft Interactive</title>
+    <meta name="description" content="The plan to produce process in ERPNext, step by step: production plan, work order, material issue, job cards, quality check and finished goods booked in.">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="canonical" href="plan-to-produce.html">
+    <meta property="og:locale" content="en_GB">
+    <meta property="og:site_name" content="Craft Interactive">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Plan to produce process in ERPNext, step by step | Craft Interactive">
+    <meta property="og:description" content="The plan to produce process in ERPNext, step by step: production plan, work order, material issue, job cards, quality check and finished goods booked in.">
+    <meta property="og:url" content="https://craftinteractive.ae/processes/plan-to-produce">
+    <meta property="og:image" content="https://craftinteractive.ae/company3d/stills/share.jpg">
+    
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@interactive_llc">
+    <meta name="ga4-id" content="G-YEJD1QXS1N">
+    <meta name="gtm-ids" content="GTM-WDVMHHL,GTM-KC745299">
+    <link rel="icon" href="../wp-content/uploads/2024/01/favicon.png" sizes="32x32">
+    <link rel="apple-touch-icon" href="../wp-content/uploads/2024/01/favicon.png">
+    <link rel="alternate" type="application/rss+xml" title="Craft Interactive blog" href="../blog/feed.xml">
+    <link rel="preload" href="../fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link phx-track-static rel="stylesheet" href="../assets/css/app-ed244cbe6f5b694e370d7f3688901a9024ad.css">
+    
+    <script defer phx-track-static type="text/javascript" src="../assets/js/app-3143a9c4241a40d0eb10b75fbce6d38624ad.js">
+    </script>
+    <script type="application/ld+json">
+{"@context":"https://schema.org","@id":"https://craftinteractive.ae/#organization","@type":"Organization","address":{"@type":"PostalAddress","addressCountry":"AE","addressLocality":"Dubai","streetAddress":"Office 204, Bin Khedia Building, Sheikh Rashid Road, Al Garhoud"},"email":"hello@craftinteractive.ae","legalName":"Craft Interactive Technology LLC","logo":"https://craftinteractive.ae/images/craft-logo.png","name":"Craft Interactive","sameAs":["https://www.linkedin.com/company/craft-interactive-technology","https://www.facebook.com/craftinteractivetechnology/"],"telephone":"+971 4 580 1123","url":"https://craftinteractive.ae/"}
+    </script>
+
+      <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://craftinteractive.ae/","name":"Home","position":1},{"@type":"ListItem","item":"https://craftinteractive.ae/processes","name":"Process maps","position":2},{"@type":"ListItem","name":"Plan to produce","position":3}]}
+      </script>
+
+      <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HowTo","description":"The plan to produce process in ERPNext, step by step: production plan, work order, material issue, job cards, quality check and finished goods booked in.","name":"Plan to produce, step by step","step":[{"@type":"HowToStep","name":"Production plan","position":1,"text":"The planner pulls open sales orders into a Production Plan, or adds items to make for stock from a forecast. ERPNext opens up each bill of materials, sub-assemblies included, and lists every raw material the plan needs beside what is in the store.","url":"https://craftinteractive.ae/processes/plan-to-produce#step-plan"},{"@type":"HowToStep","name":"Work order released","position":2,"text":"Each product in the plan gets a Work Order: what to make, how many, from which bill of materials, by when, and which stores the materials come from and the goods go to. Submitting it releases the job to the floor.","url":"https://craftinteractive.ae/processes/plan-to-produce#step-work-order"},{"@type":"HowToStep","name":"Materials issued to the floor","position":3,"text":"Pressing Start on the Work Order prepares a Stock Entry of type Material Transfer for Manufacture with exactly what the job needs. The storekeeper moves the materials from the raw material store to the work in progress store, by batch where batches are used.","url":"https://craftinteractive.ae/processes/plan-to-produce#step-transfer"},{"@type":"HowToStep","name":"Operations on job cards","position":4,"text":"Each operation has a Job Card at its workstation: cutting, welding, painting, assembly. The operator starts and stops the card, often on a tablet on the floor, and enters the quantity completed. The supervisor sees every job's position without walking the floor.","url":"https://craftinteractive.ae/processes/plan-to-produce#step-job-cards"},{"@type":"HowToStep","name":"Quality inspection","position":5,"text":"The inspector checks the goods against the product's inspection template: the measurements, finish or tests you have defined, with the allowed range for each. It can be done in process against a Job Card, or as a final check before the goods are booked in.","url":"https://craftinteractive.ae/processes/plan-to-produce#step-inspection"},{"@type":"HowToStep","name":"Finished goods booked in","position":6,"text":"The supervisor presses Finish on the Work Order for the quantity made. One Stock Entry of type Manufacture takes the raw materials used out of work in progress and puts the finished goods into the store, with a batch or serial number where the item uses them.","url":"https://craftinteractive.ae/processes/plan-to-produce#step-finish"}]}
+      </script>
+
+      <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Plan to produce covers everything a manufacturer does between deciding what to make and having finished goods in the store: planning, checking materials, releasing work orders, issuing materials, recording the work, inspecting it and booking in the result. It ends when the job has been costed."},"name":"What is the plan to produce process?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"A Production Plan looks at demand as a whole: it gathers sales orders or stock targets, works out what to make and shows which materials are short. A Work Order is the instruction to make one product in one quantity. One plan usually creates many work orders."},"name":"What is the difference between a Production Plan and a Work Order in ERPNext?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"A Work Order on its own is enough when you only need to know what was made and what it used. Job Cards add the detail of each operation: who did it, on which workstation and how long it took. A common way to begin is without them for simple products, adding them where time and capacity matter."},"name":"Do we need Job Cards, or is a Work Order enough?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"The planned cost comes from the bill of materials: material prices plus operation time at each workstation's hour rate. The actual cost comes from the Work Order: the materials really consumed and the time really logged. Finished goods go into stock at that actual cost."},"name":"How does ERPNext work out the cost of a finished product?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Yes. A Production Plan can take its items from sales orders, from material requests, or from a list the planner enters by hand for a forecast or a minimum stock. A reorder level on a finished item can also raise a request to manufacture it."},"name":"Can ERPNext plan production for stock, not only for customer orders?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Scrap you expect can be listed on the bill of materials, and it is booked into a scrap store when the goods are finished. Quantity lost in the process is recorded on the Work Order. Both show in reports, so you can see which products waste the most."},"name":"How does ERPNext handle scrap and process loss?"}]}
+      </script>
+
+  </head>
+  <body class="site">
+    <a phx-r href="#main" class="skip-link">Skip to content</a>
+<div phx-r class="page-sheet">
+  <header phx-r class="site-header" id="site-header">
+  <div class="container-x bar">
+    <div class="left">
+      <a href="../index.html" class="shrink-0" aria-label="Craft Interactive home">
+        <img phx-r src="../images/craft-logo.png" alt="Craft Interactive" width="226" height="43" class="logo w-auto select-none h-[24px] lg:h-[27px]">
+      </a>
+      <nav class="main-nav hidden lg:flex " aria-label="Main">
+        <div class="nav-item">
+          <a href="../erpnext.html" class="nav-trigger ">
+            ERPNext
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">ERPNext</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-2">
+                  <a href="../erpnext.html" class="mega-link">
+                    <b>ERPNext overview</b>
+                    <span class="d">The open-source ERP we implement</span>
+                  </a><a href="../how-erpnext-works.html" class="mega-link">
+                    <b>How it works</b>
+                    <span class="d">Watch a company run itself, in 3D</span>
+                  </a><a href="../erpnext/implementation.html" class="mega-link">
+                    <b>Implementation</b>
+                    <span class="d">Discovery to go-live, run by certified consultants</span>
+                  </a><a href="../erpnext/customization.html" class="mega-link">
+                    <b>Customization</b>
+                    <span class="d">Workflows, reports and apps around your process</span>
+                  </a><a href="../erpnext/migration.html" class="mega-link">
+                    <b>Migration</b>
+                    <span class="d">Move from Tally, QuickBooks, SAP or spreadsheets</span>
+                  </a><a href="../erpnext/hosting.html" class="mega-link">
+                    <b>Hosting</b>
+                    <span class="d">Managed cloud with backups and monitoring</span>
+                  </a><a href="../erpnext/health-check.html" class="mega-link">
+                    <b>Health check</b>
+                    <span class="d">A written review of the ERPNext you already have</span>
+                  </a><a href="../erpnext/ai.html" class="mega-link">
+                    <b>AI for ERPNext</b>
+                    <span class="d">Documents read into entries, questions in plain words</span>
+                  </a><a href="../erpnext/pricing.html" class="mega-link">
+                    <b>Pricing</b>
+                    <span class="d">What an ERPNext project really costs</span>
+                  </a><a href="../erpnext/why-erpnext.html" class="mega-link">
+                    <b>Why ERPNext</b>
+                    <span class="d">How it compares with other ERP systems</span>
+                  </a>
+                </div>
+                <a phx-r href="../erpnext/demo.html" class="mega-feature">
+  <span>
+    <b>Book an ERPNext demo</b>
+    <span>A live walkthrough built around your business</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../industries.html" class="nav-trigger ">
+            Industries
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Industries</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-3">
+                  <a href="../industries/trading.html" class="mega-link">
+                    <b>Trading</b>
+                    
+                  </a><a href="../industries/distribution.html" class="mega-link">
+                    <b>Distribution</b>
+                    
+                  </a><a href="../industries/wholesale-retail.html" class="mega-link">
+                    <b>Wholesale &amp; retail</b>
+                    
+                  </a><a href="../industries/manufacturing.html" class="mega-link">
+                    <b>Manufacturing</b>
+                    
+                  </a><a href="../industries/construction.html" class="mega-link">
+                    <b>Construction</b>
+                    
+                  </a><a href="../industries/engineering.html" class="mega-link">
+                    <b>Engineering</b>
+                    
+                  </a><a href="../industries/oil-gas.html" class="mega-link">
+                    <b>Oil &amp; gas</b>
+                    
+                  </a><a href="../industries/energy-electrical.html" class="mega-link">
+                    <b>Energy &amp; electrical</b>
+                    
+                  </a><a href="../industries/healthcare.html" class="mega-link">
+                    <b>Healthcare</b>
+                    
+                  </a><a href="../industries/food.html" class="mega-link">
+                    <b>Food</b>
+                    
+                  </a><a href="../industries/bakery.html" class="mega-link">
+                    <b>Bakery</b>
+                    
+                  </a><a href="../industries/fmcg.html" class="mega-link">
+                    <b>FMCG</b>
+                    
+                  </a><a href="../industries/facilities-management.html" class="mega-link">
+                    <b>Facilities management</b>
+                    
+                  </a><a href="../industries/education.html" class="mega-link">
+                    <b>Education</b>
+                    
+                  </a><a href="../industries/financial-services.html" class="mega-link">
+                    <b>Financial services</b>
+                    
+                  </a><a href="../industries/fintech.html" class="mega-link">
+                    <b>Fintech</b>
+                    
+                  </a><a href="../industries/accounting-firms.html" class="mega-link">
+                    <b>Accounting firms</b>
+                    
+                  </a><a href="../industries.html" class="mega-link">
+                    <b>All industries</b>
+                    
+                  </a>
+                </div>
+                <a phx-r href="../industries.html" class="mega-feature">
+  <span>
+    <b>17 industries</b>
+    <span>ERP shaped around how your sector works</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../products.html" class="nav-trigger ">
+            Products
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Products</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-1">
+                  <a href="../products/nexgpos.html" class="mega-link">
+                    <b>NexGPOS</b>
+                    <span class="d">Point of sale for UAE retail</span>
+                  </a><a href="../products/one-system.html" class="mega-link">
+                    <b>ONE SYSTEM</b>
+                    <span class="d">ERP for startups and SMEs</span>
+                  </a><a href="../products/properle.html" class="mega-link">
+                    <b>ProperLE</b>
+                    <span class="d">Property and lease management</span>
+                  </a><a href="../products/complyle.html" class="mega-link">
+                    <b>ComplyLE</b>
+                    <span class="d">UAE VAT, corporate tax, e-invoicing and WPS</span>
+                  </a>
+                </div>
+                <a phx-r href="../products.html" class="mega-feature">
+  <span>
+    <b>Our own products</b>
+    <span>POS, property and SME software on ERPNext</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../learn.html" class="nav-trigger ">
+            Learn
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Learn</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-2">
+                  <a href="../learn.html" class="mega-link">
+                    <b>ERP Compass</b>
+                    <span class="d">Free interactive guides for planning your ERP</span>
+                  </a><a href="../learn/start5c9a.html" class="mega-link">
+                    <b>ERP essentials</b>
+                    <span class="d">Why one system changes how a business runs</span>
+                  </a><a href="../learn/start858d.html" class="mega-link">
+                    <b>Why open-source ERPNext</b>
+                    <span class="d">No licence fees, no lock-in</span>
+                  </a><a href="../processes.html" class="mega-link">
+                    <b>Process maps</b>
+                    <span class="d">Every business process, step by step, by industry</span>
+                  </a><a href="../learn/start46a8.html" class="mega-link">
+                    <b>ERPNext module tour</b>
+                    <span class="d">Every module, with a scenario quiz</span>
+                  </a><a href="../learn/start54bf.html" class="mega-link">
+                    <b>Requirements builder</b>
+                    <span class="d">A phased ERP plan for your business</span>
+                  </a><a href="../erp-readiness.html" class="mega-link">
+                    <b>Readiness check</b>
+                    <span class="d">Eight questions, a score and advice</span>
+                  </a><a href="../tools.html" class="mega-link">
+                    <b>Free tax tools</b>
+                    <span class="d">VAT, corporate tax and e-invoicing, checked for the UAE</span>
+                  </a><a href="../erp-guides.html" class="mega-link">
+                    <b>ERP software guides</b>
+                    <span class="d">Choosing ERP and accounting software in the UAE</span>
+                  </a><a href="../blog.html" class="mega-link">
+                    <b>Blog</b>
+                    <span class="d">Guides and ERP insights</span>
+                  </a>
+                </div>
+                <a phx-r href="../learn.html" class="mega-feature">
+  <span>
+    <b>ERP Compass</b>
+    <span>Free guides, quizzes and certificates</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../about.html" class="nav-trigger ">
+            Company
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Company</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-2">
+                  <a href="../about.html" class="mega-link">
+                    <b>About us</b>
+                    <span class="d">Who we are and how we work</span>
+                  </a><a href="../partners/erpnext-gold-partner.html" class="mega-link">
+                    <b>Gold partner</b>
+                    <span class="d">Our ERPNext partnership</span>
+                  </a><a href="../case-studies.html" class="mega-link">
+                    <b>Case studies</b>
+                    <span class="d">Projects we have delivered</span>
+                  </a><a href="../customers.html" class="mega-link">
+                    <b>Customers</b>
+                    <span class="d">Companies running on our ERP</span>
+                  </a><a href="../locations.html" class="mega-link">
+                    <b>Locations</b>
+                    <span class="d">Dubai, Abu Dhabi, Oman, KSA and more</span>
+                  </a><a href="../careers.html" class="mega-link">
+                    <b>Careers</b>
+                    <span class="d">Join the team</span>
+                  </a><a href="../resources.html" class="mega-link">
+                    <b>Resources</b>
+                    <span class="d">Learn ERPNext</span>
+                  </a>
+                </div>
+                <a phx-r href="../about.html" class="mega-feature">
+  <span>
+    <b>About Craft</b>
+    <span>ERPNext Gold Partner since 2017</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </div>
+    <div class="hidden lg:flex items-center gap-2">
+      <a href="../search.html" class="nav-search" id="nav-search-button" data-search-open aria-label="Search the site" title="Search the site" aria-controls="site-search" aria-expanded="false">
+        <span phx-r class="hero-magnifying-glass size-[21px]"></span>
+      </a>
+      <a href="../contact.html" class="nav-trigger ">
+        Contact
+      </a>
+      <a href="../erpnext/demo.html" class="button-primary button-sm">Book a demo</a>
+    </div>
+    <a href="../search.html" class="nav-search lg:hidden ml-auto" id="nav-search-button-mobile" data-search-open aria-label="Search the site" aria-controls="site-search" aria-expanded="false">
+      <span phx-r class="hero-magnifying-glass size-6"></span>
+    </a>
+    <details class="mobile-nav lg:hidden">
+      <summary class="p-2 -mr-2 cursor-pointer" aria-label="Menu">
+        <span phx-r class="hero-bars-2 ic-open size-6 text-ink"></span>
+        <span phx-r class="hero-x-mark ic-close size-6 text-ink"></span>
+      </summary>
+      <div class="mobile-panel fixed inset-x-0 top-[72px] bottom-0 bg-white overflow-y-auto">
+        <div class="container-x pb-10">
+          <div class="mobile-search" id="mobile-search" data-site-search phx-update="ignore" data-text-empty="Nothing found for" data-text-hint="Try another word, or" data-text-ask="ask us" data-text-all="See all results">
+            <form phx-r action="https://craftinteractive.ae/search" method="get" role="search" class="search-box">
+  <span phx-r class="hero-magnifying-glass size-5 shrink-0 text-muted"></span>
+  <label for="mobile-search-input" class="sr-only">Search the site</label>
+  <input id="mobile-search-input" type="search" name="q" data-search-input placeholder="Search the site" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="mobile-search-results">
+  
+</form>
+<div phx-r class="search-results" id="mobile-search-results" role="listbox" data-search-results></div>
+          </div>
+          <details class="mobile-group">
+            <summary>ERPNext</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../erpnext.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERPNext overview
+              </a><a href="../how-erpnext-works.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                How it works
+              </a><a href="../erpnext/implementation.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Implementation
+              </a><a href="../erpnext/customization.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Customization
+              </a><a href="../erpnext/migration.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Migration
+              </a><a href="../erpnext/hosting.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Hosting
+              </a><a href="../erpnext/health-check.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Health check
+              </a><a href="../erpnext/ai.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                AI for ERPNext
+              </a><a href="../erpnext/pricing.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Pricing
+              </a><a href="../erpnext/why-erpnext.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Why ERPNext
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Industries</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../industries/trading.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Trading
+              </a><a href="../industries/distribution.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Distribution
+              </a><a href="../industries/wholesale-retail.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Wholesale &amp; retail
+              </a><a href="../industries/manufacturing.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Manufacturing
+              </a><a href="../industries/construction.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Construction
+              </a><a href="../industries/engineering.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Engineering
+              </a><a href="../industries/oil-gas.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Oil &amp; gas
+              </a><a href="../industries/energy-electrical.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Energy &amp; electrical
+              </a><a href="../industries/healthcare.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Healthcare
+              </a><a href="../industries/food.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Food
+              </a><a href="../industries/bakery.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Bakery
+              </a><a href="../industries/fmcg.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                FMCG
+              </a><a href="../industries/facilities-management.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Facilities management
+              </a><a href="../industries/education.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Education
+              </a><a href="../industries/financial-services.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Financial services
+              </a><a href="../industries/fintech.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Fintech
+              </a><a href="../industries/accounting-firms.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Accounting firms
+              </a><a href="../industries.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                All industries
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Products</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../products/nexgpos.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                NexGPOS
+              </a><a href="../products/one-system.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ONE SYSTEM
+              </a><a href="../products/properle.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ProperLE
+              </a><a href="../products/complyle.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ComplyLE
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Learn</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../learn.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERP Compass
+              </a><a href="../learn/start5c9a.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERP essentials
+              </a><a href="../learn/start858d.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Why open-source ERPNext
+              </a><a href="../processes.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Process maps
+              </a><a href="../learn/start46a8.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERPNext module tour
+              </a><a href="../learn/start54bf.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Requirements builder
+              </a><a href="../erp-readiness.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Readiness check
+              </a><a href="../tools.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Free tax tools
+              </a><a href="../erp-guides.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERP software guides
+              </a><a href="../blog.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Blog
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Company</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../about.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                About us
+              </a><a href="../partners/erpnext-gold-partner.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Gold partner
+              </a><a href="../case-studies.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Case studies
+              </a><a href="../customers.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Customers
+              </a><a href="../locations.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Locations
+              </a><a href="../careers.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Careers
+              </a><a href="../resources.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Resources
+              </a>
+            </div>
+          </details>
+          <div class="grid gap-3 pt-8">
+            <a href="../erpnext/demo.html" class="button-primary">Book a demo</a>
+            <a href="../contact.html" class="button-soft">Contact us</a>
+            <p class="flex justify-center gap-6 pt-3 text-[15px] font-semibold">
+              <a href="tel:+97145801123">Call us</a>
+              <a href="https://wa.me/971562598881" rel="noopener" target="_blank">WhatsApp</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </details>
+  </div>
+  <div class="search-panel" id="site-search" data-site-search data-search-panel phx-update="ignore" data-text-empty="Nothing found for" data-text-hint="Try another word, or" data-text-ask="ask us" data-text-all="See all results" role="dialog" aria-label="Search the site">
+    <div class="container-mid">
+      <form phx-r action="https://craftinteractive.ae/search" method="get" role="search" class="search-box">
+  <span phx-r class="hero-magnifying-glass size-5 shrink-0 text-muted"></span>
+  <label for="site-search-input" class="sr-only">Search the site</label>
+  <input id="site-search-input" type="search" name="q" data-search-input placeholder="Search ERPNext features, industries, guides…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="site-search-results">
+  <button type="button" class="search-close" data-search-close>
+    <kbd>Esc</kbd><span class="sr-only">Close search</span>
+  </button>
+</form>
+<div phx-r class="search-results" id="site-search-results" role="listbox" data-search-results></div>
+      <div class="search-popular" data-search-popular>
+        <span>Popular:</span>
+        <a href="../search81eb.html?q=VAT" data-search-term="VAT">
+          VAT
+        </a><a href="../search7f4f.html?q=Payroll" data-search-term="Payroll">
+          Payroll
+        </a><a href="../search7156.html?q=Manufacturing" data-search-term="Manufacturing">
+          Manufacturing
+        </a><a href="../search7da5.html?q=Inventory" data-search-term="Inventory">
+          Inventory
+        </a><a href="../search1893.html?q=CRM" data-search-term="CRM">
+          CRM
+        </a><a href="../search5258.html?q=E-invoicing" data-search-term="E-invoicing">
+          E-invoicing
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+  <main id="main">
+    
+  <section phx-r class="site-hero pm-hero">
+    <div class="container-x">
+      <nav phx-r aria-label="Breadcrumb" class="crumbs">
+  
+    
+    <a href="../index.html">Home</a>
+    
+  
+    <span aria-hidden="true">/</span>
+    <a href="../processes.html">Process maps</a>
+    
+  
+    <span aria-hidden="true">/</span>
+    
+    <span aria-current="page" class="truncate max-w-[60vw]">Plan to produce</span>
+  
+</nav>
+      <p class="eyebrow mt-10">
+        Process map · Any company
+      </p>
+      <h1 class="t-1 mt-4 max-w-[17ch]" data-title-reveal>Plan to produce, step by step</h1>
+      <p class="t-lede mt-6 max-w-[38em]" data-after-title>Plan to produce is everything between knowing what you have to make and seeing it on the finished goods shelf. It usually hurts in three places: materials that turn out to be short on the morning of the run, a shop floor nobody can see into, and a product cost that is known only at year end. In ERPNext the plan, the work order, the material issue and the job cards are linked, so the planner sees shortages before the run and the owner sees the real cost after it.</p>
+      
+    </div>
+  </section>
+
+  <div phx-r id="map" class="pm" data-pm data-view="simple" data-locked data-path="/processes/plan-to-produce">
+    <section class="pm-wide" aria-label="Plan to produce: the map">
+      <div class="pm-bar">
+        <div class="pm-toggle" role="group" aria-label="How much detail">
+          <button type="button" data-pm-view-btn="simple" aria-pressed="true">
+            Simple
+            <span>6 steps</span>
+          </button>
+          <button type="button" data-pm-view-btn="full" aria-pressed="false">
+            <span phx-r class="hero-lock-closed-mini size-4 -ml-0.5"></span>
+            Full
+            <span>15 steps</span>
+          </button>
+        </div>
+        <div class="pm-actions">
+          <button type="button" class="button-soft button-sm" data-pm-play>
+            <span phx-r class="hero-play-mini size-4 -ml-1"></span>
+            <span data-pm-play-label>Walk me through</span>
+          </button>
+          
+          <button type="button" class="button-soft button-sm max-md:hidden" data-signin-open data-next="/processes/plan-to-produce?sheet=1">
+            <span phx-r class="hero-lock-closed-mini size-4 -ml-1"></span> Print or save as PDF
+          </button>
+        </div>
+      </div>
+
+      <div class="pm-frame">
+        <div phx-r class="pm-stage " data-pm-stage="simple" data-w="1292" tabindex="0" role="group" aria-label="Plan to produce: the simple map. Use the left and right arrow keys to move between steps.">
+  <div class="pm-canvas" style="width:1292px;height:512px">
+    <div class="pm-lane" style="top:24px;height:116px">
+      <span class="pm-lane__name">Planning</span>
+    </div><div class="pm-lane" style="top:140px;height:116px">
+      <span class="pm-lane__name">Store</span>
+    </div><div class="pm-lane" style="top:256px;height:116px">
+      <span class="pm-lane__name">Production</span>
+    </div><div class="pm-lane" style="top:372px;height:116px">
+      <span class="pm-lane__name">Quality</span>
+    </div>
+    <svg class="pm-edges" width="1292" height="512" viewBox="0 0 1292 512" aria-hidden="true" focusable="false">
+      <defs>
+        <marker id="pm-arrow-plan-to-produce-general-simple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <path d="M1 1.5 9 5 1 8.5z" fill="context-stroke"></path>
+        </marker>
+      </defs>
+      <path class="pm-edge" d="M248 82 L300 82" data-from="plan" data-to="work-order" marker-end="url(#pm-arrow-plan-to-produce-general-simple)"></path><path class="pm-edge" d="M452 82 L458 82 Q464 82 464 88 L464 188 Q464 198 474 198 L504 198" data-from="work-order" data-to="transfer" marker-end="url(#pm-arrow-plan-to-produce-general-simple)"></path><path class="pm-edge" d="M656 198 L666 198 Q676 198 676 208 L676 304 Q676 314 686 314 L708 314" data-from="transfer" data-to="job-cards" marker-end="url(#pm-arrow-plan-to-produce-general-simple)"></path><path class="pm-edge" d="M860 314 L878 314 Q888 314 888 324 L888 420 Q888 430 898 430 L912 430" data-from="job-cards" data-to="inspection" marker-end="url(#pm-arrow-plan-to-produce-general-simple)"></path><path class="pm-edge" d="M1064 430 L1070 430 Q1076 430 1076 424 L1076 208 Q1076 198 1086 198 L1116 198" data-from="inspection" data-to="finish" marker-end="url(#pm-arrow-plan-to-produce-general-simple)"></path>
+      <circle class="pm-dot" r="6" cx="-20" cy="-20"></circle>
+    </svg>
+    
+    
+      
+      <a class="pm-node is-step" href="#step-plan" data-node="plan" style="left:96px;top:46px;width:152px;height:72px">
+        <span phx-r class="pm-node__n">
+  
+      1
+  
+</span>
+<span phx-r class="pm-node__t">Production plan</span>
+
+      </a>
+    
+      
+      <a class="pm-node is-step" href="#step-work-order" data-node="work-order" style="left:300px;top:46px;width:152px;height:72px">
+        <span phx-r class="pm-node__n">
+  
+      2
+  
+</span>
+<span phx-r class="pm-node__t" data-long>Work order released</span>
+
+      </a>
+    
+      
+      <a class="pm-node is-step" href="#step-transfer" data-node="transfer" style="left:504px;top:162px;width:152px;height:72px">
+        <span phx-r class="pm-node__n">
+  
+      3
+  
+</span>
+<span phx-r class="pm-node__t" data-long>Materials issued to the floor</span>
+
+      </a>
+    
+      
+      <a class="pm-node is-step" href="#step-job-cards" data-node="job-cards" style="left:708px;top:278px;width:152px;height:72px">
+        <span phx-r class="pm-node__n">
+  
+      4
+  
+</span>
+<span phx-r class="pm-node__t" data-long>Operations on job cards</span>
+
+      </a>
+    
+      
+      <a class="pm-node is-step" href="#step-inspection" data-node="inspection" style="left:912px;top:394px;width:152px;height:72px">
+        <span phx-r class="pm-node__n">
+  
+      5
+  
+</span>
+<span phx-r class="pm-node__t" data-long>Quality inspection</span>
+
+      </a>
+    
+      
+      <a class="pm-node is-step" href="#step-finish" data-node="finish" style="left:1116px;top:162px;width:152px;height:72px">
+        <span phx-r class="pm-node__n">
+  
+      6
+  
+</span>
+<span phx-r class="pm-node__t" data-long>Finished goods booked in</span>
+
+      </a>
+    
+  </div>
+</div>
+        <div phx-r class="pm-stage is-ghost" data-pm-stage="full" data-w="2720" hidden aria-hidden="true">
+  <div class="pm-canvas" style="width:2720px;height:628px">
+    <div class="pm-lane" style="top:24px;height:116px">
+      <span class="pm-lane__name"></span>
+    </div><div class="pm-lane" style="top:140px;height:116px">
+      <span class="pm-lane__name"></span>
+    </div><div class="pm-lane" style="top:256px;height:116px">
+      <span class="pm-lane__name"></span>
+    </div><div class="pm-lane" style="top:372px;height:116px">
+      <span class="pm-lane__name"></span>
+    </div><div class="pm-lane" style="top:488px;height:116px">
+      <span class="pm-lane__name"></span>
+    </div>
+    <svg class="pm-edges" width="2720" height="628" viewBox="0 0 2720 628" aria-hidden="true" focusable="false">
+      <defs>
+        <marker id="pm-arrow-plan-to-produce-general-full" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <path d="M1 1.5 9 5 1 8.5z" fill="context-stroke"></path>
+        </marker>
+      </defs>
+      <path class="pm-edge" d="M248 82 L300 82" data-from="bom" data-to="plan" marker-end="url(#pm-arrow-plan-to-produce-general-full)"></path><path class="pm-edge" d="M452 82 L458 82 Q464 82 464 88 L464 304 Q464 314 474 314 L504 314" data-from="plan" data-to="materials-check" marker-end="url(#pm-arrow-plan-to-produce-general-full)"></path><path class="pm-edge" d="M580 278 L580 92 Q580 82 590 82 L708 82" data-from="materials-check" data-to="work-order" marker-end="url(#pm-arrow-plan-to-produce-general-full)"></path><path class="pm-edge" d="M656 314 L674 314 Q684 314 684 304 L684 208 Q684 198 694 198 L708 198" data-from="materials-check" data-to="to-purchase" marker-end="url(#pm-arrow-plan-to-produce-general-full)"></path><path class="pm-edge" d="M860 82 L866 82 Q872 82 872 88 L872 304 Q872 314 882 314 L912 314" data-from="work-order" data-to="transfer" marker-end="url(#pm-arrow-plan-to-produce-general-full)"></path><path class="pm-edge" d="M1064 314 L1082 314 Q1092 314 1092 324 L1092 420 Q1092 430 1102 430 L1116 430" data-from="transfer" data-to="job-cards" marker-end="url(#pm-arrow-plan-to-produce-general-full)"></path><path class="pm-edge" d="M1268 430 L1274 430 Q1280 430 1280 436 L1280 536 Q1280 546 1290 546 L1320 546" data-from="job-cards" data-to="inspection" marker-end="url(#pm-arrow-plan-to-produce-general-full)"></path><path class="pm-edge" d="M1472 546 L1524 546" data-from="inspection" data-to="quality-check" marker-end="url(#pm-arrow-plan-to-produce-general-full)"></path><path class="pm-edge" d="M1600 510 L1600 324 Q1600 314 1610 314 L1932 314" data-from="quality-check" data-to="finish" marker-end="url(#pm-arrow-plan-to-produce-general-full)"></path><path class="pm-edge" d="M1676 546 L1686 546 Q1696 546 1696 536 L1696 440 Q1696 430 1706 430 L1728 430" data-from="quality-check" data-to="rework" marker-end="url(#pm-arrow-plan-to-produce-general-full)"></path><path class="pm-edge" d="M1880 430 L1886 430 Q1892 430 1892 424 L1892 324 Q1892 314 1902 314 L1932 314" data-from="rework" data-to="finish" marker-end="url(#pm-arrow-plan-to-produce-general-full)"></path><path class="pm-edge" d="M2084 314 L2136 314" data-from="finish" data-to="order-check" marker-end="url(#pm-arrow-plan-to-produce-general-full)"></path><path class="pm-edge" d="M2008 278 L2008 92 Q2008 82 2018 82 L2136 82" data-from="finish" data-to="cost-review" marker-end="url(#pm-arrow-plan-to-produce-general-full)"></path><path class="pm-edge" d="M2288 314 L2340 314" data-from="order-check" data-to="to-delivery" marker-end="url(#pm-arrow-plan-to-produce-general-full)"></path><path class="pm-edge" d="M2288 314 L2306 314 Q2316 314 2316 324 L2316 362 Q2316 372 2326 372 L2522 372 Q2532 372 2532 362 L2532 320 Q2532 314 2538 314 L2544 314" data-from="order-check" data-to="to-stock" marker-end="url(#pm-arrow-plan-to-produce-general-full)"></path>
+      
+    </svg>
+    
+    
+      <span class="pm-node is-step" style="left:96px;top:46px;width:152px;height:72px">
+        
+      </span>
+      
+    
+      <span class="pm-node is-step" style="left:300px;top:46px;width:152px;height:72px">
+        
+      </span>
+      
+    
+      <span class="pm-node is-decision" style="left:504px;top:278px;width:152px;height:72px">
+        
+      </span>
+      
+    
+      <span class="pm-node is-link" style="left:708px;top:162px;width:152px;height:72px">
+        
+      </span>
+      
+    
+      <span class="pm-node is-step" style="left:708px;top:46px;width:152px;height:72px">
+        
+      </span>
+      
+    
+      <span class="pm-node is-step" style="left:912px;top:278px;width:152px;height:72px">
+        
+      </span>
+      
+    
+      <span class="pm-node is-step" style="left:1116px;top:394px;width:152px;height:72px">
+        
+      </span>
+      
+    
+      <span class="pm-node is-step" style="left:1320px;top:510px;width:152px;height:72px">
+        
+      </span>
+      
+    
+      <span class="pm-node is-decision" style="left:1524px;top:510px;width:152px;height:72px">
+        
+      </span>
+      
+    
+      <span class="pm-node is-step" style="left:1728px;top:394px;width:152px;height:72px">
+        
+      </span>
+      
+    
+      <span class="pm-node is-step" style="left:1932px;top:278px;width:152px;height:72px">
+        
+      </span>
+      
+    
+      <span class="pm-node is-decision" style="left:2136px;top:278px;width:152px;height:72px">
+        
+      </span>
+      
+    
+      <span class="pm-node is-link" style="left:2340px;top:278px;width:152px;height:72px">
+        
+      </span>
+      
+    
+      <span class="pm-node is-link" style="left:2544px;top:278px;width:152px;height:72px">
+        
+      </span>
+      
+    
+      <span class="pm-node is-step" style="left:2136px;top:46px;width:152px;height:72px">
+        
+      </span>
+      
+    
+  </div>
+</div>
+        <div class="pm-lock" data-pm-lock hidden>
+          <div class="pm-lock__card">
+            <span class="pm-lock__icon"><span phx-r class="hero-lock-closed-mini size-5"></span></span>
+            <h2 class="t-4">The full map is free</h2>
+            <p class="t-small mt-2">
+              15 steps<span>, 3 decisions</span><span>, 3 roads into other maps</span>. Sign in once to open every approval and branch, larger ERPNext screens and a printable sheet.
+            </p>
+            <div class="mt-5 flex flex-wrap justify-center gap-2">
+              <button type="button" class="button-primary" data-signin-open data-next="/processes/plan-to-produce?view=full#map">
+                Open the full map
+              </button>
+              <button type="button" class="button-soft" data-pm-view-btn="simple">
+                Back to Simple
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="pm-hint" data-pm-hint>
+        Select a step to see who does it, the document and the ERPNext screen.
+      </p>
+    </section>
+
+    <section class="container-x pm-panel" aria-labelledby="pm-steps-title">
+      
+
+      <div class="pm-panel__head">
+        <h2 id="pm-steps-title" class="t-3">Step by step</h2>
+        <div class="pm-nav" data-pm-nav hidden>
+          <span class="pm-nav__count" data-pm-count aria-live="polite"></span>
+          <button type="button" class="pm-nav__btn" data-pm-prev aria-label="Previous step">
+            <span phx-r class="hero-arrow-left-mini size-5"></span>
+          </button>
+          <button type="button" class="pm-nav__btn" data-pm-next aria-label="Next step">
+            <span phx-r class="hero-arrow-right-mini size-5"></span>
+          </button>
+          <button type="button" class="button-soft button-sm" data-pm-all aria-pressed="false">
+            Show all steps
+          </button>
+        </div>
+      </div>
+      <ol class="pm-steps" data-pm-steps>
+        <li phx-r id="step-plan" class="pm-step is-step has-shot" data-step="plan" data-kind="step" data-main>
+  <button type="button" class="pm-step__head" data-pm-open aria-expanded="true">
+    <span class="pm-step__n" aria-hidden="true"></span>
+    <span class="pm-step__title">
+      <span class="pm-step__lane">Planning</span>
+      <h3 class="t-4">Production plan</h3>
+    </span>
+    <span phx-r class="hero-chevron-down-mini pm-step__chev size-5"></span>
+  </button>
+  <div class="pm-step__body">
+    <div class="pm-step__text">
+      <p class="pm-step__does">The planner pulls open sales orders into a Production Plan, or adds items to make for stock from a forecast. ERPNext opens up each bill of materials, sub-assemblies included, and lists every raw material the plan needs beside what is in the store.</p>
+
+      <dl class="pm-facts">
+        <div>
+          <dt>Who does it</dt>
+          <dd>Production planner</dd>
+        </div>
+        <div>
+          <dt>Document that comes out</dt>
+          <dd>Production Plan</dd>
+        </div>
+      </dl>
+
+      <div class="pm-auto">
+        <h4>ERPNext then does this by itself</h4>
+        <ul>
+          <li>
+            <span class="tick is-on"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.6 14.2 3.4 10l1.2-1.2 3 3 7.8-7.8 1.2 1.2z"></path></svg></span>Quantities from several orders for the same item are added together
+          </li><li>
+            <span class="tick is-on"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.6 14.2 3.4 10l1.2-1.2 3 3 7.8-7.8 1.2 1.2z"></path></svg></span>Raw material needs are compared with stock in the warehouses you choose
+          </li><li>
+            <span class="tick is-on"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.6 14.2 3.4 10l1.2-1.2 3 3 7.8-7.8 1.2 1.2z"></path></svg></span>Work orders for the products and their sub-assemblies are created from the plan
+          </li>
+        </ul>
+      </div>
+
+      <div class="pm-wrong">
+        <h4>Without an ERP</h4>
+        <p>The week&#39;s plan is a whiteboard. Two orders for the same product are run separately, and the missing component is found when the machine is already set up.</p>
+      </div>
+
+      
+
+      
+    </div>
+
+    <figure class="pm-shot">
+      <figure phx-r class="erp-shot ">
+  <img src="../media/erp/50-production-plan-1100.webp" srcset="media/erp/50-production-plan-1100.webp 1100w, /media/erp/50-production-plan.webp 2000w" sizes="(min-width: 1024px) 520px, 92vw" alt="ERPNext 16: Submitted production plan pulling one sales order, with three assembly items, BOMs, planned quantities and start dates" loading="lazy" decoding="async">
+</figure>
+      <figcaption>
+        <span>ERPNext 16 · Production Plan</span>
+        
+        <button type="button" class="pm-zoom" data-signin-open>
+          <span phx-r class="hero-lock-closed-mini size-4"></span> Enlarge
+        </button>
+      </figcaption>
+    </figure>
+  </div>
+</li><li phx-r id="step-work-order" class="pm-step is-step has-shot" data-step="work-order" data-kind="step" data-main>
+  <button type="button" class="pm-step__head" data-pm-open aria-expanded="true">
+    <span class="pm-step__n" aria-hidden="true"></span>
+    <span class="pm-step__title">
+      <span class="pm-step__lane">Planning</span>
+      <h3 class="t-4">Work order released</h3>
+    </span>
+    <span phx-r class="hero-chevron-down-mini pm-step__chev size-5"></span>
+  </button>
+  <div class="pm-step__body">
+    <div class="pm-step__text">
+      <p class="pm-step__does">Each product in the plan gets a Work Order: what to make, how many, from which bill of materials, by when, and which stores the materials come from and the goods go to. Submitting it releases the job to the floor.</p>
+
+      <dl class="pm-facts">
+        <div>
+          <dt>Who does it</dt>
+          <dd>Production planner</dd>
+        </div>
+        <div>
+          <dt>Document that comes out</dt>
+          <dd>Work Order</dd>
+        </div>
+      </dl>
+
+      <div class="pm-auto">
+        <h4>ERPNext then does this by itself</h4>
+        <ul>
+          <li>
+            <span class="tick is-on"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.6 14.2 3.4 10l1.2-1.2 3 3 7.8-7.8 1.2 1.2z"></path></svg></span>A Job Card is created for every operation in the bill of materials
+          </li><li>
+            <span class="tick is-on"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.6 14.2 3.4 10l1.2-1.2 3 3 7.8-7.8 1.2 1.2z"></path></svg></span>The materials the job needs are listed on the order
+          </li><li>
+            <span class="tick is-on"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.6 14.2 3.4 10l1.2-1.2 3 3 7.8-7.8 1.2 1.2z"></path></svg></span>The order moves from Not Started to In Process to Completed by itself
+          </li>
+        </ul>
+      </div>
+
+      <div class="pm-wrong">
+        <h4>Without an ERP</h4>
+        <p>The floor gets a verbal instruction. Quantities change in a corridor conversation, and at the end of the week nobody can say which jobs are started, half done or forgotten.</p>
+      </div>
+
+      
+
+      
+    </div>
+
+    <figure class="pm-shot">
+      <figure phx-r class="erp-shot ">
+  <img src="../media/erp/12-work-order-1100.webp" srcset="media/erp/12-work-order-1100.webp 1100w, /media/erp/12-work-order.webp 2000w" sizes="(min-width: 1024px) 520px, 92vw" alt="ERPNext 16: Work order for an assembled distribution board, materials transferred, in process" loading="lazy" decoding="async">
+</figure>
+      <figcaption>
+        <span>ERPNext 16 · Work Order in process</span>
+        
+        <button type="button" class="pm-zoom" data-signin-open>
+          <span phx-r class="hero-lock-closed-mini size-4"></span> Enlarge
+        </button>
+      </figcaption>
+    </figure>
+  </div>
+</li><li phx-r id="step-transfer" class="pm-step is-step" data-step="transfer" data-kind="step" data-main>
+  <button type="button" class="pm-step__head" data-pm-open aria-expanded="true">
+    <span class="pm-step__n" aria-hidden="true"></span>
+    <span class="pm-step__title">
+      <span class="pm-step__lane">Store</span>
+      <h3 class="t-4">Materials issued to the floor</h3>
+    </span>
+    <span phx-r class="hero-chevron-down-mini pm-step__chev size-5"></span>
+  </button>
+  <div class="pm-step__body">
+    <div class="pm-step__text">
+      <p class="pm-step__does">Pressing Start on the Work Order prepares a Stock Entry of type Material Transfer for Manufacture with exactly what the job needs. The storekeeper moves the materials from the raw material store to the work in progress store, by batch where batches are used.</p>
+
+      <dl class="pm-facts">
+        <div>
+          <dt>Who does it</dt>
+          <dd>Storekeeper</dd>
+        </div>
+        <div>
+          <dt>Document that comes out</dt>
+          <dd>Stock Entry (Material Transfer for Manufacture)</dd>
+        </div>
+      </dl>
+
+      <div class="pm-auto">
+        <h4>ERPNext then does this by itself</h4>
+        <ul>
+          <li>
+            <span class="tick is-on"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.6 14.2 3.4 10l1.2-1.2 3 3 7.8-7.8 1.2 1.2z"></path></svg></span>Raw material stock goes down and work in progress stock goes up
+          </li><li>
+            <span class="tick is-on"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.6 14.2 3.4 10l1.2-1.2 3 3 7.8-7.8 1.2 1.2z"></path></svg></span>The Work Order shows how much material has been transferred
+          </li><li>
+            <span class="tick is-on"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.6 14.2 3.4 10l1.2-1.2 3 3 7.8-7.8 1.2 1.2z"></path></svg></span>A part transfer is allowed, and the balance stays open
+          </li>
+        </ul>
+      </div>
+
+      <div class="pm-wrong">
+        <h4>Without an ERP</h4>
+        <p>Workers help themselves from the store. Material used on one job is booked to another or to none, and the stock sheet is wrong by Thursday.</p>
+      </div>
+
+      
+
+      
+    </div>
+
+    
+  </div>
+</li><li phx-r id="step-job-cards" class="pm-step is-step has-shot" data-step="job-cards" data-kind="step" data-main>
+  <button type="button" class="pm-step__head" data-pm-open aria-expanded="true">
+    <span class="pm-step__n" aria-hidden="true"></span>
+    <span class="pm-step__title">
+      <span class="pm-step__lane">Production</span>
+      <h3 class="t-4">Operations on job cards</h3>
+    </span>
+    <span phx-r class="hero-chevron-down-mini pm-step__chev size-5"></span>
+  </button>
+  <div class="pm-step__body">
+    <div class="pm-step__text">
+      <p class="pm-step__does">Each operation has a Job Card at its workstation: cutting, welding, painting, assembly. The operator starts and stops the card, often on a tablet on the floor, and enters the quantity completed. The supervisor sees every job&#39;s position without walking the floor.</p>
+
+      <dl class="pm-facts">
+        <div>
+          <dt>Who does it</dt>
+          <dd>Machine operator</dd>
+        </div>
+        <div>
+          <dt>Document that comes out</dt>
+          <dd>Job Card</dd>
+        </div>
+      </dl>
+
+      <div class="pm-auto">
+        <h4>ERPNext then does this by itself</h4>
+        <ul>
+          <li>
+            <span class="tick is-on"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.6 14.2 3.4 10l1.2-1.2 3 3 7.8-7.8 1.2 1.2z"></path></svg></span>Actual time per operation is recorded beside the planned time
+          </li><li>
+            <span class="tick is-on"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.6 14.2 3.4 10l1.2-1.2 3 3 7.8-7.8 1.2 1.2z"></path></svg></span>Operating cost is worked out from the workstation&#39;s hour rate
+          </li><li>
+            <span class="tick is-on"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.6 14.2 3.4 10l1.2-1.2 3 3 7.8-7.8 1.2 1.2z"></path></svg></span>The Work Order shows which operations are done
+          </li>
+        </ul>
+      </div>
+
+      <div class="pm-wrong">
+        <h4>Without an ERP</h4>
+        <p>Progress is whatever the supervisor remembers. A job waits two days in front of a busy machine, and nobody knows until the customer asks where the order is.</p>
+      </div>
+
+      
+
+      
+    </div>
+
+    <figure class="pm-shot">
+      <figure phx-r class="erp-shot ">
+  <img src="../media/erp/51-job-card-1100.webp" srcset="media/erp/51-job-card-1100.webp 1100w, /media/erp/51-job-card.webp 2000w" sizes="(min-width: 1024px) 520px, 92vw" alt="ERPNext 16: Completed job card for the Assembly operation, Time logs tab with scheduled time, actual time and a time log of 540 minutes for 12 units" loading="lazy" decoding="async">
+</figure>
+      <figcaption>
+        <span>ERPNext 16 · Job Card</span>
+        
+        <button type="button" class="pm-zoom" data-signin-open>
+          <span phx-r class="hero-lock-closed-mini size-4"></span> Enlarge
+        </button>
+      </figcaption>
+    </figure>
+  </div>
+</li><li phx-r id="step-inspection" class="pm-step is-step has-shot" data-step="inspection" data-kind="step" data-main>
+  <button type="button" class="pm-step__head" data-pm-open aria-expanded="true">
+    <span class="pm-step__n" aria-hidden="true"></span>
+    <span class="pm-step__title">
+      <span class="pm-step__lane">Quality</span>
+      <h3 class="t-4">Quality inspection</h3>
+    </span>
+    <span phx-r class="hero-chevron-down-mini pm-step__chev size-5"></span>
+  </button>
+  <div class="pm-step__body">
+    <div class="pm-step__text">
+      <p class="pm-step__does">The inspector checks the goods against the product&#39;s inspection template: the measurements, finish or tests you have defined, with the allowed range for each. It can be done in process against a Job Card, or as a final check before the goods are booked in.</p>
+
+      <dl class="pm-facts">
+        <div>
+          <dt>Who does it</dt>
+          <dd>Quality inspector</dd>
+        </div>
+        <div>
+          <dt>Document that comes out</dt>
+          <dd>Quality Inspection</dd>
+        </div>
+      </dl>
+
+      <div class="pm-auto">
+        <h4>ERPNext then does this by itself</h4>
+        <ul>
+          <li>
+            <span class="tick is-on"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.6 14.2 3.4 10l1.2-1.2 3 3 7.8-7.8 1.2 1.2z"></path></svg></span>A reading outside its allowed range marks the inspection as rejected
+          </li><li>
+            <span class="tick is-on"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.6 14.2 3.4 10l1.2-1.2 3 3 7.8-7.8 1.2 1.2z"></path></svg></span>When the bill of materials asks for an inspection, goods cannot be booked in without one
+          </li><li>
+            <span class="tick is-on"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.6 14.2 3.4 10l1.2-1.2 3 3 7.8-7.8 1.2 1.2z"></path></svg></span>Every result is kept with its batch
+          </li>
+        </ul>
+      </div>
+
+      <div class="pm-wrong">
+        <h4>Without an ERP</h4>
+        <p>The check is a tick on a paper traveller. A whole shift is made out of tolerance before anyone measures, and the fault is found by the customer.</p>
+      </div>
+
+      
+
+      
+    </div>
+
+    <figure class="pm-shot">
+      <figure phx-r class="erp-shot ">
+  <img src="../media/erp/42-quality-inspection-1100.webp" srcset="media/erp/42-quality-inspection-1100.webp 1100w, /media/erp/42-quality-inspection.webp 2000w" sizes="(min-width: 1024px) 520px, 92vw" alt="ERPNext 16: Submitted incoming quality inspection for LED panel lights against a purchase receipt, status Accepted, five readings with results" loading="lazy" decoding="async">
+</figure>
+      <figcaption>
+        <span>ERPNext 16 · Quality Inspection</span>
+        
+        <button type="button" class="pm-zoom" data-signin-open>
+          <span phx-r class="hero-lock-closed-mini size-4"></span> Enlarge
+        </button>
+      </figcaption>
+    </figure>
+  </div>
+</li><li phx-r id="step-finish" class="pm-step is-step has-shot" data-step="finish" data-kind="step" data-main>
+  <button type="button" class="pm-step__head" data-pm-open aria-expanded="true">
+    <span class="pm-step__n" aria-hidden="true"></span>
+    <span class="pm-step__title">
+      <span class="pm-step__lane">Store</span>
+      <h3 class="t-4">Finished goods booked in</h3>
+    </span>
+    <span phx-r class="hero-chevron-down-mini pm-step__chev size-5"></span>
+  </button>
+  <div class="pm-step__body">
+    <div class="pm-step__text">
+      <p class="pm-step__does">The supervisor presses Finish on the Work Order for the quantity made. One Stock Entry of type Manufacture takes the raw materials used out of work in progress and puts the finished goods into the store, with a batch or serial number where the item uses them.</p>
+
+      <dl class="pm-facts">
+        <div>
+          <dt>Who does it</dt>
+          <dd>Production supervisor and storekeeper</dd>
+        </div>
+        <div>
+          <dt>Document that comes out</dt>
+          <dd>Stock Entry (Manufacture)</dd>
+        </div>
+      </dl>
+
+      <div class="pm-auto">
+        <h4>ERPNext then does this by itself</h4>
+        <ul>
+          <li>
+            <span class="tick is-on"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.6 14.2 3.4 10l1.2-1.2 3 3 7.8-7.8 1.2 1.2z"></path></svg></span>Raw materials are consumed and finished stock is added in the same entry
+          </li><li>
+            <span class="tick is-on"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.6 14.2 3.4 10l1.2-1.2 3 3 7.8-7.8 1.2 1.2z"></path></svg></span>The finished goods are valued at material cost plus operating cost
+          </li><li>
+            <span class="tick is-on"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.6 14.2 3.4 10l1.2-1.2 3 3 7.8-7.8 1.2 1.2z"></path></svg></span>The Work Order is completed when the full quantity is made
+          </li>
+        </ul>
+      </div>
+
+      <div class="pm-wrong">
+        <h4>Without an ERP</h4>
+        <p>Production is reported on a daily sheet and stock is updated later, if at all. Sales cannot see what is ready, and raw material balances are a guess until the next count.</p>
+      </div>
+
+      
+
+      
+    </div>
+
+    <figure class="pm-shot">
+      <figure phx-r class="erp-shot ">
+  <img src="../media/erp/52-stock-entry-manufacture-1100.webp" srcset="media/erp/52-stock-entry-manufacture-1100.webp 1100w, /media/erp/52-stock-entry-manufacture.webp 2000w" sizes="(min-width: 1024px) 520px, 92vw" alt="ERPNext 16: Submitted manufacture stock entry against a work order: four raw materials consumed from work in progress and 30 finished boards received" loading="lazy" decoding="async">
+</figure>
+      <figcaption>
+        <span>ERPNext 16 · Stock Entry (Manufacture)</span>
+        
+        <button type="button" class="pm-zoom" data-signin-open>
+          <span phx-r class="hero-lock-closed-mini size-4"></span> Enlarge
+        </button>
+      </figcaption>
+    </figure>
+  </div>
+</li>
+      </ol>
+      <p class="pm-more">
+        <span phx-r class="hero-lock-closed-mini size-4"></span>
+        <span>
+          The Full map adds 9 more steps: the approvals, checks and branches between these.
+          <button type="button" class="pm-more__link" data-signin-open data-next="/processes/plan-to-produce?view=full#map">
+            Open it free
+          </button>
+        </span>
+      </p>
+    </section>
+  </div>
+
+  <section phx-r class="container-x gap-section">
+    <figure class="pm-example" data-rise>
+      <figcaption class="eyebrow">For example</figcaption>
+      <blockquote class="t-3 mt-4">A factory has orders for 300 steel cabinets. The plan shows the sheet metal is in stock but the hinges are 400 short, purchasing orders them the same day, and each work order is costed the moment the cabinets are booked into the store.</blockquote>
+    </figure>
+  </section>
+
+  
+
+
+
+  <section phx-r class="container-x gap-section">
+    <div phx-r class="section-head " data-rise>
+  <div>
+    
+    <h2 class="t-2">Where this map leads</h2>
+    <p class="t-lede mt-5 max-w-[34em]">Processes feed each other. Follow the work into the next map.</p>
+  </div>
+  <div class="shrink-0">
+        <a phx-r href="../processes.html" class="button-soft has-arrow">All process maps</a>
+      </div>
+</div>
+    <div class="mt-12 rows-hover" data-rise>
+      <a href="order-to-cash.html" class="link-row group">
+        <span class="grid gap-1 min-w-0 sm:grid-cols-[minmax(0,280px)_minmax(0,1fr)] sm:gap-8 sm:items-center">
+          <span class="row-title">Order to cash</span>
+          <span class="row-text">From a customer&#39;s enquiry to money in the bank</span>
+        </span>
+        <span class="row-go hidden sm:inline-flex">
+          Linked from this map
+          <span phx-r class="hero-arrow-right size-4"></span>
+        </span>
+      </a><a href="purchase-to-pay.html" class="link-row group">
+        <span class="grid gap-1 min-w-0 sm:grid-cols-[minmax(0,280px)_minmax(0,1fr)] sm:gap-8 sm:items-center">
+          <span class="row-title">Purchase to pay</span>
+          <span class="row-text">From a request to buy to the supplier being paid</span>
+        </span>
+        <span class="row-go hidden sm:inline-flex">
+          Linked from this map
+          <span phx-r class="hero-arrow-right size-4"></span>
+        </span>
+      </a><a href="inventory-management.html" class="link-row group">
+        <span class="grid gap-1 min-w-0 sm:grid-cols-[minmax(0,280px)_minmax(0,1fr)] sm:gap-8 sm:items-center">
+          <span class="row-title">Inventory management</span>
+          <span class="row-text">Receive, store, move and count, with stock you can trust</span>
+        </span>
+        <span class="row-go hidden sm:inline-flex">
+          Linked from this map
+          <span phx-r class="hero-arrow-right size-4"></span>
+        </span>
+      </a><a href="project-to-bill.html" class="link-row group">
+        <span class="grid gap-1 min-w-0 sm:grid-cols-[minmax(0,280px)_minmax(0,1fr)] sm:gap-8 sm:items-center">
+          <span class="row-title">Project to bill</span>
+          <span class="row-text">From a signed job to the final invoice</span>
+        </span>
+        <span class="row-go hidden sm:inline-flex">
+          Open
+          <span phx-r class="hero-arrow-right size-4"></span>
+        </span>
+      </a><a href="patient-to-payment.html" class="link-row group">
+        <span class="grid gap-1 min-w-0 sm:grid-cols-[minmax(0,280px)_minmax(0,1fr)] sm:gap-8 sm:items-center">
+          <span class="row-title">Patient to payment</span>
+          <span class="row-text">From an appointment to a settled bill</span>
+        </span>
+        <span class="row-go hidden sm:inline-flex">
+          Open
+          <span phx-r class="hero-arrow-right size-4"></span>
+        </span>
+      </a>
+    </div>
+  </section>
+
+  <section phx-r class="container-x gap-section">
+    <div class="pm-build panel-grey" data-rise>
+      <div>
+        <p class="eyebrow">Free tool</p>
+        <h2 class="t-2 mt-4 max-w-[14ch]">
+          Build your company&#39;s map
+        </h2>
+        <p class="t-lede mt-5 max-w-[30em]">
+          Pick your industry and the processes you run. Get one printable document with every map and step, ready to show your team or your ERP partner.
+        </p>
+        <div class="mt-8 flex flex-wrap gap-2">
+          
+          <button type="button" class="button-primary has-arrow" data-signin-open data-next="/processes/my-map">
+            Build my map
+          </button>
+          <a href="../erpnext/demo.html" class="button-light">See it live in a demo</a>
+        </div>
+      </div>
+      <ul class="pm-build__list">
+        <li>
+          <svg phx-r class="pm-thumb" viewBox="-2 -2 278 104" width="278" height="104" aria-hidden="true" focusable="false">
+  <path d="M34 8H48"></path><path d="M82 8H89V36H96"></path><path d="M130 36H137V64H144"></path><path d="M178 64H185V92H192"></path><path d="M226 92H233V36H240"></path>
+  <rect x="0" y="0" width="34" height="16" rx="5"></rect><rect x="48" y="0" width="34" height="16" rx="5"></rect><rect x="96" y="28" width="34" height="16" rx="5"></rect><rect x="144" y="56" width="34" height="16" rx="5"></rect><rect x="192" y="84" width="34" height="16" rx="5"></rect><rect x="240" y="28" width="34" height="16" rx="5"></rect>
+</svg><span>Plan to produce</span>
+        </li><li>
+          <svg phx-r class="pm-thumb" viewBox="-2 -2 230 76" width="230" height="76" aria-hidden="true" focusable="false">
+  <path d="M34 8H48"></path><path d="M82 8H89V36H96"></path><path d="M130 36H137V64H144"></path><path d="M178 64H192"></path>
+  <rect x="0" y="0" width="34" height="16" rx="5"></rect><rect x="48" y="0" width="34" height="16" rx="5"></rect><rect x="96" y="28" width="34" height="16" rx="5"></rect><rect x="144" y="56" width="34" height="16" rx="5"></rect><rect x="192" y="56" width="34" height="16" rx="5"></rect>
+</svg><span>Order to cash</span>
+        </li><li>
+          <svg phx-r class="pm-thumb" viewBox="-2 -2 230 76" width="230" height="76" aria-hidden="true" focusable="false">
+  <path d="M34 8H41V36H48"></path><path d="M82 36H89V8H96"></path><path d="M130 8H137V64H144"></path><path d="M178 64H192"></path>
+  <rect x="0" y="0" width="34" height="16" rx="5"></rect><rect x="48" y="28" width="34" height="16" rx="5"></rect><rect x="96" y="0" width="34" height="16" rx="5"></rect><rect x="144" y="56" width="34" height="16" rx="5"></rect><rect x="192" y="56" width="34" height="16" rx="5"></rect>
+</svg><span>Purchase to pay</span>
+        </li><li>
+          <svg phx-r class="pm-thumb" viewBox="-2 -2 278 76" width="278" height="76" aria-hidden="true" focusable="false">
+  <path d="M34 8H41V36H48"></path><path d="M82 36H96"></path><path d="M130 36H137V64H144"></path><path d="M178 64H192"></path><path d="M226 64H233V36H240"></path>
+  <rect x="0" y="0" width="34" height="16" rx="5"></rect><rect x="48" y="28" width="34" height="16" rx="5"></rect><rect x="96" y="28" width="34" height="16" rx="5"></rect><rect x="144" y="56" width="34" height="16" rx="5"></rect><rect x="192" y="56" width="34" height="16" rx="5"></rect><rect x="240" y="28" width="34" height="16" rx="5"></rect>
+</svg><span>Project to bill</span>
+        </li><li>
+          <svg phx-r class="pm-thumb" viewBox="-2 -2 230 104" width="230" height="104" aria-hidden="true" focusable="false">
+  <path d="M34 8H41V36H48"></path><path d="M82 36H89V64H96"></path><path d="M130 64H137V92H144"></path><path d="M178 92H185V8H192"></path>
+  <rect x="0" y="0" width="34" height="16" rx="5"></rect><rect x="48" y="28" width="34" height="16" rx="5"></rect><rect x="96" y="56" width="34" height="16" rx="5"></rect><rect x="144" y="84" width="34" height="16" rx="5"></rect><rect x="192" y="0" width="34" height="16" rx="5"></rect>
+</svg><span>Patient to payment</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section phx-r class="container-x gap-section">
+    <section phx-r class="faq-block grid gap-10 lg:grid-cols-[minmax(0,0.75fr)_minmax(0,1.25fr)]">
+  <div class="lg:sticky lg:top-32 self-start" data-rise>
+    <h2 class="t-2 max-w-[14ch]">Questions about plan to produce</h2>
+    <a href="../contact.html" class="button-soft mt-8">Ask us anything else</a>
+  </div>
+  <div class="faq !mx-0 !max-w-none" data-rise>
+    <details>
+      <summary>What is the plan to produce process?</summary>
+      <div class="answer">Plan to produce covers everything a manufacturer does between deciding what to make and having finished goods in the store: planning, checking materials, releasing work orders, issuing materials, recording the work, inspecting it and booking in the result. It ends when the job has been costed.</div>
+    </details><details>
+      <summary>What is the difference between a Production Plan and a Work Order in ERPNext?</summary>
+      <div class="answer">A Production Plan looks at demand as a whole: it gathers sales orders or stock targets, works out what to make and shows which materials are short. A Work Order is the instruction to make one product in one quantity. One plan usually creates many work orders.</div>
+    </details><details>
+      <summary>Do we need Job Cards, or is a Work Order enough?</summary>
+      <div class="answer">A Work Order on its own is enough when you only need to know what was made and what it used. Job Cards add the detail of each operation: who did it, on which workstation and how long it took. A common way to begin is without them for simple products, adding them where time and capacity matter.</div>
+    </details><details>
+      <summary>How does ERPNext work out the cost of a finished product?</summary>
+      <div class="answer">The planned cost comes from the bill of materials: material prices plus operation time at each workstation's hour rate. The actual cost comes from the Work Order: the materials really consumed and the time really logged. Finished goods go into stock at that actual cost.</div>
+    </details><details>
+      <summary>Can ERPNext plan production for stock, not only for customer orders?</summary>
+      <div class="answer">Yes. A Production Plan can take its items from sales orders, from material requests, or from a list the planner enters by hand for a forecast or a minimum stock. A reorder level on a finished item can also raise a request to manufacture it.</div>
+    </details><details>
+      <summary>How does ERPNext handle scrap and process loss?</summary>
+      <div class="answer">Scrap you expect can be listed on the bill of materials, and it is booked into a scrap store when the goods are finished. Quantity lost in the process is recorded on the Work Order. Both show in reports, so you can see which products waste the most.</div>
+    </details>
+  </div>
+</section>
+
+  </section>
+
+  <section phx-r class="cta-wrap cta-v-center">
+  
+      <div class="container-x cta-close" data-rise>
+        <h2 class="t-1">See this process run on your own data</h2>
+        <p class="t-lede mt-7">A 45-minute ERPNext demo that follows this map with an example from your business.</p>
+        <div class="mt-10 flex flex-wrap justify-center gap-2">
+          <a href="../erpnext/demo.html" class="button-primary">Book an ERPNext demo</a>
+          <a href="../contact.html" class="button-soft has-arrow">
+            Talk to a consultant
+          </a>
+        </div>
+      </div>
+  
+</section>
+
+  <dialog phx-r id="signin-dialog" class="signin-dialog" aria-labelledby="signin-dialog-title">
+    <form method="dialog">
+      <button class="signin-dialog__close" aria-label="Close"><span phx-r class="hero-x-mark-mini size-5"></span></button>
+    </form>
+    <h2 id="signin-dialog-title" class="t-3">
+      Free, with a quick sign-in
+    </h2>
+    <p class="t-small mt-3 mb-6">
+      Opens the Full map of every process, larger ERPNext screens, printable sheets and your company&#39;s own map.
+    </p>
+    <div phx-r class="signin-box" data-signin data-next="/processes/plan-to-produce?view=full#map">
+  
+  <form phx-r action="https://craftinteractive.ae/processes/start" method="post" novalidate class="grid gap-4" id="signin-dialog-form">
+  
+  <input name="_csrf_token" type="hidden" hidden value="IAYPAz8sQxsfMTArGTsvEFpcBDwHHjMHsdkHTe0opUvEnsFz07aKk-_M">
+  
+    <input phx-r type="hidden" name="next" value="/processes/plan-to-produce?view=full#map" data-signin-next>
+    <input phx-r type="hidden" name="t" value="SFMyNTY.g2gDYmsW7uJuBgBmI5VRogFiAAFRgA.zVXLlJPZT0m9SGk_MtRipsNLeJFBxulugqx7XjPvfmY">
+    <div phx-r class="hp-field" aria-hidden="true">
+  <label for="hp-website-url">Leave empty</label>
+  <input id="hp-website-url" type="text" name="website_url" tabindex="-1" autocomplete="off">
+</div>
+    <div phx-r class="grid gap-4 sm:grid-cols-2">
+      <div phx-r class="field ">
+  <label for="lead_name">Full name</label>
+  
+      <input id="lead_name" type="text" name="lead[name]" required autocomplete="name">
+  
+  
+</div>
+      <div phx-r class="field ">
+  <label for="lead_email">Work email</label>
+  
+      <input id="lead_email" type="email" name="lead[email]" required autocomplete="email">
+  
+  
+</div>
+      <div phx-r class="field ">
+  <label for="lead_company">Company</label>
+  
+      <input id="lead_company" type="text" name="lead[company]" required autocomplete="organization">
+  
+  
+</div>
+      <div phx-r class="field ">
+  <label for="lead_phone">Phone or WhatsApp (optional)</label>
+  
+      <input id="lead_phone" type="tel" name="lead[phone]" placeholder="+971" autocomplete="tel">
+  
+  
+</div>
+    </div>
+    <button phx-r type="submit" class="button-primary w-full mt-1">
+      Open the full maps
+    </button>
+    <p phx-r class="text-[13px] text-muted">
+      Free. We use your details to remember you on this browser and to learn which processes matter to you. No sales calls unless you ask.
+      <a href="../privacy.html" class="underline">Privacy</a>
+    </p>
+  
+</form>
+</div>
+  </dialog>
+
+  
+
+  </main>
+</div>
+<footer phx-r class="site-footer is-reveal">
+  <div class="container-x pt-20 lg:pt-20">
+    <div class="grid gap-14 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,2.2fr)]">
+      <div>
+        <a href="../index.html" class="logo-plate" aria-label="Craft Interactive home"><img phx-r src="../images/craft-logo.png" alt="Craft Interactive" width="226" height="43" class="logo w-auto select-none h-[22px]"></a>
+        <p class="foot-meta mt-6 max-w-[26ch] !text-[15px] leading-snug">
+          ERPNext Gold Partner in the UAE. Implementation, customisation, migration and support since 2017.
+        </p>
+        <ul class="mt-8 grid gap-2.5">
+          <li><a href="tel:+97145801123">+971 4 580 1123</a></li>
+          <li><a href="mailto:hello@craftinteractive.ae">hello@craftinteractive.ae</a></li>
+          <li>
+            <a href="https://wa.me/971562598881" rel="noopener" target="_blank">WhatsApp</a>
+          </li>
+        </ul>
+      </div>
+      <div class="grid gap-10 grid-cols-2 sm:grid-cols-3 lg:grid-cols-5">
+        <div>
+          <h3>ERPNext</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../erpnext.html">Overview</a></li><li><a href="../erpnext/implementation.html">Implementation</a></li><li><a href="../erpnext/customization.html">Customization</a></li><li><a href="../erpnext/migration.html">Migration</a></li><li><a href="../erpnext/hosting.html">Hosting</a></li><li><a href="../erpnext/health-check.html">Health check</a></li><li><a href="../erpnext/ai.html">AI for ERPNext</a></li><li><a href="../erpnext/pricing.html">Pricing</a></li>
+          </ul>
+        </div><div>
+          <h3>Industries</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../industries/trading.html">Trading</a></li><li><a href="../industries/manufacturing.html">Manufacturing</a></li><li><a href="../industries/construction.html">Construction</a></li><li><a href="../industries/healthcare.html">Healthcare</a></li><li><a href="../industries.html">All industries</a></li>
+          </ul>
+        </div><div>
+          <h3>Products</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../products/nexgpos.html">NexGPOS</a></li><li><a href="../products/one-system.html">ONE SYSTEM</a></li><li><a href="../products/properle.html">ProperLE</a></li><li><a href="../products/complyle.html">ComplyLE</a></li>
+          </ul>
+        </div><div>
+          <h3>Learn</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../learn.html">ERP Compass</a></li><li><a href="../learn/start5c9a.html">ERP essentials</a></li><li><a href="../learn/start46a8.html">Module tour</a></li><li><a href="../learn/start54bf.html">Requirements builder</a></li><li><a href="../erp-readiness.html">Readiness check</a></li><li><a href="../tools.html">Free tax tools</a></li>
+          </ul>
+        </div><div>
+          <h3>Company</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../about.html">About us</a></li><li><a href="../case-studies.html">Case studies</a></li><li><a href="../customers.html">Customers</a></li><li><a href="../careers.html">Careers</a></li><li><a href="../blog.html">Blog</a></li><li><a href="../locations.html">Locations</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="mt-12 grid gap-6 md:grid-cols-3 foot-meta leading-relaxed">
+      <p>
+        <b class="font-semibold text-white">Dubai</b><br>Office 204, Bin Khedia Building, Sheikh Rashid Road, Al Garhoud, Dubai, UAE
+      </p><p>
+        <b class="font-semibold text-white">Abu Dhabi</b><br>Office A33, Khalidiya Tower A, Abu Dhabi, UAE
+      </p><p>
+        <b class="font-semibold text-white">Kozhikode, India</b><br>F5-6, FCC Building, Mavoor Road, Arayedathpalam, Kozhikode 673 016, Kerala · +91 98464 99464
+      </p>
+    </div>
+    <div class="mt-10 flex flex-col md:flex-row gap-4 justify-between foot-meta">
+      <p>© 2026 Craft Interactive Technology LLC.</p>
+      <div class="flex flex-wrap gap-6">
+        <a href="../privacy.html">Privacy</a>
+        <a href="../credits.html">Photo credits</a>
+        <a href="https://www.linkedin.com/company/craft-interactive-technology" rel="noopener" target="_blank">LinkedIn</a>
+        <a href="https://www.facebook.com/craftinteractivetechnology/" rel="noopener" target="_blank">Facebook</a>
+      </div>
+    </div>
+  </div>
+  <p id="footer-wordmark" class="wordmark" aria-hidden="true" data-wordmark phx-update="ignore">
+    Craft Interactive
+  </p>
+</footer>
+<details phx-r class="wa-float">
+  <summary aria-label="Chat with us on WhatsApp">
+    <span class="wa-icon"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.04 3C8.86 3 3.02 8.83 3.02 16c0 2.3.6 4.53 1.74 6.5L3 29l6.68-1.74A13 13 0 0 0 16.04 29C23.2 29 29.05 23.17 29.05 16S23.2 3 16.04 3Zm0 23.8c-2 0-3.94-.53-5.64-1.54l-.4-.24-3.96 1.03 1.06-3.86-.26-.4a10.75 10.75 0 0 1-1.65-5.78c0-5.96 4.86-10.8 10.85-10.8 5.98 0 10.84 4.84 10.84 10.8 0 5.95-4.86 10.8-10.84 10.8Zm5.95-8.09c-.33-.16-1.93-.95-2.23-1.06-.3-.11-.52-.16-.73.16-.22.33-.84 1.06-1.03 1.27-.19.22-.38.25-.71.08-.33-.16-1.38-.5-2.63-1.62a9.86 9.86 0 0 1-1.82-2.26c-.19-.33-.02-.5.14-.67.15-.15.33-.38.49-.57.17-.19.22-.33.33-.54.11-.22.05-.41-.03-.57-.08-.16-.73-1.76-1-2.41-.27-.64-.54-.55-.73-.56h-.63c-.22 0-.57.08-.87.41-.3.33-1.14 1.11-1.14 2.71s1.17 3.15 1.33 3.36c.16.22 2.3 3.5 5.56 4.91.78.33 1.39.53 1.86.68.78.25 1.49.21 2.05.13.63-.09 1.93-.79 2.2-1.55.27-.76.27-1.41.19-1.55-.08-.13-.3-.22-.63-.38Z"></path></svg></span>
+  </summary>
+  <div class="wa-card" role="dialog" aria-label="Start a conversation on WhatsApp">
+    <div class="wa-card-head">
+      <b>Start a conversation</b>
+      <span>Hi! Click below to chat with us on WhatsApp.</span>
+    </div>
+    <a href="https://wa.me/971562598881" target="_blank" rel="noopener" class="wa-account">
+      <span class="wa-avatar"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.04 3C8.86 3 3.02 8.83 3.02 16c0 2.3.6 4.53 1.74 6.5L3 29l6.68-1.74A13 13 0 0 0 16.04 29C23.2 29 29.05 23.17 29.05 16S23.2 3 16.04 3Zm0 23.8c-2 0-3.94-.53-5.64-1.54l-.4-.24-3.96 1.03 1.06-3.86-.26-.4a10.75 10.75 0 0 1-1.65-5.78c0-5.96 4.86-10.8 10.85-10.8 5.98 0 10.84 4.84 10.84 10.8 0 5.95-4.86 10.8-10.84 10.8Zm5.95-8.09c-.33-.16-1.93-.95-2.23-1.06-.3-.11-.52-.16-.73.16-.22.33-.84 1.06-1.03 1.27-.19.22-.38.25-.71.08-.33-.16-1.38-.5-2.63-1.62a9.86 9.86 0 0 1-1.82-2.26c-.19-.33-.02-.5.14-.67.15-.15.33-.38.49-.57.17-.19.22-.33.33-.54.11-.22.05-.41-.03-.57-.08-.16-.73-1.76-1-2.41-.27-.64-.54-.55-.73-.56h-.63c-.22 0-.57.08-.87.41-.3.33-1.14 1.11-1.14 2.71s1.17 3.15 1.33 3.36c.16.22 2.3 3.5 5.56 4.91.78.33 1.39.53 1.86.68.78.25 1.49.21 2.05.13.63-.09 1.93-.79 2.2-1.55.27-.76.27-1.41.19-1.55-.08-.13-.3-.22-.63-.38Z"></path></svg></span>
+      <span class="grid">
+        <b>Craft Interactive</b>
+        <span>Sales &amp; Support · +971 56 259 8881</span>
+      </span>
+    </a>
+  </div>
+</details>
+<div phx-r id="flash-group" aria-live="polite">
+  
+  
+
+  <div phx-r id="client-error" phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;key&quot;:&quot;error&quot;},&quot;event&quot;:&quot;lv:clear-flash&quot;}],[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}]]" role="alert" class="toast toast-top toast-end z-50" hidden phx-connected="[[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}],[&quot;set_attr&quot;,{&quot;attr&quot;:[&quot;hidden&quot;,&quot;&quot;]}]]" phx-disconnected="[[&quot;show&quot;,{&quot;time&quot;:300,&quot;to&quot;:&quot;.phx-client-error #client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-out&quot;,&quot;duration-300&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;]]}],[&quot;remove_attr&quot;,{&quot;attr&quot;:&quot;hidden&quot;,&quot;to&quot;:&quot;.phx-client-error #client-error&quot;}]]">
+  <div class="alert w-80 sm:w-96 max-w-80 sm:max-w-96 text-wrap alert-error">
+    
+    <span phx-r class="hero-exclamation-circle size-5 shrink-0"></span>
+    <div>
+      <p class="font-semibold">We can&#39;t find the internet</p>
+      <p>
+    Attempting to reconnect
+    <span phx-r class="hero-arrow-path ml-1 size-3 motion-safe:animate-spin"></span>
+  </p>
+    </div>
+    <div class="flex-1"></div>
+    <button type="button" class="group self-start cursor-pointer" aria-label="close">
+      <span phx-r class="hero-x-mark size-5 opacity-40 group-hover:opacity-70"></span>
+    </button>
+  </div>
+</div>
+
+  <div phx-r id="server-error" phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;key&quot;:&quot;error&quot;},&quot;event&quot;:&quot;lv:clear-flash&quot;}],[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}]]" role="alert" class="toast toast-top toast-end z-50" hidden phx-connected="[[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}],[&quot;set_attr&quot;,{&quot;attr&quot;:[&quot;hidden&quot;,&quot;&quot;]}]]" phx-disconnected="[[&quot;show&quot;,{&quot;time&quot;:300,&quot;to&quot;:&quot;.phx-server-error #server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-out&quot;,&quot;duration-300&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;]]}],[&quot;remove_attr&quot;,{&quot;attr&quot;:&quot;hidden&quot;,&quot;to&quot;:&quot;.phx-server-error #server-error&quot;}]]">
+  <div class="alert w-80 sm:w-96 max-w-80 sm:max-w-96 text-wrap alert-error">
+    
+    <span phx-r class="hero-exclamation-circle size-5 shrink-0"></span>
+    <div>
+      <p class="font-semibold">Something went wrong!</p>
+      <p>
+    Attempting to reconnect
+    <span phx-r class="hero-arrow-path ml-1 size-3 motion-safe:animate-spin"></span>
+  </p>
+    </div>
+    <div class="flex-1"></div>
+    <button type="button" class="group self-start cursor-pointer" aria-label="close">
+      <span phx-r class="hero-x-mark size-5 opacity-40 group-hover:opacity-70"></span>
+    </button>
+  </div>
+</div>
+</div>
+  </body>
+
+<!-- Mirrored from craftinteractive.ae/processes/plan-to-produce by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 07 Dec 2026 17:43:33 GMT -->
+</html>

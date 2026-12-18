@@ -1,0 +1,1527 @@
+<!DOCTYPE html>
+<html phx-r lang="en">
+  
+<!-- Mirrored from craftinteractive.ae/processes/asset-lifecycle/construction by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 07 Dec 2026 17:43:48 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="csrf-token" content="ZBoDPDgtFycWHCcdEjkeXwUHSCEGRloJ7xgwSddSyxaseqw5ol-Vju6C">
+    <script>
+      document.documentElement.classList.add("js")
+    </script>
+
+    <title>Asset lifecycle for construction companies: ERPNext process map | Craft Interactive</title>
+    <meta name="description" content="A contractor&#39;s assets do not stay in one place. Excavators, generators, scaffolding and vehicles move from site to site, and every project manager wants to…">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="canonical" href="construction.html">
+    <meta property="og:locale" content="en_GB">
+    <meta property="og:site_name" content="Craft Interactive">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Asset lifecycle for construction companies: ERPNext process map | Craft Interactive">
+    <meta property="og:description" content="A contractor&#39;s assets do not stay in one place. Excavators, generators, scaffolding and vehicles move from site to site, and every project manager wants to…">
+    <meta property="og:url" content="https://craftinteractive.ae/processes/asset-lifecycle/construction">
+    <meta property="og:image" content="https://craftinteractive.ae/company3d/stills/share.jpg">
+    
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@interactive_llc">
+    <meta name="ga4-id" content="G-YEJD1QXS1N">
+    <meta name="gtm-ids" content="GTM-WDVMHHL,GTM-KC745299">
+    <link rel="icon" href="../../wp-content/uploads/2024/01/favicon.png" sizes="32x32">
+    <link rel="apple-touch-icon" href="../../wp-content/uploads/2024/01/favicon.png">
+    <link rel="alternate" type="application/rss+xml" title="Craft Interactive blog" href="../../blog/feed.xml">
+    <link rel="preload" href="../../fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link phx-track-static rel="stylesheet" href="../../assets/css/app-ed244cbe6f5b694e370d7f3688901a9024ad.css">
+    
+    <script defer phx-track-static type="text/javascript" src="../../assets/js/app-3143a9c4241a40d0eb10b75fbce6d38624ad.js">
+    </script>
+    <script type="application/ld+json">
+{"@context":"https://schema.org","@id":"https://craftinteractive.ae/#organization","@type":"Organization","address":{"@type":"PostalAddress","addressCountry":"AE","addressLocality":"Dubai","streetAddress":"Office 204, Bin Khedia Building, Sheikh Rashid Road, Al Garhoud"},"email":"hello@craftinteractive.ae","legalName":"Craft Interactive Technology LLC","logo":"https://craftinteractive.ae/images/craft-logo.png","name":"Craft Interactive","sameAs":["https://www.linkedin.com/company/craft-interactive-technology","https://www.facebook.com/craftinteractivetechnology/"],"telephone":"+971 4 580 1123","url":"https://craftinteractive.ae/"}
+    </script>
+
+      <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://craftinteractive.ae/","name":"Home","position":1},{"@type":"ListItem","item":"https://craftinteractive.ae/processes","name":"Process maps","position":2},{"@type":"ListItem","item":"https://craftinteractive.ae/processes/asset-lifecycle","name":"Asset lifecycle","position":3},{"@type":"ListItem","name":"Construction","position":4}]}
+      </script>
+
+      <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HowTo","description":"A contractor's assets do not stay in one place. Excavators, generators, scaffolding and vehicles move from site to site, and every project manager wants to…","name":"Asset lifecycle in a construction company","step":[{"@type":"HowToStep","name":"Asset purchased","position":1,"text":"The approved request becomes a Purchase Order to the chosen supplier. When the asset arrives it is received on a Purchase Receipt, or directly on the Purchase Invoice, as a fixed asset item.","url":"https://craftinteractive.ae/processes/asset-lifecycle/construction#step-purchase"},{"@type":"HowToStep","name":"Asset registered","position":2,"text":"The accountant completes the Asset record that the purchase created: its category, location, custodian and the date it is ready for use. Submitting the record capitalises the asset and puts it on the register.","url":"https://craftinteractive.ae/processes/asset-lifecycle/construction#step-asset-record"},{"@type":"HowToStep","name":"Depreciation posted","position":3,"text":"ERPNext builds a depreciation schedule for the asset: one line for each period of its useful life. On each due date the depreciation entry is posted by the system. The accountant only reviews it.","url":"https://craftinteractive.ae/processes/asset-lifecycle/construction#step-depreciation"},{"@type":"HowToStep","name":"Moved between sites","position":4,"text":"When plant leaves one site for another, an Asset Movement records the transfer with the date. The receiving site becomes its location and the foreman or operator there becomes its custodian.","url":"https://craftinteractive.ae/processes/asset-lifecycle/construction#step-movement"},{"@type":"HowToStep","name":"Service and documents","position":5,"text":"Each machine has its service tasks with how often they are due. Insurance details are on the asset record, and registration and inspection certificates are attached to it. Reminders can be set up before any of them expires.","url":"https://craftinteractive.ae/processes/asset-lifecycle/construction#step-maintenance"},{"@type":"HowToStep","name":"Sold or scrapped","position":6,"text":"At the end of its life the asset is sold or scrapped. A sale is a Sales Invoice with the asset on its line. An asset with no value left is scrapped from its own record. Either way it leaves the register on that date.","url":"https://craftinteractive.ae/processes/asset-lifecycle/construction#step-disposal"}]}
+      </script>
+
+      <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Set up each site as a location. Every transfer is recorded on an Asset Movement, which changes the asset's location and custodian and keeps the history. A list of assets by location then shows what each site holds."},"name":"How do I track equipment across construction sites in ERPNext?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"No. Hired plant belongs to the hire company, so it is ordered as a service on a Purchase Order with the project set and its cost goes to that job. Only plant the company owns gets an Asset record and depreciation."},"name":"Should hired equipment be recorded as an asset?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Hired equipment is charged directly, because its purchase documents carry the project. For owned plant, depreciation goes to the asset's cost centre, and a charge to projects at an internal rate can be set up so each job carries its share."},"name":"Can ERPNext charge equipment costs to projects?"}]}
+      </script>
+
+  </head>
+  <body class="site">
+    <a phx-r href="#main" class="skip-link">Skip to content</a>
+<div phx-r class="page-sheet">
+  <header phx-r class="site-header" id="site-header">
+  <div class="container-x bar">
+    <div class="left">
+      <a href="../../index.html" class="shrink-0" aria-label="Craft Interactive home">
+        <img phx-r src="../../images/craft-logo.png" alt="Craft Interactive" width="226" height="43" class="logo w-auto select-none h-[24px] lg:h-[27px]">
+      </a>
+      <nav class="main-nav hidden lg:flex " aria-label="Main">
+        <div class="nav-item">
+          <a href="../../erpnext.html" class="nav-trigger ">
+            ERPNext
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">ERPNext</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-2">
+                  <a href="../../erpnext.html" class="mega-link">
+                    <b>ERPNext overview</b>
+                    <span class="d">The open-source ERP we implement</span>
+                  </a><a href="../../how-erpnext-works.html" class="mega-link">
+                    <b>How it works</b>
+                    <span class="d">Watch a company run itself, in 3D</span>
+                  </a><a href="../../erpnext/implementation.html" class="mega-link">
+                    <b>Implementation</b>
+                    <span class="d">Discovery to go-live, run by certified consultants</span>
+                  </a><a href="../../erpnext/customization.html" class="mega-link">
+                    <b>Customization</b>
+                    <span class="d">Workflows, reports and apps around your process</span>
+                  </a><a href="../../erpnext/migration.html" class="mega-link">
+                    <b>Migration</b>
+                    <span class="d">Move from Tally, QuickBooks, SAP or spreadsheets</span>
+                  </a><a href="../../erpnext/hosting.html" class="mega-link">
+                    <b>Hosting</b>
+                    <span class="d">Managed cloud with backups and monitoring</span>
+                  </a><a href="../../erpnext/health-check.html" class="mega-link">
+                    <b>Health check</b>
+                    <span class="d">A written review of the ERPNext you already have</span>
+                  </a><a href="../../erpnext/ai.html" class="mega-link">
+                    <b>AI for ERPNext</b>
+                    <span class="d">Documents read into entries, questions in plain words</span>
+                  </a><a href="../../erpnext/pricing.html" class="mega-link">
+                    <b>Pricing</b>
+                    <span class="d">What an ERPNext project really costs</span>
+                  </a><a href="../../erpnext/why-erpnext.html" class="mega-link">
+                    <b>Why ERPNext</b>
+                    <span class="d">How it compares with other ERP systems</span>
+                  </a>
+                </div>
+                <a phx-r href="../../erpnext/demo.html" class="mega-feature">
+  <span>
+    <b>Book an ERPNext demo</b>
+    <span>A live walkthrough built around your business</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../../industries.html" class="nav-trigger ">
+            Industries
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Industries</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-3">
+                  <a href="../../industries/trading.html" class="mega-link">
+                    <b>Trading</b>
+                    
+                  </a><a href="../../industries/distribution.html" class="mega-link">
+                    <b>Distribution</b>
+                    
+                  </a><a href="../../industries/wholesale-retail.html" class="mega-link">
+                    <b>Wholesale &amp; retail</b>
+                    
+                  </a><a href="../../industries/manufacturing.html" class="mega-link">
+                    <b>Manufacturing</b>
+                    
+                  </a><a href="../../industries/construction.html" class="mega-link">
+                    <b>Construction</b>
+                    
+                  </a><a href="../../industries/engineering.html" class="mega-link">
+                    <b>Engineering</b>
+                    
+                  </a><a href="../../industries/oil-gas.html" class="mega-link">
+                    <b>Oil &amp; gas</b>
+                    
+                  </a><a href="../../industries/energy-electrical.html" class="mega-link">
+                    <b>Energy &amp; electrical</b>
+                    
+                  </a><a href="../../industries/healthcare.html" class="mega-link">
+                    <b>Healthcare</b>
+                    
+                  </a><a href="../../industries/food.html" class="mega-link">
+                    <b>Food</b>
+                    
+                  </a><a href="../../industries/bakery.html" class="mega-link">
+                    <b>Bakery</b>
+                    
+                  </a><a href="../../industries/fmcg.html" class="mega-link">
+                    <b>FMCG</b>
+                    
+                  </a><a href="../../industries/facilities-management.html" class="mega-link">
+                    <b>Facilities management</b>
+                    
+                  </a><a href="../../industries/education.html" class="mega-link">
+                    <b>Education</b>
+                    
+                  </a><a href="../../industries/financial-services.html" class="mega-link">
+                    <b>Financial services</b>
+                    
+                  </a><a href="../../industries/fintech.html" class="mega-link">
+                    <b>Fintech</b>
+                    
+                  </a><a href="../../industries/accounting-firms.html" class="mega-link">
+                    <b>Accounting firms</b>
+                    
+                  </a><a href="../../industries.html" class="mega-link">
+                    <b>All industries</b>
+                    
+                  </a>
+                </div>
+                <a phx-r href="../../industries.html" class="mega-feature">
+  <span>
+    <b>17 industries</b>
+    <span>ERP shaped around how your sector works</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../../products.html" class="nav-trigger ">
+            Products
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Products</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-1">
+                  <a href="../../products/nexgpos.html" class="mega-link">
+                    <b>NexGPOS</b>
+                    <span class="d">Point of sale for UAE retail</span>
+                  </a><a href="../../products/one-system.html" class="mega-link">
+                    <b>ONE SYSTEM</b>
+                    <span class="d">ERP for startups and SMEs</span>
+                  </a><a href="../../products/properle.html" class="mega-link">
+                    <b>ProperLE</b>
+                    <span class="d">Property and lease management</span>
+                  </a><a href="../../products/complyle.html" class="mega-link">
+                    <b>ComplyLE</b>
+                    <span class="d">UAE VAT, corporate tax, e-invoicing and WPS</span>
+                  </a>
+                </div>
+                <a phx-r href="../../products.html" class="mega-feature">
+  <span>
+    <b>Our own products</b>
+    <span>POS, property and SME software on ERPNext</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../../learn.html" class="nav-trigger ">
+            Learn
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Learn</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-2">
+                  <a href="../../learn.html" class="mega-link">
+                    <b>ERP Compass</b>
+                    <span class="d">Free interactive guides for planning your ERP</span>
+                  </a><a href="../../learn/start5c9a.html" class="mega-link">
+                    <b>ERP essentials</b>
+                    <span class="d">Why one system changes how a business runs</span>
+                  </a><a href="../../learn/start858d.html" class="mega-link">
+                    <b>Why open-source ERPNext</b>
+                    <span class="d">No licence fees, no lock-in</span>
+                  </a><a href="../../processes.html" class="mega-link">
+                    <b>Process maps</b>
+                    <span class="d">Every business process, step by step, by industry</span>
+                  </a><a href="../../learn/start46a8.html" class="mega-link">
+                    <b>ERPNext module tour</b>
+                    <span class="d">Every module, with a scenario quiz</span>
+                  </a><a href="../../learn/start54bf.html" class="mega-link">
+                    <b>Requirements builder</b>
+                    <span class="d">A phased ERP plan for your business</span>
+                  </a><a href="../../erp-readiness.html" class="mega-link">
+                    <b>Readiness check</b>
+                    <span class="d">Eight questions, a score and advice</span>
+                  </a><a href="../../tools.html" class="mega-link">
+                    <b>Free tax tools</b>
+                    <span class="d">VAT, corporate tax and e-invoicing, checked for the UAE</span>
+                  </a><a href="../../erp-guides.html" class="mega-link">
+                    <b>ERP software guides</b>
+                    <span class="d">Choosing ERP and accounting software in the UAE</span>
+                  </a><a href="../../blog.html" class="mega-link">
+                    <b>Blog</b>
+                    <span class="d">Guides and ERP insights</span>
+                  </a>
+                </div>
+                <a phx-r href="../../learn.html" class="mega-feature">
+  <span>
+    <b>ERP Compass</b>
+    <span>Free guides, quizzes and certificates</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../../about.html" class="nav-trigger ">
+            Company
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Company</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-2">
+                  <a href="../../about.html" class="mega-link">
+                    <b>About us</b>
+                    <span class="d">Who we are and how we work</span>
+                  </a><a href="../../partners/erpnext-gold-partner.html" class="mega-link">
+                    <b>Gold partner</b>
+                    <span class="d">Our ERPNext partnership</span>
+                  </a><a href="../../case-studies.html" class="mega-link">
+                    <b>Case studies</b>
+                    <span class="d">Projects we have delivered</span>
+                  </a><a href="../../customers.html" class="mega-link">
+                    <b>Customers</b>
+                    <span class="d">Companies running on our ERP</span>
+                  </a><a href="../../locations.html" class="mega-link">
+                    <b>Locations</b>
+                    <span class="d">Dubai, Abu Dhabi, Oman, KSA and more</span>
+                  </a><a href="../../careers.html" class="mega-link">
+                    <b>Careers</b>
+                    <span class="d">Join the team</span>
+                  </a><a href="../../resources.html" class="mega-link">
+                    <b>Resources</b>
+                    <span class="d">Learn ERPNext</span>
+                  </a>
+                </div>
+                <a phx-r href="../../about.html" class="mega-feature">
+  <span>
+    <b>About Craft</b>
+    <span>ERPNext Gold Partner since 2017</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </div>
+    <div class="hidden lg:flex items-center gap-2">
+      <a href="../../search.html" class="nav-search" id="nav-search-button" data-search-open aria-label="Search the site" title="Search the site" aria-controls="site-search" aria-expanded="false">
+        <span phx-r class="hero-magnifying-glass size-[21px]"></span>
+      </a>
+      <a href="../../contact.html" class="nav-trigger ">
+        Contact
+      </a>
+      <a href="../../erpnext/demo.html" class="button-primary button-sm">Book a demo</a>
+    </div>
+    <a href="../../search.html" class="nav-search lg:hidden ml-auto" id="nav-search-button-mobile" data-search-open aria-label="Search the site" aria-controls="site-search" aria-expanded="false">
+      <span phx-r class="hero-magnifying-glass size-6"></span>
+    </a>
+    <details class="mobile-nav lg:hidden">
+      <summary class="p-2 -mr-2 cursor-pointer" aria-label="Menu">
+        <span phx-r class="hero-bars-2 ic-open size-6 text-ink"></span>
+        <span phx-r class="hero-x-mark ic-close size-6 text-ink"></span>
+      </summary>
+      <div class="mobile-panel fixed inset-x-0 top-[72px] bottom-0 bg-white overflow-y-auto">
+        <div class="container-x pb-10">
+          <div class="mobile-search" id="mobile-search" data-site-search phx-update="ignore" data-text-empty="Nothing found for" data-text-hint="Try another word, or" data-text-ask="ask us" data-text-all="See all results">
+            <form phx-r action="https://craftinteractive.ae/search" method="get" role="search" class="search-box">
+  <span phx-r class="hero-magnifying-glass size-5 shrink-0 text-muted"></span>
+  <label for="mobile-search-input" class="sr-only">Search the site</label>
+  <input id="mobile-search-input" type="search" name="q" data-search-input placeholder="Search the site" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="mobile-search-results">
+  
+</form>
+<div phx-r class="search-results" id="mobile-search-results" role="listbox" data-search-results></div>
+          </div>
+          <details class="mobile-group">
+            <summary>ERPNext</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../../erpnext.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERPNext overview
+              </a><a href="../../how-erpnext-works.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                How it works
+              </a><a href="../../erpnext/implementation.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Implementation
+              </a><a href="../../erpnext/customization.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Customization
+              </a><a href="../../erpnext/migration.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Migration
+              </a><a href="../../erpnext/hosting.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Hosting
+              </a><a href="../../erpnext/health-check.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Health check
+              </a><a href="../../erpnext/ai.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                AI for ERPNext
+              </a><a href="../../erpnext/pricing.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Pricing
+              </a><a href="../../erpnext/why-erpnext.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Why ERPNext
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Industries</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../../industries/trading.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Trading
+              </a><a href="../../industries/distribution.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Distribution
+              </a><a href="../../industries/wholesale-retail.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Wholesale &amp; retail
+              </a><a href="../../industries/manufacturing.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Manufacturing
+              </a><a href="../../industries/construction.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Construction
+              </a><a href="../../industries/engineering.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Engineering
+              </a><a href="../../industries/oil-gas.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Oil &amp; gas
+              </a><a href="../../industries/energy-electrical.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Energy &amp; electrical
+              </a><a href="../../industries/healthcare.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Healthcare
+              </a><a href="../../industries/food.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Food
+              </a><a href="../../industries/bakery.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Bakery
+              </a><a href="../../industries/fmcg.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                FMCG
+              </a><a href="../../industries/facilities-management.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Facilities management
+              </a><a href="../../industries/education.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Education
+              </a><a href="../../industries/financial-services.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Financial services
+              </a><a href="../../industries/fintech.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Fintech
+              </a><a href="../../industries/accounting-firms.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Accounting firms
+              </a><a href="../../industries.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                All industries
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Products</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../../products/nexgpos.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                NexGPOS
+              </a><a href="../../products/one-system.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ONE SYSTEM
+              </a><a href="../../products/properle.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ProperLE
+              </a><a href="../../products/complyle.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ComplyLE
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Learn</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../../learn.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERP Compass
+              </a><a href="../../learn/start5c9a.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERP essentials
+              </a><a href="../../learn/start858d.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Why open-source ERPNext
+              </a><a href="../../processes.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Process maps
+              </a><a href="../../learn/start46a8.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERPNext module tour
+              </a><a href="../../learn/start54bf.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Requirements builder
+              </a><a href="../../erp-readiness.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Readiness check
+              </a><a href="../../tools.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Free tax tools
+              </a><a href="../../erp-guides.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERP software guides
+              </a><a href="../../blog.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Blog
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Company</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../../about.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                About us
+              </a><a href="../../partners/erpnext-gold-partner.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Gold partner
+              </a><a href="../../case-studies.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Case studies
+              </a><a href="../../customers.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Customers
+              </a><a href="../../locations.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Locations
+              </a><a href="../../careers.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Careers
+              </a><a href="../../resources.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Resources
+              </a>
+            </div>
+          </details>
+          <div class="grid gap-3 pt-8">
+            <a href="../../erpnext/demo.html" class="button-primary">Book a demo</a>
+            <a href="../../contact.html" class="button-soft">Contact us</a>
+            <p class="flex justify-center gap-6 pt-3 text-[15px] font-semibold">
+              <a href="tel:+97145801123">Call us</a>
+              <a href="https://wa.me/971562598881" rel="noopener" target="_blank">WhatsApp</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </details>
+  </div>
+  <div class="search-panel" id="site-search" data-site-search data-search-panel phx-update="ignore" data-text-empty="Nothing found for" data-text-hint="Try another word, or" data-text-ask="ask us" data-text-all="See all results" role="dialog" aria-label="Search the site">
+    <div class="container-mid">
+      <form phx-r action="https://craftinteractive.ae/search" method="get" role="search" class="search-box">
+  <span phx-r class="hero-magnifying-glass size-5 shrink-0 text-muted"></span>
+  <label for="site-search-input" class="sr-only">Search the site</label>
+  <input id="site-search-input" type="search" name="q" data-search-input placeholder="Search ERPNext features, industries, guides…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="site-search-results">
+  <button type="button" class="search-close" data-search-close>
+    <kbd>Esc</kbd><span class="sr-only">Close search</span>
+  </button>
+</form>
+<div phx-r class="search-results" id="site-search-results" role="listbox" data-search-results></div>
+      <div class="search-popular" data-search-popular>
+        <span>Popular:</span>
+        <a href="../../search81eb.html?q=VAT" data-search-term="VAT">
+          VAT
+        </a><a href="../../search7f4f.html?q=Payroll" data-search-term="Payroll">
+          Payroll
+        </a><a href="../../search7156.html?q=Manufacturing" data-search-term="Manufacturing">
+          Manufacturing
+        </a><a href="../../search7da5.html?q=Inventory" data-search-term="Inventory">
+          Inventory
+        </a><a href="../../search1893.html?q=CRM" data-search-term="CRM">
+          CRM
+        </a><a href="../../search5258.html?q=E-invoicing" data-search-term="E-invoicing">
+          E-invoicing
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+  <main id="main">
+    
+  <section phx-r class="site-hero pm-hero">
+    <div class="container-x">
+      <nav phx-r aria-label="Breadcrumb" class="crumbs">
+  
+    
+    <a href="../../index.html">Home</a>
+    
+  
+    <span aria-hidden="true">/</span>
+    <a href="../../processes.html">Process maps</a>
+    
+  
+    <span aria-hidden="true">/</span>
+    <a href="../asset-lifecycle.html">Asset lifecycle</a>
+    
+  
+    <span aria-hidden="true">/</span>
+    
+    <span aria-current="page" class="truncate max-w-[60vw]">Construction</span>
+  
+</nav>
+      <p class="eyebrow mt-10">
+        Process map · Construction
+      </p>
+      <h1 class="t-1 mt-4 max-w-[17ch]" data-title-reveal>Asset lifecycle in a construction company</h1>
+      <p class="t-lede mt-6 max-w-[38em]" data-after-title>A contractor&#39;s assets do not stay in one place. Excavators, generators, scaffolding and vehicles move from site to site, and every project manager wants to know what plant they have and what it costs their job. Add hired equipment, which must not be mixed up with owned, and documents such as registrations and insurance that expire. This map follows plant and equipment in a contracting company on ERPNext.</p>
+      <nav class="pm-versions mt-9" aria-label="This process by industry" data-after-title>
+        <a href="../asset-lifecycle.html#map" class="pm-pill ">
+          Any company
+        </a><a href="manufacturing.html#map" class="pm-pill ">
+          Manufacturing
+        </a><a href="construction.html#map" class="pm-pill is-on" aria-current="page">
+          Construction
+        </a><a href="healthcare.html#map" class="pm-pill ">
+          Healthcare
+        </a>
+      </nav>
+    </div>
+  </section>
+
+  <div phx-r id="map" class="pm" data-pm data-view="simple" data-locked data-path="/processes/asset-lifecycle/construction">
+    <section class="pm-wide" aria-label="Asset lifecycle: the map">
+      <div class="pm-bar">
+        <div class="pm-toggle" role="group" aria-label="How much detail">
+          <button type="button" data-pm-view-btn="simple" aria-pressed="true">
+            Simple
+            <span>6 steps</span>
+          </button>
+          <button type="button" data-pm-view-btn="full" aria-pressed="false">
+            <span phx-r class="hero-lock-closed-mini size-4 -ml-0.5"></span>
+            Full
+            <span>16 steps</span>
+          </button>
+        </div>
+        <div class="pm-actions">
+          <button type="button" class="button-soft button-sm" data-pm-play>
+            <span phx-r class="hero-play-mini size-4 -ml-1"></span>
+            <span data-pm-play-label>Walk me through</span>
+          </button>
+          
+          <button type="button" class="button-soft button-sm max-md:hidden" data-signin-open data-next="/processes/asset-lifecycle/construction?sheet=1">
+            <span phx-r class="hero-lock-closed-mini size-4 -ml-1"></span> Print or save as PDF
+          </button>
+        </div>
+      </div>
+
+      <div class="pm-frame">
+        <div phx-r class="pm-stage " data-pm-stage="simple" data-w="1292" tabindex="0" role="group" aria-label="Asset lifecycle: the simple map. Use the left and right arrow keys to move between steps.">
+  <div class="pm-canvas" style="width:1292px;height:396px">
+    <div class="pm-lane" style="top:24px;height:116px">
+      <span class="pm-lane__name">Site</span>
+    </div><div class="pm-lane" style="top:140px;height:116px">
+      <span class="pm-lane__name">Purchasing</span>
+    </div><div class="pm-lane" style="top:256px;height:116px">
+      <span class="pm-lane__name">Accounts</span>
+    </div>
+    <svg class="pm-edges" width="1292" height="396" viewBox="0 0 1292 396" aria-hidden="true" focusable="false">
+      <defs>
+        <marker id="pm-arrow-asset-lifecycle-construction-simple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <path d="M1 1.5 9 5 1 8.5z" fill="context-stroke"></path>
+        </marker>
+      </defs>
+      <path class="pm-edge" d="M248 198 L258 198 Q268 198 268 208 L268 304 Q268 314 278 314 L300 314" data-from="purchase" data-to="asset-record" marker-end="url(#pm-arrow-asset-lifecycle-construction-simple)"></path><path class="pm-edge" d="M452 314 L504 314" data-from="asset-record" data-to="depreciation" marker-end="url(#pm-arrow-asset-lifecycle-construction-simple)"></path><path class="pm-edge" d="M656 314 L674 314 Q684 314 684 304 L684 92 Q684 82 694 82 L708 82" data-from="depreciation" data-to="movement" marker-end="url(#pm-arrow-asset-lifecycle-construction-simple)"></path><path class="pm-edge" d="M860 82 L912 82" data-from="movement" data-to="maintenance" marker-end="url(#pm-arrow-asset-lifecycle-construction-simple)"></path><path class="pm-edge" d="M1064 82 L1070 82 Q1076 82 1076 88 L1076 304 Q1076 314 1086 314 L1116 314" data-from="maintenance" data-to="disposal" marker-end="url(#pm-arrow-asset-lifecycle-construction-simple)"></path>
+      <circle class="pm-dot" r="6" cx="-20" cy="-20"></circle>
+    </svg>
+    
+    
+      
+      <a class="pm-node is-step" href="#step-purchase" data-node="purchase" style="left:96px;top:162px;width:152px;height:72px">
+        <span phx-r class="pm-node__n">
+  
+      1
+  
+</span>
+<span phx-r class="pm-node__t">Asset purchased</span>
+
+      </a>
+    
+      
+      <a class="pm-node is-step" href="#step-asset-record" data-node="asset-record" style="left:300px;top:278px;width:152px;height:72px">
+        <span phx-r class="pm-node__n">
+  
+      2
+  
+</span>
+<span phx-r class="pm-node__t">Asset registered</span>
+
+      </a>
+    
+      
+      <a class="pm-node is-step" href="#step-depreciation" data-node="depreciation" style="left:504px;top:278px;width:152px;height:72px">
+        <span phx-r class="pm-node__n">
+  
+      3
+  
+</span>
+<span phx-r class="pm-node__t" data-long>Depreciation posted</span>
+
+      </a>
+    
+      
+      <a class="pm-node is-step" href="#step-movement" data-node="movement" style="left:708px;top:46px;width:152px;height:72px">
+        <span phx-r class="pm-node__n">
+  
+      4
+  
+</span>
+<span phx-r class="pm-node__t" data-long>Moved between sites</span>
+
+      </a>
+    
+      
+      <a class="pm-node is-step" href="#step-maintenance" data-node="maintenance" style="left:912px;top:46px;width:152px;height:72px">
+        <span phx-r class="pm-node__n">
+  
+      5
+  
+</span>
+<span phx-r class="pm-node__t" data-long>Service and documents</span>
+
+      </a>
+    
+      
+      <a class="pm-node is-step" href="#step-disposal" data-node="disposal" style="left:1116px;top:278px;width:152px;height:72px">
+        <span phx-r class="pm-node__n">
+  
+      6
+  
+</span>
+<span phx-r class="pm-node__t">Sold or scrapped</span>
+
+      </a>
+    
+  </div>
+</div>
+        <div phx-r class="pm-stage is-ghost" data-pm-stage="full" data-w="2720" hidden aria-hidden="true">
+  <div class="pm-canvas" style="width:2720px;height:512px">
+    <div class="pm-lane" style="top:24px;height:116px">
+      <span class="pm-lane__name"></span>
+    </div><div class="pm-lane" style="top:140px;height:116px">
+      <span class="pm-lane__name"></span>
+    </div><div class="pm-lane" style="top:256px;height:116px">
+      <span class="pm-lane__name"></span>
+    </div><div class="pm-lane" style="top:372px;height:116px">
+      <span class="pm-lane__name"></span>
+    </div>
+    <svg class="pm-edges" width="2720" height="512" viewBox="0 0 2720 512" aria-hidden="true" focusable="false">
+      <defs>
+        <marker id="pm-arrow-asset-lifecycle-construction-full" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <path d="M1 1.5 9 5 1 8.5z" fill="context-stroke"></path>
+        </marker>
+      </defs>
+      <path class="pm-edge" d="M248 82 L254 82 Q260 82 260 88 L260 188 Q260 198 270 198 L300 198" data-from="need" data-to="budget-check" marker-end="url(#pm-arrow-asset-lifecycle-construction-full)"></path><path class="pm-edge" d="M376 234 L376 304 Q376 314 386 314 L504 314" data-from="budget-check" data-to="to-hire" marker-end="url(#pm-arrow-asset-lifecycle-construction-full)"></path><path class="pm-edge" d="M452 198 L504 198" data-from="budget-check" data-to="approval" marker-end="url(#pm-arrow-asset-lifecycle-construction-full)"></path><path class="pm-edge" d="M656 198 L666 198 Q676 198 676 208 L676 304 Q676 314 686 314 L708 314" data-from="approval" data-to="purchase" marker-end="url(#pm-arrow-asset-lifecycle-construction-full)"></path><path class="pm-edge" d="M860 314 L912 314" data-from="purchase" data-to="to-purchase" marker-end="url(#pm-arrow-asset-lifecycle-construction-full)"></path><path class="pm-edge" d="M784 350 L784 420 Q784 430 794 430 L912 430" data-from="purchase" data-to="asset-record" marker-end="url(#pm-arrow-asset-lifecycle-construction-full)"></path><path class="pm-edge" d="M1064 430 L1116 430" data-from="asset-record" data-to="depreciation" marker-end="url(#pm-arrow-asset-lifecycle-construction-full)"></path><path class="pm-edge" d="M1268 430 L1320 430" data-from="depreciation" data-to="to-month-end" marker-end="url(#pm-arrow-asset-lifecycle-construction-full)"></path><path class="pm-edge" d="M1192 394 L1192 92 Q1192 82 1202 82 L1320 82" data-from="depreciation" data-to="movement" marker-end="url(#pm-arrow-asset-lifecycle-construction-full)"></path><path class="pm-edge" d="M1472 82 L1478 82 Q1484 82 1484 88 L1484 420 Q1484 430 1494 430 L1524 430" data-from="movement" data-to="project-charge" marker-end="url(#pm-arrow-asset-lifecycle-construction-full)"></path><path class="pm-edge" d="M1676 430 L1682 430 Q1688 430 1688 424 L1688 92 Q1688 82 1698 82 L1728 82" data-from="project-charge" data-to="maintenance" marker-end="url(#pm-arrow-asset-lifecycle-construction-full)"></path><path class="pm-edge" d="M1880 82 L1886 82 Q1892 82 1892 88 L1892 188 Q1892 198 1902 198 L1932 198" data-from="maintenance" data-to="repair-check" marker-end="url(#pm-arrow-asset-lifecycle-construction-full)"></path><path class="pm-edge" d="M2008 162 L2008 92 Q2008 82 2018 82 L2136 82" data-from="repair-check" data-to="repair" marker-end="url(#pm-arrow-asset-lifecycle-construction-full)"></path><path class="pm-edge" d="M2084 198 L2094 198 Q2104 198 2104 208 L2104 356 Q2104 366 2114 366 L2514 366 Q2524 366 2524 376 L2524 420 Q2524 430 2534 430 L2544 430" data-from="repair-check" data-to="disposal" marker-end="url(#pm-arrow-asset-lifecycle-construction-full)"></path><path class="pm-edge" d="M2288 82 L2294 82 Q2300 82 2300 88 L2300 420 Q2300 430 2310 430 L2340 430" data-from="repair" data-to="value-adjust" marker-end="url(#pm-arrow-asset-lifecycle-construction-full)"></path><path class="pm-edge" d="M2492 430 L2544 430" data-from="value-adjust" data-to="disposal" marker-end="url(#pm-arrow-asset-lifecycle-construction-full)"></path>
+      
+    </svg>
+    
+    
+      <span class="pm-node is-step" style="left:96px;top:46px;width:152px;height:72px">
+        
+      </span>
+      
+    
+      <span class="pm-node is-decision" style="left:300px;top:162px;width:152px;height:72px">
+        
+      </span>
+      
+    
+      <span class="pm-node is-link" style="left:504px;top:278px;width:152px;height:72px">
+        
+      </span>
+      
+    
+      <span class="pm-node is-step" style="left:504px;top:162px;width:152px;height:72px">
+        
+      </span>
+      
+    
+      <span class="pm-node is-step" style="left:708px;top:278px;width:152px;height:72px">
+        
+      </span>
+      
+    
+      <span class="pm-node is-link" style="left:912px;top:278px;width:152px;height:72px">
+        
+      </span>
+      
+    
+      <span class="pm-node is-step" style="left:912px;top:394px;width:152px;height:72px">
+        
+      </span>
+      
+    
+      <span class="pm-node is-step" style="left:1116px;top:394px;width:152px;height:72px">
+        
+      </span>
+      
+    
+      <span class="pm-node is-link" style="left:1320px;top:394px;width:152px;height:72px">
+        
+      </span>
+      
+    
+      <span class="pm-node is-step" style="left:1320px;top:46px;width:152px;height:72px">
+        
+      </span>
+      
+    
+      <span class="pm-node is-step" style="left:1524px;top:394px;width:152px;height:72px">
+        
+      </span>
+      
+    
+      <span class="pm-node is-step" style="left:1728px;top:46px;width:152px;height:72px">
+        
+      </span>
+      
+    
+      <span class="pm-node is-decision" style="left:1932px;top:162px;width:152px;height:72px">
+        
+      </span>
+      
+    
+      <span class="pm-node is-step" style="left:2136px;top:46px;width:152px;height:72px">
+        
+      </span>
+      
+    
+      <span class="pm-node is-step" style="left:2340px;top:394px;width:152px;height:72px">
+        
+      </span>
+      
+    
+      <span class="pm-node is-step" style="left:2544px;top:394px;width:152px;height:72px">
+        
+      </span>
+      
+    
+  </div>
+</div>
+        <div class="pm-lock" data-pm-lock hidden>
+          <div class="pm-lock__card">
+            <span class="pm-lock__icon"><span phx-r class="hero-lock-closed-mini size-5"></span></span>
+            <h2 class="t-4">The full map is free</h2>
+            <p class="t-small mt-2">
+              16 steps<span>, 2 decisions</span><span>, 3 roads into other maps</span>. Sign in once to open every approval and branch, larger ERPNext screens and a printable sheet.
+            </p>
+            <div class="mt-5 flex flex-wrap justify-center gap-2">
+              <button type="button" class="button-primary" data-signin-open data-next="/processes/asset-lifecycle/construction?view=full#map">
+                Open the full map
+              </button>
+              <button type="button" class="button-soft" data-pm-view-btn="simple">
+                Back to Simple
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="pm-hint" data-pm-hint>
+        Select a step to see who does it, the document and the ERPNext screen.
+      </p>
+    </section>
+
+    <section class="container-x pm-panel" aria-labelledby="pm-steps-title">
+      
+
+      <div class="pm-panel__head">
+        <h2 id="pm-steps-title" class="t-3">Step by step</h2>
+        <div class="pm-nav" data-pm-nav hidden>
+          <span class="pm-nav__count" data-pm-count aria-live="polite"></span>
+          <button type="button" class="pm-nav__btn" data-pm-prev aria-label="Previous step">
+            <span phx-r class="hero-arrow-left-mini size-5"></span>
+          </button>
+          <button type="button" class="pm-nav__btn" data-pm-next aria-label="Next step">
+            <span phx-r class="hero-arrow-right-mini size-5"></span>
+          </button>
+          <button type="button" class="button-soft button-sm" data-pm-all aria-pressed="false">
+            Show all steps
+          </button>
+        </div>
+      </div>
+      <ol class="pm-steps" data-pm-steps>
+        <li phx-r id="step-purchase" class="pm-step is-step" data-step="purchase" data-kind="step" data-main>
+  <button type="button" class="pm-step__head" data-pm-open aria-expanded="true">
+    <span class="pm-step__n" aria-hidden="true"></span>
+    <span class="pm-step__title">
+      <span class="pm-step__lane">Purchasing</span>
+      <h3 class="t-4">Asset purchased</h3>
+    </span>
+    <span phx-r class="hero-chevron-down-mini pm-step__chev size-5"></span>
+  </button>
+  <div class="pm-step__body">
+    <div class="pm-step__text">
+      <p class="pm-step__does">The approved request becomes a Purchase Order to the chosen supplier. When the asset arrives it is received on a Purchase Receipt, or directly on the Purchase Invoice, as a fixed asset item.</p>
+
+      <dl class="pm-facts">
+        <div>
+          <dt>Who does it</dt>
+          <dd>Buyer</dd>
+        </div>
+        <div>
+          <dt>Document that comes out</dt>
+          <dd>Purchase Order</dd>
+        </div>
+      </dl>
+
+      <div class="pm-auto">
+        <h4>ERPNext then does this by itself</h4>
+        <ul>
+          <li>
+            <span class="tick is-on"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.6 14.2 3.4 10l1.2-1.2 3 3 7.8-7.8 1.2 1.2z"></path></svg></span>The cost is posted to fixed assets, not to stock or expenses
+          </li><li>
+            <span class="tick is-on"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.6 14.2 3.4 10l1.2-1.2 3 3 7.8-7.8 1.2 1.2z"></path></svg></span>A draft Asset record is created for each unit received, when the item is set to create assets on purchase
+          </li>
+        </ul>
+      </div>
+
+      <div class="pm-wrong">
+        <h4>Without an ERP</h4>
+        <p>The invoice for a new machine is booked as a repair expense. Profit for the month is understated, and the machine never reaches the asset register at all.</p>
+      </div>
+
+      
+
+      
+    </div>
+
+    
+  </div>
+</li><li phx-r id="step-asset-record" class="pm-step is-step" data-step="asset-record" data-kind="step" data-main>
+  <button type="button" class="pm-step__head" data-pm-open aria-expanded="true">
+    <span class="pm-step__n" aria-hidden="true"></span>
+    <span class="pm-step__title">
+      <span class="pm-step__lane">Accounts</span>
+      <h3 class="t-4">Asset registered</h3>
+    </span>
+    <span phx-r class="hero-chevron-down-mini pm-step__chev size-5"></span>
+  </button>
+  <div class="pm-step__body">
+    <div class="pm-step__text">
+      <p class="pm-step__does">The accountant completes the Asset record that the purchase created: its category, location, custodian and the date it is ready for use. Submitting the record capitalises the asset and puts it on the register.</p>
+
+      <dl class="pm-facts">
+        <div>
+          <dt>Who does it</dt>
+          <dd>Accountant</dd>
+        </div>
+        <div>
+          <dt>Document that comes out</dt>
+          <dd>Asset</dd>
+        </div>
+      </dl>
+
+      <div class="pm-auto">
+        <h4>ERPNext then does this by itself</h4>
+        <ul>
+          <li>
+            <span class="tick is-on"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.6 14.2 3.4 10l1.2-1.2 3 3 7.8-7.8 1.2 1.2z"></path></svg></span>The purchase value comes from the purchase document
+          </li><li>
+            <span class="tick is-on"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.6 14.2 3.4 10l1.2-1.2 3 3 7.8-7.8 1.2 1.2z"></path></svg></span>Depreciation method and useful life come from the asset category
+          </li><li>
+            <span class="tick is-on"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.6 14.2 3.4 10l1.2-1.2 3 3 7.8-7.8 1.2 1.2z"></path></svg></span>Each asset gets its own number for tagging
+          </li>
+        </ul>
+      </div>
+
+      <div class="pm-wrong">
+        <h4>Without an ERP</h4>
+        <p>The register is a spreadsheet updated once a year from the invoice files. Half the laptops on it left with former employees, and the auditor cannot find the rest.</p>
+      </div>
+
+      
+
+      
+    </div>
+
+    
+  </div>
+</li><li phx-r id="step-depreciation" class="pm-step is-step" data-step="depreciation" data-kind="step" data-main>
+  <button type="button" class="pm-step__head" data-pm-open aria-expanded="true">
+    <span class="pm-step__n" aria-hidden="true"></span>
+    <span class="pm-step__title">
+      <span class="pm-step__lane">Accounts</span>
+      <h3 class="t-4">Depreciation posted</h3>
+    </span>
+    <span phx-r class="hero-chevron-down-mini pm-step__chev size-5"></span>
+  </button>
+  <div class="pm-step__body">
+    <div class="pm-step__text">
+      <p class="pm-step__does">ERPNext builds a depreciation schedule for the asset: one line for each period of its useful life. On each due date the depreciation entry is posted by the system. The accountant only reviews it.</p>
+
+      <dl class="pm-facts">
+        <div>
+          <dt>Who does it</dt>
+          <dd>Accountant</dd>
+        </div>
+        <div>
+          <dt>Document that comes out</dt>
+          <dd>Asset Depreciation Schedule</dd>
+        </div>
+      </dl>
+
+      <div class="pm-auto">
+        <h4>ERPNext then does this by itself</h4>
+        <ul>
+          <li>
+            <span class="tick is-on"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.6 14.2 3.4 10l1.2-1.2 3 3 7.8-7.8 1.2 1.2z"></path></svg></span>A Journal Entry is posted for each line of the schedule when it falls due
+          </li><li>
+            <span class="tick is-on"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.6 14.2 3.4 10l1.2-1.2 3 3 7.8-7.8 1.2 1.2z"></path></svg></span>The asset&#39;s book value goes down with every entry
+          </li><li>
+            <span class="tick is-on"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.6 14.2 3.4 10l1.2-1.2 3 3 7.8-7.8 1.2 1.2z"></path></svg></span>The Balance Sheet shows cost less accumulated depreciation
+          </li>
+        </ul>
+      </div>
+
+      <div class="pm-wrong">
+        <h4>Without an ERP</h4>
+        <p>Depreciation is one large journal at year end, worked out in a spreadsheet. Monthly profit looks better than it is for eleven months and then drops in the twelfth.</p>
+      </div>
+
+      
+
+      
+    </div>
+
+    
+  </div>
+</li><li phx-r id="step-movement" class="pm-step is-step has-shot" data-step="movement" data-kind="step" data-main>
+  <button type="button" class="pm-step__head" data-pm-open aria-expanded="true">
+    <span class="pm-step__n" aria-hidden="true"></span>
+    <span class="pm-step__title">
+      <span class="pm-step__lane">Site</span>
+      <h3 class="t-4">Moved between sites</h3>
+    </span>
+    <span phx-r class="hero-chevron-down-mini pm-step__chev size-5"></span>
+  </button>
+  <div class="pm-step__body">
+    <div class="pm-step__text">
+      <p class="pm-step__does">When plant leaves one site for another, an Asset Movement records the transfer with the date. The receiving site becomes its location and the foreman or operator there becomes its custodian.</p>
+
+      <dl class="pm-facts">
+        <div>
+          <dt>Who does it</dt>
+          <dd>Plant manager</dd>
+        </div>
+        <div>
+          <dt>Document that comes out</dt>
+          <dd>Asset Movement</dd>
+        </div>
+      </dl>
+
+      <div class="pm-auto">
+        <h4>ERPNext then does this by itself</h4>
+        <ul>
+          <li>
+            <span class="tick is-on"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.6 14.2 3.4 10l1.2-1.2 3 3 7.8-7.8 1.2 1.2z"></path></svg></span>Location and custodian change on the asset record
+          </li><li>
+            <span class="tick is-on"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.6 14.2 3.4 10l1.2-1.2 3 3 7.8-7.8 1.2 1.2z"></path></svg></span>Every earlier move stays in the asset&#39;s history
+          </li>
+        </ul>
+      </div>
+
+      <div class="pm-wrong">
+        <h4>Without an ERP</h4>
+        <p>Scaffolding and small plant leave on any truck going that way. At the end of the job a third of it is missing, and no site admits to having it.</p>
+      </div>
+
+      
+
+      
+    </div>
+
+    <figure class="pm-shot">
+      <figure phx-r class="erp-shot ">
+  <img src="../../media/erp/80-asset-movement-1100.webp" srcset="media/erp/80-asset-movement-1100.webp 1100w, /media/erp/80-asset-movement.webp 2000w" sizes="(min-width: 1024px) 520px, 92vw" alt="ERPNext 16: Submitted asset movement transferring an asset from Jebel Ali DC to the Sharjah warehouse" loading="lazy" decoding="async">
+</figure>
+      <figcaption>
+        <span>ERPNext 16 · Asset Movement</span>
+        
+        <button type="button" class="pm-zoom" data-signin-open>
+          <span phx-r class="hero-lock-closed-mini size-4"></span> Enlarge
+        </button>
+      </figcaption>
+    </figure>
+  </div>
+</li><li phx-r id="step-maintenance" class="pm-step is-step" data-step="maintenance" data-kind="step" data-main>
+  <button type="button" class="pm-step__head" data-pm-open aria-expanded="true">
+    <span class="pm-step__n" aria-hidden="true"></span>
+    <span class="pm-step__title">
+      <span class="pm-step__lane">Site</span>
+      <h3 class="t-4">Service and documents</h3>
+    </span>
+    <span phx-r class="hero-chevron-down-mini pm-step__chev size-5"></span>
+  </button>
+  <div class="pm-step__body">
+    <div class="pm-step__text">
+      <p class="pm-step__does">Each machine has its service tasks with how often they are due. Insurance details are on the asset record, and registration and inspection certificates are attached to it. Reminders can be set up before any of them expires.</p>
+
+      <dl class="pm-facts">
+        <div>
+          <dt>Who does it</dt>
+          <dd>Plant manager</dd>
+        </div>
+        <div>
+          <dt>Document that comes out</dt>
+          <dd>Asset Maintenance Log</dd>
+        </div>
+      </dl>
+
+      <div class="pm-auto">
+        <h4>ERPNext then does this by itself</h4>
+        <ul>
+          <li>
+            <span class="tick is-on"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.6 14.2 3.4 10l1.2-1.2 3 3 7.8-7.8 1.2 1.2z"></path></svg></span>The next due date is worked out after each completed task
+          </li><li>
+            <span class="tick is-on"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.6 14.2 3.4 10l1.2-1.2 3 3 7.8-7.8 1.2 1.2z"></path></svg></span>The person assigned is reminded of the task
+          </li><li>
+            <span class="tick is-on"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.6 14.2 3.4 10l1.2-1.2 3 3 7.8-7.8 1.2 1.2z"></path></svg></span>Overdue tasks are marked
+          </li>
+        </ul>
+      </div>
+
+      <div class="pm-wrong">
+        <h4>Without an ERP</h4>
+        <p>A truck&#39;s registration runs out while it is working on a remote site. It is stopped on the road, and the site loses two days waiting for a replacement.</p>
+      </div>
+
+      
+
+      
+    </div>
+
+    
+  </div>
+</li><li phx-r id="step-disposal" class="pm-step is-step" data-step="disposal" data-kind="step" data-main>
+  <button type="button" class="pm-step__head" data-pm-open aria-expanded="true">
+    <span class="pm-step__n" aria-hidden="true"></span>
+    <span class="pm-step__title">
+      <span class="pm-step__lane">Accounts</span>
+      <h3 class="t-4">Sold or scrapped</h3>
+    </span>
+    <span phx-r class="hero-chevron-down-mini pm-step__chev size-5"></span>
+  </button>
+  <div class="pm-step__body">
+    <div class="pm-step__text">
+      <p class="pm-step__does">At the end of its life the asset is sold or scrapped. A sale is a Sales Invoice with the asset on its line. An asset with no value left is scrapped from its own record. Either way it leaves the register on that date.</p>
+
+      <dl class="pm-facts">
+        <div>
+          <dt>Who does it</dt>
+          <dd>Accountant</dd>
+        </div>
+        <div>
+          <dt>Document that comes out</dt>
+          <dd>Sales Invoice</dd>
+        </div>
+      </dl>
+
+      <div class="pm-auto">
+        <h4>ERPNext then does this by itself</h4>
+        <ul>
+          <li>
+            <span class="tick is-on"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.6 14.2 3.4 10l1.2-1.2 3 3 7.8-7.8 1.2 1.2z"></path></svg></span>Depreciation is posted up to the day of disposal
+          </li><li>
+            <span class="tick is-on"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.6 14.2 3.4 10l1.2-1.2 3 3 7.8-7.8 1.2 1.2z"></path></svg></span>Cost and accumulated depreciation are taken off the books
+          </li><li>
+            <span class="tick is-on"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.6 14.2 3.4 10l1.2-1.2 3 3 7.8-7.8 1.2 1.2z"></path></svg></span>The gain or loss on disposal is posted to its own account
+          </li>
+        </ul>
+      </div>
+
+      <div class="pm-wrong">
+        <h4>Without an ERP</h4>
+        <p>An old vehicle is sold for cash and the money is booked as other income. The vehicle stays on the register and keeps depreciating for three more years.</p>
+      </div>
+
+      
+
+      
+    </div>
+
+    
+  </div>
+</li>
+      </ol>
+      <p class="pm-more">
+        <span phx-r class="hero-lock-closed-mini size-4"></span>
+        <span>
+          The Full map adds 10 more steps: the approvals, checks and branches between these.
+          <button type="button" class="pm-more__link" data-signin-open data-next="/processes/asset-lifecycle/construction?view=full#map">
+            Open it free
+          </button>
+        </span>
+      </p>
+    </section>
+  </div>
+
+  <section phx-r class="container-x gap-section">
+    <figure class="pm-example" data-rise>
+      <figcaption class="eyebrow">For example</figcaption>
+      <blockquote class="t-3 mt-4">A contractor needs a second excavator for three months. It is hired, with the cost booked to the project. The company&#39;s own excavator moves from the finished site to the new one the same week, and the register shows which machine is where.</blockquote>
+    </figure>
+  </section>
+
+  <section phx-r class="container-x gap-section">
+    <h2 phx-r class="t-2 two-tone max-w-[24ch] " data-rise>
+  What changes in a construction company. <span class="tone-2">The same process, the steps this industry really uses.</span>
+</h2>
+
+    <div class="container-mid !px-0 mt-14 lg:mt-20">
+      <ul class="check-list" data-rise-stagger>
+        <li data-rise>
+          <span class="tick is-on mt-1"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.6 14.2 3.4 10l1.2-1.2 3 3 7.8-7.8 1.2 1.2z"></path></svg></span>
+          <div class="grid gap-1 md:grid-cols-[minmax(0,280px)_minmax(0,1fr)] md:gap-8">
+            <h3 class="t-5">Assets move between sites</h3>
+            <p class="t-body">Each site is a location. Every time plant moves, an Asset Movement records it, so the register shows what each site holds today and where each machine has been.</p>
+          </div>
+        </li><li data-rise>
+          <span class="tick is-on mt-1"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.6 14.2 3.4 10l1.2-1.2 3 3 7.8-7.8 1.2 1.2z"></path></svg></span>
+          <div class="grid gap-1 md:grid-cols-[minmax(0,280px)_minmax(0,1fr)] md:gap-8">
+            <h3 class="t-5">Hired and owned are kept apart</h3>
+            <p class="t-body">Hired equipment is ordered as a service with the project set and never enters the asset register. Owned plant is an asset with a value and depreciation. Nobody depreciates a hired crane or forgets to return it.</p>
+          </div>
+        </li><li data-rise>
+          <span class="tick is-on mt-1"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.6 14.2 3.4 10l1.2-1.2 3 3 7.8-7.8 1.2 1.2z"></path></svg></span>
+          <div class="grid gap-1 md:grid-cols-[minmax(0,280px)_minmax(0,1fr)] md:gap-8">
+            <h3 class="t-5">Projects carry the cost of the plant they use</h3>
+            <p class="t-body">Depreciation is posted to the asset&#39;s own cost centre. Charging owned plant to each project, for example at an internal daily rate, can be set up so that job costing includes it.</p>
+          </div>
+        </li><li data-rise>
+          <span class="tick is-on mt-1"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.6 14.2 3.4 10l1.2-1.2 3 3 7.8-7.8 1.2 1.2z"></path></svg></span>
+          <div class="grid gap-1 md:grid-cols-[minmax(0,280px)_minmax(0,1fr)] md:gap-8">
+            <h3 class="t-5">Documents have expiry dates</h3>
+            <p class="t-body">Insurance details are kept on the asset record, and registration and inspection certificates can be attached to it. Reminders can be set up before each one expires.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+
+
+  <section phx-r class="container-x gap-section">
+    <div phx-r class="section-head " data-rise>
+  <div>
+    
+    <h2 class="t-2">Where this map leads</h2>
+    <p class="t-lede mt-5 max-w-[34em]">Processes feed each other. Follow the work into the next map.</p>
+  </div>
+  <div class="shrink-0">
+        <a phx-r href="../../processes.html" class="button-soft has-arrow">All process maps</a>
+      </div>
+</div>
+    <div class="mt-12 rows-hover" data-rise>
+      <a href="../purchase-to-pay/construction.html" class="link-row group">
+        <span class="grid gap-1 min-w-0 sm:grid-cols-[minmax(0,280px)_minmax(0,1fr)] sm:gap-8 sm:items-center">
+          <span class="row-title">Purchase to pay</span>
+          <span class="row-text">From a request to buy to the supplier being paid</span>
+        </span>
+        <span class="row-go hidden sm:inline-flex">
+          Linked from this map
+          <span phx-r class="hero-arrow-right size-4"></span>
+        </span>
+      </a><a href="../month-end-close/construction.html" class="link-row group">
+        <span class="grid gap-1 min-w-0 sm:grid-cols-[minmax(0,280px)_minmax(0,1fr)] sm:gap-8 sm:items-center">
+          <span class="row-title">Month-end close</span>
+          <span class="row-text">From the last invoice of the month to reports you can trust</span>
+        </span>
+        <span class="row-go hidden sm:inline-flex">
+          Linked from this map
+          <span phx-r class="hero-arrow-right size-4"></span>
+        </span>
+      </a><a href="../project-to-bill/construction.html" class="link-row group">
+        <span class="grid gap-1 min-w-0 sm:grid-cols-[minmax(0,280px)_minmax(0,1fr)] sm:gap-8 sm:items-center">
+          <span class="row-title">Project to bill</span>
+          <span class="row-text">From a signed job to the final invoice</span>
+        </span>
+        <span class="row-go hidden sm:inline-flex">
+          Open
+          <span phx-r class="hero-arrow-right size-4"></span>
+        </span>
+      </a><a href="../hire-to-retire/construction.html" class="link-row group">
+        <span class="grid gap-1 min-w-0 sm:grid-cols-[minmax(0,280px)_minmax(0,1fr)] sm:gap-8 sm:items-center">
+          <span class="row-title">Hire to retire</span>
+          <span class="row-text">From a vacancy to the final settlement</span>
+        </span>
+        <span class="row-go hidden sm:inline-flex">
+          Open
+          <span phx-r class="hero-arrow-right size-4"></span>
+        </span>
+      </a><a href="../inventory-management/construction.html" class="link-row group">
+        <span class="grid gap-1 min-w-0 sm:grid-cols-[minmax(0,280px)_minmax(0,1fr)] sm:gap-8 sm:items-center">
+          <span class="row-title">Inventory management</span>
+          <span class="row-text">Receive, store, move and count, with stock you can trust</span>
+        </span>
+        <span class="row-go hidden sm:inline-flex">
+          Open
+          <span phx-r class="hero-arrow-right size-4"></span>
+        </span>
+      </a>
+    </div>
+  </section>
+
+  <section phx-r class="container-x gap-section">
+    <div class="pm-build panel-grey" data-rise>
+      <div>
+        <p class="eyebrow">Free tool</p>
+        <h2 class="t-2 mt-4 max-w-[14ch]">
+          Build your company&#39;s map
+        </h2>
+        <p class="t-lede mt-5 max-w-[30em]">
+          Pick your industry and the processes you run. Get one printable document with every map and step, ready to show your team or your ERP partner.
+        </p>
+        <div class="mt-8 flex flex-wrap gap-2">
+          
+          <button type="button" class="button-primary has-arrow" data-signin-open data-next="/processes/my-map">
+            Build my map
+          </button>
+          <a href="../../erpnext/demo.html" class="button-light">See it live in a demo</a>
+        </div>
+      </div>
+      <ul class="pm-build__list">
+        <li>
+          <svg phx-r class="pm-thumb" viewBox="-2 -2 278 76" width="278" height="76" aria-hidden="true" focusable="false">
+  <path d="M34 36H41V64H48"></path><path d="M82 64H96"></path><path d="M130 64H137V8H144"></path><path d="M178 8H192"></path><path d="M226 8H233V64H240"></path>
+  <rect x="0" y="28" width="34" height="16" rx="5"></rect><rect x="48" y="56" width="34" height="16" rx="5"></rect><rect x="96" y="56" width="34" height="16" rx="5"></rect><rect x="144" y="0" width="34" height="16" rx="5"></rect><rect x="192" y="0" width="34" height="16" rx="5"></rect><rect x="240" y="56" width="34" height="16" rx="5"></rect>
+</svg><span>Asset lifecycle</span>
+        </li><li>
+          <svg phx-r class="pm-thumb" viewBox="-2 -2 230 76" width="230" height="76" aria-hidden="true" focusable="false">
+  <path d="M34 8H41V36H48"></path><path d="M82 36H89V8H96"></path><path d="M130 8H137V64H144"></path><path d="M178 64H192"></path>
+  <rect x="0" y="0" width="34" height="16" rx="5"></rect><rect x="48" y="28" width="34" height="16" rx="5"></rect><rect x="96" y="0" width="34" height="16" rx="5"></rect><rect x="144" y="56" width="34" height="16" rx="5"></rect><rect x="192" y="56" width="34" height="16" rx="5"></rect>
+</svg><span>Purchase to pay</span>
+        </li><li>
+          <svg phx-r class="pm-thumb" viewBox="-2 -2 278 76" width="278" height="76" aria-hidden="true" focusable="false">
+  <path d="M34 8H41V36H48"></path><path d="M82 36H96"></path><path d="M130 36H137V64H144"></path><path d="M178 64H185V8H192"></path><path d="M226 8H233V64H240"></path>
+  <rect x="0" y="0" width="34" height="16" rx="5"></rect><rect x="48" y="28" width="34" height="16" rx="5"></rect><rect x="96" y="28" width="34" height="16" rx="5"></rect><rect x="144" y="56" width="34" height="16" rx="5"></rect><rect x="192" y="0" width="34" height="16" rx="5"></rect><rect x="240" y="56" width="34" height="16" rx="5"></rect>
+</svg><span>Project to bill</span>
+        </li><li>
+          <svg phx-r class="pm-thumb" viewBox="-2 -2 230 76" width="230" height="76" aria-hidden="true" focusable="false">
+  <path d="M34 8H48"></path><path d="M82 8H89V36H96"></path><path d="M130 36H137V64H144"></path><path d="M178 64H185V8H192"></path>
+  <rect x="0" y="0" width="34" height="16" rx="5"></rect><rect x="48" y="0" width="34" height="16" rx="5"></rect><rect x="96" y="28" width="34" height="16" rx="5"></rect><rect x="144" y="56" width="34" height="16" rx="5"></rect><rect x="192" y="0" width="34" height="16" rx="5"></rect>
+</svg><span>Hire to retire</span>
+        </li><li>
+          <svg phx-r class="pm-thumb" viewBox="-2 -2 230 76" width="230" height="76" aria-hidden="true" focusable="false">
+  <path d="M34 8H48"></path><path d="M82 8H89V36H96"></path><path d="M130 36H137V8H144"></path><path d="M178 8H185V64H192"></path>
+  <rect x="0" y="0" width="34" height="16" rx="5"></rect><rect x="48" y="0" width="34" height="16" rx="5"></rect><rect x="96" y="28" width="34" height="16" rx="5"></rect><rect x="144" y="0" width="34" height="16" rx="5"></rect><rect x="192" y="56" width="34" height="16" rx="5"></rect>
+</svg><span>Inventory management</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section phx-r class="container-x gap-section">
+    <section phx-r class="faq-block grid gap-10 lg:grid-cols-[minmax(0,0.75fr)_minmax(0,1.25fr)]">
+  <div class="lg:sticky lg:top-32 self-start" data-rise>
+    <h2 class="t-2 max-w-[14ch]">Questions about asset lifecycle</h2>
+    <a href="../../contact.html" class="button-soft mt-8">Ask us anything else</a>
+  </div>
+  <div class="faq !mx-0 !max-w-none" data-rise>
+    <details>
+      <summary>How do I track equipment across construction sites in ERPNext?</summary>
+      <div class="answer">Set up each site as a location. Every transfer is recorded on an Asset Movement, which changes the asset's location and custodian and keeps the history. A list of assets by location then shows what each site holds.</div>
+    </details><details>
+      <summary>Should hired equipment be recorded as an asset?</summary>
+      <div class="answer">No. Hired plant belongs to the hire company, so it is ordered as a service on a Purchase Order with the project set and its cost goes to that job. Only plant the company owns gets an Asset record and depreciation.</div>
+    </details><details>
+      <summary>Can ERPNext charge equipment costs to projects?</summary>
+      <div class="answer">Hired equipment is charged directly, because its purchase documents carry the project. For owned plant, depreciation goes to the asset's cost centre, and a charge to projects at an internal rate can be set up so each job carries its share.</div>
+    </details>
+  </div>
+</section>
+
+  </section>
+
+  <section phx-r class="cta-wrap cta-v-center">
+  
+      <div class="container-x cta-close" data-rise>
+        <h2 class="t-1">See this process run on your own data</h2>
+        <p class="t-lede mt-7">A 45-minute ERPNext demo that follows this map with an example from your business.</p>
+        <div class="mt-10 flex flex-wrap justify-center gap-2">
+          <a href="../../erpnext/demo.html" class="button-primary">Book an ERPNext demo</a>
+          <a href="../../contact.html" class="button-soft has-arrow">
+            Talk to a consultant
+          </a>
+        </div>
+      </div>
+  
+</section>
+
+  <dialog phx-r id="signin-dialog" class="signin-dialog" aria-labelledby="signin-dialog-title">
+    <form method="dialog">
+      <button class="signin-dialog__close" aria-label="Close"><span phx-r class="hero-x-mark-mini size-5"></span></button>
+    </form>
+    <h2 id="signin-dialog-title" class="t-3">
+      Free, with a quick sign-in
+    </h2>
+    <p class="t-small mt-3 mb-6">
+      Opens the Full map of every process, larger ERPNext screens, printable sheets and your company&#39;s own map.
+    </p>
+    <div phx-r class="signin-box" data-signin data-next="/processes/asset-lifecycle/construction?view=full#map">
+  
+  <form phx-r action="https://craftinteractive.ae/processes/start" method="post" novalidate class="grid gap-4" id="signin-dialog-form">
+  
+  <input name="_csrf_token" type="hidden" hidden value="ZBoDPDgtFycWHCcdEjkeXwUHSCEGRloJ7xgwSddSyxaseqw5ol-Vju6C">
+  
+    <input phx-r type="hidden" name="next" value="/processes/asset-lifecycle/construction?view=full#map" data-signin-next>
+    <input phx-r type="hidden" name="t" value="SFMyNTY.g2gDYmsW7v9uBgDjlJVRogFiAAFRgA.7apUQt31mAEXAi5Uu1BBWUKZ4S-1I1sWC3-GXTQK9bg">
+    <div phx-r class="hp-field" aria-hidden="true">
+  <label for="hp-website-url">Leave empty</label>
+  <input id="hp-website-url" type="text" name="website_url" tabindex="-1" autocomplete="off">
+</div>
+    <div phx-r class="grid gap-4 sm:grid-cols-2">
+      <div phx-r class="field ">
+  <label for="lead_name">Full name</label>
+  
+      <input id="lead_name" type="text" name="lead[name]" required autocomplete="name">
+  
+  
+</div>
+      <div phx-r class="field ">
+  <label for="lead_email">Work email</label>
+  
+      <input id="lead_email" type="email" name="lead[email]" required autocomplete="email">
+  
+  
+</div>
+      <div phx-r class="field ">
+  <label for="lead_company">Company</label>
+  
+      <input id="lead_company" type="text" name="lead[company]" required autocomplete="organization">
+  
+  
+</div>
+      <div phx-r class="field ">
+  <label for="lead_phone">Phone or WhatsApp (optional)</label>
+  
+      <input id="lead_phone" type="tel" name="lead[phone]" placeholder="+971" autocomplete="tel">
+  
+  
+</div>
+    </div>
+    <button phx-r type="submit" class="button-primary w-full mt-1">
+      Open the full maps
+    </button>
+    <p phx-r class="text-[13px] text-muted">
+      Free. We use your details to remember you on this browser and to learn which processes matter to you. No sales calls unless you ask.
+      <a href="../../privacy.html" class="underline">Privacy</a>
+    </p>
+  
+</form>
+</div>
+  </dialog>
+
+  
+
+  </main>
+</div>
+<footer phx-r class="site-footer is-reveal">
+  <div class="container-x pt-20 lg:pt-20">
+    <div class="grid gap-14 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,2.2fr)]">
+      <div>
+        <a href="../../index.html" class="logo-plate" aria-label="Craft Interactive home"><img phx-r src="../../images/craft-logo.png" alt="Craft Interactive" width="226" height="43" class="logo w-auto select-none h-[22px]"></a>
+        <p class="foot-meta mt-6 max-w-[26ch] !text-[15px] leading-snug">
+          ERPNext Gold Partner in the UAE. Implementation, customisation, migration and support since 2017.
+        </p>
+        <ul class="mt-8 grid gap-2.5">
+          <li><a href="tel:+97145801123">+971 4 580 1123</a></li>
+          <li><a href="mailto:hello@craftinteractive.ae">hello@craftinteractive.ae</a></li>
+          <li>
+            <a href="https://wa.me/971562598881" rel="noopener" target="_blank">WhatsApp</a>
+          </li>
+        </ul>
+      </div>
+      <div class="grid gap-10 grid-cols-2 sm:grid-cols-3 lg:grid-cols-5">
+        <div>
+          <h3>ERPNext</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../../erpnext.html">Overview</a></li><li><a href="../../erpnext/implementation.html">Implementation</a></li><li><a href="../../erpnext/customization.html">Customization</a></li><li><a href="../../erpnext/migration.html">Migration</a></li><li><a href="../../erpnext/hosting.html">Hosting</a></li><li><a href="../../erpnext/health-check.html">Health check</a></li><li><a href="../../erpnext/ai.html">AI for ERPNext</a></li><li><a href="../../erpnext/pricing.html">Pricing</a></li>
+          </ul>
+        </div><div>
+          <h3>Industries</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../../industries/trading.html">Trading</a></li><li><a href="../../industries/manufacturing.html">Manufacturing</a></li><li><a href="../../industries/construction.html">Construction</a></li><li><a href="../../industries/healthcare.html">Healthcare</a></li><li><a href="../../industries.html">All industries</a></li>
+          </ul>
+        </div><div>
+          <h3>Products</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../../products/nexgpos.html">NexGPOS</a></li><li><a href="../../products/one-system.html">ONE SYSTEM</a></li><li><a href="../../products/properle.html">ProperLE</a></li><li><a href="../../products/complyle.html">ComplyLE</a></li>
+          </ul>
+        </div><div>
+          <h3>Learn</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../../learn.html">ERP Compass</a></li><li><a href="../../learn/start5c9a.html">ERP essentials</a></li><li><a href="../../learn/start46a8.html">Module tour</a></li><li><a href="../../learn/start54bf.html">Requirements builder</a></li><li><a href="../../erp-readiness.html">Readiness check</a></li><li><a href="../../tools.html">Free tax tools</a></li>
+          </ul>
+        </div><div>
+          <h3>Company</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../../about.html">About us</a></li><li><a href="../../case-studies.html">Case studies</a></li><li><a href="../../customers.html">Customers</a></li><li><a href="../../careers.html">Careers</a></li><li><a href="../../blog.html">Blog</a></li><li><a href="../../locations.html">Locations</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="mt-12 grid gap-6 md:grid-cols-3 foot-meta leading-relaxed">
+      <p>
+        <b class="font-semibold text-white">Dubai</b><br>Office 204, Bin Khedia Building, Sheikh Rashid Road, Al Garhoud, Dubai, UAE
+      </p><p>
+        <b class="font-semibold text-white">Abu Dhabi</b><br>Office A33, Khalidiya Tower A, Abu Dhabi, UAE
+      </p><p>
+        <b class="font-semibold text-white">Kozhikode, India</b><br>F5-6, FCC Building, Mavoor Road, Arayedathpalam, Kozhikode 673 016, Kerala · +91 98464 99464
+      </p>
+    </div>
+    <div class="mt-10 flex flex-col md:flex-row gap-4 justify-between foot-meta">
+      <p>© 2026 Craft Interactive Technology LLC.</p>
+      <div class="flex flex-wrap gap-6">
+        <a href="../../privacy.html">Privacy</a>
+        <a href="../../credits.html">Photo credits</a>
+        <a href="https://www.linkedin.com/company/craft-interactive-technology" rel="noopener" target="_blank">LinkedIn</a>
+        <a href="https://www.facebook.com/craftinteractivetechnology/" rel="noopener" target="_blank">Facebook</a>
+      </div>
+    </div>
+  </div>
+  <p id="footer-wordmark" class="wordmark" aria-hidden="true" data-wordmark phx-update="ignore">
+    Craft Interactive
+  </p>
+</footer>
+<details phx-r class="wa-float">
+  <summary aria-label="Chat with us on WhatsApp">
+    <span class="wa-icon"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.04 3C8.86 3 3.02 8.83 3.02 16c0 2.3.6 4.53 1.74 6.5L3 29l6.68-1.74A13 13 0 0 0 16.04 29C23.2 29 29.05 23.17 29.05 16S23.2 3 16.04 3Zm0 23.8c-2 0-3.94-.53-5.64-1.54l-.4-.24-3.96 1.03 1.06-3.86-.26-.4a10.75 10.75 0 0 1-1.65-5.78c0-5.96 4.86-10.8 10.85-10.8 5.98 0 10.84 4.84 10.84 10.8 0 5.95-4.86 10.8-10.84 10.8Zm5.95-8.09c-.33-.16-1.93-.95-2.23-1.06-.3-.11-.52-.16-.73.16-.22.33-.84 1.06-1.03 1.27-.19.22-.38.25-.71.08-.33-.16-1.38-.5-2.63-1.62a9.86 9.86 0 0 1-1.82-2.26c-.19-.33-.02-.5.14-.67.15-.15.33-.38.49-.57.17-.19.22-.33.33-.54.11-.22.05-.41-.03-.57-.08-.16-.73-1.76-1-2.41-.27-.64-.54-.55-.73-.56h-.63c-.22 0-.57.08-.87.41-.3.33-1.14 1.11-1.14 2.71s1.17 3.15 1.33 3.36c.16.22 2.3 3.5 5.56 4.91.78.33 1.39.53 1.86.68.78.25 1.49.21 2.05.13.63-.09 1.93-.79 2.2-1.55.27-.76.27-1.41.19-1.55-.08-.13-.3-.22-.63-.38Z"></path></svg></span>
+  </summary>
+  <div class="wa-card" role="dialog" aria-label="Start a conversation on WhatsApp">
+    <div class="wa-card-head">
+      <b>Start a conversation</b>
+      <span>Hi! Click below to chat with us on WhatsApp.</span>
+    </div>
+    <a href="https://wa.me/971562598881" target="_blank" rel="noopener" class="wa-account">
+      <span class="wa-avatar"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.04 3C8.86 3 3.02 8.83 3.02 16c0 2.3.6 4.53 1.74 6.5L3 29l6.68-1.74A13 13 0 0 0 16.04 29C23.2 29 29.05 23.17 29.05 16S23.2 3 16.04 3Zm0 23.8c-2 0-3.94-.53-5.64-1.54l-.4-.24-3.96 1.03 1.06-3.86-.26-.4a10.75 10.75 0 0 1-1.65-5.78c0-5.96 4.86-10.8 10.85-10.8 5.98 0 10.84 4.84 10.84 10.8 0 5.95-4.86 10.8-10.84 10.8Zm5.95-8.09c-.33-.16-1.93-.95-2.23-1.06-.3-.11-.52-.16-.73.16-.22.33-.84 1.06-1.03 1.27-.19.22-.38.25-.71.08-.33-.16-1.38-.5-2.63-1.62a9.86 9.86 0 0 1-1.82-2.26c-.19-.33-.02-.5.14-.67.15-.15.33-.38.49-.57.17-.19.22-.33.33-.54.11-.22.05-.41-.03-.57-.08-.16-.73-1.76-1-2.41-.27-.64-.54-.55-.73-.56h-.63c-.22 0-.57.08-.87.41-.3.33-1.14 1.11-1.14 2.71s1.17 3.15 1.33 3.36c.16.22 2.3 3.5 5.56 4.91.78.33 1.39.53 1.86.68.78.25 1.49.21 2.05.13.63-.09 1.93-.79 2.2-1.55.27-.76.27-1.41.19-1.55-.08-.13-.3-.22-.63-.38Z"></path></svg></span>
+      <span class="grid">
+        <b>Craft Interactive</b>
+        <span>Sales &amp; Support · +971 56 259 8881</span>
+      </span>
+    </a>
+  </div>
+</details>
+<div phx-r id="flash-group" aria-live="polite">
+  
+  
+
+  <div phx-r id="client-error" phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;key&quot;:&quot;error&quot;},&quot;event&quot;:&quot;lv:clear-flash&quot;}],[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}]]" role="alert" class="toast toast-top toast-end z-50" hidden phx-connected="[[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}],[&quot;set_attr&quot;,{&quot;attr&quot;:[&quot;hidden&quot;,&quot;&quot;]}]]" phx-disconnected="[[&quot;show&quot;,{&quot;time&quot;:300,&quot;to&quot;:&quot;.phx-client-error #client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-out&quot;,&quot;duration-300&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;]]}],[&quot;remove_attr&quot;,{&quot;attr&quot;:&quot;hidden&quot;,&quot;to&quot;:&quot;.phx-client-error #client-error&quot;}]]">
+  <div class="alert w-80 sm:w-96 max-w-80 sm:max-w-96 text-wrap alert-error">
+    
+    <span phx-r class="hero-exclamation-circle size-5 shrink-0"></span>
+    <div>
+      <p class="font-semibold">We can&#39;t find the internet</p>
+      <p>
+    Attempting to reconnect
+    <span phx-r class="hero-arrow-path ml-1 size-3 motion-safe:animate-spin"></span>
+  </p>
+    </div>
+    <div class="flex-1"></div>
+    <button type="button" class="group self-start cursor-pointer" aria-label="close">
+      <span phx-r class="hero-x-mark size-5 opacity-40 group-hover:opacity-70"></span>
+    </button>
+  </div>
+</div>
+
+  <div phx-r id="server-error" phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;key&quot;:&quot;error&quot;},&quot;event&quot;:&quot;lv:clear-flash&quot;}],[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}]]" role="alert" class="toast toast-top toast-end z-50" hidden phx-connected="[[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}],[&quot;set_attr&quot;,{&quot;attr&quot;:[&quot;hidden&quot;,&quot;&quot;]}]]" phx-disconnected="[[&quot;show&quot;,{&quot;time&quot;:300,&quot;to&quot;:&quot;.phx-server-error #server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-out&quot;,&quot;duration-300&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;]]}],[&quot;remove_attr&quot;,{&quot;attr&quot;:&quot;hidden&quot;,&quot;to&quot;:&quot;.phx-server-error #server-error&quot;}]]">
+  <div class="alert w-80 sm:w-96 max-w-80 sm:max-w-96 text-wrap alert-error">
+    
+    <span phx-r class="hero-exclamation-circle size-5 shrink-0"></span>
+    <div>
+      <p class="font-semibold">Something went wrong!</p>
+      <p>
+    Attempting to reconnect
+    <span phx-r class="hero-arrow-path ml-1 size-3 motion-safe:animate-spin"></span>
+  </p>
+    </div>
+    <div class="flex-1"></div>
+    <button type="button" class="group self-start cursor-pointer" aria-label="close">
+      <span phx-r class="hero-x-mark size-5 opacity-40 group-hover:opacity-70"></span>
+    </button>
+  </div>
+</div>
+</div>
+  </body>
+
+<!-- Mirrored from craftinteractive.ae/processes/asset-lifecycle/construction by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 07 Dec 2026 17:43:48 GMT -->
+</html>

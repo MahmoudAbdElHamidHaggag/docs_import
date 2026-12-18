@@ -1,0 +1,5 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+craftinteractive.ae	TRUE	/	FALSE	1999999999	_craft_key	SFMyNTY.g3QAAAABbQAAAAtfY3NyZl90b2tlbm0AAAAYU2JkS2tJc3RvZEZud0hpamprZXdsM2xK.tfRG67jf_oSIVelE1dN1F58o0wwCM4XYXDk4j37d6Nc
+craftinteractive.ae	TRUE	/	FALSE	1999999999	SameSite	Lax
+

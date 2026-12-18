@@ -1,0 +1,1963 @@
+<!DOCTYPE html>
+<html phx-r lang="en">
+
+<!-- Mirrored from craftinteractive.ae/blog/track-consignment-stock-customer-owned-inventory by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 07 Dec 2026 17:44:33 GMT -->
+<!-- Added by HTTrack -->
+<meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="csrf-token" content="JVU1LhofChMcAgMDGDAbEiwaUCACQDM7v7QeqVygsfEmoxrxFq5Wns_q">
+  <script>
+    document.documentElement.classList.add("js")
+  </script>
+
+  <title>How to Track Consignment Stock &amp; Customer-Owned Inventory | ERPNext</title>
+  <meta name="description"
+    content="Learn how to track supplier consignment stock and customer-owned inventory, manage stock ownership and control warehouse movements using ERPNext.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="track-consignment-stock-customer-owned-inventory.html">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:site_name" content="Craft Interactive">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="How to Track Consignment Stock &amp; Customer-Owned Inventory | ERPNext">
+  <meta property="og:description"
+    content="Learn how to track supplier consignment stock and customer-owned inventory, manage stock ownership and control warehouse movements using ERPNext.">
+  <meta property="og:url" content="https://craftinteractive.ae/blog/track-consignment-stock-customer-owned-inventory">
+  <meta property="og:image"
+    content="https://craftinteractive.ae/wp-content/uploads/craft/2026/11/consignment-stock-customer-owned-inventory-b9ef8a.webp">
+  <meta property="article:published_time" content="2026-11-27T12:32:11Z">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@interactive_llc">
+  <meta name="ga4-id" content="G-YEJD1QXS1N">
+  <meta name="gtm-ids" content="GTM-WDVMHHL,GTM-KC745299">
+  <link rel="icon" href="../wp-content/uploads/2024/01/favicon.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../wp-content/uploads/2024/01/favicon.png">
+  <link rel="alternate" type="application/rss+xml" title="Craft Interactive blog" href="feed.xml">
+  <link rel="preload" href="../fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link phx-track-static rel="stylesheet" href="../assets/css/app-ed244cbe6f5b694e370d7f3688901a9024ad.css">
+
+  <script defer phx-track-static type="text/javascript" src="../assets/js/app-3143a9c4241a40d0eb10b75fbce6d38624ad.js">
+  </script>
+  <script type="application/ld+json">
+{"@context":"https://schema.org","@id":"https://craftinteractive.ae/#organization","@type":"Organization","address":{"@type":"PostalAddress","addressCountry":"AE","addressLocality":"Dubai","streetAddress":"Office 204, Bin Khedia Building, Sheikh Rashid Road, Al Garhoud"},"email":"hello@craftinteractive.ae","legalName":"Craft Interactive Technology LLC","logo":"https://craftinteractive.ae/images/craft-logo.png","name":"Craft Interactive","sameAs":["https://www.linkedin.com/company/craft-interactive-technology","https://www.facebook.com/craftinteractivetechnology/"],"telephone":"+971 4 580 1123","url":"https://craftinteractive.ae/"}
+    </script>
+
+  <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://craftinteractive.ae/","name":"Home","position":1},{"@type":"ListItem","item":"https://craftinteractive.ae/blog","name":"Blog","position":2},{"@type":"ListItem","name":"How to Track Consignment Stock and Customer-Owned Inventory","position":3}]}
+      </script>
+
+  <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Organization","name":"Craft Interactive","url":"https://craftinteractive.ae/"},"datePublished":"2026-11-27T12:32:11Z","description":"Learn how to track supplier consignment stock and customer-owned inventory, manage stock ownership and control warehouse movements using ERPNext.","headline":"How to Track Consignment Stock and Customer-Owned Inventory","image":"https://craftinteractive.ae/wp-content/uploads/craft/2026/11/consignment-stock-customer-owned-inventory-b9ef8a.webp","mainEntityOfPage":"https://craftinteractive.ae/blog/track-consignment-stock-customer-owned-inventory","publisher":{"@id":"https://craftinteractive.ae/#organization"}}
+      </script>
+
+  <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Consignment stock is goods held by one party while ownership remains with another party until an event specified in the agreement occurs, such as sale, consumption or withdrawal."},"name":"What is consignment stock?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Consignment stock describes a commercial arrangement in which goods are held by one party but owned by another until an agreed transfer event. Customer-owned inventory is a broader term for goods that belong to a customer but are physically held by your business, possibly for storage, processing, repair or another service."},"name":"What is the difference between consignment stock and customer-owned inventory?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"ERPNext provides warehouses and stock transaction records that can support the physical movement and location tracking. A general supplier-consignment ownership process should be designed with the necessary owner references, reports and accounting controls. Do not assume that a separate warehouse alone provides complete consignment ownership accounting."},"name":"Can ERPNext track supplier-owned consignment stock?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Yes, ERPNext has a Customer Provided Items feature for specific subcontracting and contract manufacturing workflows. For general storage, repair or other customer-owned inventory arrangements, additional configuration may be needed."},"name":"Can ERPNext track customer-owned materials?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"No. A warehouse identifies a stock location or logical storage area. Ownership must be recorded and controlled separately. Warehouse account mapping also needs to be reviewed as part of the accounting design."},"name":"Does a separate warehouse mean the stock belongs to a different owner?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Not automatically. The correct treatment depends on the contract, the point at which control or ownership transfers and the applicable accounting requirements. The business should confirm the treatment with its accountant or qualified adviser."},"name":"Should supplier-owned consignment stock be included in company inventory valuation?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Record the destination or customer location, Item, quantity, ownership status and movement reference. Track subsequent sales, consumption, returns and physical confirmations so the business can reconcile the remaining company-owned stock held outside its premises."},"name":"How do we track our own stock placed at a customer's location?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Yes. The same Item Code may be used under different ownership arrangements. The implementation should maintain a clear owner reference and ensure stock movements and reports distinguish the quantities correctly."},"name":"Can the same Item be both company-owned and customer-owned?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"The frequency should be defined in the agreement and based on the volume, value and risk of the stock. High-volume or high-value arrangements may need more frequent reporting and physical verification than low-volume arrangements."},"name":"How often should consignment stock be reconciled?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Record the affected quantity, Item, owner, location, date and condition. Notify the relevant owner and follow the contract's process for investigation, claims, replacement or settlement. Do not make an unexplained stock adjustment."},"name":"What happens if consignment stock is damaged or lost?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"ERPNext provides standard stock reports by Item and warehouse. Owner-wise reports for general consignment arrangements may require additional ownership fields, a linked register or custom reporting."},"name":"Can ERPNext generate owner-wise stock reports?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"No. Customer-provided material is supplied by a customer, often for processing or manufacturing. Supplier consignment stock is placed by a supplier with another party under an arrangement where the supplier retains ownership until an agreed event. The workflows and accounting treatment are different."},"name":"Is customer-provided material the same as supplier consignment stock?"}]}
+      </script>
+
+</head>
+
+<body class="site">
+  <a phx-r href="#main" class="skip-link">Skip to content</a>
+  <div phx-r class="page-sheet">
+    <header phx-r class="site-header" id="site-header">
+      <div class="container-x bar">
+        <div class="left">
+          <a href="../index.html" class="shrink-0" aria-label="Craft Interactive home">
+            <img phx-r src="../images/craft-logo.png" alt="Craft Interactive" width="226" height="43"
+              class="logo w-auto select-none h-[24px] lg:h-[27px]">
+          </a>
+          <nav class="main-nav hidden lg:flex " aria-label="Main">
+            <div class="nav-item">
+              <a href="../erpnext.html" class="nav-trigger ">
+                ERPNext
+                <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                  <path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path>
+                </svg>
+              </a>
+              <div class="mega">
+                <div class="container-x">
+                  <p class="mega-title">ERPNext</p>
+                  <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                    <div class="mega-grid grid-cols-2">
+                      <a href="../erpnext.html" class="mega-link">
+                        <b>ERPNext overview</b>
+                        <span class="d">The open-source ERP we implement</span>
+                      </a><a href="../how-erpnext-works.html" class="mega-link">
+                        <b>How it works</b>
+                        <span class="d">Watch a company run itself, in 3D</span>
+                      </a><a href="../erpnext/implementation.html" class="mega-link">
+                        <b>Implementation</b>
+                        <span class="d">Discovery to go-live, run by certified consultants</span>
+                      </a><a href="../erpnext/customization.html" class="mega-link">
+                        <b>Customization</b>
+                        <span class="d">Workflows, reports and apps around your process</span>
+                      </a><a href="../erpnext/migration.html" class="mega-link">
+                        <b>Migration</b>
+                        <span class="d">Move from Tally, QuickBooks, SAP or spreadsheets</span>
+                      </a><a href="../erpnext/hosting.html" class="mega-link">
+                        <b>Hosting</b>
+                        <span class="d">Managed cloud with backups and monitoring</span>
+                      </a><a href="../erpnext/health-check.html" class="mega-link">
+                        <b>Health check</b>
+                        <span class="d">A written review of the ERPNext you already have</span>
+                      </a><a href="../erpnext/ai.html" class="mega-link">
+                        <b>AI for ERPNext</b>
+                        <span class="d">Documents read into entries, questions in plain words</span>
+                      </a><a href="../erpnext/pricing.html" class="mega-link">
+                        <b>Pricing</b>
+                        <span class="d">What an ERPNext project really costs</span>
+                      </a><a href="../erpnext/why-erpnext.html" class="mega-link">
+                        <b>Why ERPNext</b>
+                        <span class="d">How it compares with other ERP systems</span>
+                      </a>
+                    </div>
+                    <a phx-r href="../erpnext/demo.html" class="mega-feature">
+                      <span>
+                        <b>Book an ERPNext demo</b>
+                        <span>A live walkthrough built around your business</span>
+                      </span>
+                      <span class="go">Open →</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="nav-item">
+              <a href="../industries.html" class="nav-trigger ">
+                Industries
+                <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                  <path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path>
+                </svg>
+              </a>
+              <div class="mega">
+                <div class="container-x">
+                  <p class="mega-title">Industries</p>
+                  <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                    <div class="mega-grid grid-cols-3">
+                      <a href="../industries/trading.html" class="mega-link">
+                        <b>Trading</b>
+
+                      </a><a href="../industries/distribution.html" class="mega-link">
+                        <b>Distribution</b>
+
+                      </a><a href="../industries/wholesale-retail.html" class="mega-link">
+                        <b>Wholesale &amp; retail</b>
+
+                      </a><a href="../industries/manufacturing.html" class="mega-link">
+                        <b>Manufacturing</b>
+
+                      </a><a href="../industries/construction.html" class="mega-link">
+                        <b>Construction</b>
+
+                      </a><a href="../industries/engineering.html" class="mega-link">
+                        <b>Engineering</b>
+
+                      </a><a href="../industries/oil-gas.html" class="mega-link">
+                        <b>Oil &amp; gas</b>
+
+                      </a><a href="../industries/energy-electrical.html" class="mega-link">
+                        <b>Energy &amp; electrical</b>
+
+                      </a><a href="../industries/healthcare.html" class="mega-link">
+                        <b>Healthcare</b>
+
+                      </a><a href="../industries/food.html" class="mega-link">
+                        <b>Food</b>
+
+                      </a><a href="../industries/bakery.html" class="mega-link">
+                        <b>Bakery</b>
+
+                      </a><a href="../industries/fmcg.html" class="mega-link">
+                        <b>FMCG</b>
+
+                      </a><a href="../industries/facilities-management.html" class="mega-link">
+                        <b>Facilities management</b>
+
+                      </a><a href="../industries/education.html" class="mega-link">
+                        <b>Education</b>
+
+                      </a><a href="../industries/financial-services.html" class="mega-link">
+                        <b>Financial services</b>
+
+                      </a><a href="../industries/fintech.html" class="mega-link">
+                        <b>Fintech</b>
+
+                      </a><a href="../industries/accounting-firms.html" class="mega-link">
+                        <b>Accounting firms</b>
+
+                      </a><a href="../industries.html" class="mega-link">
+                        <b>All industries</b>
+
+                      </a>
+                    </div>
+                    <a phx-r href="../industries.html" class="mega-feature">
+                      <span>
+                        <b>17 industries</b>
+                        <span>ERP shaped around how your sector works</span>
+                      </span>
+                      <span class="go">Open →</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="nav-item">
+              <a href="../products.html" class="nav-trigger ">
+                Products
+                <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                  <path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path>
+                </svg>
+              </a>
+              <div class="mega">
+                <div class="container-x">
+                  <p class="mega-title">Products</p>
+                  <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                    <div class="mega-grid grid-cols-1">
+                      <a href="../products/nexgpos.html" class="mega-link">
+                        <b>NexGPOS</b>
+                        <span class="d">Point of sale for UAE retail</span>
+                      </a><a href="../products/one-system.html" class="mega-link">
+                        <b>ONE SYSTEM</b>
+                        <span class="d">ERP for startups and SMEs</span>
+                      </a><a href="../products/properle.html" class="mega-link">
+                        <b>ProperLE</b>
+                        <span class="d">Property and lease management</span>
+                      </a><a href="../products/complyle.html" class="mega-link">
+                        <b>ComplyLE</b>
+                        <span class="d">UAE VAT, corporate tax, e-invoicing and WPS</span>
+                      </a>
+                    </div>
+                    <a phx-r href="../products.html" class="mega-feature">
+                      <span>
+                        <b>Our own products</b>
+                        <span>POS, property and SME software on ERPNext</span>
+                      </span>
+                      <span class="go">Open →</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="nav-item">
+              <a href="../learn.html" class="nav-trigger ">
+                Learn
+                <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                  <path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path>
+                </svg>
+              </a>
+              <div class="mega">
+                <div class="container-x">
+                  <p class="mega-title">Learn</p>
+                  <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                    <div class="mega-grid grid-cols-2">
+                      <a href="../learn.html" class="mega-link">
+                        <b>ERP Compass</b>
+                        <span class="d">Free interactive guides for planning your ERP</span>
+                      </a><a href="../learn/start5c9a.html" class="mega-link">
+                        <b>ERP essentials</b>
+                        <span class="d">Why one system changes how a business runs</span>
+                      </a><a href="../learn/start858d.html" class="mega-link">
+                        <b>Why open-source ERPNext</b>
+                        <span class="d">No licence fees, no lock-in</span>
+                      </a><a href="../processes.html" class="mega-link">
+                        <b>Process maps</b>
+                        <span class="d">Every business process, step by step, by industry</span>
+                      </a><a href="../learn/start46a8.html" class="mega-link">
+                        <b>ERPNext module tour</b>
+                        <span class="d">Every module, with a scenario quiz</span>
+                      </a><a href="../learn/start54bf.html" class="mega-link">
+                        <b>Requirements builder</b>
+                        <span class="d">A phased ERP plan for your business</span>
+                      </a><a href="../erp-readiness.html" class="mega-link">
+                        <b>Readiness check</b>
+                        <span class="d">Eight questions, a score and advice</span>
+                      </a><a href="../tools.html" class="mega-link">
+                        <b>Free tax tools</b>
+                        <span class="d">VAT, corporate tax and e-invoicing, checked for the UAE</span>
+                      </a><a href="../erp-guides.html" class="mega-link">
+                        <b>ERP software guides</b>
+                        <span class="d">Choosing ERP and accounting software in the UAE</span>
+                      </a><a href="../blog.html" class="mega-link">
+                        <b>Blog</b>
+                        <span class="d">Guides and ERP insights</span>
+                      </a>
+                    </div>
+                    <a phx-r href="../learn.html" class="mega-feature">
+                      <span>
+                        <b>ERP Compass</b>
+                        <span>Free guides, quizzes and certificates</span>
+                      </span>
+                      <span class="go">Open →</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="nav-item">
+              <a href="../about.html" class="nav-trigger ">
+                Company
+                <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                  <path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path>
+                </svg>
+              </a>
+              <div class="mega">
+                <div class="container-x">
+                  <p class="mega-title">Company</p>
+                  <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                    <div class="mega-grid grid-cols-2">
+                      <a href="../about.html" class="mega-link">
+                        <b>About us</b>
+                        <span class="d">Who we are and how we work</span>
+                      </a><a href="../partners/erpnext-gold-partner.html" class="mega-link">
+                        <b>Gold partner</b>
+                        <span class="d">Our ERPNext partnership</span>
+                      </a><a href="../case-studies.html" class="mega-link">
+                        <b>Case studies</b>
+                        <span class="d">Projects we have delivered</span>
+                      </a><a href="../customers.html" class="mega-link">
+                        <b>Customers</b>
+                        <span class="d">Companies running on our ERP</span>
+                      </a><a href="../locations.html" class="mega-link">
+                        <b>Locations</b>
+                        <span class="d">Dubai, Abu Dhabi, Oman, KSA and more</span>
+                      </a><a href="../careers.html" class="mega-link">
+                        <b>Careers</b>
+                        <span class="d">Join the team</span>
+                      </a><a href="../resources.html" class="mega-link">
+                        <b>Resources</b>
+                        <span class="d">Learn ERPNext</span>
+                      </a>
+                    </div>
+                    <a phx-r href="../about.html" class="mega-feature">
+                      <span>
+                        <b>About Craft</b>
+                        <span>ERPNext Gold Partner since 2017</span>
+                      </span>
+                      <span class="go">Open →</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </nav>
+        </div>
+        <div class="hidden lg:flex items-center gap-2">
+          <a href="../search.html" class="nav-search" id="nav-search-button" data-search-open
+            aria-label="Search the site" title="Search the site" aria-controls="site-search" aria-expanded="false">
+            <span phx-r class="hero-magnifying-glass size-[21px]"></span>
+          </a>
+          <a href="../contact.html" class="nav-trigger ">
+            Contact
+          </a>
+          <a href="../erpnext/demo.html" class="button-primary button-sm">Book a demo</a>
+        </div>
+        <a href="../search.html" class="nav-search lg:hidden ml-auto" id="nav-search-button-mobile" data-search-open
+          aria-label="Search the site" aria-controls="site-search" aria-expanded="false">
+          <span phx-r class="hero-magnifying-glass size-6"></span>
+        </a>
+        <details class="mobile-nav lg:hidden">
+          <summary class="p-2 -mr-2 cursor-pointer" aria-label="Menu">
+            <span phx-r class="hero-bars-2 ic-open size-6 text-ink"></span>
+            <span phx-r class="hero-x-mark ic-close size-6 text-ink"></span>
+          </summary>
+          <div class="mobile-panel fixed inset-x-0 top-[72px] bottom-0 bg-white overflow-y-auto">
+            <div class="container-x pb-10">
+              <div class="mobile-search" id="mobile-search" data-site-search phx-update="ignore"
+                data-text-empty="Nothing found for" data-text-hint="Try another word, or" data-text-ask="ask us"
+                data-text-all="See all results">
+                <form phx-r action="https://craftinteractive.ae/search" method="get" role="search" class="search-box">
+                  <span phx-r class="hero-magnifying-glass size-5 shrink-0 text-muted"></span>
+                  <label for="mobile-search-input" class="sr-only">Search the site</label>
+                  <input id="mobile-search-input" type="search" name="q" data-search-input placeholder="Search the site"
+                    autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" role="combobox"
+                    aria-autocomplete="list" aria-expanded="false" aria-controls="mobile-search-results">
+
+                </form>
+                <div phx-r class="search-results" id="mobile-search-results" role="listbox" data-search-results></div>
+              </div>
+              <details class="mobile-group">
+                <summary>ERPNext</summary>
+                <div class="grid gap-0.5 py-3">
+                  <a href="../erpnext.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                    ERPNext overview
+                  </a><a href="../how-erpnext-works.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                    How it works
+                  </a><a href="../erpnext/implementation.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                    Implementation
+                  </a><a href="../erpnext/customization.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                    Customization
+                  </a><a href="../erpnext/migration.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                    Migration
+                  </a><a href="../erpnext/hosting.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                    Hosting
+                  </a><a href="../erpnext/health-check.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                    Health check
+                  </a><a href="../erpnext/ai.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                    AI for ERPNext
+                  </a><a href="../erpnext/pricing.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                    Pricing
+                  </a><a href="../erpnext/why-erpnext.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                    Why ERPNext
+                  </a>
+                </div>
+              </details>
+              <details class="mobile-group">
+                <summary>Industries</summary>
+                <div class="grid gap-0.5 py-3">
+                  <a href="../industries/trading.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                    Trading
+                  </a><a href="../industries/distribution.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                    Distribution
+                  </a><a href="../industries/wholesale-retail.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                    Wholesale &amp; retail
+                  </a><a href="../industries/manufacturing.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                    Manufacturing
+                  </a><a href="../industries/construction.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                    Construction
+                  </a><a href="../industries/engineering.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                    Engineering
+                  </a><a href="../industries/oil-gas.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                    Oil &amp; gas
+                  </a><a href="../industries/energy-electrical.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                    Energy &amp; electrical
+                  </a><a href="../industries/healthcare.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                    Healthcare
+                  </a><a href="../industries/food.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                    Food
+                  </a><a href="../industries/bakery.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                    Bakery
+                  </a><a href="../industries/fmcg.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                    FMCG
+                  </a><a href="../industries/facilities-management.html"
+                    class="py-2.5 text-[18px] font-semibold text-ink">
+                    Facilities management
+                  </a><a href="../industries/education.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                    Education
+                  </a><a href="../industries/financial-services.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                    Financial services
+                  </a><a href="../industries/fintech.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                    Fintech
+                  </a><a href="../industries/accounting-firms.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                    Accounting firms
+                  </a><a href="../industries.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                    All industries
+                  </a>
+                </div>
+              </details>
+              <details class="mobile-group">
+                <summary>Products</summary>
+                <div class="grid gap-0.5 py-3">
+                  <a href="../products/nexgpos.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                    NexGPOS
+                  </a><a href="../products/one-system.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                    ONE SYSTEM
+                  </a><a href="../products/properle.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                    ProperLE
+                  </a><a href="../products/complyle.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                    ComplyLE
+                  </a>
+                </div>
+              </details>
+              <details class="mobile-group">
+                <summary>Learn</summary>
+                <div class="grid gap-0.5 py-3">
+                  <a href="../learn.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                    ERP Compass
+                  </a><a href="../learn/start5c9a.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                    ERP essentials
+                  </a><a href="../learn/start858d.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                    Why open-source ERPNext
+                  </a><a href="../processes.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                    Process maps
+                  </a><a href="../learn/start46a8.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                    ERPNext module tour
+                  </a><a href="../learn/start54bf.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                    Requirements builder
+                  </a><a href="../erp-readiness.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                    Readiness check
+                  </a><a href="../tools.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                    Free tax tools
+                  </a><a href="../erp-guides.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                    ERP software guides
+                  </a><a href="../blog.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                    Blog
+                  </a>
+                </div>
+              </details>
+              <details class="mobile-group">
+                <summary>Company</summary>
+                <div class="grid gap-0.5 py-3">
+                  <a href="../about.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                    About us
+                  </a><a href="../partners/erpnext-gold-partner.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                    Gold partner
+                  </a><a href="../case-studies.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                    Case studies
+                  </a><a href="../customers.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                    Customers
+                  </a><a href="../locations.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                    Locations
+                  </a><a href="../careers.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                    Careers
+                  </a><a href="../resources.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                    Resources
+                  </a>
+                </div>
+              </details>
+              <div class="grid gap-3 pt-8">
+                <a href="../erpnext/demo.html" class="button-primary">Book a demo</a>
+                <a href="../contact.html" class="button-soft">Contact us</a>
+                <p class="flex justify-center gap-6 pt-3 text-[15px] font-semibold">
+                  <a href="tel:+97145801123">Call us</a>
+                  <a href="https://wa.me/971562598881" rel="noopener" target="_blank">WhatsApp</a>
+                </p>
+              </div>
+            </div>
+          </div>
+        </details>
+      </div>
+      <div class="search-panel" id="site-search" data-site-search data-search-panel phx-update="ignore"
+        data-text-empty="Nothing found for" data-text-hint="Try another word, or" data-text-ask="ask us"
+        data-text-all="See all results" role="dialog" aria-label="Search the site">
+        <div class="container-mid">
+          <form phx-r action="https://craftinteractive.ae/search" method="get" role="search" class="search-box">
+            <span phx-r class="hero-magnifying-glass size-5 shrink-0 text-muted"></span>
+            <label for="site-search-input" class="sr-only">Search the site</label>
+            <input id="site-search-input" type="search" name="q" data-search-input
+              placeholder="Search ERPNext features, industries, guides…" autocomplete="off" autocapitalize="off"
+              spellcheck="false" enterkeyhint="search" role="combobox" aria-autocomplete="list" aria-expanded="false"
+              aria-controls="site-search-results">
+            <button type="button" class="search-close" data-search-close>
+              <kbd>Esc</kbd><span class="sr-only">Close search</span>
+            </button>
+          </form>
+          <div phx-r class="search-results" id="site-search-results" role="listbox" data-search-results></div>
+          <div class="search-popular" data-search-popular>
+            <span>Popular:</span>
+            <a href="../search81eb.html?q=VAT" data-search-term="VAT">
+              VAT
+            </a><a href="../search7f4f.html?q=Payroll" data-search-term="Payroll">
+              Payroll
+            </a><a href="../search7156.html?q=Manufacturing" data-search-term="Manufacturing">
+              Manufacturing
+            </a><a href="../search7da5.html?q=Inventory" data-search-term="Inventory">
+              Inventory
+            </a><a href="../search1893.html?q=CRM" data-search-term="CRM">
+              CRM
+            </a><a href="../search5258.html?q=E-invoicing" data-search-term="E-invoicing">
+              E-invoicing
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main id="main">
+
+
+      <section phx-r class="site-hero !pb-14 lg:!pb-20 art-v-center">
+        <div class="container-x text-center grid justify-items-center">
+          <nav aria-label="Breadcrumb" class="crumbs">
+            <a href="../blog.html">Blog</a>
+            <span aria-hidden="true">/</span>
+            <span aria-current="page" class="truncate max-w-[52vw] sm:max-w-[32ch]">How to Track Consignment Stock and
+              Customer-Owned Inventory</span>
+          </nav>
+          <h1 data-title-reveal class="mt-8 lg:mt-10 t-hero max-w-[18ch] mx-auto">
+            How to Track Consignment Stock and Customer-Owned Inventory
+          </h1>
+          <p class="mt-8 t-small flex flex-wrap gap-x-2 gap-y-1 justify-center">
+            <span class="tabular-nums">27 November 2026</span>
+            <span aria-hidden="true">·</span>
+            <span>23 min read</span>
+          </p>
+
+        </div>
+      </section>
+
+      <section phx-r class="container-x">
+        <div class="grid justify-items-center" data-after-title>
+          <div phx-r class="frame w-full max-w-[1045px] aspect-[21/9] max-md:aspect-[4/3]">
+            <img phx-r src="../media/stock/warehouse-logistics-long-warehouse-aisle-high-shelving-full-1000.webp"
+              srcset="media/stock/warehouse-logistics-long-warehouse-aisle-high-shelving-full-1000.webp 1000w, /media/stock/warehouse-logistics-long-warehouse-aisle-high-shelving-full.webp 2000w"
+              sizes="(min-width: 1100px) 1045px, 100vw" alt="Long warehouse aisle with high shelving full of boxes"
+              loading="eager" decoding="async" class="is-stock ">
+
+          </div>
+        </div>
+        <article class="prose-craft min-w-0 mt-16 lg:mt-24">
+          <p class="lede">A business may store, handle, transfer or process goods that it does not own. Supplier
+            consignment stock, customer-provided materials and goods held at customer locations all require accurate
+            tracking of physical quantities and legal ownership.</p>
+          <p>The challenge becomes more complicated when the same Item is held in multiple locations under different
+            ownership arrangements. A warehouse may contain company-owned stock, supplier-owned consignment stock and
+            customer-owned materials at the same time.</p>
+          <p>If the business tracks only the Item and quantity, employees may not know which goods can be sold,
+            consumed, transferred or returned. Finance may also receive stock figures that do not reflect the actual
+            ownership position.</p>
+          <p>A structured inventory process should therefore distinguish between physical custody and ownership. ERPNext
+            provides warehouse, stock movement, stock ledger and customer-provided material workflows that can form part
+            of this process. General consignment ownership tracking, however, should be designed and validated for the
+            specific business arrangement.</p>
+          <p><strong>The key principle:</strong> Track who owns the goods separately from where the goods are stored.
+            Physical stock, stock in custody and inventory owned by the company are not necessarily the same quantity.
+          </p>
+          <h2>1. Understanding Consignment Stock and Customer-Owned Inventory</h2>
+          <p>Before designing an inventory process, the business should identify the type of ownership arrangement
+            involved. The same physical stock movement can have a different commercial and accounting meaning depending
+            on the agreement between the parties.</p>
+          <h3>What is consignment stock?</h3>
+          <p>Consignment stock is inventory held by one party while ownership remains with another party until an agreed
+            event occurs. That event may be a sale, consumption, withdrawal or another condition specified in the
+            contract.</p>
+          <p>The party holding the goods is generally responsible for agreed custody and reporting activities, but does
+            not necessarily own the inventory.</p>
+          <p>Two common arrangements are:</p>
+          <ul>
+            <li><strong>Supplier-owned stock at your premises:</strong> A supplier places goods in your warehouse. You
+              report usage or sales, and the supplier is paid according to the consignment agreement.</li>
+            <li><strong>Your stock at a customer&#39;s premises:</strong> You place goods at a customer&#39;s location.
+              The customer reports what has been sold or consumed, and ownership transfers according to the agreed
+              terms.</li>
+          </ul>
+          <h3>What is customer-owned inventory?</h3>
+          <p>Customer-owned inventory refers to goods or materials that belong to a customer but are physically held by
+            your business.</p>
+          <p>For example:</p>
+          <ul>
+            <li>A manufacturer receives customer-owned raw materials for processing.</li>
+            <li>A repair centre stores a customer&#39;s equipment while repairs are being completed.</li>
+            <li>A contractor holds materials supplied by a project owner.</li>
+            <li>A warehouse operator stores goods on behalf of several customers.</li>
+            <li>A service provider holds spare parts belonging to a customer.</li>
+          </ul>
+          <p>The business may be responsible for receiving, storing, identifying, moving or processing these goods, but
+            the commercial agreement determines ownership and responsibility.</p>
+          <h3>How the arrangements differ</h3>
+          <table class="has-labels">
+            <thead>
+              <tr>
+                <th>Arrangement</th>
+                <th>Physical Location</th>
+                <th>Owner</th>
+                <th>Typical Business Activity</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="Arrangement">Supplier-owned consignment</td>
+                <td data-label="Physical Location">Your warehouse</td>
+                <td data-label="Owner">Supplier</td>
+                <td data-label="Typical Business Activity">Store, sell or consume under agreement</td>
+              </tr>
+              <tr>
+                <td data-label="Arrangement">Your consignment stock</td>
+                <td data-label="Physical Location">Customer&#39;s premises</td>
+                <td data-label="Owner">Your company until the agreed transfer event</td>
+                <td data-label="Typical Business Activity">Place stock, monitor usage or sales, settle later</td>
+              </tr>
+              <tr>
+                <td data-label="Arrangement">Customer-owned materials</td>
+                <td data-label="Physical Location">Your warehouse or facility</td>
+                <td data-label="Owner">Customer</td>
+                <td data-label="Typical Business Activity">Store, process, repair or consume with authorisation</td>
+              </tr>
+              <tr>
+                <td data-label="Arrangement">Third-party stored goods</td>
+                <td data-label="Physical Location">Your warehouse</td>
+                <td data-label="Owner">External customer or owner</td>
+                <td data-label="Typical Business Activity">Receive, store, pick, dispatch and report</td>
+              </tr>
+            </tbody>
+          </table>
+          <p>These arrangements should not be treated as interchangeable. The receiving, issue, invoicing and accounting
+            processes may be different.</p>
+          <h2>2. Why Ownership-Based Inventory Tracking Matters</h2>
+          <p>A traditional stock report may show how many units of an Item are physically present in a warehouse.
+            However, it may not answer the most important questions when goods have different owners.</p>
+          <ul>
+            <li>How much stock belongs to the company?</li>
+            <li>How much stock belongs to suppliers?</li>
+            <li>How much stock belongs to customers?</li>
+            <li>Which goods can be sold or consumed?</li>
+            <li>Which goods require owner approval before movement?</li>
+            <li>Which stock must be returned?</li>
+            <li>Which quantities have already been sold, consumed or damaged?</li>
+            <li>What amount is payable to a supplier after consignment sales?</li>
+            <li>What quantity must be reported to each customer or owner?</li>
+          </ul>
+          <h3>What can go wrong without ownership tracking?</h3>
+          <table class="has-labels">
+            <thead>
+              <tr>
+                <th>Control Gap</th>
+                <th>Possible Business Impact</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="Control Gap">Supplier-owned goods mixed with company stock</td>
+                <td data-label="Possible Business Impact">Employees may sell or consume stock without following the
+                  consignment agreement.</td>
+              </tr>
+              <tr>
+                <td data-label="Control Gap">Customer-owned materials recorded as company purchases</td>
+                <td data-label="Possible Business Impact">Inventory value and supplier balances may be misstated.</td>
+              </tr>
+              <tr>
+                <td data-label="Control Gap">Goods at customer locations are not tracked</td>
+                <td data-label="Possible Business Impact">The business may lose visibility of its own inventory outside
+                  its premises.</td>
+              </tr>
+              <tr>
+                <td data-label="Control Gap">Issues are not linked to an owner</td>
+                <td data-label="Possible Business Impact">Usage and settlement reports may be inaccurate.</td>
+              </tr>
+              <tr>
+                <td data-label="Control Gap">Returns are recorded without the original reference</td>
+                <td data-label="Possible Business Impact">Ownership balances and quantities become difficult to
+                  reconcile.</td>
+              </tr>
+              <tr>
+                <td data-label="Control Gap">Damaged or missing goods are not reported separately</td>
+                <td data-label="Possible Business Impact">Disputes may arise over responsibility and settlement.</td>
+              </tr>
+              <tr>
+                <td data-label="Control Gap">Stock is counted without checking ownership</td>
+                <td data-label="Possible Business Impact">Physical quantity may be correct while the ownership report is
+                  wrong.</td>
+              </tr>
+            </tbody>
+          </table>
+          <p>Ownership tracking is therefore important for operational control, customer reporting, supplier settlement,
+            inventory valuation and audit readiness.</p>
+          <h2>3. Three Practical Inventory Ownership Scenarios</h2>
+          <p>The best way to understand the process is to look at how ownership changes—or does not change—as goods move
+            through the business.</p>
+          <h3>Scenario A: Supplier-owned consignment stock at your warehouse</h3>
+          <p>A supplier places 500 units of an Item at a distributor&#39;s warehouse. The distributor is allowed to sell
+            the goods and report the quantities sold at agreed intervals. The supplier retains ownership until the
+            contractual transfer event.</p>
+          <table class="has-labels">
+            <thead>
+              <tr>
+                <th>Movement</th>
+                <th>Quantity</th>
+                <th>Supplier-Owned Balance</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="Movement">Consignment goods received</td>
+                <td data-label="Quantity">+500</td>
+                <td data-label="Supplier-Owned Balance">500</td>
+              </tr>
+              <tr>
+                <td data-label="Movement">Goods sold under agreement</td>
+                <td data-label="Quantity">-120</td>
+                <td data-label="Supplier-Owned Balance">380</td>
+              </tr>
+              <tr>
+                <td data-label="Movement">Goods returned to supplier</td>
+                <td data-label="Quantity">-30</td>
+                <td data-label="Supplier-Owned Balance">350</td>
+              </tr>
+              <tr>
+                <td data-label="Movement">Remaining physical consignment stock</td>
+                <td data-label="Quantity"></td>
+                <td data-label="Supplier-Owned Balance">350</td>
+              </tr>
+            </tbody>
+          </table>
+          <p>The distributor needs to report the 120 units sold and the 30 units returned. The remaining 350 units
+            should still be identifiable as supplier-owned stock.</p>
+          <h3>Scenario B: Your stock placed at a customer&#39;s location</h3>
+          <p>A distributor places 300 units at a retailer&#39;s premises. The retailer sells or consumes the goods and
+            reports the quantity periodically. Under the agreement, ownership remains with the distributor until the
+            agreed sale or consumption event.</p>
+          <table class="has-labels">
+            <thead>
+              <tr>
+                <th>Movement</th>
+                <th>Quantity</th>
+                <th>Company-Owned Balance at Customer</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="Movement">Goods placed at customer location</td>
+                <td data-label="Quantity">+300</td>
+                <td data-label="Company-Owned Balance at Customer">300</td>
+              </tr>
+              <tr>
+                <td data-label="Movement">Customer reports sales or usage</td>
+                <td data-label="Quantity">-90</td>
+                <td data-label="Company-Owned Balance at Customer">210</td>
+              </tr>
+              <tr>
+                <td data-label="Movement">Goods returned by customer</td>
+                <td data-label="Quantity">-20</td>
+                <td data-label="Company-Owned Balance at Customer">190</td>
+              </tr>
+              <tr>
+                <td data-label="Movement">Remaining goods at customer location</td>
+                <td data-label="Quantity"></td>
+                <td data-label="Company-Owned Balance at Customer">190</td>
+              </tr>
+            </tbody>
+          </table>
+          <p>The distributor should not lose visibility simply because the stock has left its own warehouse. The goods
+            remain part of the company&#39;s inventory if ownership has not transferred under the agreement.</p>
+          <h3>Scenario C: Customer-owned materials held at your facility</h3>
+          <p>A customer sends 200 components to a manufacturer for processing. The manufacturer stores the components,
+            consumes 150 in an authorised production process and returns 50 unused components.</p>
+          <table class="has-labels">
+            <thead>
+              <tr>
+                <th>Movement</th>
+                <th>Quantity</th>
+                <th>Customer-Owned Balance</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="Movement">Customer materials received</td>
+                <td data-label="Quantity">+200</td>
+                <td data-label="Customer-Owned Balance">200</td>
+              </tr>
+              <tr>
+                <td data-label="Movement">Materials issued to authorised job</td>
+                <td data-label="Quantity">-150</td>
+                <td data-label="Customer-Owned Balance">50</td>
+              </tr>
+              <tr>
+                <td data-label="Movement">Unused materials returned</td>
+                <td data-label="Quantity">-50</td>
+                <td data-label="Customer-Owned Balance">0</td>
+              </tr>
+            </tbody>
+          </table>
+          <p>The manufacturer needs to track the customer&#39;s materials separately from its own raw materials. The
+            receipt should be linked to the customer, job or production reference, and the issue should be supported by
+            an authorised transaction.</p>
+          <p><strong>Practical lesson:</strong> A warehouse balance should answer two questions: how much is physically
+            present, and who owns it? If the system cannot distinguish these positions, the business needs an additional
+            ownership control.</p>
+          <h2>4. What an Inventory Ownership Register Should Contain</h2>
+          <p>Whether the business uses an ERP, warehouse application or a controlled register, every consignment or
+            customer-owned stock record should contain enough information to identify the goods and explain their
+            current status.</p>
+          <h3>Recommended tracking fields</h3>
+          <table class="has-labels">
+            <thead>
+              <tr>
+                <th>Field</th>
+                <th>Why It Matters</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="Field">Item Code and Description</td>
+                <td data-label="Why It Matters">Identifies the product or material.</td>
+              </tr>
+              <tr>
+                <td data-label="Field">Owner Type</td>
+                <td data-label="Why It Matters">Distinguishes company-owned, supplier-owned and customer-owned stock.
+                </td>
+              </tr>
+              <tr>
+                <td data-label="Field">Owner Name</td>
+                <td data-label="Why It Matters">Identifies the supplier, customer or third-party owner.</td>
+              </tr>
+              <tr>
+                <td data-label="Field">Physical Warehouse</td>
+                <td data-label="Why It Matters">Shows where the goods are stored.</td>
+              </tr>
+              <tr>
+                <td data-label="Field">Owner Reference</td>
+                <td data-label="Why It Matters">Links the stock to an agreement, contract or customer reference.</td>
+              </tr>
+              <tr>
+                <td data-label="Field">Receipt Date</td>
+                <td data-label="Why It Matters">Records when custody began.</td>
+              </tr>
+              <tr>
+                <td data-label="Field">Received Quantity</td>
+                <td data-label="Why It Matters">Records the original quantity received.</td>
+              </tr>
+              <tr>
+                <td data-label="Field">Issued or Consumed Quantity</td>
+                <td data-label="Why It Matters">Tracks authorised usage or sale.</td>
+              </tr>
+              <tr>
+                <td data-label="Field">Returned Quantity</td>
+                <td data-label="Why It Matters">Tracks goods returned to the owner or another location.</td>
+              </tr>
+              <tr>
+                <td data-label="Field">Available Balance</td>
+                <td data-label="Why It Matters">Shows the remaining quantity under custody.</td>
+              </tr>
+              <tr>
+                <td data-label="Field">Batch or Serial Number</td>
+                <td data-label="Why It Matters">Supports traceability for controlled or identifiable Items.</td>
+              </tr>
+              <tr>
+                <td data-label="Field">Condition</td>
+                <td data-label="Why It Matters">Distinguishes usable, damaged, quarantined or rejected goods.</td>
+              </tr>
+              <tr>
+                <td data-label="Field">Ownership Transfer Trigger</td>
+                <td data-label="Why It Matters">Records when ownership changes under the agreement.</td>
+              </tr>
+              <tr>
+                <td data-label="Field">Settlement Status</td>
+                <td data-label="Why It Matters">Tracks quantities awaiting supplier or customer settlement.</td>
+              </tr>
+              <tr>
+                <td data-label="Field">Expected Return or Review Date</td>
+                <td data-label="Why It Matters">Helps identify stock that needs follow-up.</td>
+              </tr>
+            </tbody>
+          </table>
+          <h3>Use a clear ownership classification</h3>
+          <p>A practical classification may include:</p>
+          <ul>
+            <li><strong>OWN:</strong> Inventory owned by the company.</li>
+            <li><strong>SUP-CONS:</strong> Supplier-owned consignment stock held by the company.</li>
+            <li><strong>CUST-OWN:</strong> Customer-owned inventory held by the company.</li>
+            <li><strong>OUR-CONS:</strong> Company-owned inventory held at a customer or third-party location.</li>
+          </ul>
+          <p>These are illustrative codes, not standard ERPNext values. The business should use a consistent naming
+            convention that fits its reporting and implementation requirements.</p>
+          <h3>Do not rely on the Item Code alone</h3>
+          <p>The same Item Code may exist under more than one ownership arrangement. Creating separate Item masters for
+            every owner is not always necessary and can create duplicate product records.</p>
+          <p>A better design may use a shared Item master with a separate ownership reference, batch or serial
+            identification, warehouse/location information and a transaction history. The exact approach depends on the
+            required stock and accounting controls.</p>
+          <h2>5. A Controlled Process for Receiving and Tracking Stock</h2>
+          <p>A consistent process should cover the complete lifecycle of goods: receipt, storage, movement, issue,
+            consumption, sale, return, reconciliation and final settlement.</p>
+          <h3>Step 1: Confirm the ownership agreement</h3>
+          <p>Before goods arrive, document the commercial arrangement.</p>
+          <p>Confirm:</p>
+          <ul>
+            <li>Who legally owns the goods.</li>
+            <li>When ownership transfers, if applicable.</li>
+            <li>Who is responsible for loss, theft or damage.</li>
+            <li>Whether goods may be sold, consumed or transferred.</li>
+            <li>How usage or sales must be reported.</li>
+            <li>How frequently balances must be reconciled.</li>
+            <li>How unused goods are returned.</li>
+            <li>How supplier or customer settlement is calculated.</li>
+          </ul>
+          <h3>Step 2: Identify the owner and the goods</h3>
+          <p>Record the owner, Item, quantity, unit of measure and relevant contract or consignment reference.</p>
+          <p>Where necessary, capture batch numbers, serial numbers, expiry dates, condition and supporting documents.
+          </p>
+          <h3>Step 3: Record physical receipt</h3>
+          <p>The receiving team should count and inspect the goods before confirming the quantity.</p>
+          <p>The receipt record should identify:</p>
+          <ul>
+            <li>Who delivered the goods.</li>
+            <li>Who owns the goods.</li>
+            <li>Which warehouse received them.</li>
+            <li>What quantity was accepted.</li>
+            <li>What quantity was rejected or damaged.</li>
+            <li>Which reference authorises the receipt.</li>
+          </ul>
+          <h3>Step 4: Store stock in an identifiable location</h3>
+          <p>Use a separate warehouse, sub-warehouse, storage zone or clearly identified bin arrangement where
+            appropriate.</p>
+          <p>Physical segregation can reduce picking errors, but it should not be treated as proof of legal ownership.
+            The ownership record must remain linked to the inventory transactions.</p>
+          <h3>Step 5: Control every issue, sale or consumption</h3>
+          <p>Do not allow stock to leave the custody location without an authorised record.</p>
+          <p>Depending on the agreement, an issue may represent:</p>
+          <ul>
+            <li>A sale to a customer.</li>
+            <li>Consumption in production.</li>
+            <li>Use in a repair or service job.</li>
+            <li>A transfer to another warehouse.</li>
+            <li>A return to the owner.</li>
+            <li>A write-off for damage or loss.</li>
+          </ul>
+          <p>The transaction should identify the owner and the reason for the movement.</p>
+          <h3>Step 6: Record ownership transfer when the contractual event occurs</h3>
+          <p>In a consignment arrangement, ownership may transfer when goods are sold, consumed, withdrawn or another
+            agreed condition is met.</p>
+          <p>The business should record the transfer event using the appropriate purchasing, sales or accounting
+            workflow. The physical quantity may remain in the same location even though the ownership position changes.
+          </p>
+          <h3>Step 7: Reconcile quantities with the owner</h3>
+          <p>At agreed intervals, compare the business&#39;s records with the supplier&#39;s or customer&#39;s
+            statement.</p>
+          <p>Investigate differences in:</p>
+          <ul>
+            <li>Receipts.</li>
+            <li>Sales or consumption.</li>
+            <li>Returns.</li>
+            <li>Transfers.</li>
+            <li>Damaged or missing goods.</li>
+            <li>Ownership transfer dates.</li>
+            <li>Unsettled quantities.</li>
+          </ul>
+          <h3>Step 8: Complete the settlement or return process</h3>
+          <p>Prepare the supplier settlement, customer usage report, purchase invoice, sales invoice or return
+            documentation according to the agreement.</p>
+          <p>The ownership register should show which quantities have been settled, returned, transferred or remain
+            under custody.</p>
+          <h2>6. Managing Ownership and Custody in ERPNext</h2>
+          <p>ERPNext provides standard inventory building blocks such as Items, Warehouses, Stock Entries, Purchase
+            Receipts, Delivery Notes, Stock Ledger reports and Stock Reconciliation. These can help manage physical
+            stock movements and traceability.</p>
+          <p>However, businesses should distinguish between standard stock-location tracking and legal inventory
+            ownership. A warehouse identifies where stock is recorded; it does not, by itself, establish who owns the
+            goods.</p>
+          <h3>Step 1: Design the warehouse structure</h3>
+          <p>Create warehouses that reflect the physical storage and custody arrangements.</p>
+          <p>For example:</p>
+          <table class="has-labels">
+            <thead>
+              <tr>
+                <th>Warehouse</th>
+                <th>Purpose</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="Warehouse">Main Warehouse</td>
+                <td data-label="Purpose">Company-owned inventory.</td>
+              </tr>
+              <tr>
+                <td data-label="Warehouse">Supplier Consignment</td>
+                <td data-label="Purpose">Supplier-owned stock held at your premises.</td>
+              </tr>
+              <tr>
+                <td data-label="Warehouse">Customer-Owned Materials</td>
+                <td data-label="Purpose">Materials received from customers.</td>
+              </tr>
+              <tr>
+                <td data-label="Warehouse">Customer Consignment Location</td>
+                <td data-label="Purpose">Company-owned goods held at a customer&#39;s location.</td>
+              </tr>
+              <tr>
+                <td data-label="Warehouse">Quarantine / Damaged</td>
+                <td data-label="Purpose">Goods that cannot be treated as available stock until reviewed.</td>
+              </tr>
+            </tbody>
+          </table>
+          <p>These are illustrative warehouse names. The actual structure should reflect the company&#39;s physical
+            locations, accounting design and reporting requirements.</p>
+          <h3>Step 2: Define the ownership tracking method</h3>
+          <p>For general consignment arrangements, decide how the owner will be recorded and linked to stock
+            transactions.</p>
+          <p>Depending on the requirements, the implementation may use:</p>
+          <ul>
+            <li>Custom fields on relevant stock documents.</li>
+            <li>An ownership or consignment reference record.</li>
+            <li>Batch or serial-level identification where applicable.</li>
+            <li>Separate warehouses or storage locations.</li>
+            <li>Custom reports showing quantity by Item, owner and location.</li>
+            <li>Workflow rules controlling receipt, issue, transfer and settlement.</li>
+          </ul>
+          <p>The design should make it possible to trace every stock movement back to the correct owner and agreement.
+            If a custom ownership register is required, it should be linked to the relevant stock transactions rather
+            than maintained as an isolated spreadsheet.</p>
+          <h3>Step 3: Record physical movements through the appropriate stock documents</h3>
+          <p>ERPNext Stock Entry supports stock movements such as Material Receipt, Material Issue and Material
+            Transfer.</p>
+          <p>These documents can support the physical movement process, subject to the agreed design and accounting
+            treatment.</p>
+          <ul>
+            <li><strong>Material Receipt:</strong> Records goods entering a warehouse.</li>
+            <li><strong>Material Issue:</strong> Records goods leaving a warehouse.</li>
+            <li><strong>Material Transfer:</strong> Records movement between warehouses.</li>
+          </ul>
+          <p>The implementation must determine whether and how a stock transaction should update company inventory
+            valuation and accounting. Do not assume that using a separate warehouse automatically keeps
+            third-party-owned goods outside company inventory value.</p>
+          <h3>Step 4: Maintain the transaction history</h3>
+          <p>ERPNext&#39;s Stock Ledger Report provides a detailed record of stock movements, including receipts, issues
+            and transfers, with Item and warehouse information.</p>
+          <p>For ownership-based reporting, the business may need additional fields or a custom report that connects the
+            stock ledger transactions with the relevant owner or consignment record.</p>
+          <h3>Step 5: Establish controls for ownership changes</h3>
+          <p>When a consignment item is sold, consumed or purchased under the agreement, the system should record the
+            event that changes the ownership or settlement position.</p>
+          <p>For example, supplier-owned goods may become company-owned when the supplier&#39;s contractual transfer
+            condition is met. The relevant purchase and accounting documents should be created at the correct point in
+            the process.</p>
+          <h3>Important ERPNext implementation distinction</h3>
+          <p><strong>Standard functionality versus implementation design:</strong> ERPNext&#39;s standard documentation
+            covers stock movement, warehouse records and customer-provided materials in specific subcontracting
+            workflows. It does not, in the referenced standard workflow, describe a complete general-purpose consignment
+            ownership module for every supplier-owned or customer-owned stock arrangement. Generic consignment tracking
+            should therefore be scoped, tested and configured for the target ERPNext version.</p>
+          <h2>7. Tracking Customer-Provided Materials in ERPNext</h2>
+          <p>ERPNext has a specific Customer Provided Items feature for contract manufacturing and subcontracting
+            scenarios where a customer supplies raw materials or components to the business carrying out the work.</p>
+          <p>This is useful when the business acts as a manufacturer or subcontractor and needs to receive and consume
+            materials that belong to the customer.</p>
+          <h3>How the standard customer-provided workflow works</h3>
+          <ol>
+            <li>Create or identify the relevant Item.</li>
+            <li>Enable the <strong>Is Customer Provided</strong> setting where applicable.</li>
+            <li>Set the default Customer if required by the workflow.</li>
+            <li>Create the relevant Material Request with the Customer Provided purpose.</li>
+            <li>Receive the customer-provided materials using a Stock Entry of type Material Receipt.</li>
+            <li>Track the materials through the subcontracting or production process.</li>
+            <li>Record the consumption and remaining materials through the relevant transactions.</li>
+          </ol>
+          <p>The official documentation describes this feature in the context of customer-supplied components used in
+            contract manufacturing. It should not be assumed to cover every form of customer-owned stock storage, repair
+            inventory or general consignment arrangement.</p>
+          <h3>When this feature is relevant</h3>
+          <ul>
+            <li>A customer supplies raw materials for manufacturing.</li>
+            <li>A subcontractor receives components for processing.</li>
+            <li>A manufacturer needs to distinguish customer-provided components from purchased raw materials.</li>
+            <li>Customer-supplied materials must be linked to a production requirement.</li>
+          </ul>
+          <h3>When additional design may be required</h3>
+          <ul>
+            <li>A warehouse stores goods for many customers without manufacturing them.</li>
+            <li>A repair centre holds customer-owned spare parts or equipment.</li>
+            <li>A distributor holds supplier-owned consignment stock for resale.</li>
+            <li>A company places its own consignment stock at multiple customer locations.</li>
+            <li>The business needs owner-wise valuation, settlement or ageing reports.</li>
+          </ul>
+          <p>For more detail, see the official <a href="https://docs.frappe.io/erpnext/customer-provided-items">ERPNext
+              Customer Provided Items documentation</a> and <a
+              href="https://docs.frappe.io/erpnext/subcontracting">Subcontracting documentation</a>.</p>
+          <h2>8. Accounting Considerations: Custody Is Not Ownership</h2>
+          <p>One of the most important controls in consignment inventory management is ensuring that physical possession
+            is not automatically treated as ownership for accounting purposes.</p>
+          <p>A business may hold goods in its warehouse without having acquired ownership. Similarly, it may own goods
+            that are physically stored at a customer&#39;s premises.</p>
+          <h3>Why the distinction matters</h3>
+          <ul>
+            <li>Company inventory valuation should reflect the applicable ownership and accounting policy.</li>
+            <li>Supplier-owned consignment stock should not automatically be treated as a normal purchase merely because
+              it has arrived physically.</li>
+            <li>Customer-owned materials should not automatically be recorded as company purchases or assets.</li>
+            <li>Company-owned consignment goods at customer locations may still need to be included in company inventory
+              reporting until the relevant transfer event.</li>
+            <li>Sales, consumption and settlement should follow the agreed contractual trigger.</li>
+          </ul>
+          <h3>Example: Supplier-owned consignment stock</h3>
+          <p>A supplier places 500 units at your warehouse. Your company is permitted to sell the goods, but the
+            supplier retains ownership until each unit is sold.</p>
+          <p>The business should record physical custody and sales activity. It should not assume that the initial
+            receipt is equivalent to an ordinary purchase invoice and supplier payable. The accounting treatment should
+            follow the contract and applicable accounting requirements.</p>
+          <h3>Example: Customer-owned materials</h3>
+          <p>A customer sends 200 components to your factory for processing. Your company stores and uses the materials
+            under the customer&#39;s instructions.</p>
+          <p>The business should track the materials and their consumption. The receipt itself should not automatically
+            be treated as a purchase of those components.</p>
+          <h3>Questions finance should resolve before implementation</h3>
+          <ul>
+            <li>When does control or ownership transfer?</li>
+            <li>Which goods should be included in the company&#39;s inventory valuation?</li>
+            <li>How should goods held for third parties be represented in operational reports?</li>
+            <li>When should a supplier payable or customer receivable be recognised?</li>
+            <li>How should sales, consumption, returns and losses be recorded?</li>
+            <li>What supporting documents are required for each settlement?</li>
+            <li>How should tax invoices and applicable taxes be handled?</li>
+          </ul>
+          <p>These decisions should be reviewed with the company&#39;s accountant or qualified adviser. The commercial
+            contract, applicable accounting framework and local tax requirements determine the correct treatment.</p>
+          <h2>9. Stock Reconciliation and Physical Verification</h2>
+          <p>Ownership tracking is only useful if the recorded quantities agree with the goods physically held by the
+            business or its customers.</p>
+          <p>A company may have the correct total stock quantity but still have an ownership mismatch. For example,
+            1,000 units may be physically present, but the system may show 700 company-owned and 300 supplier-owned when
+            the actual split is 650 and 350.</p>
+          <h3>What should be checked during a stock count?</h3>
+          <ul>
+            <li>Item and description.</li>
+            <li>Physical warehouse or customer location.</li>
+            <li>Owner name and ownership category.</li>
+            <li>Quantity counted.</li>
+            <li>Batch and serial details.</li>
+            <li>Condition of goods.</li>
+            <li>Goods awaiting inspection or return.</li>
+            <li>Goods issued but not yet reported by the owner.</li>
+            <li>Goods sold or consumed but not yet settled.</li>
+          </ul>
+          <h3>Perform owner-wise reconciliation</h3>
+          <p>A physical count should be compared with the ownership register, not only with the general stock balance.
+          </p>
+          <table class="has-labels">
+            <thead>
+              <tr>
+                <th>Ownership Category</th>
+                <th>System Quantity</th>
+                <th>Physical Quantity</th>
+                <th>Difference</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="Ownership Category">Company-owned</td>
+                <td data-label="System Quantity">1,000</td>
+                <td data-label="Physical Quantity">990</td>
+                <td data-label="Difference">-10</td>
+              </tr>
+              <tr>
+                <td data-label="Ownership Category">Supplier-owned consignment</td>
+                <td data-label="System Quantity">350</td>
+                <td data-label="Physical Quantity">350</td>
+                <td data-label="Difference">0</td>
+              </tr>
+              <tr>
+                <td data-label="Ownership Category">Customer-owned materials</td>
+                <td data-label="System Quantity">200</td>
+                <td data-label="Physical Quantity">195</td>
+                <td data-label="Difference">-5</td>
+              </tr>
+              <tr>
+                <td data-label="Ownership Category">Total</td>
+                <td data-label="System Quantity">1,550</td>
+                <td data-label="Physical Quantity">1,535</td>
+                <td data-label="Difference">-15</td>
+              </tr>
+            </tbody>
+          </table>
+          <p>The figures above are illustrative. The two shortages should be investigated separately because they relate
+            to different owners and may have different contractual and accounting consequences.</p>
+          <h3>Use Stock Reconciliation carefully</h3>
+          <p>ERPNext Stock Reconciliation is designed to align recorded stock quantities with actual physical counts and
+            can also be used for opening stock. However, it should not be used as a shortcut to correct ownership
+            records without understanding the accounting effect.</p>
+          <p>If the stock belongs to a supplier or customer, first identify the correct owner and determine the
+            appropriate adjustment process. Do not post an adjustment that unintentionally changes company-owned
+            inventory valuation.</p>
+          <p>See the official <a href="https://docs.frappe.io/erpnext/stock-reconciliation">ERPNext Stock Reconciliation
+              documentation</a>.</p>
+          <h2>10. Reports and Controls Businesses Should Monitor</h2>
+          <p>An effective ownership tracking process should provide both an overall stock position and an owner-wise
+            view.</p>
+          <div class="def-rows">
+            <div class="def-row">
+              <div>
+                <h3>1. Inventory by Owner</h3>
+              </div>
+              <p>Shows the quantity of each Item held for the company, suppliers, customers or other third parties.</p>
+            </div>
+            <div class="def-row">
+              <div>
+                <h3>2. Consignment Stock Balance</h3>
+              </div>
+              <p>Shows supplier-owned or company-owned consignment quantities by Item, owner and location.</p>
+            </div>
+            <div class="def-row">
+              <div>
+                <h3>3. Customer-Owned Materials Report</h3>
+              </div>
+              <p>Shows the materials received from each customer, quantities issued or consumed, and balances remaining
+                in custody.</p>
+            </div>
+            <div class="def-row">
+              <div>
+                <h3>4. Stock Movement History</h3>
+              </div>
+              <p>Shows receipts, issues, transfers, returns and adjustments with the relevant document references.</p>
+            </div>
+            <div class="def-row">
+              <div>
+                <h3>5. Consignment Sales or Consumption Report</h3>
+              </div>
+              <p>Shows the quantity sold or consumed under each consignment agreement and the amount awaiting
+                settlement.</p>
+            </div>
+            <div class="def-row">
+              <div>
+                <h3>6. Stock Ageing by Owner</h3>
+              </div>
+              <p>Identifies goods that have remained in custody for an extended period and may require review, return or
+                settlement.</p>
+            </div>
+            <div class="def-row">
+              <div>
+                <h3>7. Goods at Customer Locations</h3>
+              </div>
+              <p>Shows company-owned stock held outside the company&#39;s own warehouses, including quantities reported
+                as sold or consumed.</p>
+            </div>
+            <div class="def-row">
+              <div>
+                <h3>8. Damaged, Missing and Quarantined Stock</h3>
+              </div>
+              <p>Separates usable stock from goods that require inspection, owner approval, replacement or claim
+                processing.</p>
+            </div>
+          </div>
+          <table class="has-labels">
+            <thead>
+              <tr>
+                <th>Management Question</th>
+                <th>Required Visibility</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="Management Question">How much inventory do we physically hold?</td>
+                <td data-label="Required Visibility">Quantity by Item and warehouse.</td>
+              </tr>
+              <tr>
+                <td data-label="Management Question">How much of it do we own?</td>
+                <td data-label="Required Visibility">Company-owned inventory by Item and location.</td>
+              </tr>
+              <tr>
+                <td data-label="Management Question">How much supplier stock is in our custody?</td>
+                <td data-label="Required Visibility">Supplier-wise consignment balances.</td>
+              </tr>
+              <tr>
+                <td data-label="Management Question">How much customer-owned stock remains?</td>
+                <td data-label="Required Visibility">Customer-wise receipts, issues and balances.</td>
+              </tr>
+              <tr>
+                <td data-label="Management Question">What has been sold or consumed?</td>
+                <td data-label="Required Visibility">Owner-wise issue, sale or consumption history.</td>
+              </tr>
+              <tr>
+                <td data-label="Management Question">What needs to be settled?</td>
+                <td data-label="Required Visibility">Unreported or unsettled consignment movements.</td>
+              </tr>
+              <tr>
+                <td data-label="Management Question">Which goods need attention?</td>
+                <td data-label="Required Visibility">Ageing, damaged, expired or quarantined quantities.</td>
+              </tr>
+              <tr>
+                <td data-label="Management Question">Are the records accurate?</td>
+                <td data-label="Required Visibility">Owner-wise physical count and reconciliation.</td>
+              </tr>
+            </tbody>
+          </table>
+          <p>Some of these reports can use standard ERPNext stock information. Reports that group stock by a custom
+            ownership classification, agreement or settlement status may require additional fields or a custom report.
+          </p>
+          <h2>11. Common Mistakes in Consignment Stock Management</h2>
+          <div class="def-rows">
+            <div class="def-row">
+              <div>
+                <h3>1. Treating all warehouse stock as company-owned</h3>
+              </div>
+              <p>Physical presence does not automatically mean the company owns the goods. Record ownership separately
+                and ensure finance understands the distinction.</p>
+            </div>
+            <div class="def-row">
+              <div>
+                <h3>2. Using a separate warehouse as the only ownership control</h3>
+              </div>
+              <p>A warehouse is a location record. It can help separate physical stock, but it does not by itself
+                establish legal ownership or determine accounting treatment.</p>
+            </div>
+            <div class="def-row">
+              <div>
+                <h3>3. Recording customer-owned goods as normal purchases</h3>
+              </div>
+              <p>Customer-provided materials received for processing or storage should not automatically create a normal
+                purchase transaction. Use the appropriate workflow for the arrangement.</p>
+            </div>
+            <div class="def-row">
+              <div>
+                <h3>4. Failing to track goods held at customer locations</h3>
+              </div>
+              <p>Company-owned stock may remain part of the company&#39;s inventory even when physically held outside
+                its premises. These balances need regular confirmation.</p>
+            </div>
+            <div class="def-row">
+              <div>
+                <h3>5. Not recording the ownership transfer event</h3>
+              </div>
+              <p>A consignment agreement may specify that ownership transfers on sale, use or another event. If the
+                event is not recorded, stock and accounting reports may not agree.</p>
+            </div>
+            <div class="def-row">
+              <div>
+                <h3>6. Mixing customer-owned materials with company raw materials</h3>
+              </div>
+              <p>The same Item may be used in different ownership arrangements. Without a clear owner reference, staff
+                may consume or transfer the wrong stock.</p>
+            </div>
+            <div class="def-row">
+              <div>
+                <h3>7. Not reconciling supplier and customer statements</h3>
+              </div>
+              <p>A business should compare its records with the statements received from the relevant owners.
+                Unexplained differences should be resolved before settlement.</p>
+            </div>
+            <div class="def-row">
+              <div>
+                <h3>8. Making stock adjustments without checking ownership</h3>
+              </div>
+              <p>A physical shortage in supplier-owned or customer-owned stock should not automatically be posted as an
+                adjustment to company-owned inventory. Investigate and apply the correct treatment.</p>
+            </div>
+            <div class="def-row">
+              <div>
+                <h3>9. Maintaining ownership information only in spreadsheets</h3>
+              </div>
+              <p>A separate spreadsheet may be useful during transition, but it becomes difficult to maintain when
+                several warehouses, owners, batches, serial numbers and stock movements are involved. Link ownership
+                information to the actual ERP transactions wherever possible.</p>
+            </div>
+          </div>
+          <h2>12. Best Practices for Inventory Ownership Control</h2>
+          <div class="def-rows">
+            <div class="def-row">
+              <div>
+                <h3>1. Document the ownership agreement</h3>
+              </div>
+              <p>Define when ownership transfers, who is responsible for loss or damage, how usage is reported and how
+                returns and settlement work.</p>
+            </div>
+            <div class="def-row">
+              <div>
+                <h3>2. Separate ownership from physical location</h3>
+              </div>
+              <p>Use warehouse and location records to identify where goods are held, and a separate ownership reference
+                to identify who owns them.</p>
+            </div>
+            <div class="def-row">
+              <div>
+                <h3>3. Maintain one consistent Item master</h3>
+              </div>
+              <p>Avoid creating duplicate Item records solely because the same product belongs to different parties. Use
+                an appropriate ownership reference or tracking design.</p>
+            </div>
+            <div class="def-row">
+              <div>
+                <h3>4. Capture batch and serial information where needed</h3>
+              </div>
+              <p>For traceable goods, maintain batch or serial details so the business can identify exactly which units
+                belong to which owner and where they are located.</p>
+            </div>
+            <div class="def-row">
+              <div>
+                <h3>5. Require authorised stock movements</h3>
+              </div>
+              <p>Every receipt, issue, transfer, consumption, sale and return should have a supporting transaction and a
+                clear owner reference.</p>
+            </div>
+            <div class="def-row">
+              <div>
+                <h3>6. Define the ownership transfer trigger</h3>
+              </div>
+              <p>Make it clear whether ownership changes on delivery, sale, consumption, customer acceptance or another
+                contractual event.</p>
+            </div>
+            <div class="def-row">
+              <div>
+                <h3>7. Reconcile stock with each owner</h3>
+              </div>
+              <p>Agree on reporting frequency and investigate differences before settlement. Do not rely only on the
+                company&#39;s physical stock count.</p>
+            </div>
+            <div class="def-row">
+              <div>
+                <h3>8. Keep damaged and disputed stock separate</h3>
+              </div>
+              <p>Use a quarantine or review process for goods that cannot be treated as available or saleable until the
+                owner has been notified and the next action approved.</p>
+            </div>
+            <div class="def-row">
+              <div>
+                <h3>9. Keep operational and accounting reports aligned</h3>
+              </div>
+              <p>The inventory ownership register, stock ledger and accounting records should be reviewed together. Any
+                difference should have a documented explanation.</p>
+            </div>
+            <div class="def-row">
+              <div>
+                <h3>10. Test the complete workflow before go-live</h3>
+              </div>
+              <p>Use sample transactions for supplier consignment, customer-owned materials and company-owned stock at
+                customer locations. Test receipts, issues, returns, transfers, ownership changes, reports and accounting
+                outcomes.</p>
+            </div>
+          </div>
+          <h2>Get Better Visibility into Stock You Own—and Stock You Hold</h2>
+          <p>When supplier-owned, customer-owned and company-owned goods move through the same warehouses, accurate
+            inventory management requires more than a quantity balance. The business needs to know who owns each Item,
+            where it is held, how it has moved and what event triggers settlement or ownership transfer.</p>
+          <p>ERPNext provides stock, warehouse and transaction workflows that can form the foundation of a connected
+            inventory process. The right implementation design ensures that ownership tracking, physical custody,
+            reporting and accounting treatment work together.</p>
+          <p>Craft Interactive helps businesses assess their inventory and warehouse processes, implement ERPNext and
+            configure workflows around their operational requirements.</p>
+          <p>Explore <a href="../industries/trading.html">ERPNext for trading businesses</a>, learn about our <a
+              href="../erpnext/implementation.html">ERPNext implementation services</a>, or <a
+              href="../contact.html">contact Craft Interactive</a> to discuss your inventory ownership requirements.</p>
+          <h2>Further Reading and Official References</h2>
+          <ul>
+            <li><a href="https://docs.frappe.io/erpnext/customer-provided-items">ERPNext – Customer Provided Items</a>
+            </li>
+            <li><a href="https://docs.frappe.io/erpnext/subcontracting">ERPNext – Subcontracting</a></li>
+            <li><a href="https://docs.frappe.io/erpnext/stock-entry">ERPNext – Stock Entry</a></li>
+            <li><a href="https://docs.frappe.io/erpnext/stock-ledger">ERPNext – Stock Ledger</a></li>
+            <li><a href="https://docs.frappe.io/erpnext/warehouse-ledger-link">ERPNext – Linking Stock Warehouse and
+                Accounts</a></li>
+            <li><a href="https://docs.frappe.io/erpnext/stock-reconciliation">ERPNext – Stock Reconciliation</a></li>
+            <li><a href="https://docs.frappe.io/erpnext/serial-no">ERPNext – Serial Number</a></li>
+            <li><a href="https://docs.frappe.io/erpnext/batch">ERPNext – Batch</a></li>
+          </ul>
+          <p>ERPNext functionality may vary by version, installed applications and configuration. Standard warehouse and
+            stock transactions track physical inventory movements; they should not be assumed to provide a complete
+            legal ownership or general-purpose consignment workflow. Validate the ownership register, valuation
+            treatment, accounting entries, settlement process and reporting requirements with the implementation team
+            and the organisation&#39;s accountant before go-live.</p>
+
+        </article>
+      </section>
+
+      <section phx-r class="container-x gap-section">
+        <div phx-r id="talk" class="form-panel grid gap-10 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] scroll-mt-28">
+          <div>
+            <p class="eyebrow">Free consultation</p>
+            <h2 class="t-3 mt-3 max-w-[18ch]">Talk to a consultant</h2>
+            <p class="t-body mt-4 max-w-[34ch]">
+              A certified consultant calls you back within one business day.
+            </p>
+          </div>
+          <form action="https://craftinteractive.ae/leads" method="post" class="grid gap-3.5 sm:grid-cols-2">
+            <input type="hidden" name="_csrf_token" value="JVU1LhofChMcAgMDGDAbEiwaUCACQDM7v7QeqVygsfEmoxrxFq5Wns_q">
+            <input type="hidden" name="lead[kind]" value="consultant">
+            <input type="hidden" name="lead[source_path]"
+              value="/blog/track-consignment-stock-customer-owned-inventory">
+            <input type="hidden" name="t"
+              value="SFMyNTY.g2gDYmsW725uBgBURpdRogFiAAFRgA.tGJBKktjV7M64iD6GoYGWSlJVZPP_Uc-D69v-FRcS7Q">
+            <div class="hp-field" aria-hidden="true">
+              <label for="cp-website-url">Leave empty</label>
+              <input id="cp-website-url" type="text" name="website_url" tabindex="-1" autocomplete="off">
+            </div>
+            <div class="field">
+              <label for="cp-name">Full name</label>
+              <input id="cp-name" name="lead[name]" required autocomplete="name">
+            </div>
+            <div class="field">
+              <label for="cp-email">Work email</label>
+              <input id="cp-email" type="email" name="lead[email]" required autocomplete="email">
+            </div>
+            <div class="field">
+              <label for="cp-phone">Phone</label>
+              <input id="cp-phone" type="tel" name="lead[phone]" autocomplete="tel" placeholder="+971">
+            </div>
+            <div class="field">
+              <label for="cp-company">Company</label>
+              <input id="cp-company" name="lead[company]" autocomplete="organization">
+            </div>
+            <div class="sm:col-span-2 flex flex-wrap items-center gap-x-5 gap-y-3 mt-2">
+              <button type="submit" class="button-primary wpforms-submit">Request a call</button>
+              <p class="text-[13px] text-muted">
+                We only use your details to reply. <a href="../privacy.html" class="underline">Privacy</a>
+              </p>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <section phx-r class="container-x gap-section">
+        <section phx-r class="faq-block grid gap-10 lg:grid-cols-[minmax(0,0.75fr)_minmax(0,1.25fr)]">
+          <div class="lg:sticky lg:top-32 self-start" data-rise>
+            <h2 class="t-2 max-w-[14ch]">Frequently asked questions</h2>
+            <a href="../contact.html" class="button-soft mt-8">Ask us anything else</a>
+          </div>
+          <div class="faq !mx-0 !max-w-none" data-rise>
+            <details>
+              <summary>What is consignment stock?</summary>
+              <div class="answer">Consignment stock is goods held by one party while ownership remains with another
+                party until an event specified in the agreement occurs, such as sale, consumption or withdrawal.</div>
+            </details>
+            <details>
+              <summary>What is the difference between consignment stock and customer-owned inventory?</summary>
+              <div class="answer">Consignment stock describes a commercial arrangement in which goods are held by one
+                party but owned by another until an agreed transfer event. Customer-owned inventory is a broader term
+                for goods that belong to a customer but are physically held by your business, possibly for storage,
+                processing, repair or another service.</div>
+            </details>
+            <details>
+              <summary>Can ERPNext track supplier-owned consignment stock?</summary>
+              <div class="answer">ERPNext provides warehouses and stock transaction records that can support the
+                physical movement and location tracking. A general supplier-consignment ownership process should be
+                designed with the necessary owner references, reports and accounting controls. Do not assume that a
+                separate warehouse alone provides complete consignment ownership accounting.</div>
+            </details>
+            <details>
+              <summary>Can ERPNext track customer-owned materials?</summary>
+              <div class="answer">Yes, ERPNext has a Customer Provided Items feature for specific subcontracting and
+                contract manufacturing workflows. For general storage, repair or other customer-owned inventory
+                arrangements, additional configuration may be needed.</div>
+            </details>
+            <details>
+              <summary>Does a separate warehouse mean the stock belongs to a different owner?</summary>
+              <div class="answer">No. A warehouse identifies a stock location or logical storage area. Ownership must be
+                recorded and controlled separately. Warehouse account mapping also needs to be reviewed as part of the
+                accounting design.</div>
+            </details>
+            <details>
+              <summary>Should supplier-owned consignment stock be included in company inventory valuation?</summary>
+              <div class="answer">Not automatically. The correct treatment depends on the contract, the point at which
+                control or ownership transfers and the applicable accounting requirements. The business should confirm
+                the treatment with its accountant or qualified adviser.</div>
+            </details>
+            <details>
+              <summary>How do we track our own stock placed at a customer&#39;s location?</summary>
+              <div class="answer">Record the destination or customer location, Item, quantity, ownership status and
+                movement reference. Track subsequent sales, consumption, returns and physical confirmations so the
+                business can reconcile the remaining company-owned stock held outside its premises.</div>
+            </details>
+            <details>
+              <summary>Can the same Item be both company-owned and customer-owned?</summary>
+              <div class="answer">Yes. The same Item Code may be used under different ownership arrangements. The
+                implementation should maintain a clear owner reference and ensure stock movements and reports
+                distinguish the quantities correctly.</div>
+            </details>
+            <details>
+              <summary>How often should consignment stock be reconciled?</summary>
+              <div class="answer">The frequency should be defined in the agreement and based on the volume, value and
+                risk of the stock. High-volume or high-value arrangements may need more frequent reporting and physical
+                verification than low-volume arrangements.</div>
+            </details>
+            <details>
+              <summary>What happens if consignment stock is damaged or lost?</summary>
+              <div class="answer">Record the affected quantity, Item, owner, location, date and condition. Notify the
+                relevant owner and follow the contract's process for investigation, claims, replacement or settlement.
+                Do not make an unexplained stock adjustment.</div>
+            </details>
+            <details>
+              <summary>Can ERPNext generate owner-wise stock reports?</summary>
+              <div class="answer">ERPNext provides standard stock reports by Item and warehouse. Owner-wise reports for
+                general consignment arrangements may require additional ownership fields, a linked register or custom
+                reporting.</div>
+            </details>
+            <details>
+              <summary>Is customer-provided material the same as supplier consignment stock?</summary>
+              <div class="answer">No. Customer-provided material is supplied by a customer, often for processing or
+                manufacturing. Supplier consignment stock is placed by a supplier with another party under an
+                arrangement where the supplier retains ownership until an agreed event. The workflows and accounting
+                treatment are different.</div>
+            </details>
+          </div>
+        </section>
+
+      </section>
+
+      <section phx-r class="container-x gap-section">
+
+        <div phx-r class="section-head " data-rise>
+          <div>
+
+            <h2 class="t-2">More articles</h2>
+
+          </div>
+          <div class="shrink-0">
+            <a phx-r href="../blog.html" class="button-soft has-arrow">View all</a>
+          </div>
+        </div>
+
+        <div class="mt-12">
+          <div phx-r class="rows-hover">
+            <a href="erp-for-inventory-management-or-stock.html" class="link-row group !py-5">
+              <span class="flex items-center gap-5 min-w-0">
+                <span class="frame w-28 sm:w-40 aspect-[16/10] shrink-0 !rounded-[12px]">
+                  <img phx-r src="../media/stock/warehouse-logistics-aerial-view-large-distribution-warehouse-1000.webp"
+                    srcset="media/stock/warehouse-logistics-aerial-view-large-distribution-warehouse-1000.webp 1000w, /media/stock/warehouse-logistics-aerial-view-large-distribution-warehouse.webp 2000w"
+                    sizes="160px" alt="Aerial view of a large distribution warehouse" loading="lazy" decoding="async"
+                    class="is-stock ">
+
+                </span>
+                <span class="grid gap-1.5 min-w-0">
+                  <span class="row-title line-clamp-2">ERP for Inventory Management or Stock.</span>
+                  <span class="row-text">
+                    <span>
+                      ERP guides ·
+                    </span>
+                    <span>
+                      March 28, 2024
+                    </span>
+                  </span>
+                </span>
+              </span>
+              <span phx-r class="hero-arrow-right arrow size-5 shrink-0 hidden sm:block"></span>
+            </a><a href="manage-customer-credit-limits-multiple-branches.html" class="link-row group !py-5">
+              <span class="flex items-center gap-5 min-w-0">
+                <span class="frame w-28 sm:w-40 aspect-[16/10] shrink-0 !rounded-[12px]">
+                  <img phx-r src="../media/stock/retail-pos-bright-modern-retail-store-display-tables-1000.webp"
+                    srcset="media/stock/retail-pos-bright-modern-retail-store-display-tables-1000.webp 1000w, /media/stock/retail-pos-bright-modern-retail-store-display-tables.webp 2000w"
+                    sizes="160px" alt="Bright modern retail store with display tables" loading="lazy" decoding="async"
+                    class="is-stock ">
+
+                </span>
+                <span class="grid gap-1.5 min-w-0">
+                  <span class="row-title line-clamp-2">How to Manage Customer Credit Limits Across Multiple
+                    Branches</span>
+                  <span class="row-text">
+                    <span>
+                      ERP guides ·
+                    </span>
+                    <span>
+                      December 4, 2026
+                    </span>
+                  </span>
+                </span>
+              </span>
+              <span phx-r class="hero-arrow-right arrow size-5 shrink-0 hidden sm:block"></span>
+            </a><a href="retail-pos-inventory-management.html" class="link-row group !py-5">
+              <span class="flex items-center gap-5 min-w-0">
+                <span class="frame w-28 sm:w-40 aspect-[16/10] shrink-0 !rounded-[12px]">
+                  <img phx-r
+                    src="../media/stock/finance-accounting-overhead-view-person-working-laptop-calculator-1000.webp"
+                    srcset="media/stock/finance-accounting-overhead-view-person-working-laptop-calculator-1000.webp 1000w, /media/stock/finance-accounting-overhead-view-person-working-laptop-calculator.webp 2000w"
+                    sizes="160px" alt="Overhead view of a person working with a laptop, calculator and paperwork"
+                    loading="lazy" decoding="async" class="is-stock ">
+
+                </span>
+                <span class="grid gap-1.5 min-w-0">
+                  <span class="row-title line-clamp-2">Retail POS and Inventory Management: From Sale to
+                    Month-End</span>
+                  <span class="row-text">
+                    <span>
+                      Industries ·
+                    </span>
+                    <span>
+                      November 10, 2026
+                    </span>
+                  </span>
+                </span>
+              </span>
+              <span phx-r class="hero-arrow-right arrow size-5 shrink-0 hidden sm:block"></span>
+            </a><a href="erpnext-pricing-rules-branch-customer-discounts.html" class="link-row group !py-5">
+              <span class="flex items-center gap-5 min-w-0">
+                <span class="frame w-28 sm:w-40 aspect-[16/10] shrink-0 !rounded-[12px]">
+                  <img phx-r src="../media/stock/retail-pos-bright-modern-retail-store-display-tables-1000.webp"
+                    srcset="media/stock/retail-pos-bright-modern-retail-store-display-tables-1000.webp 1000w, /media/stock/retail-pos-bright-modern-retail-store-display-tables.webp 2000w"
+                    sizes="160px" alt="Bright modern retail store with display tables" loading="lazy" decoding="async"
+                    class="is-stock ">
+
+                </span>
+                <span class="grid gap-1.5 min-w-0">
+                  <span class="row-title line-clamp-2">ERPNext Pricing Rules: Two Branches, One Customer</span>
+                  <span class="row-text">
+                    <span>
+                      ERPNext ·
+                    </span>
+                    <span>
+                      November 6, 2026
+                    </span>
+                  </span>
+                </span>
+              </span>
+              <span phx-r class="hero-arrow-right arrow size-5 shrink-0 hidden sm:block"></span>
+            </a>
+          </div>
+        </div>
+
+      </section>
+
+
+      <section phx-r class="cta-wrap cta-v-center">
+
+        <div class="container-x cta-close" data-rise>
+          <h2 class="t-1">See what your business looks like when every team works from one system</h2>
+          <p class="t-lede mt-7">A 45-minute ERPNext demo built around your own processes, run by a certified
+            consultant.</p>
+          <div class="mt-10 flex flex-wrap justify-center gap-2">
+            <a href="../erpnext/demo.html" class="button-primary">Book an ERPNext demo</a>
+            <a href="../contact.html" class="button-soft has-arrow">
+              Talk to a consultant
+            </a>
+          </div>
+        </div>
+
+      </section>
+
+    </main>
+  </div>
+  <footer phx-r class="site-footer is-reveal">
+    <div class="container-x pt-20 lg:pt-20">
+      <div class="grid gap-14 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,2.2fr)]">
+        <div>
+          <a href="../index.html" class="logo-plate" aria-label="Craft Interactive home"><img phx-r
+              src="../images/craft-logo.png" alt="Craft Interactive" width="226" height="43"
+              class="logo w-auto select-none h-[22px]"></a>
+          <p class="foot-meta mt-6 max-w-[26ch] !text-[15px] leading-snug">
+            ERPNext Gold Partner in the UAE. Implementation, customisation, migration and support since 2017.
+          </p>
+          <ul class="mt-8 grid gap-2.5">
+            <li><a href="tel:+97145801123">+971 4 580 1123</a></li>
+            <li><a href="mailto:hello@craftinteractive.ae">hello@craftinteractive.ae</a></li>
+            <li>
+              <a href="https://wa.me/971562598881" rel="noopener" target="_blank">WhatsApp</a>
+            </li>
+          </ul>
+        </div>
+        <div class="grid gap-10 grid-cols-2 sm:grid-cols-3 lg:grid-cols-5">
+          <div>
+            <h3>ERPNext</h3>
+            <ul class="mt-5 grid gap-2.5">
+              <li><a href="../erpnext.html">Overview</a></li>
+              <li><a href="../erpnext/implementation.html">Implementation</a></li>
+              <li><a href="../erpnext/customization.html">Customization</a></li>
+              <li><a href="../erpnext/migration.html">Migration</a></li>
+              <li><a href="../erpnext/hosting.html">Hosting</a></li>
+              <li><a href="../erpnext/health-check.html">Health check</a></li>
+              <li><a href="../erpnext/ai.html">AI for ERPNext</a></li>
+              <li><a href="../erpnext/pricing.html">Pricing</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Industries</h3>
+            <ul class="mt-5 grid gap-2.5">
+              <li><a href="../industries/trading.html">Trading</a></li>
+              <li><a href="../industries/manufacturing.html">Manufacturing</a></li>
+              <li><a href="../industries/construction.html">Construction</a></li>
+              <li><a href="../industries/healthcare.html">Healthcare</a></li>
+              <li><a href="../industries.html">All industries</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Products</h3>
+            <ul class="mt-5 grid gap-2.5">
+              <li><a href="../products/nexgpos.html">NexGPOS</a></li>
+              <li><a href="../products/one-system.html">ONE SYSTEM</a></li>
+              <li><a href="../products/properle.html">ProperLE</a></li>
+              <li><a href="../products/complyle.html">ComplyLE</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Learn</h3>
+            <ul class="mt-5 grid gap-2.5">
+              <li><a href="../learn.html">ERP Compass</a></li>
+              <li><a href="../learn/start5c9a.html">ERP essentials</a></li>
+              <li><a href="../learn/start46a8.html">Module tour</a></li>
+              <li><a href="../learn/start54bf.html">Requirements builder</a></li>
+              <li><a href="../erp-readiness.html">Readiness check</a></li>
+              <li><a href="../tools.html">Free tax tools</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Company</h3>
+            <ul class="mt-5 grid gap-2.5">
+              <li><a href="../about.html">About us</a></li>
+              <li><a href="../case-studies.html">Case studies</a></li>
+              <li><a href="../customers.html">Customers</a></li>
+              <li><a href="../careers.html">Careers</a></li>
+              <li><a href="../blog.html">Blog</a></li>
+              <li><a href="../locations.html">Locations</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="mt-12 grid gap-6 md:grid-cols-3 foot-meta leading-relaxed">
+        <p>
+          <b class="font-semibold text-white">Dubai</b><br>Office 204, Bin Khedia Building, Sheikh Rashid Road, Al
+          Garhoud, Dubai, UAE
+        </p>
+        <p>
+          <b class="font-semibold text-white">Abu Dhabi</b><br>Office A33, Khalidiya Tower A, Abu Dhabi, UAE
+        </p>
+        <p>
+          <b class="font-semibold text-white">Kozhikode, India</b><br>F5-6, FCC Building, Mavoor Road, Arayedathpalam,
+          Kozhikode 673 016, Kerala · +91 98464 99464
+        </p>
+      </div>
+      <div class="mt-10 flex flex-col md:flex-row gap-4 justify-between foot-meta">
+        <p>© 2026 Craft Interactive Technology LLC.</p>
+        <div class="flex flex-wrap gap-6">
+          <a href="../privacy.html">Privacy</a>
+          <a href="../credits.html">Photo credits</a>
+          <a href="https://www.linkedin.com/company/craft-interactive-technology" rel="noopener"
+            target="_blank">LinkedIn</a>
+          <a href="https://www.facebook.com/craftinteractivetechnology/" rel="noopener" target="_blank">Facebook</a>
+        </div>
+      </div>
+    </div>
+    <p id="footer-wordmark" class="wordmark" aria-hidden="true" data-wordmark phx-update="ignore">
+      Craft Interactive
+    </p>
+  </footer>
+  <details phx-r class="wa-float">
+    <summary aria-label="Chat with us on WhatsApp">
+      <span class="wa-icon"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+          <path
+            d="M16.04 3C8.86 3 3.02 8.83 3.02 16c0 2.3.6 4.53 1.74 6.5L3 29l6.68-1.74A13 13 0 0 0 16.04 29C23.2 29 29.05 23.17 29.05 16S23.2 3 16.04 3Zm0 23.8c-2 0-3.94-.53-5.64-1.54l-.4-.24-3.96 1.03 1.06-3.86-.26-.4a10.75 10.75 0 0 1-1.65-5.78c0-5.96 4.86-10.8 10.85-10.8 5.98 0 10.84 4.84 10.84 10.8 0 5.95-4.86 10.8-10.84 10.8Zm5.95-8.09c-.33-.16-1.93-.95-2.23-1.06-.3-.11-.52-.16-.73.16-.22.33-.84 1.06-1.03 1.27-.19.22-.38.25-.71.08-.33-.16-1.38-.5-2.63-1.62a9.86 9.86 0 0 1-1.82-2.26c-.19-.33-.02-.5.14-.67.15-.15.33-.38.49-.57.17-.19.22-.33.33-.54.11-.22.05-.41-.03-.57-.08-.16-.73-1.76-1-2.41-.27-.64-.54-.55-.73-.56h-.63c-.22 0-.57.08-.87.41-.3.33-1.14 1.11-1.14 2.71s1.17 3.15 1.33 3.36c.16.22 2.3 3.5 5.56 4.91.78.33 1.39.53 1.86.68.78.25 1.49.21 2.05.13.63-.09 1.93-.79 2.2-1.55.27-.76.27-1.41.19-1.55-.08-.13-.3-.22-.63-.38Z">
+          </path>
+        </svg></span>
+    </summary>
+    <div class="wa-card" role="dialog" aria-label="Start a conversation on WhatsApp">
+      <div class="wa-card-head">
+        <b>Start a conversation</b>
+        <span>Hi! Click below to chat with us on WhatsApp.</span>
+      </div>
+      <a href="https://wa.me/971562598881" target="_blank" rel="noopener" class="wa-account">
+        <span class="wa-avatar"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+            <path
+              d="M16.04 3C8.86 3 3.02 8.83 3.02 16c0 2.3.6 4.53 1.74 6.5L3 29l6.68-1.74A13 13 0 0 0 16.04 29C23.2 29 29.05 23.17 29.05 16S23.2 3 16.04 3Zm0 23.8c-2 0-3.94-.53-5.64-1.54l-.4-.24-3.96 1.03 1.06-3.86-.26-.4a10.75 10.75 0 0 1-1.65-5.78c0-5.96 4.86-10.8 10.85-10.8 5.98 0 10.84 4.84 10.84 10.8 0 5.95-4.86 10.8-10.84 10.8Zm5.95-8.09c-.33-.16-1.93-.95-2.23-1.06-.3-.11-.52-.16-.73.16-.22.33-.84 1.06-1.03 1.27-.19.22-.38.25-.71.08-.33-.16-1.38-.5-2.63-1.62a9.86 9.86 0 0 1-1.82-2.26c-.19-.33-.02-.5.14-.67.15-.15.33-.38.49-.57.17-.19.22-.33.33-.54.11-.22.05-.41-.03-.57-.08-.16-.73-1.76-1-2.41-.27-.64-.54-.55-.73-.56h-.63c-.22 0-.57.08-.87.41-.3.33-1.14 1.11-1.14 2.71s1.17 3.15 1.33 3.36c.16.22 2.3 3.5 5.56 4.91.78.33 1.39.53 1.86.68.78.25 1.49.21 2.05.13.63-.09 1.93-.79 2.2-1.55.27-.76.27-1.41.19-1.55-.08-.13-.3-.22-.63-.38Z">
+            </path>
+          </svg></span>
+        <span class="grid">
+          <b>Craft Interactive</b>
+          <span>Sales &amp; Support · +971 56 259 8881</span>
+        </span>
+      </a>
+    </div>
+  </details>
+  <div phx-r id="flash-group" aria-live="polite">
+
+
+
+    <div phx-r id="client-error"
+      phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;key&quot;:&quot;error&quot;},&quot;event&quot;:&quot;lv:clear-flash&quot;}],[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}]]"
+      role="alert" class="toast toast-top toast-end z-50" hidden
+      phx-connected="[[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}],[&quot;set_attr&quot;,{&quot;attr&quot;:[&quot;hidden&quot;,&quot;&quot;]}]]"
+      phx-disconnected="[[&quot;show&quot;,{&quot;time&quot;:300,&quot;to&quot;:&quot;.phx-client-error #client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-out&quot;,&quot;duration-300&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;]]}],[&quot;remove_attr&quot;,{&quot;attr&quot;:&quot;hidden&quot;,&quot;to&quot;:&quot;.phx-client-error #client-error&quot;}]]">
+      <div class="alert w-80 sm:w-96 max-w-80 sm:max-w-96 text-wrap alert-error">
+
+        <span phx-r class="hero-exclamation-circle size-5 shrink-0"></span>
+        <div>
+          <p class="font-semibold">We can&#39;t find the internet</p>
+          <p>
+            Attempting to reconnect
+            <span phx-r class="hero-arrow-path ml-1 size-3 motion-safe:animate-spin"></span>
+          </p>
+        </div>
+        <div class="flex-1"></div>
+        <button type="button" class="group self-start cursor-pointer" aria-label="close">
+          <span phx-r class="hero-x-mark size-5 opacity-40 group-hover:opacity-70"></span>
+        </button>
+      </div>
+    </div>
+
+    <div phx-r id="server-error"
+      phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;key&quot;:&quot;error&quot;},&quot;event&quot;:&quot;lv:clear-flash&quot;}],[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}]]"
+      role="alert" class="toast toast-top toast-end z-50" hidden
+      phx-connected="[[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}],[&quot;set_attr&quot;,{&quot;attr&quot;:[&quot;hidden&quot;,&quot;&quot;]}]]"
+      phx-disconnected="[[&quot;show&quot;,{&quot;time&quot;:300,&quot;to&quot;:&quot;.phx-server-error #server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-out&quot;,&quot;duration-300&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;]]}],[&quot;remove_attr&quot;,{&quot;attr&quot;:&quot;hidden&quot;,&quot;to&quot;:&quot;.phx-server-error #server-error&quot;}]]">
+      <div class="alert w-80 sm:w-96 max-w-80 sm:max-w-96 text-wrap alert-error">
+
+        <span phx-r class="hero-exclamation-circle size-5 shrink-0"></span>
+        <div>
+          <p class="font-semibold">Something went wrong!</p>
+          <p>
+            Attempting to reconnect
+            <span phx-r class="hero-arrow-path ml-1 size-3 motion-safe:animate-spin"></span>
+          </p>
+        </div>
+        <div class="flex-1"></div>
+        <button type="button" class="group self-start cursor-pointer" aria-label="close">
+          <span phx-r class="hero-x-mark size-5 opacity-40 group-hover:opacity-70"></span>
+        </button>
+      </div>
+    </div>
+  </div>
+</body>
+
+<!-- Mirrored from craftinteractive.ae/blog/track-consignment-stock-customer-owned-inventory by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 07 Dec 2026 17:44:34 GMT -->
+
+</html>

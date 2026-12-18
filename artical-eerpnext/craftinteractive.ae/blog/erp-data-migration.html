@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+<html phx-r lang="en">
+  
+<!-- Mirrored from craftinteractive.ae/blog/erp-data-migration by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 07 Dec 2026 17:46:19 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="csrf-token" content="Jy9UGDwCGgIkCwIGM3oFPS49JiQbCiodtM0SWKivKoDhD2lWDVCSw9FW">
+    <script>
+      document.documentElement.classList.add("js")
+    </script>
+
+    <title>ERP Data Migration: What to Move &amp; What to Leave Behind | UAE</title>
+    <meta name="description" content="ERP Data Migration? Learn what data to migrate, what to archive, how to clean records and assign ownership for a controlled ERP transition.">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="canonical" href="erp-data-migration.html">
+    <meta property="og:locale" content="en_GB">
+    <meta property="og:site_name" content="Craft Interactive">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="ERP Data Migration: What to Move &amp; What to Leave Behind | UAE">
+    <meta property="og:description" content="ERP Data Migration? Learn what data to migrate, what to archive, how to clean records and assign ownership for a controlled ERP transition.">
+    <meta property="og:url" content="https://craftinteractive.ae/blog/erp-data-migration">
+    <meta property="og:image" content="https://craftinteractive.ae/wp-content/uploads/2026/11/Dubai-ERP-Migration-Strategy-Meeting.png">
+    <meta property="article:published_time" content="2026-11-10T12:40:27Z">
+    <meta property="article:modified_time" content="2026-11-10T12:42:14Z">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@interactive_llc">
+    <meta name="ga4-id" content="G-YEJD1QXS1N">
+    <meta name="gtm-ids" content="GTM-WDVMHHL,GTM-KC745299">
+    <link rel="icon" href="../wp-content/uploads/2024/01/favicon.png" sizes="32x32">
+    <link rel="apple-touch-icon" href="../wp-content/uploads/2024/01/favicon.png">
+    <link rel="alternate" type="application/rss+xml" title="Craft Interactive blog" href="feed.xml">
+    <link rel="preload" href="../fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link phx-track-static rel="stylesheet" href="../assets/css/app-ed244cbe6f5b694e370d7f3688901a9024ad.css">
+    
+    <script defer phx-track-static type="text/javascript" src="../assets/js/app-3143a9c4241a40d0eb10b75fbce6d38624ad.js">
+    </script>
+    <script type="application/ld+json">
+{"@context":"https://schema.org","@id":"https://craftinteractive.ae/#organization","@type":"Organization","address":{"@type":"PostalAddress","addressCountry":"AE","addressLocality":"Dubai","streetAddress":"Office 204, Bin Khedia Building, Sheikh Rashid Road, Al Garhoud"},"email":"hello@craftinteractive.ae","legalName":"Craft Interactive Technology LLC","logo":"https://craftinteractive.ae/images/craft-logo.png","name":"Craft Interactive","sameAs":["https://www.linkedin.com/company/craft-interactive-technology","https://www.facebook.com/craftinteractivetechnology/"],"telephone":"+971 4 580 1123","url":"https://craftinteractive.ae/"}
+    </script>
+
+      <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://craftinteractive.ae/","name":"Home","position":1},{"@type":"ListItem","item":"https://craftinteractive.ae/blog","name":"Blog","position":2},{"@type":"ListItem","name":"ERP Data Migration: What to Move and What to Leave Behind","position":3}]}
+      </script>
+
+      <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Organization","name":"Craft Interactive","url":"https://craftinteractive.ae/"},"dateModified":"2026-11-10T12:42:14Z","datePublished":"2026-11-10T12:40:27Z","description":"ERP Data Migration? Learn what data to migrate, what to archive, how to clean records and assign ownership for a controlled ERP transition.","headline":"ERP Data Migration: What to Move and What to Leave Behind","image":"https://craftinteractive.ae/wp-content/uploads/2026/11/Dubai-ERP-Migration-Strategy-Meeting.png","mainEntityOfPage":"https://craftinteractive.ae/blog/erp-data-migration","publisher":{"@id":"https://craftinteractive.ae/#organization"}}
+      </script>
+
+  </head>
+  <body class="site">
+    <a phx-r href="#main" class="skip-link">Skip to content</a>
+<div phx-r class="page-sheet">
+  <header phx-r class="site-header" id="site-header">
+  <div class="container-x bar">
+    <div class="left">
+      <a href="../index.html" class="shrink-0" aria-label="Craft Interactive home">
+        <img phx-r src="../images/craft-logo.png" alt="Craft Interactive" width="226" height="43" class="logo w-auto select-none h-[24px] lg:h-[27px]">
+      </a>
+      <nav class="main-nav hidden lg:flex " aria-label="Main">
+        <div class="nav-item">
+          <a href="../erpnext.html" class="nav-trigger ">
+            ERPNext
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">ERPNext</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-2">
+                  <a href="../erpnext.html" class="mega-link">
+                    <b>ERPNext overview</b>
+                    <span class="d">The open-source ERP we implement</span>
+                  </a><a href="../how-erpnext-works.html" class="mega-link">
+                    <b>How it works</b>
+                    <span class="d">Watch a company run itself, in 3D</span>
+                  </a><a href="../erpnext/implementation.html" class="mega-link">
+                    <b>Implementation</b>
+                    <span class="d">Discovery to go-live, run by certified consultants</span>
+                  </a><a href="../erpnext/customization.html" class="mega-link">
+                    <b>Customization</b>
+                    <span class="d">Workflows, reports and apps around your process</span>
+                  </a><a href="../erpnext/migration.html" class="mega-link">
+                    <b>Migration</b>
+                    <span class="d">Move from Tally, QuickBooks, SAP or spreadsheets</span>
+                  </a><a href="../erpnext/hosting.html" class="mega-link">
+                    <b>Hosting</b>
+                    <span class="d">Managed cloud with backups and monitoring</span>
+                  </a><a href="../erpnext/health-check.html" class="mega-link">
+                    <b>Health check</b>
+                    <span class="d">A written review of the ERPNext you already have</span>
+                  </a><a href="../erpnext/ai.html" class="mega-link">
+                    <b>AI for ERPNext</b>
+                    <span class="d">Documents read into entries, questions in plain words</span>
+                  </a><a href="../erpnext/pricing.html" class="mega-link">
+                    <b>Pricing</b>
+                    <span class="d">What an ERPNext project really costs</span>
+                  </a><a href="../erpnext/why-erpnext.html" class="mega-link">
+                    <b>Why ERPNext</b>
+                    <span class="d">How it compares with other ERP systems</span>
+                  </a>
+                </div>
+                <a phx-r href="../erpnext/demo.html" class="mega-feature">
+  <span>
+    <b>Book an ERPNext demo</b>
+    <span>A live walkthrough built around your business</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../industries.html" class="nav-trigger ">
+            Industries
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Industries</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-3">
+                  <a href="../industries/trading.html" class="mega-link">
+                    <b>Trading</b>
+                    
+                  </a><a href="../industries/distribution.html" class="mega-link">
+                    <b>Distribution</b>
+                    
+                  </a><a href="../industries/wholesale-retail.html" class="mega-link">
+                    <b>Wholesale &amp; retail</b>
+                    
+                  </a><a href="../industries/manufacturing.html" class="mega-link">
+                    <b>Manufacturing</b>
+                    
+                  </a><a href="../industries/construction.html" class="mega-link">
+                    <b>Construction</b>
+                    
+                  </a><a href="../industries/engineering.html" class="mega-link">
+                    <b>Engineering</b>
+                    
+                  </a><a href="../industries/oil-gas.html" class="mega-link">
+                    <b>Oil &amp; gas</b>
+                    
+                  </a><a href="../industries/energy-electrical.html" class="mega-link">
+                    <b>Energy &amp; electrical</b>
+                    
+                  </a><a href="../industries/healthcare.html" class="mega-link">
+                    <b>Healthcare</b>
+                    
+                  </a><a href="../industries/food.html" class="mega-link">
+                    <b>Food</b>
+                    
+                  </a><a href="../industries/bakery.html" class="mega-link">
+                    <b>Bakery</b>
+                    
+                  </a><a href="../industries/fmcg.html" class="mega-link">
+                    <b>FMCG</b>
+                    
+                  </a><a href="../industries/facilities-management.html" class="mega-link">
+                    <b>Facilities management</b>
+                    
+                  </a><a href="../industries/education.html" class="mega-link">
+                    <b>Education</b>
+                    
+                  </a><a href="../industries/financial-services.html" class="mega-link">
+                    <b>Financial services</b>
+                    
+                  </a><a href="../industries/fintech.html" class="mega-link">
+                    <b>Fintech</b>
+                    
+                  </a><a href="../industries/accounting-firms.html" class="mega-link">
+                    <b>Accounting firms</b>
+                    
+                  </a><a href="../industries.html" class="mega-link">
+                    <b>All industries</b>
+                    
+                  </a>
+                </div>
+                <a phx-r href="../industries.html" class="mega-feature">
+  <span>
+    <b>17 industries</b>
+    <span>ERP shaped around how your sector works</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../products.html" class="nav-trigger ">
+            Products
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Products</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-1">
+                  <a href="../products/nexgpos.html" class="mega-link">
+                    <b>NexGPOS</b>
+                    <span class="d">Point of sale for UAE retail</span>
+                  </a><a href="../products/one-system.html" class="mega-link">
+                    <b>ONE SYSTEM</b>
+                    <span class="d">ERP for startups and SMEs</span>
+                  </a><a href="../products/properle.html" class="mega-link">
+                    <b>ProperLE</b>
+                    <span class="d">Property and lease management</span>
+                  </a><a href="../products/complyle.html" class="mega-link">
+                    <b>ComplyLE</b>
+                    <span class="d">UAE VAT, corporate tax, e-invoicing and WPS</span>
+                  </a>
+                </div>
+                <a phx-r href="../products.html" class="mega-feature">
+  <span>
+    <b>Our own products</b>
+    <span>POS, property and SME software on ERPNext</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../learn.html" class="nav-trigger ">
+            Learn
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Learn</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-2">
+                  <a href="../learn.html" class="mega-link">
+                    <b>ERP Compass</b>
+                    <span class="d">Free interactive guides for planning your ERP</span>
+                  </a><a href="../learn/start5c9a.html" class="mega-link">
+                    <b>ERP essentials</b>
+                    <span class="d">Why one system changes how a business runs</span>
+                  </a><a href="../learn/start858d.html" class="mega-link">
+                    <b>Why open-source ERPNext</b>
+                    <span class="d">No licence fees, no lock-in</span>
+                  </a><a href="../processes.html" class="mega-link">
+                    <b>Process maps</b>
+                    <span class="d">Every business process, step by step, by industry</span>
+                  </a><a href="../learn/start46a8.html" class="mega-link">
+                    <b>ERPNext module tour</b>
+                    <span class="d">Every module, with a scenario quiz</span>
+                  </a><a href="../learn/start54bf.html" class="mega-link">
+                    <b>Requirements builder</b>
+                    <span class="d">A phased ERP plan for your business</span>
+                  </a><a href="../erp-readiness.html" class="mega-link">
+                    <b>Readiness check</b>
+                    <span class="d">Eight questions, a score and advice</span>
+                  </a><a href="../tools.html" class="mega-link">
+                    <b>Free tax tools</b>
+                    <span class="d">VAT, corporate tax and e-invoicing, checked for the UAE</span>
+                  </a><a href="../erp-guides.html" class="mega-link">
+                    <b>ERP software guides</b>
+                    <span class="d">Choosing ERP and accounting software in the UAE</span>
+                  </a><a href="../blog.html" class="mega-link">
+                    <b>Blog</b>
+                    <span class="d">Guides and ERP insights</span>
+                  </a>
+                </div>
+                <a phx-r href="../learn.html" class="mega-feature">
+  <span>
+    <b>ERP Compass</b>
+    <span>Free guides, quizzes and certificates</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../about.html" class="nav-trigger ">
+            Company
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Company</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-2">
+                  <a href="../about.html" class="mega-link">
+                    <b>About us</b>
+                    <span class="d">Who we are and how we work</span>
+                  </a><a href="../partners/erpnext-gold-partner.html" class="mega-link">
+                    <b>Gold partner</b>
+                    <span class="d">Our ERPNext partnership</span>
+                  </a><a href="../case-studies.html" class="mega-link">
+                    <b>Case studies</b>
+                    <span class="d">Projects we have delivered</span>
+                  </a><a href="../customers.html" class="mega-link">
+                    <b>Customers</b>
+                    <span class="d">Companies running on our ERP</span>
+                  </a><a href="../locations.html" class="mega-link">
+                    <b>Locations</b>
+                    <span class="d">Dubai, Abu Dhabi, Oman, KSA and more</span>
+                  </a><a href="../careers.html" class="mega-link">
+                    <b>Careers</b>
+                    <span class="d">Join the team</span>
+                  </a><a href="../resources.html" class="mega-link">
+                    <b>Resources</b>
+                    <span class="d">Learn ERPNext</span>
+                  </a>
+                </div>
+                <a phx-r href="../about.html" class="mega-feature">
+  <span>
+    <b>About Craft</b>
+    <span>ERPNext Gold Partner since 2017</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </div>
+    <div class="hidden lg:flex items-center gap-2">
+      <a href="../search.html" class="nav-search" id="nav-search-button" data-search-open aria-label="Search the site" title="Search the site" aria-controls="site-search" aria-expanded="false">
+        <span phx-r class="hero-magnifying-glass size-[21px]"></span>
+      </a>
+      <a href="../contact.html" class="nav-trigger ">
+        Contact
+      </a>
+      <a href="../erpnext/demo.html" class="button-primary button-sm">Book a demo</a>
+    </div>
+    <a href="../search.html" class="nav-search lg:hidden ml-auto" id="nav-search-button-mobile" data-search-open aria-label="Search the site" aria-controls="site-search" aria-expanded="false">
+      <span phx-r class="hero-magnifying-glass size-6"></span>
+    </a>
+    <details class="mobile-nav lg:hidden">
+      <summary class="p-2 -mr-2 cursor-pointer" aria-label="Menu">
+        <span phx-r class="hero-bars-2 ic-open size-6 text-ink"></span>
+        <span phx-r class="hero-x-mark ic-close size-6 text-ink"></span>
+      </summary>
+      <div class="mobile-panel fixed inset-x-0 top-[72px] bottom-0 bg-white overflow-y-auto">
+        <div class="container-x pb-10">
+          <div class="mobile-search" id="mobile-search" data-site-search phx-update="ignore" data-text-empty="Nothing found for" data-text-hint="Try another word, or" data-text-ask="ask us" data-text-all="See all results">
+            <form phx-r action="https://craftinteractive.ae/search" method="get" role="search" class="search-box">
+  <span phx-r class="hero-magnifying-glass size-5 shrink-0 text-muted"></span>
+  <label for="mobile-search-input" class="sr-only">Search the site</label>
+  <input id="mobile-search-input" type="search" name="q" data-search-input placeholder="Search the site" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="mobile-search-results">
+  
+</form>
+<div phx-r class="search-results" id="mobile-search-results" role="listbox" data-search-results></div>
+          </div>
+          <details class="mobile-group">
+            <summary>ERPNext</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../erpnext.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERPNext overview
+              </a><a href="../how-erpnext-works.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                How it works
+              </a><a href="../erpnext/implementation.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Implementation
+              </a><a href="../erpnext/customization.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Customization
+              </a><a href="../erpnext/migration.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Migration
+              </a><a href="../erpnext/hosting.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Hosting
+              </a><a href="../erpnext/health-check.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Health check
+              </a><a href="../erpnext/ai.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                AI for ERPNext
+              </a><a href="../erpnext/pricing.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Pricing
+              </a><a href="../erpnext/why-erpnext.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Why ERPNext
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Industries</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../industries/trading.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Trading
+              </a><a href="../industries/distribution.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Distribution
+              </a><a href="../industries/wholesale-retail.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Wholesale &amp; retail
+              </a><a href="../industries/manufacturing.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Manufacturing
+              </a><a href="../industries/construction.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Construction
+              </a><a href="../industries/engineering.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Engineering
+              </a><a href="../industries/oil-gas.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Oil &amp; gas
+              </a><a href="../industries/energy-electrical.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Energy &amp; electrical
+              </a><a href="../industries/healthcare.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Healthcare
+              </a><a href="../industries/food.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Food
+              </a><a href="../industries/bakery.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Bakery
+              </a><a href="../industries/fmcg.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                FMCG
+              </a><a href="../industries/facilities-management.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Facilities management
+              </a><a href="../industries/education.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Education
+              </a><a href="../industries/financial-services.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Financial services
+              </a><a href="../industries/fintech.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Fintech
+              </a><a href="../industries/accounting-firms.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Accounting firms
+              </a><a href="../industries.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                All industries
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Products</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../products/nexgpos.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                NexGPOS
+              </a><a href="../products/one-system.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ONE SYSTEM
+              </a><a href="../products/properle.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ProperLE
+              </a><a href="../products/complyle.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ComplyLE
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Learn</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../learn.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERP Compass
+              </a><a href="../learn/start5c9a.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERP essentials
+              </a><a href="../learn/start858d.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Why open-source ERPNext
+              </a><a href="../processes.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Process maps
+              </a><a href="../learn/start46a8.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERPNext module tour
+              </a><a href="../learn/start54bf.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Requirements builder
+              </a><a href="../erp-readiness.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Readiness check
+              </a><a href="../tools.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Free tax tools
+              </a><a href="../erp-guides.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERP software guides
+              </a><a href="../blog.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Blog
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Company</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../about.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                About us
+              </a><a href="../partners/erpnext-gold-partner.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Gold partner
+              </a><a href="../case-studies.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Case studies
+              </a><a href="../customers.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Customers
+              </a><a href="../locations.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Locations
+              </a><a href="../careers.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Careers
+              </a><a href="../resources.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Resources
+              </a>
+            </div>
+          </details>
+          <div class="grid gap-3 pt-8">
+            <a href="../erpnext/demo.html" class="button-primary">Book a demo</a>
+            <a href="../contact.html" class="button-soft">Contact us</a>
+            <p class="flex justify-center gap-6 pt-3 text-[15px] font-semibold">
+              <a href="tel:+97145801123">Call us</a>
+              <a href="https://wa.me/971562598881" rel="noopener" target="_blank">WhatsApp</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </details>
+  </div>
+  <div class="search-panel" id="site-search" data-site-search data-search-panel phx-update="ignore" data-text-empty="Nothing found for" data-text-hint="Try another word, or" data-text-ask="ask us" data-text-all="See all results" role="dialog" aria-label="Search the site">
+    <div class="container-mid">
+      <form phx-r action="https://craftinteractive.ae/search" method="get" role="search" class="search-box">
+  <span phx-r class="hero-magnifying-glass size-5 shrink-0 text-muted"></span>
+  <label for="site-search-input" class="sr-only">Search the site</label>
+  <input id="site-search-input" type="search" name="q" data-search-input placeholder="Search ERPNext features, industries, guides…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="site-search-results">
+  <button type="button" class="search-close" data-search-close>
+    <kbd>Esc</kbd><span class="sr-only">Close search</span>
+  </button>
+</form>
+<div phx-r class="search-results" id="site-search-results" role="listbox" data-search-results></div>
+      <div class="search-popular" data-search-popular>
+        <span>Popular:</span>
+        <a href="../search81eb.html?q=VAT" data-search-term="VAT">
+          VAT
+        </a><a href="../search7f4f.html?q=Payroll" data-search-term="Payroll">
+          Payroll
+        </a><a href="../search7156.html?q=Manufacturing" data-search-term="Manufacturing">
+          Manufacturing
+        </a><a href="../search7da5.html?q=Inventory" data-search-term="Inventory">
+          Inventory
+        </a><a href="../search1893.html?q=CRM" data-search-term="CRM">
+          CRM
+        </a><a href="../search5258.html?q=E-invoicing" data-search-term="E-invoicing">
+          E-invoicing
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+  <main id="main">
+    
+
+  <section phx-r class="site-hero !pb-14 lg:!pb-20 art-v-center">
+    <div class="container-x text-center grid justify-items-center">
+      <nav aria-label="Breadcrumb" class="crumbs">
+        <a href="../blog.html">Blog</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page" class="truncate max-w-[52vw] sm:max-w-[32ch]">ERP Data Migration: What to Move and What to Leave Behind</span>
+      </nav>
+      <h1 data-title-reveal class="mt-8 lg:mt-10 t-hero max-w-[18ch] mx-auto">
+        ERP Data Migration: What to Move and What to Leave Behind
+      </h1>
+      <p class="mt-8 t-small flex flex-wrap gap-x-2 gap-y-1 justify-center">
+        <span class="tabular-nums">10 November 2026</span>
+        <span aria-hidden="true">·</span>
+        <span>17 min read</span>
+      </p>
+      
+    </div>
+  </section>
+
+  <section phx-r class="container-x">
+    <div class="grid justify-items-center" data-after-title>
+      <div phx-r class="frame w-full max-w-[1045px] aspect-[21/9] max-md:aspect-[4/3]">
+  <img phx-r src="../media/stock/hr-people-colleagues-talking-office-corridor-1000.webp" srcset="media/stock/hr-people-colleagues-talking-office-corridor-1000.webp 1000w, /media/stock/hr-people-colleagues-talking-office-corridor.webp 2000w" sizes="(min-width: 1100px) 1045px, 100vw" alt="Colleagues talking in an office corridor" loading="eager" decoding="async" class="is-stock ">
+
+</div>
+    </div>
+    <article class="prose-craft min-w-0 mt-16 lg:mt-24">
+      <p class="kicker">ERP Implementation • Data Migration • Business Continuity</p><h2>What We Migrate—and What We Leave Behind—When Replacing an ERP</h2><p>When a business replaces its ERP system, one question appears almost immediately: how much of the old system should move into the new one? The instinct is often to migrate everything. Years of invoices, customer records, supplier details, stock movements and reports have accumulated, and nobody wants to lose information. But moving every record is not always the right decision. Some data is essential for daily operations. Some is needed for financial continuity or compliance. Other data is duplicated, outdated or no longer useful.</p><h2 id="migration-question">1. Replacing an ERP is also a data decision</h2><p>Imagine a UAE distribution company, Gulfline Trading, preparing to replace a legacy ERP system after many years of use.</p><p>The old system contains:</p><ul><li>Thousands of customer and supplier records.</li><li>Multiple versions of the same product code.</li><li>Sales and purchase invoices from previous financial years.</li><li>Completed orders and old delivery records.</li><li>Current stock balances across several warehouses.</li><li>Outstanding customer and supplier invoices.</li><li>Historical financial reports and audit information.</li></ul><p>The team initially suggests transferring everything. That sounds safe, but it creates new questions. Should inactive customers be recreated? What happens to duplicate item codes? Should fully paid invoices from seven years ago become live transactions? Should old stock adjustments be imported individually?</p><p>These are not simply technical questions. They affect reporting, operations, finance, compliance and the way employees use the new system.</p><p><strong>Our starting principle:</strong> migrate the information the new business environment needs, preserve the information the business must retain, and avoid carrying unnecessary complexity into the replacement system.
+    </p><h2 id="data-categories">2. What should migrate into the new ERP?</h2><p>We normally divide migration data into categories. Each category has a different purpose, validation requirement and business owner.</p><h3>A. Master data</h3><p>Master data describes the core entities the business uses repeatedly. It is often the foundation of the new ERP.</p><ul><li>Customers and their approved addresses, contacts and payment terms.</li><li>Suppliers and relevant commercial information.</li><li>Items, product codes, descriptions, units of measure and categories.</li><li>Warehouses, branches and locations.</li><li>Chart of Accounts and relevant accounting dimensions.</li><li>Price lists, tax details and other required configuration records.</li></ul><p>However, master data should not be copied without review. If the same customer exists under three spellings, the business must decide which record becomes the approved master. If an item code is obsolete, it may not belong in the active item list.</p><h3>B. Opening balances</h3><p>Opening balances establish where the business stands when the new ERP becomes its system of record. They should represent the approved closing position of the old system at the agreed cutover date.</p><p>Depending on the business, these may include:</p><ul><li>General Ledger balances and the approved Trial Balance.</li><li>Outstanding customer receivables.</li><li>Outstanding supplier payables.</li><li>Bank and cash balances.</li><li>Stock quantities and values by item and warehouse.</li><li>Fixed asset balances and relevant asset details.</li><li>Advances, deposits and other outstanding balances.</li></ul><p>These figures need to reconcile to the old system. A migration that loads balances without proving their accuracy can make the new ERP look operational while carrying incorrect financial information from day one.</p><h3>C. Open transactions</h3><p>Not every transaction in the old system is finished. Some still require action after go-live.</p><p>Examples include:</p><ul><li>Customer invoices that have not been fully collected.</li><li>Supplier invoices that remain unpaid.</li><li>Sales orders awaiting delivery.</li><li>Purchase orders with outstanding quantities.</li><li>Production orders that are still in progress.</li><li>Customer advances or supplier advances that need settlement.</li></ul><p>These records matter because the business must continue working on them in the new system. Their references, outstanding quantities, dates, amounts and related parties need careful mapping.</p><h3>D. Selected historical transactions</h3><p>Some historical data may be valuable for operational analysis, customer service, audit trails or management reporting. The business may choose to bring across selected periods or transaction categories.</p><p>The important word is <em>selected</em>. A historical record should have a clear reason to exist in the new environment. If users only need to look it up occasionally, a controlled archive may be more appropriate than recreating it as a live transaction.</p><h2 id="leave-behind">3. What can we leave behind?</h2><p>Leaving data behind does not mean deleting it or ignoring its importance. It means deciding that the information does not need to become an active record in the new ERP.</p><div class="def-rows"><div class="def-row"><div><h3>Duplicate records</h3></div><p>A customer may appear as “ABC Trading”, “ABC Trading LLC” and “A.B.C. Trading”. Before migration, the business needs to determine whether these are duplicates, separate legal entities or different branches. Similar checks apply to suppliers, products and contacts.</p></div><div class="def-row"><div><h3>Inactive and obsolete masters</h3></div><p>Old customer accounts, discontinued products and suppliers no longer used may not need to appear in the active working lists. Some may still need to be retained for historical reference, legal obligations or reporting.</p></div><div class="def-row"><div><h3>Completed transactions that are no longer operationally required</h3></div><p>Fully delivered sales orders, closed purchase orders and settled invoices from earlier periods may not need to be recreated as active transactions. Their historical details can remain accessible through a read-only legacy system, archive or approved reporting environment.</p></div><div class="def-row"><div><h3>Temporary and test records</h3></div><p>Old test customers, trial invoices, draft transactions, duplicate imports and abandoned records should be identified before migration. Bringing them forward can create confusion and undermine confidence in the new system.</p></div><div class="def-row"><div><h3>Unreliable or unexplained data</h3></div><p>Some records contain missing dates, invalid codes, incorrect units or balances that cannot be explained. These should not be silently imported. The business must decide whether they can be corrected, excluded, retained in an archive or escalated for investigation.</p></div></div><p><strong>Important distinction:</strong> leaving a record out of the new ERP does not automatically make it safe to delete. Retention requirements, audit needs, contractual obligations and applicable laws must be considered before any source data is removed.
+    </p><h2 id="cleaning">4. Clean the data before moving it</h2><p>Migration is an opportunity to improve data quality, but cleaning should be a planned activity rather than a last-minute spreadsheet exercise.</p><p>Consider a simple example from Gulfline Trading. The old system contains the following item records:</p><table class="has-labels"><thead><tr><th>Legacy code</th><th>Description</th><th>Issue identified</th><th>Proposed action</th></tr></thead><tbody><tr><td data-label="Legacy code">CBL-001</td><td data-label="Description">Copper Cable 2.5mm</td><td data-label="Issue identified">Approved active item</td><td data-label="Proposed action">Map to the new item master</td></tr><tr><td data-label="Legacy code">CBL-01</td><td data-label="Description">Copper Cable 2.5 MM</td><td data-label="Issue identified">Possible duplicate</td><td data-label="Proposed action">Confirm identity and merge mapping</td></tr><tr><td data-label="Legacy code">CBL-OLD</td><td data-label="Description">Old Copper Cable</td><td data-label="Issue identified">Discontinued product</td><td data-label="Proposed action">Archive unless required operationally</td></tr><tr><td data-label="Legacy code">TEST-004</td><td data-label="Description">Test Item</td><td data-label="Issue identified">Test record</td><td data-label="Proposed action">Exclude from active migration</td></tr></tbody></table><p>Simply importing all four rows would transfer the old system’s inconsistencies into the new one. The team needs to confirm which records represent the same product and whether historical transactions refer to the original codes.</p><h3>Common data-cleaning activities</h3><ul><li><strong>Deduplication:</strong> identify duplicate customers, suppliers, items and contacts.</li><li><strong>Standardisation:</strong> use consistent naming, address formats, units of measure and codes.</li><li><strong>Validation:</strong> check mandatory fields, tax details, currencies and linked records.</li><li><strong>Mapping:</strong> connect old codes, account heads and categories to their new equivalents.</li><li><strong>Exception handling:</strong> record missing or conflicting information and assign someone to resolve it.</li><li><strong>Traceability:</strong> retain source identifiers so imported records can be traced back to their original records.</li></ul><p>One important rule: do not overwrite or discard the original source data during cleaning. Keep an untouched export and maintain a separate cleaned migration dataset. This makes it possible to review decisions and investigate differences later.</p><h2 id="history">5. How much historical data should move?</h2><p>This is one of the most important decisions in an ERP replacement project. There is no universal number of years that every business should migrate.</p><p>The answer depends on why the business needs historical information, how much detail users require, the cost of migration, reporting expectations and applicable retention requirements.</p><h3>Option 1: Migrate operational data and opening positions</h3><p>The new ERP starts with approved master data, opening balances and transactions that remain open. Older completed transactions stay in the legacy system or a controlled archive.</p><p>This approach can simplify go-live, but users need a reliable way to retrieve older information when required.</p><h3>Option 2: Migrate selected historical periods</h3><p>The business brings across a defined period of transaction history, perhaps to support management comparisons, customer service or operational analysis.</p><p>The selected period should be justified by actual reporting needs. The team also needs to define which transaction details must be preserved and how they will be reconciled.</p><h3>Option 3: Migrate detailed transaction history</h3><p>Some businesses need extensive historical detail inside the new environment. This may be justified by complex reporting, audit, operational or regulatory requirements.</p><p>However, detailed historical migration can require substantial mapping, testing and reconciliation. It may also bring old master records and inconsistencies into the new system.</p><table class="has-labels"><thead><tr><th>Migration approach</th><th>What moves</th><th>What to consider</th></tr></thead><tbody><tr><td data-label="Migration approach">Opening position</td><td data-label="What moves">Masters, opening balances and open transactions</td><td data-label="What to consider">Efficient cutover, with older details retained elsewhere</td></tr><tr><td data-label="Migration approach">Selected history</td><td data-label="What moves">Opening position plus agreed historical periods</td><td data-label="What to consider">Requires clear period and reporting scope</td></tr><tr><td data-label="Migration approach">Detailed history</td><td data-label="What moves">Opening position and extensive transaction records</td><td data-label="What to consider">Greater effort for mapping, testing and reconciliation</td></tr></tbody></table><p>For many organisations, a practical approach is to keep the legacy system available in read-only form for historical reference while bringing the records required for current operations into the new ERP.</p><p>That archive should not be an informal collection of old spreadsheets. It needs controlled access, clear retention rules, backup arrangements and a documented retrieval process.</p><h2 id="ownership">6. Who owns the migration decisions?</h2><p>One of the biggest risks in ERP migration is assuming that the implementation team can decide what the business should keep, correct or remove.</p><p>The technical team can extract data, map fields, build import templates and run validation checks. But it cannot independently determine whether a customer is commercially active, whether an old invoice should be retained, or whether a stock balance is correct.</p><p>Those decisions need business ownership.</p><table class="has-labels"><thead><tr><th>Data area</th><th>Suggested business owner</th><th>Key responsibility</th></tr></thead><tbody><tr><td data-label="Data area">Customers and sales records</td><td data-label="Suggested business owner">Sales / Customer Service</td><td data-label="Key responsibility">Confirm customer identity, status and open orders</td></tr><tr><td data-label="Data area">Suppliers and purchase records</td><td data-label="Suggested business owner">Procurement</td><td data-label="Key responsibility">Validate supplier details, terms and open orders</td></tr><tr><td data-label="Data area">Items and warehouses</td><td data-label="Suggested business owner">Inventory / Warehouse</td><td data-label="Key responsibility">Confirm item codes, units, quantities and locations</td></tr><tr><td data-label="Data area">Receivables and payables</td><td data-label="Suggested business owner">Finance</td><td data-label="Key responsibility">Approve outstanding invoices and party balances</td></tr><tr><td data-label="Data area">General Ledger and opening balances</td><td data-label="Suggested business owner">Finance Controller</td><td data-label="Key responsibility">Approve account mapping and Trial Balance reconciliation</td></tr><tr><td data-label="Data area">Data extraction and import</td><td data-label="Suggested business owner">IT / ERP Implementation Team</td><td data-label="Key responsibility">Manage technical migration, mapping and validation logs</td></tr><tr><td data-label="Data area">Retention and access</td><td data-label="Suggested business owner">Management / Legal / Compliance</td><td data-label="Key responsibility">Confirm retention, archive access and policy requirements</td></tr></tbody></table><p>These roles may vary by company size. In a smaller organisation, one person may own several areas. What matters is that every data category has an identified decision-maker and an approval trail.</p><h3>Who decides what stays behind?</h3><p>The business should approve a migration scope document that records:</p><ul><li>Which data categories will be migrated.</li><li>Which historical periods will be included.</li><li>Which records will be archived rather than imported.</li><li>Which records will be excluded and why.</li><li>Who approved each decision.</li><li>How exceptions and unresolved data issues will be handled.</li></ul><p>This prevents a technical decision from accidentally becoming a financial, operational or compliance decision.</p><h2 id="cutover">7. Plan the cutover, test the migration and reconcile</h2><p>A successful migration is not proven by seeing records appear in the new ERP. It is proven by showing that the right records arrived, that important relationships remain intact and that the business can continue operating correctly.</p><div class="def-rows"><div class="def-row"><div><h3>Step 1: Agree on the cutover date</h3></div><p>Choose the date and time when the old system stops accepting normal transactions and the new ERP becomes the system of record. Define how transactions created around that point will be handled.</p></div><div class="def-row"><div><h3>Step 2: Freeze and extract the approved data</h3></div><p>Take the agreed source exports and preserve an untouched copy. Record extraction dates, filters, record counts and the source systems involved.</p></div><div class="def-row"><div><h3>Step 3: Clean and map</h3></div><p>Resolve duplicates, standardise fields, map legacy codes to new codes and document exceptions. Ensure that linked records such as invoices, customers, items and accounts can be matched correctly.</p></div><div class="def-row"><div><h3>Step 4: Run a test migration</h3></div><p>Import a representative sample or a full test dataset into a staging environment. Check the results with the business owners, not just the technical team.</p></div><div class="def-row"><div><h3>Step 5: Reconcile the results</h3></div><p>Compare the source and target records using agreed control totals and checks. For example:</p></div></div><ul><li>Customer and supplier record counts.</li><li>Outstanding receivables and payables by party.</li><li>Stock quantity and valuation by item and warehouse.</li><li>Bank and cash balances.</li><li>General Ledger and Trial Balance totals.</li><li>Open sales and purchase order quantities.</li></ul><h3>Step 6: Obtain business sign-off</h3><p>Each data owner should approve their area after reviewing the relevant reports. Unexplained differences should be investigated rather than hidden in a suspense or adjustment account.</p><h3>Step 7: Complete the final migration and monitor go-live</h3><p>After final extraction and import, validate the production environment and monitor the first days of operations. Keep a record of issues, corrections and approved changes.</p><p><strong>A migration is not complete when the import finishes.</strong> It is complete when the business can demonstrate that its opening position is correct, its important records are available and its teams can work confidently in the new system.
+    </p><h2 id="erpnext">8. How ERPNext supports a structured migration</h2><p>ERPNext provides tools and opening workflows that can support the transition from a legacy ERP. The migration design still needs to determine what should be imported, in which sequence and how the results will be verified.</p><h3>Data Import for master records</h3><p>ERPNext’s Data Import tool supports importing and updating records using CSV or Excel templates. It can be used for data such as customers, suppliers, items and other supported document types.</p><p>Templates, required fields, linked records and validation warnings should be reviewed before the import is run. The tool is not a substitute for cleansing or deciding which records belong in the new system.</p><p>Read the <a href="https://docs.frappe.io/erpnext/data-import" target="_blank" rel="noopener">ERPNext Data Import documentation</a>.</p><h3>Opening balances for the financial starting point</h3><p>ERPNext provides opening balance workflows for bringing forward approved balances. Depending on the data type, different methods may be required for outstanding invoices, stock, fixed assets, payments and other ledger balances.</p><p>These should be prepared from an approved cutover schedule and reconciled to the legacy system’s closing position.</p><p>See <a href="https://docs.frappe.io/erpnext/opening-balance" target="_blank" rel="noopener">Opening Balance in Accounts</a> and <a href="https://docs.frappe.io/erpnext/opening-and-closing" target="_blank" rel="noopener">Opening and Closing</a>.</p><h3>Opening invoices for outstanding receivables and payables</h3><p>Where invoice-level ageing and future settlement matter, the Opening Invoice Creation Tool can create opening sales and purchase invoices for outstanding balances. It preserves important references and dates for follow-up without recreating the entire historical sales or purchase workflow.</p><p>This distinction is important: an opening invoice is not the same as importing every historical invoice with its original item-level activity.</p><p>See the <a href="https://docs.frappe.io/erpnext/opening-invoice-creation-tool" target="_blank" rel="noopener">Opening Invoice Creation Tool documentation</a>.</p><h3>Reconciliation and controlled testing</h3><p>Migration should include trial imports, exception review and reconciliation reports. ERPNext’s import validation can identify issues with templates and records, but the business must still verify the resulting balances and operational relationships.</p><p>We recommend documenting the source file, migration batch, control totals, review status and approver for each major data category.</p><p><strong>Our implementation approach:</strong> use ERPNext’s import and opening tools where they fit the approved migration design, and define additional mapping, scripts or integration work only where the source data and business requirements call for it.
+    </p><h2>9. The old ERP still has a role after go-live</h2><p>When the new ERP becomes operational, the old system does not necessarily become irrelevant overnight.</p><p>It may still be needed to answer questions about historical transactions, investigate disputes, retrieve supporting documents or provide information for audits and management reviews.</p><p>A sensible transition plan defines:</p><ul><li>Who can access the legacy system after cutover.</li><li>Whether it will remain read-only.</li><li>How historical reports and attachments can be retrieved.</li><li>How long records must be retained.</li><li>How backups, security and access controls will be maintained.</li><li>When and under whose approval the old environment can be retired.</li></ul><p>For some businesses, an archive or reporting environment may be more practical than keeping the entire old ERP running indefinitely. The choice should be based on retrieval needs, cost, security and retention obligations.</p><h2>10. A practical ERP migration checklist</h2><p>Before approving the final migration scope, we recommend confirming the following with the relevant business owners.</p><ul><li><strong>Scope:</strong> Is there an approved list of data categories and historical periods to migrate?</li><li><strong>Master data:</strong> Have customers, suppliers, items and other core records been reviewed?</li><li><strong>Duplicates:</strong> Have duplicate and obsolete records been identified and resolved?</li><li><strong>Mapping:</strong> Are legacy codes, accounts, units and categories mapped to the new system?</li><li><strong>Opening position:</strong> Are balances and open transactions based on an approved cutover schedule?</li><li><strong>History:</strong> Is there a documented decision about which historical transactions move and which are archived?</li><li><strong>Retention:</strong> Have legal, tax, audit and contractual retention requirements been considered?</li><li><strong>Ownership:</strong> Does each data category have a named business approver?</li><li><strong>Testing:</strong> Has a test migration been completed and reviewed?</li><li><strong>Reconciliation:</strong> Do the source and target control totals agree?</li><li><strong>Cutover:</strong> Is there a documented final extraction, import and go-live plan?</li><li><strong>Archive access:</strong> Can authorised employees retrieve historical information after the old ERP is retired?</li></ul><h2>11. A better ERP starts with better migration decisions</h2><p>Gulfline Trading’s migration is not successful because every old record appears in its new ERP. It is successful because the company knows which customer and supplier records are valid, which stock and financial balances are correct, which open transactions need attention and where older history can be found.</p><p>The business has also assigned people to approve those decisions. That is what turns data migration from a technical exercise into a controlled business transition.</p><p>Replacing an ERP is an opportunity to simplify the information environment, improve data quality and establish clearer ownership. The goal is not to carry the past forward unchanged. It is to preserve what matters while giving the business a cleaner foundation for the future.</p><h2 id="faqs">Frequently asked questions</h2><details><summary>Should we migrate all historical data when replacing an ERP?</summary><p>Not necessarily. The business should identify which historical records are needed for operations, reporting, audit and compliance. Older information may be retained in a controlled read-only archive instead of being recreated as live transactions in the new ERP.</p></details><details><summary>What data should be migrated first?</summary><p>The migration sequence depends on the target system and its dependencies. Typically, the team prepares core configuration and master data before loading opening balances and open transactions. The exact sequence should be tested against the approved migration design.</p></details><details><summary>Who is responsible for data cleansing?</summary><p>The implementation team can help extract, profile, map and technically clean data. Business owners must confirm whether records are valid, duplicated, obsolete or accurate. Finance, procurement, sales and warehouse teams should approve their respective data areas.</p></details><details><summary>Can we keep the old ERP after implementing a new one?</summary><p>Yes, where the business has a suitable access, security, backup and retention plan. A read-only legacy environment or controlled archive can help authorised users retrieve historical information after go-live.</p></details><details><summary>Can ERPNext import data from another ERP?</summary><p>ERPNext’s Data Import tool supports CSV and Excel templates for supported records. The source data must still be mapped, cleaned and validated. More complex migrations may require additional scripts, integrations or controlled opening workflows.</p></details><details><summary>How do we know whether the migration is accurate?</summary><p>Run test migrations and compare agreed control totals between the old and new systems. Validate the Trial Balance, receivables, payables, stock, bank balances and open transactions. Obtain sign-off from the relevant business owners before final cutover.</p></details><h2>Planning to replace your ERP?</h2><p>Before moving data, make sure you know what the business needs to retain, what should become part of the new system and who will approve the results. Craft Interactive helps businesses plan ERP transitions around their processes, data requirements and operational priorities.</p><p>Let’s discuss your current system, migration scope and the right path to a controlled ERP transition.</p><p><a href="../contact.html">Talk to Craft Interactive</a></p><h2>Further reading</h2><ul><li><a href="https://docs.frappe.io/erpnext/data-import" target="_blank" rel="noopener">ERPNext: Data Import</a></li><li><a href="https://docs.frappe.io/erpnext/opening-balance" target="_blank" rel="noopener">ERPNext: Opening Balance in Accounts</a></li><li><a href="https://docs.frappe.io/erpnext/opening-and-closing" target="_blank" rel="noopener">ERPNext: Opening and Closing</a></li><li><a href="https://docs.frappe.io/erpnext/opening-invoice-creation-tool" target="_blank" rel="noopener">ERPNext: Opening Invoice Creation Tool</a></li></ul>
+      
+    </article>
+  </section>
+
+  <section phx-r class="container-x gap-section">
+    <div phx-r id="talk" class="form-panel grid gap-10 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] scroll-mt-28">
+  <div>
+    <p class="eyebrow">Free consultation</p>
+    <h2 class="t-3 mt-3 max-w-[18ch]">Talk to a consultant</h2>
+    <p class="t-body mt-4 max-w-[34ch]">
+      A certified consultant calls you back within one business day.
+    </p>
+  </div>
+  <form action="https://craftinteractive.ae/leads" method="post" class="grid gap-3.5 sm:grid-cols-2">
+    <input type="hidden" name="_csrf_token" value="Jy9UGDwCGgIkCwIGM3oFPS49JiQbCiodtM0SWKivKoDhD2lWDVCSw9FW">
+    <input type="hidden" name="lead[kind]" value="consultant">
+    <input type="hidden" name="lead[source_path]" value="/blog/erp-data-migration">
+    <input type="hidden" name="t" value="SFMyNTY.g2gDYmsW8HxuBgDoZJtRogFiAAFRgA.RiivH06tqFMetdv6sd-KZzuhyikmrRodXWEre2Wj8fY">
+    <div class="hp-field" aria-hidden="true">
+      <label for="cp-website-url">Leave empty</label>
+      <input id="cp-website-url" type="text" name="website_url" tabindex="-1" autocomplete="off">
+    </div>
+    <div class="field">
+      <label for="cp-name">Full name</label>
+      <input id="cp-name" name="lead[name]" required autocomplete="name">
+    </div>
+    <div class="field">
+      <label for="cp-email">Work email</label>
+      <input id="cp-email" type="email" name="lead[email]" required autocomplete="email">
+    </div>
+    <div class="field">
+      <label for="cp-phone">Phone</label>
+      <input id="cp-phone" type="tel" name="lead[phone]" autocomplete="tel" placeholder="+971">
+    </div>
+    <div class="field">
+      <label for="cp-company">Company</label>
+      <input id="cp-company" name="lead[company]" autocomplete="organization">
+    </div>
+    <div class="sm:col-span-2 flex flex-wrap items-center gap-x-5 gap-y-3 mt-2">
+      <button type="submit" class="button-primary wpforms-submit">Request a call</button>
+      <p class="text-[13px] text-muted">
+        We only use your details to reply. <a href="../privacy.html" class="underline">Privacy</a>
+      </p>
+    </div>
+  </form>
+</div>
+  </section>
+
+  
+
+  <section phx-r class="container-x gap-section">
+
+    <div phx-r class="section-head " data-rise>
+  <div>
+    
+    <h2 class="t-2">More articles</h2>
+    
+  </div>
+  <div class="shrink-0">
+        <a phx-r href="../blog.html" class="button-soft has-arrow">View all</a>
+      </div>
+</div>
+
+        <div class="mt-12">
+          <div phx-r class="rows-hover">
+  <a href="erp-data-migration-what-to-migrate.html" class="link-row group !py-5">
+    <span class="flex items-center gap-5 min-w-0">
+      <span class="frame w-28 sm:w-40 aspect-[16/10] shrink-0 !rounded-[12px]">
+        <img phx-r src="../media/stock/erp-dashboards-two-men-shop-checking-stock-tablet-1000.webp" srcset="media/stock/erp-dashboards-two-men-shop-checking-stock-tablet-1000.webp 1000w, /media/stock/erp-dashboards-two-men-shop-checking-stock-tablet.webp 2000w" sizes="160px" alt="Two men in a shop checking stock on a tablet" loading="lazy" decoding="async" class="is-stock ">
+
+      </span>
+      <span class="grid gap-1.5 min-w-0">
+        <span class="row-title line-clamp-2">ERP data migration</span>
+        <span class="row-text">
+          <span>
+            ERP guides · 
+          </span>
+          <span>
+            October 30, 2026
+          </span>
+        </span>
+      </span>
+    </span>
+    <span phx-r class="hero-arrow-right arrow size-5 shrink-0 hidden sm:block"></span>
+  </a><a href="erpnext-data-migration-in-the-uae.html" class="link-row group !py-5">
+    <span class="flex items-center gap-5 min-w-0">
+      <span class="frame w-28 sm:w-40 aspect-[16/10] shrink-0 !rounded-[12px]">
+        <img phx-r src="../media/stock/finance-accounting-person-pointing-printed-financial-charts-beside-1000.webp" srcset="media/stock/finance-accounting-person-pointing-printed-financial-charts-beside-1000.webp 1000w, /media/stock/finance-accounting-person-pointing-printed-financial-charts-beside.webp 2000w" sizes="160px" alt="Person pointing at printed financial charts beside a calculator" loading="lazy" decoding="async" class="is-stock ">
+
+      </span>
+      <span class="grid gap-1.5 min-w-0">
+        <span class="row-title line-clamp-2">ERPNext data migration in the UAE</span>
+        <span class="row-text">
+          <span>
+            ERPNext · 
+          </span>
+          <span>
+            September 15, 2026
+          </span>
+        </span>
+      </span>
+    </span>
+    <span phx-r class="hero-arrow-right arrow size-5 shrink-0 hidden sm:block"></span>
+  </a><a href="tallyprime-vs-erpnext-when-to-upgrade-to-erp.html" class="link-row group !py-5">
+    <span class="flex items-center gap-5 min-w-0">
+      <span class="frame w-28 sm:w-40 aspect-[16/10] shrink-0 !rounded-[12px]">
+        <img phx-r src="../media/stock/finance-accounting-person-reviewing-charts-tablet-next-calculator-1000.webp" srcset="media/stock/finance-accounting-person-reviewing-charts-tablet-next-calculator-1000.webp 1000w, /media/stock/finance-accounting-person-reviewing-charts-tablet-next-calculator.webp 2000w" sizes="160px" alt="Person reviewing charts on a tablet next to a calculator" loading="lazy" decoding="async" class="is-stock ">
+
+      </span>
+      <span class="grid gap-1.5 min-w-0">
+        <span class="row-title line-clamp-2">TallyPrime vs ERPNext: When Should a Business Move Beyond Accounting Software?</span>
+        <span class="row-text">
+          <span>
+            Accounting · 
+          </span>
+          <span>
+            November 20, 2026
+          </span>
+        </span>
+      </span>
+    </span>
+    <span phx-r class="hero-arrow-right arrow size-5 shrink-0 hidden sm:block"></span>
+  </a><a href="oracle-netsuite-to-erpnext-migration.html" class="link-row group !py-5">
+    <span class="flex items-center gap-5 min-w-0">
+      <span class="frame w-28 sm:w-40 aspect-[16/10] shrink-0 !rounded-[12px]">
+        <img phx-r src="../media/stock/dubai-business-dubai-skyline-burj-khalifa-clear-day-1000.webp" srcset="media/stock/dubai-business-dubai-skyline-burj-khalifa-clear-day-1000.webp 1000w, /media/stock/dubai-business-dubai-skyline-burj-khalifa-clear-day.webp 2000w" sizes="160px" alt="Dubai skyline with Burj Khalifa on a clear day" loading="lazy" decoding="async" class="is-stock ">
+
+      </span>
+      <span class="grid gap-1.5 min-w-0">
+        <span class="row-title line-clamp-2">Oracle NetSuite to ERPNext Migration</span>
+        <span class="row-text">
+          <span>
+            ERPNext · 
+          </span>
+          <span>
+            August 18, 2026
+          </span>
+        </span>
+      </span>
+    </span>
+    <span phx-r class="hero-arrow-right arrow size-5 shrink-0 hidden sm:block"></span>
+  </a>
+</div>
+        </div>
+
+  </section>
+
+  
+  <section phx-r class="cta-wrap cta-v-center">
+  
+      <div class="container-x cta-close" data-rise>
+        <h2 class="t-1">See what your business looks like when every team works from one system</h2>
+        <p class="t-lede mt-7">A 45-minute ERPNext demo built around your own processes, run by a certified consultant.</p>
+        <div class="mt-10 flex flex-wrap justify-center gap-2">
+          <a href="../erpnext/demo.html" class="button-primary">Book an ERPNext demo</a>
+          <a href="../contact.html" class="button-soft has-arrow">
+            Talk to a consultant
+          </a>
+        </div>
+      </div>
+  
+</section>
+
+  </main>
+</div>
+<footer phx-r class="site-footer is-reveal">
+  <div class="container-x pt-20 lg:pt-20">
+    <div class="grid gap-14 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,2.2fr)]">
+      <div>
+        <a href="../index.html" class="logo-plate" aria-label="Craft Interactive home"><img phx-r src="../images/craft-logo.png" alt="Craft Interactive" width="226" height="43" class="logo w-auto select-none h-[22px]"></a>
+        <p class="foot-meta mt-6 max-w-[26ch] !text-[15px] leading-snug">
+          ERPNext Gold Partner in the UAE. Implementation, customisation, migration and support since 2017.
+        </p>
+        <ul class="mt-8 grid gap-2.5">
+          <li><a href="tel:+97145801123">+971 4 580 1123</a></li>
+          <li><a href="mailto:hello@craftinteractive.ae">hello@craftinteractive.ae</a></li>
+          <li>
+            <a href="https://wa.me/971562598881" rel="noopener" target="_blank">WhatsApp</a>
+          </li>
+        </ul>
+      </div>
+      <div class="grid gap-10 grid-cols-2 sm:grid-cols-3 lg:grid-cols-5">
+        <div>
+          <h3>ERPNext</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../erpnext.html">Overview</a></li><li><a href="../erpnext/implementation.html">Implementation</a></li><li><a href="../erpnext/customization.html">Customization</a></li><li><a href="../erpnext/migration.html">Migration</a></li><li><a href="../erpnext/hosting.html">Hosting</a></li><li><a href="../erpnext/health-check.html">Health check</a></li><li><a href="../erpnext/ai.html">AI for ERPNext</a></li><li><a href="../erpnext/pricing.html">Pricing</a></li>
+          </ul>
+        </div><div>
+          <h3>Industries</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../industries/trading.html">Trading</a></li><li><a href="../industries/manufacturing.html">Manufacturing</a></li><li><a href="../industries/construction.html">Construction</a></li><li><a href="../industries/healthcare.html">Healthcare</a></li><li><a href="../industries.html">All industries</a></li>
+          </ul>
+        </div><div>
+          <h3>Products</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../products/nexgpos.html">NexGPOS</a></li><li><a href="../products/one-system.html">ONE SYSTEM</a></li><li><a href="../products/properle.html">ProperLE</a></li><li><a href="../products/complyle.html">ComplyLE</a></li>
+          </ul>
+        </div><div>
+          <h3>Learn</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../learn.html">ERP Compass</a></li><li><a href="../learn/start5c9a.html">ERP essentials</a></li><li><a href="../learn/start46a8.html">Module tour</a></li><li><a href="../learn/start54bf.html">Requirements builder</a></li><li><a href="../erp-readiness.html">Readiness check</a></li><li><a href="../tools.html">Free tax tools</a></li>
+          </ul>
+        </div><div>
+          <h3>Company</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../about.html">About us</a></li><li><a href="../case-studies.html">Case studies</a></li><li><a href="../customers.html">Customers</a></li><li><a href="../careers.html">Careers</a></li><li><a href="../blog.html">Blog</a></li><li><a href="../locations.html">Locations</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="mt-12 grid gap-6 md:grid-cols-3 foot-meta leading-relaxed">
+      <p>
+        <b class="font-semibold text-white">Dubai</b><br>Office 204, Bin Khedia Building, Sheikh Rashid Road, Al Garhoud, Dubai, UAE
+      </p><p>
+        <b class="font-semibold text-white">Abu Dhabi</b><br>Office A33, Khalidiya Tower A, Abu Dhabi, UAE
+      </p><p>
+        <b class="font-semibold text-white">Kozhikode, India</b><br>F5-6, FCC Building, Mavoor Road, Arayedathpalam, Kozhikode 673 016, Kerala · +91 98464 99464
+      </p>
+    </div>
+    <div class="mt-10 flex flex-col md:flex-row gap-4 justify-between foot-meta">
+      <p>© 2026 Craft Interactive Technology LLC.</p>
+      <div class="flex flex-wrap gap-6">
+        <a href="../privacy.html">Privacy</a>
+        <a href="../credits.html">Photo credits</a>
+        <a href="https://www.linkedin.com/company/craft-interactive-technology" rel="noopener" target="_blank">LinkedIn</a>
+        <a href="https://www.facebook.com/craftinteractivetechnology/" rel="noopener" target="_blank">Facebook</a>
+      </div>
+    </div>
+  </div>
+  <p id="footer-wordmark" class="wordmark" aria-hidden="true" data-wordmark phx-update="ignore">
+    Craft Interactive
+  </p>
+</footer>
+<details phx-r class="wa-float">
+  <summary aria-label="Chat with us on WhatsApp">
+    <span class="wa-icon"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.04 3C8.86 3 3.02 8.83 3.02 16c0 2.3.6 4.53 1.74 6.5L3 29l6.68-1.74A13 13 0 0 0 16.04 29C23.2 29 29.05 23.17 29.05 16S23.2 3 16.04 3Zm0 23.8c-2 0-3.94-.53-5.64-1.54l-.4-.24-3.96 1.03 1.06-3.86-.26-.4a10.75 10.75 0 0 1-1.65-5.78c0-5.96 4.86-10.8 10.85-10.8 5.98 0 10.84 4.84 10.84 10.8 0 5.95-4.86 10.8-10.84 10.8Zm5.95-8.09c-.33-.16-1.93-.95-2.23-1.06-.3-.11-.52-.16-.73.16-.22.33-.84 1.06-1.03 1.27-.19.22-.38.25-.71.08-.33-.16-1.38-.5-2.63-1.62a9.86 9.86 0 0 1-1.82-2.26c-.19-.33-.02-.5.14-.67.15-.15.33-.38.49-.57.17-.19.22-.33.33-.54.11-.22.05-.41-.03-.57-.08-.16-.73-1.76-1-2.41-.27-.64-.54-.55-.73-.56h-.63c-.22 0-.57.08-.87.41-.3.33-1.14 1.11-1.14 2.71s1.17 3.15 1.33 3.36c.16.22 2.3 3.5 5.56 4.91.78.33 1.39.53 1.86.68.78.25 1.49.21 2.05.13.63-.09 1.93-.79 2.2-1.55.27-.76.27-1.41.19-1.55-.08-.13-.3-.22-.63-.38Z"></path></svg></span>
+  </summary>
+  <div class="wa-card" role="dialog" aria-label="Start a conversation on WhatsApp">
+    <div class="wa-card-head">
+      <b>Start a conversation</b>
+      <span>Hi! Click below to chat with us on WhatsApp.</span>
+    </div>
+    <a href="https://wa.me/971562598881" target="_blank" rel="noopener" class="wa-account">
+      <span class="wa-avatar"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.04 3C8.86 3 3.02 8.83 3.02 16c0 2.3.6 4.53 1.74 6.5L3 29l6.68-1.74A13 13 0 0 0 16.04 29C23.2 29 29.05 23.17 29.05 16S23.2 3 16.04 3Zm0 23.8c-2 0-3.94-.53-5.64-1.54l-.4-.24-3.96 1.03 1.06-3.86-.26-.4a10.75 10.75 0 0 1-1.65-5.78c0-5.96 4.86-10.8 10.85-10.8 5.98 0 10.84 4.84 10.84 10.8 0 5.95-4.86 10.8-10.84 10.8Zm5.95-8.09c-.33-.16-1.93-.95-2.23-1.06-.3-.11-.52-.16-.73.16-.22.33-.84 1.06-1.03 1.27-.19.22-.38.25-.71.08-.33-.16-1.38-.5-2.63-1.62a9.86 9.86 0 0 1-1.82-2.26c-.19-.33-.02-.5.14-.67.15-.15.33-.38.49-.57.17-.19.22-.33.33-.54.11-.22.05-.41-.03-.57-.08-.16-.73-1.76-1-2.41-.27-.64-.54-.55-.73-.56h-.63c-.22 0-.57.08-.87.41-.3.33-1.14 1.11-1.14 2.71s1.17 3.15 1.33 3.36c.16.22 2.3 3.5 5.56 4.91.78.33 1.39.53 1.86.68.78.25 1.49.21 2.05.13.63-.09 1.93-.79 2.2-1.55.27-.76.27-1.41.19-1.55-.08-.13-.3-.22-.63-.38Z"></path></svg></span>
+      <span class="grid">
+        <b>Craft Interactive</b>
+        <span>Sales &amp; Support · +971 56 259 8881</span>
+      </span>
+    </a>
+  </div>
+</details>
+<div phx-r id="flash-group" aria-live="polite">
+  
+  
+
+  <div phx-r id="client-error" phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;key&quot;:&quot;error&quot;},&quot;event&quot;:&quot;lv:clear-flash&quot;}],[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}]]" role="alert" class="toast toast-top toast-end z-50" hidden phx-connected="[[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}],[&quot;set_attr&quot;,{&quot;attr&quot;:[&quot;hidden&quot;,&quot;&quot;]}]]" phx-disconnected="[[&quot;show&quot;,{&quot;time&quot;:300,&quot;to&quot;:&quot;.phx-client-error #client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-out&quot;,&quot;duration-300&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;]]}],[&quot;remove_attr&quot;,{&quot;attr&quot;:&quot;hidden&quot;,&quot;to&quot;:&quot;.phx-client-error #client-error&quot;}]]">
+  <div class="alert w-80 sm:w-96 max-w-80 sm:max-w-96 text-wrap alert-error">
+    
+    <span phx-r class="hero-exclamation-circle size-5 shrink-0"></span>
+    <div>
+      <p class="font-semibold">We can&#39;t find the internet</p>
+      <p>
+    Attempting to reconnect
+    <span phx-r class="hero-arrow-path ml-1 size-3 motion-safe:animate-spin"></span>
+  </p>
+    </div>
+    <div class="flex-1"></div>
+    <button type="button" class="group self-start cursor-pointer" aria-label="close">
+      <span phx-r class="hero-x-mark size-5 opacity-40 group-hover:opacity-70"></span>
+    </button>
+  </div>
+</div>
+
+  <div phx-r id="server-error" phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;key&quot;:&quot;error&quot;},&quot;event&quot;:&quot;lv:clear-flash&quot;}],[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}]]" role="alert" class="toast toast-top toast-end z-50" hidden phx-connected="[[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}],[&quot;set_attr&quot;,{&quot;attr&quot;:[&quot;hidden&quot;,&quot;&quot;]}]]" phx-disconnected="[[&quot;show&quot;,{&quot;time&quot;:300,&quot;to&quot;:&quot;.phx-server-error #server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-out&quot;,&quot;duration-300&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;]]}],[&quot;remove_attr&quot;,{&quot;attr&quot;:&quot;hidden&quot;,&quot;to&quot;:&quot;.phx-server-error #server-error&quot;}]]">
+  <div class="alert w-80 sm:w-96 max-w-80 sm:max-w-96 text-wrap alert-error">
+    
+    <span phx-r class="hero-exclamation-circle size-5 shrink-0"></span>
+    <div>
+      <p class="font-semibold">Something went wrong!</p>
+      <p>
+    Attempting to reconnect
+    <span phx-r class="hero-arrow-path ml-1 size-3 motion-safe:animate-spin"></span>
+  </p>
+    </div>
+    <div class="flex-1"></div>
+    <button type="button" class="group self-start cursor-pointer" aria-label="close">
+      <span phx-r class="hero-x-mark size-5 opacity-40 group-hover:opacity-70"></span>
+    </button>
+  </div>
+</div>
+</div>
+  </body>
+
+<!-- Mirrored from craftinteractive.ae/blog/erp-data-migration by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 07 Dec 2026 17:46:19 GMT -->
+</html>

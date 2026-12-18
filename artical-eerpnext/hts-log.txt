@@ -1,0 +1,13 @@
+HTTrack3.49-5 launched on Mon, 07 Dec 2026 17:33:02 at https://craftinteractive.ae/ +https://craftinteractive.ae/*
+(httrack https://craftinteractive.ae/ -O ./artical-eerpnext +https://craftinteractive.ae/* -%v )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+17:46:35	Warning: 	Moved Permanently for https://craftinteractive.ae/erpnext/best-erp-software-in-abu-dhabi/
+17:46:35	Warning: 	File has moved from https://craftinteractive.ae/erpnext/best-erp-software-in-abu-dhabi/ to /erpnext
+
+HTTrack Website Copier/3.49-5 mirror complete in 15 minutes 57 seconds : 953 links scanned, 951 files written (64599308 bytes overall) [42773980 bytes received at 44695 bytes/sec], 28329244 bytes transferred using HTTP compression in 469 files, ratio 21%, 53.2 requests per connection
+(No errors, 2 warnings, 0 messages)

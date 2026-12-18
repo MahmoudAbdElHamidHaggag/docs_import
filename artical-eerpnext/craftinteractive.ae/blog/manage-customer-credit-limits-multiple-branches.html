@@ -1,0 +1,861 @@
+<!DOCTYPE html>
+<html phx-r lang="en">
+  
+<!-- Mirrored from craftinteractive.ae/blog/manage-customer-credit-limits-multiple-branches by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 07 Dec 2026 17:42:27 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="csrf-token" content="IAceCDsoCQYIUDZfByULMiceCSMZaVk4sezCPazrg4p1pmbXMulTuZ5r">
+    <script>
+      document.documentElement.classList.add("js")
+    </script>
+
+    <title>How to Manage Customer Credit Limits Across Multiple Branches</title>
+    <meta name="description" content="Learn how to manage customer credit limits across multiple branches, monitor consolidated exposure, control overdue accounts and prevent excess credit using ERP.">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="canonical" href="manage-customer-credit-limits-multiple-branches.html">
+    <meta property="og:locale" content="en_GB">
+    <meta property="og:site_name" content="Craft Interactive">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="How to Manage Customer Credit Limits Across Multiple Branches">
+    <meta property="og:description" content="Learn how to manage customer credit limits across multiple branches, monitor consolidated exposure, control overdue accounts and prevent excess credit using ERP.">
+    <meta property="og:url" content="https://craftinteractive.ae/blog/manage-customer-credit-limits-multiple-branches">
+    <meta property="og:image" content="https://craftinteractive.ae/wp-content/uploads/craft/2026/12/customer-credit-limits-multiple-branches-erp-e9eec4.webp">
+    <meta property="article:published_time" content="2026-12-04T05:00:14Z">
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@interactive_llc">
+    <meta name="ga4-id" content="G-YEJD1QXS1N">
+    <meta name="gtm-ids" content="GTM-WDVMHHL,GTM-KC745299">
+    <link rel="icon" href="../wp-content/uploads/2024/01/favicon.png" sizes="32x32">
+    <link rel="apple-touch-icon" href="../wp-content/uploads/2024/01/favicon.png">
+    <link rel="alternate" type="application/rss+xml" title="Craft Interactive blog" href="feed.xml">
+    <link rel="preload" href="../fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link phx-track-static rel="stylesheet" href="../assets/css/app-ed244cbe6f5b694e370d7f3688901a9024ad.css">
+    
+    <script defer phx-track-static type="text/javascript" src="../assets/js/app-3143a9c4241a40d0eb10b75fbce6d38624ad.js">
+    </script>
+    <script type="application/ld+json">
+{"@context":"https://schema.org","@id":"https://craftinteractive.ae/#organization","@type":"Organization","address":{"@type":"PostalAddress","addressCountry":"AE","addressLocality":"Dubai","streetAddress":"Office 204, Bin Khedia Building, Sheikh Rashid Road, Al Garhoud"},"email":"hello@craftinteractive.ae","legalName":"Craft Interactive Technology LLC","logo":"https://craftinteractive.ae/images/craft-logo.png","name":"Craft Interactive","sameAs":["https://www.linkedin.com/company/craft-interactive-technology","https://www.facebook.com/craftinteractivetechnology/"],"telephone":"+971 4 580 1123","url":"https://craftinteractive.ae/"}
+    </script>
+
+      <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://craftinteractive.ae/","name":"Home","position":1},{"@type":"ListItem","item":"https://craftinteractive.ae/blog","name":"Blog","position":2},{"@type":"ListItem","name":"How to Manage Customer Credit Limits Across Multiple Branches","position":3}]}
+      </script>
+
+      <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Organization","name":"Craft Interactive","url":"https://craftinteractive.ae/"},"datePublished":"2026-12-04T05:00:14Z","description":"Learn how to manage customer credit limits across multiple branches, monitor consolidated exposure, control overdue accounts and prevent excess credit using ERP.","headline":"How to Manage Customer Credit Limits Across Multiple Branches","image":"https://craftinteractive.ae/wp-content/uploads/craft/2026/12/customer-credit-limits-multiple-branches-erp-e9eec4.webp","mainEntityOfPage":"https://craftinteractive.ae/blog/manage-customer-credit-limits-multiple-branches","publisher":{"@id":"https://craftinteractive.ae/#organization"}}
+      </script>
+
+      <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"If all branches operate under the same legal company and the business has approved one shared credit facility, the credit policy should generally treat it as one customer limit across those branches. The ERP setup should support the intended control and reporting model."},"name":"Should a customer have one credit limit across all branches?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"A business may allocate internal credit authority to individual branches, but branch allocations should be controlled against the customer's total approved facility. Branch-specific credit enforcement may require additional configuration or customisation, depending on the ERP system."},"name":"Can each branch have its own credit limit for the same customer?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Yes. ERPNext supports customer credit limits with company-specific configuration, Customer Group limits and Company fallback limits. Credit validation behaviour depends on the configuration and the transaction being submitted."},"name":"Can ERPNext manage customer credit limits?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Standard ERPNext credit-limit configuration is based on Customer, Customer Group and Company. It does not automatically provide a separate credit-limit field for every operational branch within the same company. Branch-specific allocations, validations and dashboards may require additional configuration or custom development."},"name":"Does ERPNext support branch-specific credit limits by default?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Yes. ERPNext allows credit-limit rows for different Companies on the Customer record. This is useful when the customer trades with multiple legal entities, each maintaining its own credit facility."},"name":"Can the same customer have different limits in different companies?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Branch reporting can be designed using the appropriate transaction identifiers, such as warehouses, cost centers, accounting dimensions or custom branch fields. The exact report depends on how the business records branch transactions."},"name":"Can management see customer outstanding balances by branch?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"That depends on the business's credit policy. Checking credit at Sales Order stage helps control new commitments, while checking primarily at invoicing may be appropriate for some workflows. The business should understand the implications of bypassing Sales Order checks."},"name":"Should Sales Orders consume the customer's credit limit?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"The overdue policy should be consistent across the organisation. Branches should not continue extending credit independently when the customer has overdue balances elsewhere, unless an authorised exception has been approved."},"name":"How should overdue customers be handled across branches?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"The biggest risk is fragmented visibility. Each branch may believe it is operating within acceptable limits while the total customer exposure across the organisation exceeds the approved credit facility."},"name":"What is the biggest risk of managing customer credit separately by branch?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"ERPNext can apply credit-limit validation to controlled sales transactions. The exact behaviour depends on the applicable credit-limit configuration, outstanding exposure, Sales Order bypass settings and authorised exception roles."},"name":"Can ERPNext block new orders when a customer exceeds their limit?"}]}
+      </script>
+
+  </head>
+  <body class="site">
+    <a phx-r href="#main" class="skip-link">Skip to content</a>
+<div phx-r class="page-sheet">
+  <header phx-r class="site-header" id="site-header">
+  <div class="container-x bar">
+    <div class="left">
+      <a href="../index.html" class="shrink-0" aria-label="Craft Interactive home">
+        <img phx-r src="../images/craft-logo.png" alt="Craft Interactive" width="226" height="43" class="logo w-auto select-none h-[24px] lg:h-[27px]">
+      </a>
+      <nav class="main-nav hidden lg:flex " aria-label="Main">
+        <div class="nav-item">
+          <a href="../erpnext.html" class="nav-trigger ">
+            ERPNext
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">ERPNext</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-2">
+                  <a href="../erpnext.html" class="mega-link">
+                    <b>ERPNext overview</b>
+                    <span class="d">The open-source ERP we implement</span>
+                  </a><a href="../how-erpnext-works.html" class="mega-link">
+                    <b>How it works</b>
+                    <span class="d">Watch a company run itself, in 3D</span>
+                  </a><a href="../erpnext/implementation.html" class="mega-link">
+                    <b>Implementation</b>
+                    <span class="d">Discovery to go-live, run by certified consultants</span>
+                  </a><a href="../erpnext/customization.html" class="mega-link">
+                    <b>Customization</b>
+                    <span class="d">Workflows, reports and apps around your process</span>
+                  </a><a href="../erpnext/migration.html" class="mega-link">
+                    <b>Migration</b>
+                    <span class="d">Move from Tally, QuickBooks, SAP or spreadsheets</span>
+                  </a><a href="../erpnext/hosting.html" class="mega-link">
+                    <b>Hosting</b>
+                    <span class="d">Managed cloud with backups and monitoring</span>
+                  </a><a href="../erpnext/health-check.html" class="mega-link">
+                    <b>Health check</b>
+                    <span class="d">A written review of the ERPNext you already have</span>
+                  </a><a href="../erpnext/ai.html" class="mega-link">
+                    <b>AI for ERPNext</b>
+                    <span class="d">Documents read into entries, questions in plain words</span>
+                  </a><a href="../erpnext/pricing.html" class="mega-link">
+                    <b>Pricing</b>
+                    <span class="d">What an ERPNext project really costs</span>
+                  </a><a href="../erpnext/why-erpnext.html" class="mega-link">
+                    <b>Why ERPNext</b>
+                    <span class="d">How it compares with other ERP systems</span>
+                  </a>
+                </div>
+                <a phx-r href="../erpnext/demo.html" class="mega-feature">
+  <span>
+    <b>Book an ERPNext demo</b>
+    <span>A live walkthrough built around your business</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../industries.html" class="nav-trigger ">
+            Industries
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Industries</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-3">
+                  <a href="../industries/trading.html" class="mega-link">
+                    <b>Trading</b>
+                    
+                  </a><a href="../industries/distribution.html" class="mega-link">
+                    <b>Distribution</b>
+                    
+                  </a><a href="../industries/wholesale-retail.html" class="mega-link">
+                    <b>Wholesale &amp; retail</b>
+                    
+                  </a><a href="../industries/manufacturing.html" class="mega-link">
+                    <b>Manufacturing</b>
+                    
+                  </a><a href="../industries/construction.html" class="mega-link">
+                    <b>Construction</b>
+                    
+                  </a><a href="../industries/engineering.html" class="mega-link">
+                    <b>Engineering</b>
+                    
+                  </a><a href="../industries/oil-gas.html" class="mega-link">
+                    <b>Oil &amp; gas</b>
+                    
+                  </a><a href="../industries/energy-electrical.html" class="mega-link">
+                    <b>Energy &amp; electrical</b>
+                    
+                  </a><a href="../industries/healthcare.html" class="mega-link">
+                    <b>Healthcare</b>
+                    
+                  </a><a href="../industries/food.html" class="mega-link">
+                    <b>Food</b>
+                    
+                  </a><a href="../industries/bakery.html" class="mega-link">
+                    <b>Bakery</b>
+                    
+                  </a><a href="../industries/fmcg.html" class="mega-link">
+                    <b>FMCG</b>
+                    
+                  </a><a href="../industries/facilities-management.html" class="mega-link">
+                    <b>Facilities management</b>
+                    
+                  </a><a href="../industries/education.html" class="mega-link">
+                    <b>Education</b>
+                    
+                  </a><a href="../industries/financial-services.html" class="mega-link">
+                    <b>Financial services</b>
+                    
+                  </a><a href="../industries/fintech.html" class="mega-link">
+                    <b>Fintech</b>
+                    
+                  </a><a href="../industries/accounting-firms.html" class="mega-link">
+                    <b>Accounting firms</b>
+                    
+                  </a><a href="../industries.html" class="mega-link">
+                    <b>All industries</b>
+                    
+                  </a>
+                </div>
+                <a phx-r href="../industries.html" class="mega-feature">
+  <span>
+    <b>17 industries</b>
+    <span>ERP shaped around how your sector works</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../products.html" class="nav-trigger ">
+            Products
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Products</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-1">
+                  <a href="../products/nexgpos.html" class="mega-link">
+                    <b>NexGPOS</b>
+                    <span class="d">Point of sale for UAE retail</span>
+                  </a><a href="../products/one-system.html" class="mega-link">
+                    <b>ONE SYSTEM</b>
+                    <span class="d">ERP for startups and SMEs</span>
+                  </a><a href="../products/properle.html" class="mega-link">
+                    <b>ProperLE</b>
+                    <span class="d">Property and lease management</span>
+                  </a><a href="../products/complyle.html" class="mega-link">
+                    <b>ComplyLE</b>
+                    <span class="d">UAE VAT, corporate tax, e-invoicing and WPS</span>
+                  </a>
+                </div>
+                <a phx-r href="../products.html" class="mega-feature">
+  <span>
+    <b>Our own products</b>
+    <span>POS, property and SME software on ERPNext</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../learn.html" class="nav-trigger ">
+            Learn
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Learn</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-2">
+                  <a href="../learn.html" class="mega-link">
+                    <b>ERP Compass</b>
+                    <span class="d">Free interactive guides for planning your ERP</span>
+                  </a><a href="../learn/start5c9a.html" class="mega-link">
+                    <b>ERP essentials</b>
+                    <span class="d">Why one system changes how a business runs</span>
+                  </a><a href="../learn/start858d.html" class="mega-link">
+                    <b>Why open-source ERPNext</b>
+                    <span class="d">No licence fees, no lock-in</span>
+                  </a><a href="../processes.html" class="mega-link">
+                    <b>Process maps</b>
+                    <span class="d">Every business process, step by step, by industry</span>
+                  </a><a href="../learn/start46a8.html" class="mega-link">
+                    <b>ERPNext module tour</b>
+                    <span class="d">Every module, with a scenario quiz</span>
+                  </a><a href="../learn/start54bf.html" class="mega-link">
+                    <b>Requirements builder</b>
+                    <span class="d">A phased ERP plan for your business</span>
+                  </a><a href="../erp-readiness.html" class="mega-link">
+                    <b>Readiness check</b>
+                    <span class="d">Eight questions, a score and advice</span>
+                  </a><a href="../tools.html" class="mega-link">
+                    <b>Free tax tools</b>
+                    <span class="d">VAT, corporate tax and e-invoicing, checked for the UAE</span>
+                  </a><a href="../erp-guides.html" class="mega-link">
+                    <b>ERP software guides</b>
+                    <span class="d">Choosing ERP and accounting software in the UAE</span>
+                  </a><a href="../blog.html" class="mega-link">
+                    <b>Blog</b>
+                    <span class="d">Guides and ERP insights</span>
+                  </a>
+                </div>
+                <a phx-r href="../learn.html" class="mega-feature">
+  <span>
+    <b>ERP Compass</b>
+    <span>Free guides, quizzes and certificates</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../about.html" class="nav-trigger ">
+            Company
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Company</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-2">
+                  <a href="../about.html" class="mega-link">
+                    <b>About us</b>
+                    <span class="d">Who we are and how we work</span>
+                  </a><a href="../partners/erpnext-gold-partner.html" class="mega-link">
+                    <b>Gold partner</b>
+                    <span class="d">Our ERPNext partnership</span>
+                  </a><a href="../case-studies.html" class="mega-link">
+                    <b>Case studies</b>
+                    <span class="d">Projects we have delivered</span>
+                  </a><a href="../customers.html" class="mega-link">
+                    <b>Customers</b>
+                    <span class="d">Companies running on our ERP</span>
+                  </a><a href="../locations.html" class="mega-link">
+                    <b>Locations</b>
+                    <span class="d">Dubai, Abu Dhabi, Oman, KSA and more</span>
+                  </a><a href="../careers.html" class="mega-link">
+                    <b>Careers</b>
+                    <span class="d">Join the team</span>
+                  </a><a href="../resources.html" class="mega-link">
+                    <b>Resources</b>
+                    <span class="d">Learn ERPNext</span>
+                  </a>
+                </div>
+                <a phx-r href="../about.html" class="mega-feature">
+  <span>
+    <b>About Craft</b>
+    <span>ERPNext Gold Partner since 2017</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </div>
+    <div class="hidden lg:flex items-center gap-2">
+      <a href="../search.html" class="nav-search" id="nav-search-button" data-search-open aria-label="Search the site" title="Search the site" aria-controls="site-search" aria-expanded="false">
+        <span phx-r class="hero-magnifying-glass size-[21px]"></span>
+      </a>
+      <a href="../contact.html" class="nav-trigger ">
+        Contact
+      </a>
+      <a href="../erpnext/demo.html" class="button-primary button-sm">Book a demo</a>
+    </div>
+    <a href="../search.html" class="nav-search lg:hidden ml-auto" id="nav-search-button-mobile" data-search-open aria-label="Search the site" aria-controls="site-search" aria-expanded="false">
+      <span phx-r class="hero-magnifying-glass size-6"></span>
+    </a>
+    <details class="mobile-nav lg:hidden">
+      <summary class="p-2 -mr-2 cursor-pointer" aria-label="Menu">
+        <span phx-r class="hero-bars-2 ic-open size-6 text-ink"></span>
+        <span phx-r class="hero-x-mark ic-close size-6 text-ink"></span>
+      </summary>
+      <div class="mobile-panel fixed inset-x-0 top-[72px] bottom-0 bg-white overflow-y-auto">
+        <div class="container-x pb-10">
+          <div class="mobile-search" id="mobile-search" data-site-search phx-update="ignore" data-text-empty="Nothing found for" data-text-hint="Try another word, or" data-text-ask="ask us" data-text-all="See all results">
+            <form phx-r action="https://craftinteractive.ae/search" method="get" role="search" class="search-box">
+  <span phx-r class="hero-magnifying-glass size-5 shrink-0 text-muted"></span>
+  <label for="mobile-search-input" class="sr-only">Search the site</label>
+  <input id="mobile-search-input" type="search" name="q" data-search-input placeholder="Search the site" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="mobile-search-results">
+  
+</form>
+<div phx-r class="search-results" id="mobile-search-results" role="listbox" data-search-results></div>
+          </div>
+          <details class="mobile-group">
+            <summary>ERPNext</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../erpnext.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERPNext overview
+              </a><a href="../how-erpnext-works.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                How it works
+              </a><a href="../erpnext/implementation.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Implementation
+              </a><a href="../erpnext/customization.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Customization
+              </a><a href="../erpnext/migration.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Migration
+              </a><a href="../erpnext/hosting.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Hosting
+              </a><a href="../erpnext/health-check.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Health check
+              </a><a href="../erpnext/ai.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                AI for ERPNext
+              </a><a href="../erpnext/pricing.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Pricing
+              </a><a href="../erpnext/why-erpnext.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Why ERPNext
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Industries</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../industries/trading.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Trading
+              </a><a href="../industries/distribution.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Distribution
+              </a><a href="../industries/wholesale-retail.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Wholesale &amp; retail
+              </a><a href="../industries/manufacturing.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Manufacturing
+              </a><a href="../industries/construction.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Construction
+              </a><a href="../industries/engineering.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Engineering
+              </a><a href="../industries/oil-gas.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Oil &amp; gas
+              </a><a href="../industries/energy-electrical.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Energy &amp; electrical
+              </a><a href="../industries/healthcare.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Healthcare
+              </a><a href="../industries/food.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Food
+              </a><a href="../industries/bakery.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Bakery
+              </a><a href="../industries/fmcg.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                FMCG
+              </a><a href="../industries/facilities-management.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Facilities management
+              </a><a href="../industries/education.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Education
+              </a><a href="../industries/financial-services.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Financial services
+              </a><a href="../industries/fintech.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Fintech
+              </a><a href="../industries/accounting-firms.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Accounting firms
+              </a><a href="../industries.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                All industries
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Products</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../products/nexgpos.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                NexGPOS
+              </a><a href="../products/one-system.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ONE SYSTEM
+              </a><a href="../products/properle.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ProperLE
+              </a><a href="../products/complyle.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ComplyLE
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Learn</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../learn.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERP Compass
+              </a><a href="../learn/start5c9a.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERP essentials
+              </a><a href="../learn/start858d.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Why open-source ERPNext
+              </a><a href="../processes.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Process maps
+              </a><a href="../learn/start46a8.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERPNext module tour
+              </a><a href="../learn/start54bf.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Requirements builder
+              </a><a href="../erp-readiness.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Readiness check
+              </a><a href="../tools.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Free tax tools
+              </a><a href="../erp-guides.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERP software guides
+              </a><a href="../blog.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Blog
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Company</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../about.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                About us
+              </a><a href="../partners/erpnext-gold-partner.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Gold partner
+              </a><a href="../case-studies.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Case studies
+              </a><a href="../customers.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Customers
+              </a><a href="../locations.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Locations
+              </a><a href="../careers.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Careers
+              </a><a href="../resources.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Resources
+              </a>
+            </div>
+          </details>
+          <div class="grid gap-3 pt-8">
+            <a href="../erpnext/demo.html" class="button-primary">Book a demo</a>
+            <a href="../contact.html" class="button-soft">Contact us</a>
+            <p class="flex justify-center gap-6 pt-3 text-[15px] font-semibold">
+              <a href="tel:+97145801123">Call us</a>
+              <a href="https://wa.me/971562598881" rel="noopener" target="_blank">WhatsApp</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </details>
+  </div>
+  <div class="search-panel" id="site-search" data-site-search data-search-panel phx-update="ignore" data-text-empty="Nothing found for" data-text-hint="Try another word, or" data-text-ask="ask us" data-text-all="See all results" role="dialog" aria-label="Search the site">
+    <div class="container-mid">
+      <form phx-r action="https://craftinteractive.ae/search" method="get" role="search" class="search-box">
+  <span phx-r class="hero-magnifying-glass size-5 shrink-0 text-muted"></span>
+  <label for="site-search-input" class="sr-only">Search the site</label>
+  <input id="site-search-input" type="search" name="q" data-search-input placeholder="Search ERPNext features, industries, guides…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="site-search-results">
+  <button type="button" class="search-close" data-search-close>
+    <kbd>Esc</kbd><span class="sr-only">Close search</span>
+  </button>
+</form>
+<div phx-r class="search-results" id="site-search-results" role="listbox" data-search-results></div>
+      <div class="search-popular" data-search-popular>
+        <span>Popular:</span>
+        <a href="../search81eb.html?q=VAT" data-search-term="VAT">
+          VAT
+        </a><a href="../search7f4f.html?q=Payroll" data-search-term="Payroll">
+          Payroll
+        </a><a href="../search7156.html?q=Manufacturing" data-search-term="Manufacturing">
+          Manufacturing
+        </a><a href="../search7da5.html?q=Inventory" data-search-term="Inventory">
+          Inventory
+        </a><a href="../search1893.html?q=CRM" data-search-term="CRM">
+          CRM
+        </a><a href="../search5258.html?q=E-invoicing" data-search-term="E-invoicing">
+          E-invoicing
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+  <main id="main">
+    
+
+  <section phx-r class="site-hero !pb-14 lg:!pb-20 art-v-center">
+    <div class="container-x text-center grid justify-items-center">
+      <nav aria-label="Breadcrumb" class="crumbs">
+        <a href="../blog.html">Blog</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page" class="truncate max-w-[52vw] sm:max-w-[32ch]">How to Manage Customer Credit Limits Across Multiple Branches</span>
+      </nav>
+      <h1 data-title-reveal class="mt-8 lg:mt-10 t-hero max-w-[18ch] mx-auto">
+        How to Manage Customer Credit Limits Across Multiple Branches
+      </h1>
+      <p class="mt-8 t-small flex flex-wrap gap-x-2 gap-y-1 justify-center">
+        <span class="tabular-nums">4 December 2026</span>
+        <span aria-hidden="true">·</span>
+        <span>20 min read</span>
+      </p>
+      
+    </div>
+  </section>
+
+  <section phx-r class="container-x">
+    <div class="grid justify-items-center" data-after-title>
+      <div phx-r class="frame w-full max-w-[1045px] aspect-[21/9] max-md:aspect-[4/3]">
+  <img phx-r src="../media/stock/retail-pos-bright-modern-retail-store-display-tables-1000.webp" srcset="media/stock/retail-pos-bright-modern-retail-store-display-tables-1000.webp 1000w, /media/stock/retail-pos-bright-modern-retail-store-display-tables.webp 2000w" sizes="(min-width: 1100px) 1045px, 100vw" alt="Bright modern retail store with display tables" loading="eager" decoding="async" class="is-stock ">
+
+</div>
+    </div>
+    <article class="prose-craft min-w-0 mt-16 lg:mt-24">
+      <p>When a business operates across multiple branches, managing customer credit becomes more complicated. A customer may purchase from different locations, have invoices outstanding across several branches and place new orders with multiple sales teams—while still operating under one approved credit facility.</p><p>Without a centralised credit management process, each branch may make decisions based only on the transactions it can see. This can result in customers receiving more credit than intended, overdue balances growing unnoticed and finance teams struggling to determine the actual exposure.</p><p>For multi-branch trading companies, distributors and wholesalers, customer credit should be managed with a clear policy that defines how limits are assigned, how exposure is calculated, who can approve exceptions and how every branch is expected to follow the same controls.</p><p>An ERP system can help bring these controls together by providing a central customer record, shared receivable visibility, transaction-level credit validation and approval processes.</p><p><strong>The key principle:</strong> A customer should not receive a separate credit facility simply because they purchase from multiple branches—unless the business has intentionally approved separate facilities. The organisation should understand and control the customer&#39;s total exposure across all relevant branches and companies.</p><h2>1. Why Customer Credit Management Becomes Difficult Across Branches</h2><p>In a single-branch business, sales and finance teams often have a reasonably clear picture of the customer&#39;s purchasing history, outstanding invoices, payments and pending orders.</p><p>As the business expands, the same customer may begin purchasing from multiple branches. Each branch may have different sales representatives, order volumes, warehouse operations and customer interactions.</p><p>The challenge is that the customer&#39;s credit risk does not necessarily increase only at the branch level—it increases based on the total exposure the business has accepted.</p><h3>When branches work independently</h3><p>Consider a business with branches in Dubai, Abu Dhabi and Sharjah. A customer has an approved credit limit of AED 100,000.</p><p>The Dubai branch has AED 40,000 in outstanding invoices. The Abu Dhabi branch has AED 35,000. The Sharjah branch is preparing a new Sales Order for AED 30,000.</p><p>If Sharjah checks only its own transactions, the new order may appear acceptable. However, the customer already has AED 75,000 in outstanding receivables before the new order is considered.</p><p>Depending on the company&#39;s credit policy, the new transaction may bring the customer&#39;s exposure to AED 105,000—above the approved facility.</p><p>This is where branch-level visibility without company-wide credit control becomes a risk.</p><h3>Common challenges</h3><ul><li>Branches maintain separate customer outstanding reports.</li><li>Sales representatives do not know about invoices raised by other branches.</li><li>Customers place orders across multiple locations before payments are received.</li><li>Credit limits are stored in spreadsheets or communicated informally.</li><li>Finance discovers excess exposure only during collection follow-up.</li><li>Branch managers approve additional sales without seeing the customer&#39;s total balance.</li><li>Customer payments are not allocated or updated promptly.</li><li>Overdue invoices are not considered before new orders are accepted.</li></ul><p>The solution is not necessarily to stop branch-level sales autonomy. It is to establish a shared credit policy and a reliable source of customer credit information.</p><h2>2. What Is a Customer Credit Limit?</h2><p>A customer credit limit is the maximum credit exposure a business is willing to accept from a customer under an approved credit arrangement.</p><p>It allows customers to purchase goods or services without paying the full amount immediately, subject to the agreed credit terms.</p><p>For example, a trading company may approve a customer for AED 100,000. This means the company has agreed to provide credit within the defined limit, subject to its credit policy and applicable transaction controls.</p><p>A credit limit is not the same as a payment term.</p><table class="has-labels"><thead><tr><th>Credit Control</th><th>What It Means</th></tr></thead><tbody><tr><td data-label="Credit Control">Credit Limit</td><td data-label="What It Means">Defines the maximum approved credit exposure.</td></tr><tr><td data-label="Credit Control">Payment Terms</td><td data-label="What It Means">Defines when invoices are expected to be paid.</td></tr><tr><td data-label="Credit Control">Overdue Threshold</td><td data-label="What It Means">Defines how overdue exposure is treated under the company&#39;s policy.</td></tr><tr><td data-label="Credit Control">Credit Hold</td><td data-label="What It Means">Restricts additional transactions when an account requires review.</td></tr><tr><td data-label="Credit Control">Credit Approval</td><td data-label="What It Means">Defines who can approve or override credit-related exceptions.</td></tr></tbody></table><h3>Why the credit limit should be centralised</h3><p>If the business approves a customer for AED 100,000, all branches should understand whether that limit applies to:</p><ul><li>The entire customer relationship across the organisation.</li><li>One legal entity only.</li><li>A specific branch or business division.</li><li>One customer account while related companies are treated separately.</li></ul><p>The credit policy should define this clearly. Otherwise, different branches may interpret the same approved credit facility differently.</p><h2>3. Company-Wide Credit Versus Branch-Level Credit</h2><p>Before configuring an ERP system, management must decide what a branch actually represents in the business structure.</p><p>A branch may be an operational location within one legal entity, or it may be a separate company with its own accounting records and statutory obligations. These structures have different implications for customer credit.</p><h3>Scenario A: Multiple branches under one legal company</h3><p>For businesses operating multiple locations under the same legal entity, a customer may have one shared credit facility across all branches.</p><p>For example, a customer approved for AED 200,000 can purchase from Dubai, Abu Dhabi and Sharjah. Each branch can process its sales, but the total credit exposure should be monitored against the shared approved amount.</p><p>This model is generally appropriate when:</p><ul><li>All branches belong to the same legal entity.</li><li>Customer invoices are issued by the same company.</li><li>Receivables are managed centrally.</li><li>Management wants one consolidated customer credit position.</li></ul><h3>Scenario B: Multiple branches with separate branch credit allocations</h3><p>Some businesses want a company-wide credit limit but also want to allocate internal portions of that facility to different branches.</p><p>For example:</p><table class="has-labels"><thead><tr><th>Branch</th><th>Internal Credit Allocation</th></tr></thead><tbody><tr><td data-label="Branch">Dubai</td><td data-label="Internal Credit Allocation">AED 80,000</td></tr><tr><td data-label="Branch">Abu Dhabi</td><td data-label="Internal Credit Allocation">AED 70,000</td></tr><tr><td data-label="Branch">Sharjah</td><td data-label="Internal Credit Allocation">AED 50,000</td></tr><tr><td data-label="Branch">Total</td><td data-label="Internal Credit Allocation">AED 200,000</td></tr></tbody></table><p>These allocations can help branches manage their sales activity. However, the allocations should not increase the customer&#39;s overall credit facility.</p><p>If Dubai uses AED 80,000, Abu Dhabi uses AED 70,000 and Sharjah uses AED 50,000, the organisation has allocated the entire AED 200,000 facility.</p><p>Any branch that wants to exceed its internal allocation should follow an approval process. Any increase in the customer&#39;s total limit should require approval according to the company&#39;s credit policy.</p><p>Branch-specific credit allocations may require additional ERP configuration, custom fields, workflows, validations or reporting, depending on the system and implementation.</p><h3>Scenario C: Separate legal companies</h3><p>If branches are actually separate legal companies, each company may maintain its own receivables, accounting records and company-specific credit limits.</p><p>However, a customer may still have exposure across the entire group. A customer with AED 100,000 outstanding in one company and AED 80,000 in another may represent AED 180,000 of group exposure.</p><p>Separate company-level credit limits do not automatically create a shared group-level credit pool. Management may need consolidated customer reporting, a group credit policy or additional controls to manage the customer&#39;s combined exposure.</p><table class="has-labels"><thead><tr><th>Business Structure</th><th>Recommended Credit Control Approach</th></tr></thead><tbody><tr><td data-label="Business Structure">Multiple branches, one legal company</td><td data-label="Recommended Credit Control Approach">Shared customer credit facility with branch-level visibility and optional internal allocations.</td></tr><tr><td data-label="Business Structure">Multiple legal companies</td><td data-label="Recommended Credit Control Approach">Company-specific credit limits with consolidated group exposure monitoring where required.</td></tr><tr><td data-label="Business Structure">Branches with separate sales authority</td><td data-label="Recommended Credit Control Approach">Shared credit policy with branch-specific approval and sales authority.</td></tr><tr><td data-label="Business Structure">Central finance with decentralised sales</td><td data-label="Recommended Credit Control Approach">Central credit approval and shared exposure visibility, with branch transaction controls.</td></tr></tbody></table><h2>4. A Practical Multi-Branch Credit Scenario</h2><p>Consider a UAE trading company with three branches. The company sells electrical, industrial and building materials to contractors and corporate customers.</p><p>One of its customers has an approved credit facility of AED 200,000. The customer purchases from all three branches.</p><p>The following example is illustrative.</p><table class="has-labels"><thead><tr><th>Branch</th><th>Outstanding Invoices</th><th>Pending Sales Orders</th><th>Illustrative Exposure</th></tr></thead><tbody><tr><td data-label="Branch">Dubai</td><td data-label="Outstanding Invoices">AED 65,000</td><td data-label="Pending Sales Orders">AED 20,000</td><td data-label="Illustrative Exposure">AED 85,000</td></tr><tr><td data-label="Branch">Abu Dhabi</td><td data-label="Outstanding Invoices">AED 35,000</td><td data-label="Pending Sales Orders">AED 25,000</td><td data-label="Illustrative Exposure">AED 60,000</td></tr><tr><td data-label="Branch">Sharjah</td><td data-label="Outstanding Invoices">AED 20,000</td><td data-label="Pending Sales Orders">AED 15,000</td><td data-label="Illustrative Exposure">AED 35,000</td></tr><tr><td data-label="Branch">Total</td><td data-label="Outstanding Invoices">AED 120,000</td><td data-label="Pending Sales Orders">AED 60,000</td><td data-label="Illustrative Exposure">AED 180,000</td></tr></tbody></table><p>The customer has AED 200,000 of approved credit. Under the company&#39;s illustrative policy, which considers outstanding receivables and pending order commitments, AED 180,000 is already committed.</p><p>The remaining available credit is:</p><p class="run-in"><strong>AED 200,000 − AED 180,000 = AED 20,000</strong></p><p>If Sharjah receives another Sales Order worth AED 35,000, the branch should not automatically accept the order without reviewing the credit position.</p><p>The order may require:</p><ul><li>Additional customer payment.</li><li>Credit approval for the excess amount.</li><li>A revised credit limit.</li><li>Reduced order quantity.</li><li>Confirmation that some existing commitments can be released.</li><li>A commercial decision to accept the risk.</li></ul><p><strong>Important:</strong> The exposure calculation shown above is an illustrative credit-policy model. The company must define exactly which transactions count toward exposure, including outstanding invoices, pending Sales Orders, delivery commitments, advances, credit notes and disputed amounts. ERP validation should reflect the approved policy rather than assume every exposure calculation is identical.</p><h2>5. How to Establish a Credit Policy Across Branches</h2><p>A multi-branch credit policy should be agreed upon by finance, sales management and business leadership before the ERP controls are configured.</p><h3>Step 1: Define the customer credit facility</h3><p>Determine the approved limit for each customer based on the customer&#39;s financial profile, purchase history, payment behaviour, business relationship, expected transaction volume and internal risk assessment.</p><p>The limit should be recorded in one controlled system rather than maintained separately by each branch.</p><h3>Step 2: Define what counts as credit exposure</h3><p>Management should decide which transactions consume the credit facility.</p><p>Common policy considerations include:</p><ul><li>Outstanding Sales Invoices.</li><li>Unbilled deliveries.</li><li>Confirmed Sales Orders.</li><li>Orders awaiting fulfilment.</li><li>Overdue invoices.</li><li>Customer advances.</li><li>Unallocated payments.</li><li>Approved but not yet executed credit exceptions.</li></ul><p>The business must avoid double-counting the same transaction. For example, if an order has already been delivered and invoiced, it should not be counted as both an open order and an outstanding invoice in the exposure model.</p><h3>Step 3: Define branch authority</h3><p>Not every branch should necessarily have the authority to approve a credit limit increase.</p><p>A company may establish the following structure:</p><table class="has-labels"><thead><tr><th>Role</th><th>Credit Responsibility</th></tr></thead><tbody><tr><td data-label="Role">Sales Representative</td><td data-label="Credit Responsibility">Review customer availability and initiate credit-related requests.</td></tr><tr><td data-label="Role">Branch Manager</td><td data-label="Credit Responsibility">Approve transactions within the branch&#39;s assigned authority.</td></tr><tr><td data-label="Role">Credit Controller</td><td data-label="Credit Responsibility">Review exposure, payment behaviour and credit exceptions.</td></tr><tr><td data-label="Role">Finance Manager</td><td data-label="Credit Responsibility">Approve limit changes within delegated authority.</td></tr><tr><td data-label="Role">Management</td><td data-label="Credit Responsibility">Approve major facilities, exceptional risk and strategic accounts.</td></tr></tbody></table><h3>Step 4: Define overdue rules</h3><p>A customer may remain within the approved credit limit but still have overdue invoices. The business should decide whether overdue balances automatically restrict additional sales or whether different rules apply depending on the amount and age of the overdue balance.</p><p>For example, the policy may include:</p><ul><li>Normal transactions allowed when the customer is within limit and has no critical overdue balance.</li><li>Warning when invoices become overdue.</li><li>Review when overdue balances exceed a defined threshold.</li><li>Credit hold for customers with serious overdue accounts.</li><li>Management approval for exceptions.</li></ul><h3>Step 5: Define exception approval</h3><p>A customer may occasionally require a temporary increase because of a large project, urgent order or seasonal requirement.</p><p>The exception should record:</p><ul><li>Customer.</li><li>Existing credit limit.</li><li>Current exposure.</li><li>Requested additional amount.</li><li>Reason for the exception.</li><li>Branch requesting the approval.</li><li>Approving authority.</li><li>Validity period.</li><li>Conditions for repayment or review.</li></ul><p>A temporary exception should not quietly become a permanent increase in the customer&#39;s credit facility.</p><h2>6. Managing Customer Credit Limits in ERPNext</h2><p>ERPNext provides customer credit controls that can help businesses establish credit limits, validate transactions and manage credit exceptions.</p><p>The standard credit-limit configuration is based on Customer, Customer Group and Company—not automatically on individual branches within the same legal company. This is an important distinction for businesses looking to implement shared customer credit across locations.</p><h3>Step 1: Maintain one consistent Customer record</h3><p>If the same customer purchases from several branches, the business should generally use a consistent Customer record for the same independently billed entity rather than creating duplicate customer records for each branch.</p><p>The Customer record provides a central reference for:</p><ul><li>Customer identity.</li><li>Credit limits.</li><li>Payment terms.</li><li>Addresses and contacts.</li><li>Outstanding receivables.</li><li>Sales transactions.</li><li>Customer history.</li></ul><p>Different branch delivery locations can be maintained through linked addresses and selected on transactions as appropriate.</p><h3>Step 2: Configure the credit limit for the relevant company</h3><p>ERPNext supports credit-limit entries for a Customer by Company. This allows a customer to have different credit limits when dealing with different legal entities.</p><p>For a business with one legal entity and multiple branches, the credit facility can be configured at the company level and used as the common credit-control reference for the branches, subject to the site&#39;s configuration and transaction workflow.</p><p>The finance team should define:</p><ul><li>Approved customer credit amount.</li><li>Applicable company.</li><li>Whether Sales Orders should be checked against credit.</li><li>How outstanding receivables are evaluated.</li><li>Whether overdue thresholds should be enabled.</li><li>Who can approve exceptions.</li></ul><h3>Step 3: Apply Customer Group credit controls</h3><p>Customer Groups can help businesses establish common credit policies for customers that share similar characteristics.</p><p>For example, the business may organise customers into:</p><ul><li>Retail Customers.</li><li>Wholesale Customers.</li><li>Contractors.</li><li>Corporate Accounts.</li><li>Government Accounts.</li><li>Strategic Customers.</li></ul><p>Group-level defaults can help simplify administration when customers follow similar credit policies. Individual customers can still have specific approved limits where required.</p><p>A Customer Group credit limit in ERPNext is evaluated for each customer according to the credit-control behaviour; it should not be assumed to be one shared pool of credit for every customer within that group.</p><h3>Step 4: Configure credit validation</h3><p>The business should determine whether credit validation is required when Sales Orders are submitted, when Sales Invoices are submitted, or at both stages according to the intended workflow.</p><p>ERPNext can check customer exposure during controlled sales transactions. Depending on the configuration, Sales Orders can consume available credit, while Sales Invoices can be checked against outstanding receivables.</p><p>This helps reduce the risk of a branch accepting additional orders without considering existing commitments or balances.</p><h3>Step 5: Establish an authorised Credit Manager role</h3><p>When a credit validation is triggered, the business should define who can approve an exception.</p><p>ERPNext provides a Credit Manager role configuration for authorised users to approve credit-limit exceptions. The role should be assigned carefully and limited to employees with appropriate authority.</p><p>A branch sales representative should not automatically be able to bypass a credit limit simply because the customer is important or the order is urgent.</p><h3>Step 6: Track branch transactions consistently</h3><p>Every Sales Order, Delivery Note and Sales Invoice should carry the relevant branch or operational identifier where the business requires branch reporting.</p><p>Depending on the implementation, branch identification may be managed through:</p><ul><li>Warehouse.</li><li>Cost Center.</li><li>Accounting Dimensions.</li><li>Custom branch field.</li><li>Branch-specific user permissions.</li><li>Branch-specific reports and dashboards.</li></ul><p>These identifiers help the business report sales, collections, overdue balances and customer exposure by branch without unnecessarily duplicating the customer master.</p><h3>Step 7: Build branch and consolidated credit visibility</h3><p>Management should be able to review the same customer from two perspectives:</p><ul><li><strong>Customer-wide view:</strong> Total outstanding balances, total commitments, approved limit, overdue position and available credit.</li><li><strong>Branch view:</strong> Which branch created the orders, raised invoices, delivered goods, collected payments and contributed to the outstanding balance.</li></ul><p>This is where standard ERP reports may need to be supplemented with custom reports or dashboards, depending on the company&#39;s required credit exposure calculation and branch structure.</p><p>Learn more about <a href="https://docs.frappe.io/erpnext/credit-limit">ERPNext Credit Limits</a>.</p><h2>7. Preventing Sales from Exceeding Approved Credit</h2><p>A credit limit becomes effective only when it is connected to the sales process. Maintaining an approved limit in the Customer master is not enough if sales teams can continue submitting transactions without a meaningful credit check.</p><h3>Credit validation at Sales Order stage</h3><p>The Sales Order stage is an important point for credit control because it is where the business accepts a customer commitment.</p><p>If the customer&#39;s available credit is insufficient, the business can:</p><ul><li>Block the Sales Order.</li><li>Request a payment or advance.</li><li>Ask finance to review the customer&#39;s credit position.</li><li>Request a temporary credit increase.</li><li>Reduce the order amount.</li><li>Require management approval.</li></ul><h3>Credit validation at Sales Invoice stage</h3><p>Credit control at invoicing helps ensure that additional receivables are not created when the customer&#39;s outstanding balance has exceeded the approved facility.</p><p>The business should understand the difference between order-level and invoice-level controls. If Sales Order credit validation is intentionally bypassed, the business may accept commitments that finance later cannot approve for invoicing.</p><h3>Branch-specific authority with central credit control</h3><p>A practical multi-branch policy may allow branch sales teams to process normal transactions while central finance controls credit exceptions.</p><table class="has-labels"><thead><tr><th>Transaction Situation</th><th>Recommended Action</th></tr></thead><tbody><tr><td data-label="Transaction Situation">Customer within limit, no policy breach</td><td data-label="Recommended Action">Allow normal transaction process.</td></tr><tr><td data-label="Transaction Situation">Customer approaching limit</td><td data-label="Recommended Action">Warn sales team and branch manager.</td></tr><tr><td data-label="Transaction Situation">Customer exceeds limit</td><td data-label="Recommended Action">Block transaction or require authorised exception.</td></tr><tr><td data-label="Transaction Situation">Customer has critical overdue invoices</td><td data-label="Recommended Action">Apply overdue credit policy.</td></tr><tr><td data-label="Transaction Situation">Temporary increase required</td><td data-label="Recommended Action">Request documented approval with validity period.</td></tr><tr><td data-label="Transaction Situation">Customer payment received</td><td data-label="Recommended Action">Verify and allocate payment to update exposure correctly.</td></tr><tr><td data-label="Transaction Situation">Credit limit permanently changed</td><td data-label="Recommended Action">Update approved facility and retain supporting approval.</td></tr></tbody></table><h2>8. Managing Overdue Customers and Credit Exceptions</h2><p>Credit limits control how much exposure the business is willing to accept. Overdue management controls how the business responds when customers fail to pay according to the agreed terms.</p><p>A customer may have AED 50,000 available under the credit limit but still have invoices that are significantly overdue. The business may decide that further sales should be restricted until overdue amounts are reviewed.</p><h3>Establish overdue categories</h3><table class="has-labels"><thead><tr><th>Overdue Category</th><th>Suggested Management Action</th></tr></thead><tbody><tr><td data-label="Overdue Category">Not overdue</td><td data-label="Suggested Management Action">Continue normal credit sales within the approved limit.</td></tr><tr><td data-label="Overdue Category">1–30 days overdue</td><td data-label="Suggested Management Action">Follow up with customer and monitor new orders.</td></tr><tr><td data-label="Overdue Category">31–60 days overdue</td><td data-label="Suggested Management Action">Escalate collection efforts and review additional credit.</td></tr><tr><td data-label="Overdue Category">61–90 days overdue</td><td data-label="Suggested Management Action">Consider credit restriction and management review.</td></tr><tr><td data-label="Overdue Category">More than 90 days overdue</td><td data-label="Suggested Management Action">Apply formal credit hold and review recovery strategy according to policy.</td></tr></tbody></table><p>These overdue categories are illustrative. Each business should establish its own policy based on customer agreements, payment cycles, risk tolerance and industry practices.</p><h3>Review exceptions instead of simply overriding them</h3><p>When a transaction exceeds the limit, the approver should have access to the relevant information before making a decision.</p><p>The review should include:</p><ul><li>Current customer balance.</li><li>Total overdue amount.</li><li>Age of overdue invoices.</li><li>Pending Sales Orders across branches.</li><li>Customer payment history.</li><li>Recent payment commitments.</li><li>Expected collection date.</li><li>Reason for the additional order.</li><li>Expected margin or strategic value of the transaction.</li></ul><p>Credit exceptions should be treated as controlled decisions—not routine shortcuts used to bypass the system.</p><h2>9. Reports Management Should Review</h2><p>A multi-branch business needs more than an Accounts Receivable report showing the total outstanding balance. Management should have reports that combine customer credit status with branch activity and transaction risk.</p><div class="def-rows"><div class="def-row"><div><h3>1. Customer-wise consolidated outstanding</h3></div><p>Shows the total receivable balance from each customer across relevant branches or companies, based on the report scope.</p></div><div class="def-row"><div><h3>2. Branch-wise customer outstanding</h3></div><p>Shows how much each branch contributes to a customer&#39;s receivable balance.</p></div><div class="def-row"><div><h3>3. Credit utilisation report</h3></div><p>Compares the approved credit limit with the exposure defined by the business policy and highlights customers approaching or exceeding the facility.</p></div><div class="def-row"><div><h3>4. Overdue receivables ageing</h3></div><p>Groups overdue balances by age to help the finance team prioritise collection activities.</p></div><div class="def-row"><div><h3>5. Customers exceeding approved limits</h3></div><p>Identifies customers whose credit exposure has exceeded the approved amount or who have transactions requiring an exception.</p></div><div class="def-row"><div><h3>6. Pending Sales Orders by customer and branch</h3></div><p>Shows commitments that have not yet been fulfilled and helps identify orders that may consume additional credit.</p></div><div class="def-row"><div><h3>7. Credit exceptions report</h3></div><p>Tracks transactions approved above normal credit limits, including approver, reason, amount and date.</p></div><div class="def-row"><div><h3>8. Collection performance by branch</h3></div><p>Helps management compare collections, overdue trends and customer payment performance across branches.</p></div></div><table class="has-labels"><thead><tr><th>Management Question</th><th>Required Visibility</th></tr></thead><tbody><tr><td data-label="Management Question">Who is our highest-risk customer?</td><td data-label="Required Visibility">Total outstanding, overdue amount, utilisation and payment history.</td></tr><tr><td data-label="Management Question">Which branch is extending the most credit?</td><td data-label="Required Visibility">Branch-wise exposure and pending order commitments.</td></tr><tr><td data-label="Management Question">Who is exceeding their limit?</td><td data-label="Required Visibility">Approved credit compared with current policy-defined exposure.</td></tr><tr><td data-label="Management Question">Which customers need collection follow-up?</td><td data-label="Required Visibility">Ageing, overdue balance and promised payment dates.</td></tr><tr><td data-label="Management Question">Who approved exceptions?</td><td data-label="Required Visibility">Credit exception history, approval details and reasons.</td></tr><tr><td data-label="Management Question">Can we accept a new order?</td><td data-label="Required Visibility">Available credit, overdue position and pending commitments.</td></tr></tbody></table><h2>10. Common Credit Management Mistakes Across Branches</h2><h3>Maintaining separate customer accounts for every branch</h3><p>Creating duplicate customer records may make branch reporting appear easier, but it can fragment the customer&#39;s financial history and credit exposure.</p><p>Where the customer is the same independently billed entity, use a consistent customer master and distinguish branch transactions through appropriate operational fields.</p><div class="def-rows"><div class="def-row"><div><h3>Giving every branch its own credit limit without a group view</h3></div><p>Branch allocations may be useful, but they should not silently increase the total credit facility approved for the customer.</p></div><div class="def-row"><div><h3>Checking only outstanding invoices</h3></div><p>Pending orders may represent additional commitments. Depending on the business&#39;s policy, ignoring them can cause the organisation to accept more orders than it can safely fulfil on credit.</p></div><div class="def-row"><div><h3>Allowing manual credit overrides without accountability</h3></div><p>If every sales representative or branch manager can bypass credit validation, the limit becomes a recommendation rather than a control.</p></div><div class="def-row"><div><h3>Not updating payments promptly</h3></div><p>A customer may have paid, but if the payment is not recorded or allocated correctly, the credit position may continue to appear higher than it actually is.</p></div><div class="def-row"><div><h3>Ignoring overdue invoices because the customer is within the limit</h3></div><p>A credit facility should not automatically justify further sales when the customer&#39;s payment behaviour indicates increased risk.</p></div><div class="def-row"><div><h3>Not reviewing credit limits periodically</h3></div><p>Customer limits should reflect current trading behaviour, payment performance, business volume and risk—not remain unchanged indefinitely.</p></div></div><h2>11. Best Practices for Managing Credit Across Multiple Branches</h2><div class="def-rows"><div class="def-row"><div><h3>1. Maintain a single customer credit policy</h3></div><p>Establish common credit rules across all branches. Branch managers should understand the approved limits, overdue rules, escalation process and exception authority.</p></div><div class="def-row"><div><h3>2. Maintain a consistent Customer master</h3></div><p>Use one customer record for the same independently billed party where appropriate. Avoid unnecessary duplication simply to distinguish branch transactions.</p></div><div class="def-row"><div><h3>3. Centralise credit approvals</h3></div><p>Allow sales teams to request credit exceptions, but keep approval authority with the appropriate finance or management roles.</p></div><div class="def-row"><div><h3>4. Make credit status visible to sales teams</h3></div><p>Sales teams should be able to see whether a customer is within limit, approaching the limit, overdue or under credit review before accepting additional commitments.</p></div><div class="def-row"><div><h3>5. Define branch responsibilities</h3></div><p>Branches should understand which activities they can perform independently and which decisions require central approval.</p></div><div class="def-row"><div><h3>6. Track branch activity without splitting customer exposure</h3></div><p>Use branch identifiers, warehouses, accounting dimensions or other appropriate reporting structures to identify transaction origin while preserving a consistent customer credit view.</p></div><div class="def-row"><div><h3>7. Monitor pending orders and receivables together</h3></div><p>Review existing outstanding invoices and future commitments together according to the company&#39;s credit policy.</p></div><div class="def-row"><div><h3>8. Document credit exceptions</h3></div><p>Record why an exception was approved, who approved it, how much additional exposure was accepted and when the exception expires.</p></div><div class="def-row"><div><h3>9. Review credit limits regularly</h3></div><p>Reassess customer limits based on overdue trends, payment behaviour, purchase volume, financial risk and changes in the customer relationship.</p></div><div class="def-row"><div><h3>10. Automate alerts and reports</h3></div><p>Use system-based notifications, validation rules and reports to identify customers approaching their credit limits, overdue accounts and pending exception approvals.</p></div></div><h2>Manage Customer Credit with Better Visibility Across Every Branch</h2><p>When customer transactions are spread across branches, managing credit through individual spreadsheets and disconnected reports can make it difficult to understand the total financial exposure.</p><p>An integrated ERP process can help your business centralise customer credit information, establish consistent sales controls, track receivables, manage approval exceptions and give management a clearer view of branch activity.</p><p>Craft Interactive helps businesses implement ERPNext around their operational and financial requirements—including customer management, sales, accounts receivable, branch reporting, credit controls and management dashboards.</p><p>If your branches are managing customer credit independently, it may be time to establish a connected credit management process.</p><p>Explore <a href="../erpnext/why-erpnext.html">why ERPNext</a>, learn more about <a href="../erpnext/implementation.html">ERPNext implementation services</a>, or <a href="../contact.html">contact Craft Interactive</a> to discuss your requirements.</p><h2>Further Reading and Official References</h2><ul><li><a href="https://docs.frappe.io/erpnext/credit-limit">ERPNext – Credit Limit</a></li><li><a href="https://docs.frappe.io/erpnext/customer">ERPNext – Customer</a></li><li><a href="https://docs.frappe.io/erpnext/customer-group">ERPNext – Customer Group</a></li><li><a href="https://docs.frappe.io/erpnext/accounts-settings">ERPNext – Accounts Settings</a></li><li><a href="https://docs.frappe.io/erpnext/selling">ERPNext – Selling Module</a></li><li><a href="https://docs.frappe.io/erpnext/company-setup">ERPNext – Company Setup</a></li></ul><p>Credit controls across multiple branches depend on whether branches belong to the same legal entity, the company&#39;s approved credit policy, how exposure is calculated, ERPNext configuration, user permissions and any custom branch-level validations. Standard company-level credit limits should not be assumed to enforce separate branch allocations or consolidated group credit across multiple legal companies without verification.</p>
+      
+    </article>
+  </section>
+
+  <section phx-r class="container-x gap-section">
+    <div phx-r id="talk" class="form-panel grid gap-10 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] scroll-mt-28">
+  <div>
+    <p class="eyebrow">Free consultation</p>
+    <h2 class="t-3 mt-3 max-w-[18ch]">Talk to a consultant</h2>
+    <p class="t-body mt-4 max-w-[34ch]">
+      A certified consultant calls you back within one business day.
+    </p>
+  </div>
+  <form action="https://craftinteractive.ae/leads" method="post" class="grid gap-3.5 sm:grid-cols-2">
+    <input type="hidden" name="_csrf_token" value="IAceCDsoCQYIUDZfByULMiceCSMZaVk4sezCPazrg4p1pmbXMulTuZ5r">
+    <input type="hidden" name="lead[kind]" value="consultant">
+    <input type="hidden" name="lead[source_path]" value="/blog/manage-customer-credit-limits-multiple-branches">
+    <input type="hidden" name="t" value="SFMyNTY.g2gDYmsW7npuBgAMjZNRogFiAAFRgA.LiWIvlHQgeP0B6ZmsZurqkTSJemyWlCKH_6rHrKPT7Q">
+    <div class="hp-field" aria-hidden="true">
+      <label for="cp-website-url">Leave empty</label>
+      <input id="cp-website-url" type="text" name="website_url" tabindex="-1" autocomplete="off">
+    </div>
+    <div class="field">
+      <label for="cp-name">Full name</label>
+      <input id="cp-name" name="lead[name]" required autocomplete="name">
+    </div>
+    <div class="field">
+      <label for="cp-email">Work email</label>
+      <input id="cp-email" type="email" name="lead[email]" required autocomplete="email">
+    </div>
+    <div class="field">
+      <label for="cp-phone">Phone</label>
+      <input id="cp-phone" type="tel" name="lead[phone]" autocomplete="tel" placeholder="+971">
+    </div>
+    <div class="field">
+      <label for="cp-company">Company</label>
+      <input id="cp-company" name="lead[company]" autocomplete="organization">
+    </div>
+    <div class="sm:col-span-2 flex flex-wrap items-center gap-x-5 gap-y-3 mt-2">
+      <button type="submit" class="button-primary wpforms-submit">Request a call</button>
+      <p class="text-[13px] text-muted">
+        We only use your details to reply. <a href="../privacy.html" class="underline">Privacy</a>
+      </p>
+    </div>
+  </form>
+</div>
+  </section>
+
+  <section phx-r class="container-x gap-section">
+    
+<section phx-r class="faq-block">
+  <h2 class="t-2 text-center mx-auto max-w-[18ch]" data-rise>Frequently asked questions</h2>
+  <div class="faq mt-12" data-rise>
+    <details>
+      <summary>Should a customer have one credit limit across all branches?</summary>
+      <div class="answer">If all branches operate under the same legal company and the business has approved one shared credit facility, the credit policy should generally treat it as one customer limit across those branches. The ERP setup should support the intended control and reporting model.</div>
+    </details><details>
+      <summary>Can each branch have its own credit limit for the same customer?</summary>
+      <div class="answer">A business may allocate internal credit authority to individual branches, but branch allocations should be controlled against the customer's total approved facility. Branch-specific credit enforcement may require additional configuration or customisation, depending on the ERP system.</div>
+    </details><details>
+      <summary>Can ERPNext manage customer credit limits?</summary>
+      <div class="answer">Yes. ERPNext supports customer credit limits with company-specific configuration, Customer Group limits and Company fallback limits. Credit validation behaviour depends on the configuration and the transaction being submitted.</div>
+    </details><details>
+      <summary>Does ERPNext support branch-specific credit limits by default?</summary>
+      <div class="answer">Standard ERPNext credit-limit configuration is based on Customer, Customer Group and Company. It does not automatically provide a separate credit-limit field for every operational branch within the same company. Branch-specific allocations, validations and dashboards may require additional configuration or custom development.</div>
+    </details><details>
+      <summary>Can the same customer have different limits in different companies?</summary>
+      <div class="answer">Yes. ERPNext allows credit-limit rows for different Companies on the Customer record. This is useful when the customer trades with multiple legal entities, each maintaining its own credit facility.</div>
+    </details><details>
+      <summary>Can management see customer outstanding balances by branch?</summary>
+      <div class="answer">Branch reporting can be designed using the appropriate transaction identifiers, such as warehouses, cost centers, accounting dimensions or custom branch fields. The exact report depends on how the business records branch transactions.</div>
+    </details><details>
+      <summary>Should Sales Orders consume the customer&#39;s credit limit?</summary>
+      <div class="answer">That depends on the business's credit policy. Checking credit at Sales Order stage helps control new commitments, while checking primarily at invoicing may be appropriate for some workflows. The business should understand the implications of bypassing Sales Order checks.</div>
+    </details><details>
+      <summary>How should overdue customers be handled across branches?</summary>
+      <div class="answer">The overdue policy should be consistent across the organisation. Branches should not continue extending credit independently when the customer has overdue balances elsewhere, unless an authorised exception has been approved.</div>
+    </details><details>
+      <summary>What is the biggest risk of managing customer credit separately by branch?</summary>
+      <div class="answer">The biggest risk is fragmented visibility. Each branch may believe it is operating within acceptable limits while the total customer exposure across the organisation exceeds the approved credit facility.</div>
+    </details><details>
+      <summary>Can ERPNext block new orders when a customer exceeds their limit?</summary>
+      <div class="answer">ERPNext can apply credit-limit validation to controlled sales transactions. The exact behaviour depends on the applicable credit-limit configuration, outstanding exposure, Sales Order bypass settings and authorised exception roles.</div>
+    </details>
+  </div>
+</section>
+  </section>
+
+  <section phx-r class="container-x gap-section">
+
+    <div phx-r class="section-head " data-rise>
+  <div>
+    
+    <h2 class="t-2">More articles</h2>
+    
+  </div>
+  <div class="shrink-0">
+        <a phx-r href="../blog.html" class="button-soft has-arrow">View all</a>
+      </div>
+</div>
+
+        <div class="mt-12 grid gap-x-5 gap-y-14 sm:grid-cols-2" data-rise-stagger>
+          <div data-rise>
+            <a phx-r href="erpnext-pricing-rules-branch-customer-discounts.html" class="post-card group">
+  <div class="frame">
+    <img phx-r src="../media/stock/retail-pos-bright-modern-retail-store-display-tables-1000.webp" srcset="media/stock/retail-pos-bright-modern-retail-store-display-tables-1000.webp 1000w, /media/stock/retail-pos-bright-modern-retail-store-display-tables.webp 2000w" sizes="(min-width: 1024px) 520px, 90vw" alt="Bright modern retail store with display tables" loading="lazy" decoding="async" class="is-stock ">
+
+  </div>
+  <span class="tag">ERPNext</span>
+  <h3>ERPNext Pricing Rules: Two Branches, One Customer</h3>
+  <p class="ex line-clamp-2">Manage branch prices, negotiated customer rates &amp; discounts with ERPNext pricing rules, clear approval controls &amp; practical transaction tests.</p>
+  <span class="hover-more">Read article →</span>
+  <p class="meta">
+    November 6, 2026
+  </p>
+</a>
+          </div><div data-rise>
+            <a phx-r href="the-right-way-to-effectively-manage-customer-relationship-in-the-digital-era.html" class="post-card group">
+  <div class="frame">
+    <img phx-r src="../media/stock/dubai-business-downtown-dubai-above-burj-khalifa-1000.webp" srcset="media/stock/dubai-business-downtown-dubai-above-burj-khalifa-1000.webp 1000w, /media/stock/dubai-business-downtown-dubai-above-burj-khalifa.webp 2000w" sizes="(min-width: 1024px) 520px, 90vw" alt="Downtown Dubai from above with Burj Khalifa" loading="lazy" decoding="async" class="is-stock ">
+
+  </div>
+  <span class="tag">ERP guides</span>
+  <h3>The Right Way to Effectively Manage Customer Relationship in the Digital Era</h3>
+  <p class="ex line-clamp-2">ERPNext CRM, Dubai - Manage customer relationships effectively in the digital era - enhancing engagement, retention &amp; business growth.</p>
+  <span class="hover-more">Read article →</span>
+  <p class="meta">
+    March 14, 2021
+  </p>
+</a>
+          </div><div data-rise>
+            <a phx-r href="manage-back-to-back-sales-purchase-orders-trading-company.html" class="post-card group">
+  <div class="frame">
+    <img phx-r src="../media/stock/warehouse-logistics-two-workers-hard-hats-tablet-container-1000.webp" srcset="media/stock/warehouse-logistics-two-workers-hard-hats-tablet-container-1000.webp 1000w, /media/stock/warehouse-logistics-two-workers-hard-hats-tablet-container.webp 2000w" sizes="(min-width: 1024px) 520px, 90vw" alt="Two workers in hard hats with a tablet at a container terminal" loading="lazy" decoding="async" class="is-stock ">
+
+  </div>
+  <span class="tag">Industries</span>
+  <h3>How to Manage Back-to-Back Sales and Purchase Orders in a Trading Company</h3>
+  <p class="ex line-clamp-2">Learn how trading companies manage back-to-back Sales and Purchase Orders, supplier procurement, stock, delivery, costs and margins using ERPNext.</p>
+  <span class="hover-more">Read article →</span>
+  <p class="meta">
+    December 4, 2026
+  </p>
+</a>
+          </div><div data-rise>
+            <a phx-r href="manage-subcontracted-manufacturing-job-work.html" class="post-card group">
+  <div class="frame">
+    <img phx-r src="../media/stock/manufacturing-two-workers-hard-hats-safety-vests-1000.webp" srcset="media/stock/manufacturing-two-workers-hard-hats-safety-vests-1000.webp 1000w, /media/stock/manufacturing-two-workers-hard-hats-safety-vests.webp 2000w" sizes="(min-width: 1024px) 520px, 90vw" alt="Two workers in hard hats and safety vests reviewing a tablet in a factory" loading="lazy" decoding="async" class="is-stock ">
+
+  </div>
+  <span class="tag">Industries</span>
+  <h3>How to Manage Subcontracted Manufacturing and Job Work</h3>
+  <p class="ex line-clamp-2">Learn how to manage subcontracted manufacturing: send materials to job workers, track stock at the subcontractor, receive and cost finished goods in ERPNext.</p>
+  <span class="hover-more">Read article →</span>
+  <p class="meta">
+    December 1, 2026
+  </p>
+</a>
+          </div>
+        </div>
+
+  </section>
+
+  
+  <section phx-r class="cta-wrap cta-v-center">
+  
+      <div class="container-x cta-close" data-rise>
+        <h2 class="t-1">See what your business looks like when every team works from one system</h2>
+        <p class="t-lede mt-7">A 45-minute ERPNext demo built around your own processes, run by a certified consultant.</p>
+        <div class="mt-10 flex flex-wrap justify-center gap-2">
+          <a href="../erpnext/demo.html" class="button-primary">Book an ERPNext demo</a>
+          <a href="../contact.html" class="button-soft has-arrow">
+            Talk to a consultant
+          </a>
+        </div>
+      </div>
+  
+</section>
+
+  </main>
+</div>
+<footer phx-r class="site-footer is-reveal">
+  <div class="container-x pt-20 lg:pt-20">
+    <div class="grid gap-14 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,2.2fr)]">
+      <div>
+        <a href="../index.html" class="logo-plate" aria-label="Craft Interactive home"><img phx-r src="../images/craft-logo.png" alt="Craft Interactive" width="226" height="43" class="logo w-auto select-none h-[22px]"></a>
+        <p class="foot-meta mt-6 max-w-[26ch] !text-[15px] leading-snug">
+          ERPNext Gold Partner in the UAE. Implementation, customisation, migration and support since 2017.
+        </p>
+        <ul class="mt-8 grid gap-2.5">
+          <li><a href="tel:+97145801123">+971 4 580 1123</a></li>
+          <li><a href="mailto:hello@craftinteractive.ae">hello@craftinteractive.ae</a></li>
+          <li>
+            <a href="https://wa.me/971562598881" rel="noopener" target="_blank">WhatsApp</a>
+          </li>
+        </ul>
+      </div>
+      <div class="grid gap-10 grid-cols-2 sm:grid-cols-3 lg:grid-cols-5">
+        <div>
+          <h3>ERPNext</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../erpnext.html">Overview</a></li><li><a href="../erpnext/implementation.html">Implementation</a></li><li><a href="../erpnext/customization.html">Customization</a></li><li><a href="../erpnext/migration.html">Migration</a></li><li><a href="../erpnext/hosting.html">Hosting</a></li><li><a href="../erpnext/health-check.html">Health check</a></li><li><a href="../erpnext/ai.html">AI for ERPNext</a></li><li><a href="../erpnext/pricing.html">Pricing</a></li>
+          </ul>
+        </div><div>
+          <h3>Industries</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../industries/trading.html">Trading</a></li><li><a href="../industries/manufacturing.html">Manufacturing</a></li><li><a href="../industries/construction.html">Construction</a></li><li><a href="../industries/healthcare.html">Healthcare</a></li><li><a href="../industries.html">All industries</a></li>
+          </ul>
+        </div><div>
+          <h3>Products</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../products/nexgpos.html">NexGPOS</a></li><li><a href="../products/one-system.html">ONE SYSTEM</a></li><li><a href="../products/properle.html">ProperLE</a></li><li><a href="../products/complyle.html">ComplyLE</a></li>
+          </ul>
+        </div><div>
+          <h3>Learn</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../learn.html">ERP Compass</a></li><li><a href="../learn/start5c9a.html">ERP essentials</a></li><li><a href="../learn/start46a8.html">Module tour</a></li><li><a href="../learn/start54bf.html">Requirements builder</a></li><li><a href="../erp-readiness.html">Readiness check</a></li><li><a href="../tools.html">Free tax tools</a></li>
+          </ul>
+        </div><div>
+          <h3>Company</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../about.html">About us</a></li><li><a href="../case-studies.html">Case studies</a></li><li><a href="../customers.html">Customers</a></li><li><a href="../careers.html">Careers</a></li><li><a href="../blog.html">Blog</a></li><li><a href="../locations.html">Locations</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="mt-12 grid gap-6 md:grid-cols-3 foot-meta leading-relaxed">
+      <p>
+        <b class="font-semibold text-white">Dubai</b><br>Office 204, Bin Khedia Building, Sheikh Rashid Road, Al Garhoud, Dubai, UAE
+      </p><p>
+        <b class="font-semibold text-white">Abu Dhabi</b><br>Office A33, Khalidiya Tower A, Abu Dhabi, UAE
+      </p><p>
+        <b class="font-semibold text-white">Kozhikode, India</b><br>F5-6, FCC Building, Mavoor Road, Arayedathpalam, Kozhikode 673 016, Kerala · +91 98464 99464
+      </p>
+    </div>
+    <div class="mt-10 flex flex-col md:flex-row gap-4 justify-between foot-meta">
+      <p>© 2026 Craft Interactive Technology LLC.</p>
+      <div class="flex flex-wrap gap-6">
+        <a href="../privacy.html">Privacy</a>
+        <a href="../credits.html">Photo credits</a>
+        <a href="https://www.linkedin.com/company/craft-interactive-technology" rel="noopener" target="_blank">LinkedIn</a>
+        <a href="https://www.facebook.com/craftinteractivetechnology/" rel="noopener" target="_blank">Facebook</a>
+      </div>
+    </div>
+  </div>
+  <p id="footer-wordmark" class="wordmark" aria-hidden="true" data-wordmark phx-update="ignore">
+    Craft Interactive
+  </p>
+</footer>
+<details phx-r class="wa-float">
+  <summary aria-label="Chat with us on WhatsApp">
+    <span class="wa-icon"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.04 3C8.86 3 3.02 8.83 3.02 16c0 2.3.6 4.53 1.74 6.5L3 29l6.68-1.74A13 13 0 0 0 16.04 29C23.2 29 29.05 23.17 29.05 16S23.2 3 16.04 3Zm0 23.8c-2 0-3.94-.53-5.64-1.54l-.4-.24-3.96 1.03 1.06-3.86-.26-.4a10.75 10.75 0 0 1-1.65-5.78c0-5.96 4.86-10.8 10.85-10.8 5.98 0 10.84 4.84 10.84 10.8 0 5.95-4.86 10.8-10.84 10.8Zm5.95-8.09c-.33-.16-1.93-.95-2.23-1.06-.3-.11-.52-.16-.73.16-.22.33-.84 1.06-1.03 1.27-.19.22-.38.25-.71.08-.33-.16-1.38-.5-2.63-1.62a9.86 9.86 0 0 1-1.82-2.26c-.19-.33-.02-.5.14-.67.15-.15.33-.38.49-.57.17-.19.22-.33.33-.54.11-.22.05-.41-.03-.57-.08-.16-.73-1.76-1-2.41-.27-.64-.54-.55-.73-.56h-.63c-.22 0-.57.08-.87.41-.3.33-1.14 1.11-1.14 2.71s1.17 3.15 1.33 3.36c.16.22 2.3 3.5 5.56 4.91.78.33 1.39.53 1.86.68.78.25 1.49.21 2.05.13.63-.09 1.93-.79 2.2-1.55.27-.76.27-1.41.19-1.55-.08-.13-.3-.22-.63-.38Z"></path></svg></span>
+  </summary>
+  <div class="wa-card" role="dialog" aria-label="Start a conversation on WhatsApp">
+    <div class="wa-card-head">
+      <b>Start a conversation</b>
+      <span>Hi! Click below to chat with us on WhatsApp.</span>
+    </div>
+    <a href="https://wa.me/971562598881" target="_blank" rel="noopener" class="wa-account">
+      <span class="wa-avatar"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.04 3C8.86 3 3.02 8.83 3.02 16c0 2.3.6 4.53 1.74 6.5L3 29l6.68-1.74A13 13 0 0 0 16.04 29C23.2 29 29.05 23.17 29.05 16S23.2 3 16.04 3Zm0 23.8c-2 0-3.94-.53-5.64-1.54l-.4-.24-3.96 1.03 1.06-3.86-.26-.4a10.75 10.75 0 0 1-1.65-5.78c0-5.96 4.86-10.8 10.85-10.8 5.98 0 10.84 4.84 10.84 10.8 0 5.95-4.86 10.8-10.84 10.8Zm5.95-8.09c-.33-.16-1.93-.95-2.23-1.06-.3-.11-.52-.16-.73.16-.22.33-.84 1.06-1.03 1.27-.19.22-.38.25-.71.08-.33-.16-1.38-.5-2.63-1.62a9.86 9.86 0 0 1-1.82-2.26c-.19-.33-.02-.5.14-.67.15-.15.33-.38.49-.57.17-.19.22-.33.33-.54.11-.22.05-.41-.03-.57-.08-.16-.73-1.76-1-2.41-.27-.64-.54-.55-.73-.56h-.63c-.22 0-.57.08-.87.41-.3.33-1.14 1.11-1.14 2.71s1.17 3.15 1.33 3.36c.16.22 2.3 3.5 5.56 4.91.78.33 1.39.53 1.86.68.78.25 1.49.21 2.05.13.63-.09 1.93-.79 2.2-1.55.27-.76.27-1.41.19-1.55-.08-.13-.3-.22-.63-.38Z"></path></svg></span>
+      <span class="grid">
+        <b>Craft Interactive</b>
+        <span>Sales &amp; Support · +971 56 259 8881</span>
+      </span>
+    </a>
+  </div>
+</details>
+<div phx-r id="flash-group" aria-live="polite">
+  
+  
+
+  <div phx-r id="client-error" phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;key&quot;:&quot;error&quot;},&quot;event&quot;:&quot;lv:clear-flash&quot;}],[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}]]" role="alert" class="toast toast-top toast-end z-50" hidden phx-connected="[[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}],[&quot;set_attr&quot;,{&quot;attr&quot;:[&quot;hidden&quot;,&quot;&quot;]}]]" phx-disconnected="[[&quot;show&quot;,{&quot;time&quot;:300,&quot;to&quot;:&quot;.phx-client-error #client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-out&quot;,&quot;duration-300&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;]]}],[&quot;remove_attr&quot;,{&quot;attr&quot;:&quot;hidden&quot;,&quot;to&quot;:&quot;.phx-client-error #client-error&quot;}]]">
+  <div class="alert w-80 sm:w-96 max-w-80 sm:max-w-96 text-wrap alert-error">
+    
+    <span phx-r class="hero-exclamation-circle size-5 shrink-0"></span>
+    <div>
+      <p class="font-semibold">We can&#39;t find the internet</p>
+      <p>
+    Attempting to reconnect
+    <span phx-r class="hero-arrow-path ml-1 size-3 motion-safe:animate-spin"></span>
+  </p>
+    </div>
+    <div class="flex-1"></div>
+    <button type="button" class="group self-start cursor-pointer" aria-label="close">
+      <span phx-r class="hero-x-mark size-5 opacity-40 group-hover:opacity-70"></span>
+    </button>
+  </div>
+</div>
+
+  <div phx-r id="server-error" phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;key&quot;:&quot;error&quot;},&quot;event&quot;:&quot;lv:clear-flash&quot;}],[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}]]" role="alert" class="toast toast-top toast-end z-50" hidden phx-connected="[[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}],[&quot;set_attr&quot;,{&quot;attr&quot;:[&quot;hidden&quot;,&quot;&quot;]}]]" phx-disconnected="[[&quot;show&quot;,{&quot;time&quot;:300,&quot;to&quot;:&quot;.phx-server-error #server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-out&quot;,&quot;duration-300&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;]]}],[&quot;remove_attr&quot;,{&quot;attr&quot;:&quot;hidden&quot;,&quot;to&quot;:&quot;.phx-server-error #server-error&quot;}]]">
+  <div class="alert w-80 sm:w-96 max-w-80 sm:max-w-96 text-wrap alert-error">
+    
+    <span phx-r class="hero-exclamation-circle size-5 shrink-0"></span>
+    <div>
+      <p class="font-semibold">Something went wrong!</p>
+      <p>
+    Attempting to reconnect
+    <span phx-r class="hero-arrow-path ml-1 size-3 motion-safe:animate-spin"></span>
+  </p>
+    </div>
+    <div class="flex-1"></div>
+    <button type="button" class="group self-start cursor-pointer" aria-label="close">
+      <span phx-r class="hero-x-mark size-5 opacity-40 group-hover:opacity-70"></span>
+    </button>
+  </div>
+</div>
+</div>
+  </body>
+
+<!-- Mirrored from craftinteractive.ae/blog/manage-customer-credit-limits-multiple-branches by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 07 Dec 2026 17:42:29 GMT -->
+</html>

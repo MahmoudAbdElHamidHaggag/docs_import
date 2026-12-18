@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html phx-r lang="en">
+  
+<!-- Mirrored from craftinteractive.ae/blog/manage-partial-deliveries-backorders-wholesale-distribution by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 07 Dec 2026 17:44:35 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="csrf-token" content="AVAMMTsTJiMrUHANWiAhBCEtFRkLCyd4R2hzPZUWD46c-hHnKFpng8K2">
+    <script>
+      document.documentElement.classList.add("js")
+    </script>
+
+    <title>Partial Deliveries &amp; Backorders in Wholesale Distribution | ERPNext</title>
+    <meta name="description" content="Learn how wholesale distributors manage partial deliveries, backorders, stock reservations, replenishment and customer fulfilment using ERPNext.">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="canonical" href="manage-partial-deliveries-backorders-wholesale-distribution.html">
+    <meta property="og:locale" content="en_GB">
+    <meta property="og:site_name" content="Craft Interactive">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Partial Deliveries &amp; Backorders in Wholesale Distribution | ERPNext">
+    <meta property="og:description" content="Learn how wholesale distributors manage partial deliveries, backorders, stock reservations, replenishment and customer fulfilment using ERPNext.">
+    <meta property="og:url" content="https://craftinteractive.ae/blog/manage-partial-deliveries-backorders-wholesale-distribution">
+    <meta property="og:image" content="https://craftinteractive.ae/wp-content/uploads/craft/2026/11/partial-deliveries-backorders-wholesale-distribution-db101c.webp">
+    <meta property="article:published_time" content="2026-11-25T07:54:43Z">
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@interactive_llc">
+    <meta name="ga4-id" content="G-YEJD1QXS1N">
+    <meta name="gtm-ids" content="GTM-WDVMHHL,GTM-KC745299">
+    <link rel="icon" href="../wp-content/uploads/2024/01/favicon.png" sizes="32x32">
+    <link rel="apple-touch-icon" href="../wp-content/uploads/2024/01/favicon.png">
+    <link rel="alternate" type="application/rss+xml" title="Craft Interactive blog" href="feed.xml">
+    <link rel="preload" href="../fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link phx-track-static rel="stylesheet" href="../assets/css/app-ed244cbe6f5b694e370d7f3688901a9024ad.css">
+    
+    <script defer phx-track-static type="text/javascript" src="../assets/js/app-3143a9c4241a40d0eb10b75fbce6d38624ad.js">
+    </script>
+    <script type="application/ld+json">
+{"@context":"https://schema.org","@id":"https://craftinteractive.ae/#organization","@type":"Organization","address":{"@type":"PostalAddress","addressCountry":"AE","addressLocality":"Dubai","streetAddress":"Office 204, Bin Khedia Building, Sheikh Rashid Road, Al Garhoud"},"email":"hello@craftinteractive.ae","legalName":"Craft Interactive Technology LLC","logo":"https://craftinteractive.ae/images/craft-logo.png","name":"Craft Interactive","sameAs":["https://www.linkedin.com/company/craft-interactive-technology","https://www.facebook.com/craftinteractivetechnology/"],"telephone":"+971 4 580 1123","url":"https://craftinteractive.ae/"}
+    </script>
+
+      <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://craftinteractive.ae/","name":"Home","position":1},{"@type":"ListItem","item":"https://craftinteractive.ae/blog","name":"Blog","position":2},{"@type":"ListItem","name":"How to Manage Partial Deliveries and Backorders in Wholesale Distribution","position":3}]}
+      </script>
+
+      <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Organization","name":"Craft Interactive","url":"https://craftinteractive.ae/"},"datePublished":"2026-11-25T07:54:43Z","description":"Learn how wholesale distributors manage partial deliveries, backorders, stock reservations, replenishment and customer fulfilment using ERPNext.","headline":"How to Manage Partial Deliveries and Backorders in Wholesale Distribution","image":"https://craftinteractive.ae/wp-content/uploads/craft/2026/11/partial-deliveries-backorders-wholesale-distribution-db101c.webp","mainEntityOfPage":"https://craftinteractive.ae/blog/manage-partial-deliveries-backorders-wholesale-distribution","publisher":{"@id":"https://craftinteractive.ae/#organization"}}
+      </script>
+
+      <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"A partial delivery occurs when a distributor ships only part of the quantity ordered by a customer. The remaining quantity is delivered later or resolved through an agreed change to the order."},"name":"What is a partial delivery in wholesale distribution?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"A backorder is a customer-ordered quantity that cannot currently be fulfilled from available stock but is expected to be supplied later. The business should track its expected fulfilment date and replenishment plan."},"name":"What is a backorder?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Yes. ERPNext supports creating multiple Delivery Notes against one submitted Sales Order. Each Delivery Note can record the quantity dispatched at that stage, and the Sales Order's delivery progress is updated."},"name":"Can one ERPNext Sales Order have multiple Delivery Notes?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"ERPNext tracks delivered and pending quantities on Sales Orders. A complete backorder management policy—including reason codes, priority rules, ageing alerts, customer updates and allocation decisions—may require additional configuration or customisation."},"name":"Does ERPNext automatically manage backorders?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Yes. Create a Delivery Note for the quantity available now and another Delivery Note against the same Sales Order when the remaining stock is ready."},"name":"Can I deliver part of an order now and the balance later?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"ERPNext updates the Sales Order's delivered progress when linked Delivery Notes are submitted. The remaining quantity can be reviewed through the Sales Order and related delivery information."},"name":"How does ERPNext know how much is still pending?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Yes. ERPNext Stock Reservation, introduced in Version 15, can reserve stock against Sales Orders or through Pick Lists when the feature is enabled and configured."},"name":"Can ERPNext reserve stock for a customer order?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Usually, if the remaining quantity belongs to the same customer commitment, it is clearer to keep it against the original open Sales Order and create the next Delivery Note from that order. A new Sales Order may be appropriate if the customer has placed a genuinely new order or the original commitment has been formally changed."},"name":"Should I create a new Sales Order for the remaining quantity?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Yes. ERPNext supports creating Sales Invoices from Delivery Notes or Sales Orders for the quantities ready for billing. The invoice process should follow the agreed commercial terms and applicable tax requirements."},"name":"Can I invoice each partial delivery separately?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"After confirming the customer's instruction and completing any accepted delivery or billing, close the Sales Order's outstanding balance. Closing is different from cancelling: it ends the remaining fulfilment while preserving the completed transaction history."},"name":"What should I do if the customer no longer wants the remaining quantity?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Review open Sales Orders, pending delivery quantities and delivery dates. A dedicated backorder ageing report may be useful where the business needs to group outstanding quantities by age, customer, Item or expected replenishment date."},"name":"How can I identify old backorders?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"The main risk is losing visibility of the outstanding customer commitment. Without a shared record, the remaining quantity may be forgotten, promised more than once, replenished too late or invoiced incorrectly."},"name":"What is the biggest risk in managing backorders manually?"}]}
+      </script>
+
+  </head>
+  <body class="site">
+    <a phx-r href="#main" class="skip-link">Skip to content</a>
+<div phx-r class="page-sheet">
+  <header phx-r class="site-header" id="site-header">
+  <div class="container-x bar">
+    <div class="left">
+      <a href="../index.html" class="shrink-0" aria-label="Craft Interactive home">
+        <img phx-r src="../images/craft-logo.png" alt="Craft Interactive" width="226" height="43" class="logo w-auto select-none h-[24px] lg:h-[27px]">
+      </a>
+      <nav class="main-nav hidden lg:flex " aria-label="Main">
+        <div class="nav-item">
+          <a href="../erpnext.html" class="nav-trigger ">
+            ERPNext
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">ERPNext</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-2">
+                  <a href="../erpnext.html" class="mega-link">
+                    <b>ERPNext overview</b>
+                    <span class="d">The open-source ERP we implement</span>
+                  </a><a href="../how-erpnext-works.html" class="mega-link">
+                    <b>How it works</b>
+                    <span class="d">Watch a company run itself, in 3D</span>
+                  </a><a href="../erpnext/implementation.html" class="mega-link">
+                    <b>Implementation</b>
+                    <span class="d">Discovery to go-live, run by certified consultants</span>
+                  </a><a href="../erpnext/customization.html" class="mega-link">
+                    <b>Customization</b>
+                    <span class="d">Workflows, reports and apps around your process</span>
+                  </a><a href="../erpnext/migration.html" class="mega-link">
+                    <b>Migration</b>
+                    <span class="d">Move from Tally, QuickBooks, SAP or spreadsheets</span>
+                  </a><a href="../erpnext/hosting.html" class="mega-link">
+                    <b>Hosting</b>
+                    <span class="d">Managed cloud with backups and monitoring</span>
+                  </a><a href="../erpnext/health-check.html" class="mega-link">
+                    <b>Health check</b>
+                    <span class="d">A written review of the ERPNext you already have</span>
+                  </a><a href="../erpnext/ai.html" class="mega-link">
+                    <b>AI for ERPNext</b>
+                    <span class="d">Documents read into entries, questions in plain words</span>
+                  </a><a href="../erpnext/pricing.html" class="mega-link">
+                    <b>Pricing</b>
+                    <span class="d">What an ERPNext project really costs</span>
+                  </a><a href="../erpnext/why-erpnext.html" class="mega-link">
+                    <b>Why ERPNext</b>
+                    <span class="d">How it compares with other ERP systems</span>
+                  </a>
+                </div>
+                <a phx-r href="../erpnext/demo.html" class="mega-feature">
+  <span>
+    <b>Book an ERPNext demo</b>
+    <span>A live walkthrough built around your business</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../industries.html" class="nav-trigger ">
+            Industries
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Industries</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-3">
+                  <a href="../industries/trading.html" class="mega-link">
+                    <b>Trading</b>
+                    
+                  </a><a href="../industries/distribution.html" class="mega-link">
+                    <b>Distribution</b>
+                    
+                  </a><a href="../industries/wholesale-retail.html" class="mega-link">
+                    <b>Wholesale &amp; retail</b>
+                    
+                  </a><a href="../industries/manufacturing.html" class="mega-link">
+                    <b>Manufacturing</b>
+                    
+                  </a><a href="../industries/construction.html" class="mega-link">
+                    <b>Construction</b>
+                    
+                  </a><a href="../industries/engineering.html" class="mega-link">
+                    <b>Engineering</b>
+                    
+                  </a><a href="../industries/oil-gas.html" class="mega-link">
+                    <b>Oil &amp; gas</b>
+                    
+                  </a><a href="../industries/energy-electrical.html" class="mega-link">
+                    <b>Energy &amp; electrical</b>
+                    
+                  </a><a href="../industries/healthcare.html" class="mega-link">
+                    <b>Healthcare</b>
+                    
+                  </a><a href="../industries/food.html" class="mega-link">
+                    <b>Food</b>
+                    
+                  </a><a href="../industries/bakery.html" class="mega-link">
+                    <b>Bakery</b>
+                    
+                  </a><a href="../industries/fmcg.html" class="mega-link">
+                    <b>FMCG</b>
+                    
+                  </a><a href="../industries/facilities-management.html" class="mega-link">
+                    <b>Facilities management</b>
+                    
+                  </a><a href="../industries/education.html" class="mega-link">
+                    <b>Education</b>
+                    
+                  </a><a href="../industries/financial-services.html" class="mega-link">
+                    <b>Financial services</b>
+                    
+                  </a><a href="../industries/fintech.html" class="mega-link">
+                    <b>Fintech</b>
+                    
+                  </a><a href="../industries/accounting-firms.html" class="mega-link">
+                    <b>Accounting firms</b>
+                    
+                  </a><a href="../industries.html" class="mega-link">
+                    <b>All industries</b>
+                    
+                  </a>
+                </div>
+                <a phx-r href="../industries.html" class="mega-feature">
+  <span>
+    <b>17 industries</b>
+    <span>ERP shaped around how your sector works</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../products.html" class="nav-trigger ">
+            Products
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Products</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-1">
+                  <a href="../products/nexgpos.html" class="mega-link">
+                    <b>NexGPOS</b>
+                    <span class="d">Point of sale for UAE retail</span>
+                  </a><a href="../products/one-system.html" class="mega-link">
+                    <b>ONE SYSTEM</b>
+                    <span class="d">ERP for startups and SMEs</span>
+                  </a><a href="../products/properle.html" class="mega-link">
+                    <b>ProperLE</b>
+                    <span class="d">Property and lease management</span>
+                  </a><a href="../products/complyle.html" class="mega-link">
+                    <b>ComplyLE</b>
+                    <span class="d">UAE VAT, corporate tax, e-invoicing and WPS</span>
+                  </a>
+                </div>
+                <a phx-r href="../products.html" class="mega-feature">
+  <span>
+    <b>Our own products</b>
+    <span>POS, property and SME software on ERPNext</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../learn.html" class="nav-trigger ">
+            Learn
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Learn</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-2">
+                  <a href="../learn.html" class="mega-link">
+                    <b>ERP Compass</b>
+                    <span class="d">Free interactive guides for planning your ERP</span>
+                  </a><a href="../learn/start5c9a.html" class="mega-link">
+                    <b>ERP essentials</b>
+                    <span class="d">Why one system changes how a business runs</span>
+                  </a><a href="../learn/start858d.html" class="mega-link">
+                    <b>Why open-source ERPNext</b>
+                    <span class="d">No licence fees, no lock-in</span>
+                  </a><a href="../processes.html" class="mega-link">
+                    <b>Process maps</b>
+                    <span class="d">Every business process, step by step, by industry</span>
+                  </a><a href="../learn/start46a8.html" class="mega-link">
+                    <b>ERPNext module tour</b>
+                    <span class="d">Every module, with a scenario quiz</span>
+                  </a><a href="../learn/start54bf.html" class="mega-link">
+                    <b>Requirements builder</b>
+                    <span class="d">A phased ERP plan for your business</span>
+                  </a><a href="../erp-readiness.html" class="mega-link">
+                    <b>Readiness check</b>
+                    <span class="d">Eight questions, a score and advice</span>
+                  </a><a href="../tools.html" class="mega-link">
+                    <b>Free tax tools</b>
+                    <span class="d">VAT, corporate tax and e-invoicing, checked for the UAE</span>
+                  </a><a href="../erp-guides.html" class="mega-link">
+                    <b>ERP software guides</b>
+                    <span class="d">Choosing ERP and accounting software in the UAE</span>
+                  </a><a href="../blog.html" class="mega-link">
+                    <b>Blog</b>
+                    <span class="d">Guides and ERP insights</span>
+                  </a>
+                </div>
+                <a phx-r href="../learn.html" class="mega-feature">
+  <span>
+    <b>ERP Compass</b>
+    <span>Free guides, quizzes and certificates</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../about.html" class="nav-trigger ">
+            Company
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Company</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-2">
+                  <a href="../about.html" class="mega-link">
+                    <b>About us</b>
+                    <span class="d">Who we are and how we work</span>
+                  </a><a href="../partners/erpnext-gold-partner.html" class="mega-link">
+                    <b>Gold partner</b>
+                    <span class="d">Our ERPNext partnership</span>
+                  </a><a href="../case-studies.html" class="mega-link">
+                    <b>Case studies</b>
+                    <span class="d">Projects we have delivered</span>
+                  </a><a href="../customers.html" class="mega-link">
+                    <b>Customers</b>
+                    <span class="d">Companies running on our ERP</span>
+                  </a><a href="../locations.html" class="mega-link">
+                    <b>Locations</b>
+                    <span class="d">Dubai, Abu Dhabi, Oman, KSA and more</span>
+                  </a><a href="../careers.html" class="mega-link">
+                    <b>Careers</b>
+                    <span class="d">Join the team</span>
+                  </a><a href="../resources.html" class="mega-link">
+                    <b>Resources</b>
+                    <span class="d">Learn ERPNext</span>
+                  </a>
+                </div>
+                <a phx-r href="../about.html" class="mega-feature">
+  <span>
+    <b>About Craft</b>
+    <span>ERPNext Gold Partner since 2017</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </div>
+    <div class="hidden lg:flex items-center gap-2">
+      <a href="../search.html" class="nav-search" id="nav-search-button" data-search-open aria-label="Search the site" title="Search the site" aria-controls="site-search" aria-expanded="false">
+        <span phx-r class="hero-magnifying-glass size-[21px]"></span>
+      </a>
+      <a href="../contact.html" class="nav-trigger ">
+        Contact
+      </a>
+      <a href="../erpnext/demo.html" class="button-primary button-sm">Book a demo</a>
+    </div>
+    <a href="../search.html" class="nav-search lg:hidden ml-auto" id="nav-search-button-mobile" data-search-open aria-label="Search the site" aria-controls="site-search" aria-expanded="false">
+      <span phx-r class="hero-magnifying-glass size-6"></span>
+    </a>
+    <details class="mobile-nav lg:hidden">
+      <summary class="p-2 -mr-2 cursor-pointer" aria-label="Menu">
+        <span phx-r class="hero-bars-2 ic-open size-6 text-ink"></span>
+        <span phx-r class="hero-x-mark ic-close size-6 text-ink"></span>
+      </summary>
+      <div class="mobile-panel fixed inset-x-0 top-[72px] bottom-0 bg-white overflow-y-auto">
+        <div class="container-x pb-10">
+          <div class="mobile-search" id="mobile-search" data-site-search phx-update="ignore" data-text-empty="Nothing found for" data-text-hint="Try another word, or" data-text-ask="ask us" data-text-all="See all results">
+            <form phx-r action="https://craftinteractive.ae/search" method="get" role="search" class="search-box">
+  <span phx-r class="hero-magnifying-glass size-5 shrink-0 text-muted"></span>
+  <label for="mobile-search-input" class="sr-only">Search the site</label>
+  <input id="mobile-search-input" type="search" name="q" data-search-input placeholder="Search the site" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="mobile-search-results">
+  
+</form>
+<div phx-r class="search-results" id="mobile-search-results" role="listbox" data-search-results></div>
+          </div>
+          <details class="mobile-group">
+            <summary>ERPNext</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../erpnext.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERPNext overview
+              </a><a href="../how-erpnext-works.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                How it works
+              </a><a href="../erpnext/implementation.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Implementation
+              </a><a href="../erpnext/customization.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Customization
+              </a><a href="../erpnext/migration.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Migration
+              </a><a href="../erpnext/hosting.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Hosting
+              </a><a href="../erpnext/health-check.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Health check
+              </a><a href="../erpnext/ai.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                AI for ERPNext
+              </a><a href="../erpnext/pricing.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Pricing
+              </a><a href="../erpnext/why-erpnext.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Why ERPNext
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Industries</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../industries/trading.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Trading
+              </a><a href="../industries/distribution.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Distribution
+              </a><a href="../industries/wholesale-retail.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Wholesale &amp; retail
+              </a><a href="../industries/manufacturing.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Manufacturing
+              </a><a href="../industries/construction.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Construction
+              </a><a href="../industries/engineering.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Engineering
+              </a><a href="../industries/oil-gas.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Oil &amp; gas
+              </a><a href="../industries/energy-electrical.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Energy &amp; electrical
+              </a><a href="../industries/healthcare.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Healthcare
+              </a><a href="../industries/food.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Food
+              </a><a href="../industries/bakery.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Bakery
+              </a><a href="../industries/fmcg.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                FMCG
+              </a><a href="../industries/facilities-management.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Facilities management
+              </a><a href="../industries/education.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Education
+              </a><a href="../industries/financial-services.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Financial services
+              </a><a href="../industries/fintech.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Fintech
+              </a><a href="../industries/accounting-firms.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Accounting firms
+              </a><a href="../industries.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                All industries
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Products</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../products/nexgpos.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                NexGPOS
+              </a><a href="../products/one-system.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ONE SYSTEM
+              </a><a href="../products/properle.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ProperLE
+              </a><a href="../products/complyle.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ComplyLE
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Learn</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../learn.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERP Compass
+              </a><a href="../learn/start5c9a.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERP essentials
+              </a><a href="../learn/start858d.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Why open-source ERPNext
+              </a><a href="../processes.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Process maps
+              </a><a href="../learn/start46a8.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERPNext module tour
+              </a><a href="../learn/start54bf.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Requirements builder
+              </a><a href="../erp-readiness.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Readiness check
+              </a><a href="../tools.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Free tax tools
+              </a><a href="../erp-guides.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERP software guides
+              </a><a href="../blog.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Blog
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Company</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../about.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                About us
+              </a><a href="../partners/erpnext-gold-partner.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Gold partner
+              </a><a href="../case-studies.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Case studies
+              </a><a href="../customers.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Customers
+              </a><a href="../locations.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Locations
+              </a><a href="../careers.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Careers
+              </a><a href="../resources.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Resources
+              </a>
+            </div>
+          </details>
+          <div class="grid gap-3 pt-8">
+            <a href="../erpnext/demo.html" class="button-primary">Book a demo</a>
+            <a href="../contact.html" class="button-soft">Contact us</a>
+            <p class="flex justify-center gap-6 pt-3 text-[15px] font-semibold">
+              <a href="tel:+97145801123">Call us</a>
+              <a href="https://wa.me/971562598881" rel="noopener" target="_blank">WhatsApp</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </details>
+  </div>
+  <div class="search-panel" id="site-search" data-site-search data-search-panel phx-update="ignore" data-text-empty="Nothing found for" data-text-hint="Try another word, or" data-text-ask="ask us" data-text-all="See all results" role="dialog" aria-label="Search the site">
+    <div class="container-mid">
+      <form phx-r action="https://craftinteractive.ae/search" method="get" role="search" class="search-box">
+  <span phx-r class="hero-magnifying-glass size-5 shrink-0 text-muted"></span>
+  <label for="site-search-input" class="sr-only">Search the site</label>
+  <input id="site-search-input" type="search" name="q" data-search-input placeholder="Search ERPNext features, industries, guides…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="site-search-results">
+  <button type="button" class="search-close" data-search-close>
+    <kbd>Esc</kbd><span class="sr-only">Close search</span>
+  </button>
+</form>
+<div phx-r class="search-results" id="site-search-results" role="listbox" data-search-results></div>
+      <div class="search-popular" data-search-popular>
+        <span>Popular:</span>
+        <a href="../search81eb.html?q=VAT" data-search-term="VAT">
+          VAT
+        </a><a href="../search7f4f.html?q=Payroll" data-search-term="Payroll">
+          Payroll
+        </a><a href="../search7156.html?q=Manufacturing" data-search-term="Manufacturing">
+          Manufacturing
+        </a><a href="../search7da5.html?q=Inventory" data-search-term="Inventory">
+          Inventory
+        </a><a href="../search1893.html?q=CRM" data-search-term="CRM">
+          CRM
+        </a><a href="../search5258.html?q=E-invoicing" data-search-term="E-invoicing">
+          E-invoicing
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+  <main id="main">
+    
+
+  <section phx-r class="site-hero !pb-14 lg:!pb-20 art-v-center">
+    <div class="container-x text-center grid justify-items-center">
+      <nav aria-label="Breadcrumb" class="crumbs">
+        <a href="../blog.html">Blog</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page" class="truncate max-w-[52vw] sm:max-w-[32ch]">How to Manage Partial Deliveries and Backorders in Wholesale Distribution</span>
+      </nav>
+      <h1 data-title-reveal class="mt-8 lg:mt-10 t-1 max-w-[18ch] mx-auto">
+        How to Manage Partial Deliveries and Backorders in Wholesale Distribution
+      </h1>
+      <p class="mt-8 t-small flex flex-wrap gap-x-2 gap-y-1 justify-center">
+        <span class="tabular-nums">25 November 2026</span>
+        <span aria-hidden="true">·</span>
+        <span>20 min read</span>
+      </p>
+      
+    </div>
+  </section>
+
+  <section phx-r class="container-x">
+    <div class="grid justify-items-center" data-after-title>
+      <div phx-r class="frame w-full max-w-[1045px] aspect-[21/9] max-md:aspect-[4/3]">
+  <img phx-r src="../media/stock/warehouse-logistics-warehouse-interior-shelves-packaged-goods-1000.webp" srcset="media/stock/warehouse-logistics-warehouse-interior-shelves-packaged-goods-1000.webp 1000w, /media/stock/warehouse-logistics-warehouse-interior-shelves-packaged-goods.webp 2000w" sizes="(min-width: 1100px) 1045px, 100vw" alt="Warehouse interior with shelves of packaged goods" loading="eager" decoding="async" class="is-stock ">
+
+</div>
+    </div>
+    <article class="prose-craft min-w-0 mt-16 lg:mt-24">
+      <p>In wholesale distribution, customers often expect products to be delivered quickly, even when the full order is not immediately available. Managing the available quantity, the outstanding balance and the expected replenishment date requires coordination between sales, warehouse, purchasing and finance.</p><p>A customer may order 1,000 units, while the warehouse has only 600 available. The business can dispatch the available 600 and arrange the remaining 400 after replenishment. But unless the outstanding quantity is tracked properly, the balance can be missed, promised twice, invoiced incorrectly or left open long after the customer no longer needs it.</p><p>Partial deliveries and backorders are therefore not simply warehouse activities. They are part of the complete order fulfilment process.</p><p>An integrated ERP system helps teams maintain a shared record of the original Sales Order, delivered quantities, pending quantities, stock availability, expected replenishment and customer billing. ERPNext supports partial fulfilment through linked Sales Orders, Delivery Notes and Sales Invoices, with additional stock reservation and replenishment options depending on the workflow and configuration.</p><p><strong>The key principle:</strong> Every partial shipment should remain connected to the original customer order, and every outstanding quantity should have a clear status, owner and next action.</p><h2>1. Why Partial Deliveries and Backorders Are Common in Wholesale Distribution</h2><p>Wholesale distributors often manage hundreds or thousands of Items across multiple warehouses, suppliers and customer accounts. Demand can change quickly, and stock availability does not always match the quantity requested by customers.</p><p>A distributor may receive a large order from a retailer, contractor or reseller while some Items are:</p><ul><li>Already allocated to other customer orders.</li><li>Awaiting delivery from overseas suppliers.</li><li>Being transferred from another warehouse.</li><li>Under quality inspection or stock verification.</li><li>Temporarily unavailable due to supplier delays.</li><li>Available only in a smaller quantity than requested.</li><li>Held because of batch, serial number or expiry requirements.</li></ul><p>In these situations, the distributor must decide whether to deliver the available quantity immediately, wait until the full order is available or agree on a split delivery with the customer.</p><h3>What can go wrong without a controlled process?</h3><table class="has-labels"><thead><tr><th>Operational Problem</th><th>Possible Business Impact</th></tr></thead><tbody><tr><td data-label="Operational Problem">Delivered quantity is not updated against the original order</td><td data-label="Possible Business Impact">Sales teams may believe the entire order is still pending.</td></tr><tr><td data-label="Operational Problem">Outstanding quantity is tracked manually</td><td data-label="Possible Business Impact">Remaining goods may be forgotten or delivered late.</td></tr><tr><td data-label="Operational Problem">Available stock is promised to multiple customers</td><td data-label="Possible Business Impact">Duplicate commitments and fulfilment delays.</td></tr><tr><td data-label="Operational Problem">Purchasing is not informed about shortages</td><td data-label="Possible Business Impact">Replenishment may start too late.</td></tr><tr><td data-label="Operational Problem">Invoices do not match actual delivery</td><td data-label="Possible Business Impact">Customer disputes and reconciliation work.</td></tr><tr><td data-label="Operational Problem">Customer is not informed about the balance</td><td data-label="Possible Business Impact">Reduced confidence and unnecessary follow-up.</td></tr><tr><td data-label="Operational Problem">Open orders are never reviewed</td><td data-label="Possible Business Impact">Old backorders remain in the system without a clear decision.</td></tr></tbody></table><p>The objective is not to eliminate every partial delivery. In many distribution businesses, split shipments are commercially necessary. The objective is to make each split visible, traceable and controlled.</p><h2>2. Partial Delivery vs Backorder: Understanding the Difference</h2><p>The terms partial delivery and backorder are related, but they describe different parts of the fulfilment process.</p><h3>What is a partial delivery?</h3><p>A partial delivery occurs when the business dispatches only part of the quantity requested on a customer order.</p><p>For example, a customer orders 500 cartons and the distributor delivers 300 cartons today. The remaining 200 cartons may be delivered later.</p><p>The original order remains relevant because the customer has not yet received the full quantity.</p><h3>What is a backorder?</h3><p>A backorder is the quantity a customer has ordered but which cannot currently be fulfilled from available stock. The business expects to fulfil it later, subject to replenishment, stock availability and customer confirmation.</p><p>A backorder may arise because:</p><ul><li>Stock is insufficient when the order is confirmed.</li><li>Supplier delivery is delayed.</li><li>Demand exceeds the available inventory.</li><li>Goods are being transferred between warehouses.</li><li>Only part of a shipment has arrived.</li></ul><h3>How they work together</h3><p>A partial delivery can reduce an existing backorder. When the available stock arrives, the distributor can fulfil the remaining quantity through another delivery.</p><table class="has-labels"><thead><tr><th>Term</th><th>Meaning</th><th>Example</th></tr></thead><tbody><tr><td data-label="Term">Customer Order</td><td data-label="Meaning">Total quantity accepted by the business</td><td data-label="Example">1,000 units</td></tr><tr><td data-label="Term">Available Stock</td><td data-label="Meaning">Quantity ready for dispatch</td><td data-label="Example">600 units</td></tr><tr><td data-label="Term">Partial Delivery</td><td data-label="Meaning">Quantity dispatched now</td><td data-label="Example">600 units</td></tr><tr><td data-label="Term">Backorder / Pending Balance</td><td data-label="Meaning">Quantity still expected to be fulfilled</td><td data-label="Example">400 units</td></tr><tr><td data-label="Term">Remaining Delivery</td><td data-label="Meaning">Later shipment against the original order</td><td data-label="Example">400 units</td></tr></tbody></table><p><strong>Important distinction:</strong> An open Sales Order balance is not automatically proof that the customer still wants the goods or that replenishment is guaranteed. The business should confirm the outstanding requirement, expected date and fulfilment plan.</p><h2>3. A Practical Wholesale Distribution Example</h2><p>Consider a UAE wholesale distributor supplying electrical products to retailers and contractors. A customer places an order for 1,000 units of a product.</p><p>The warehouse has only 600 units available for immediate dispatch. The remaining 400 units are expected from the supplier in the next shipment.</p><p>The following figures and dates are illustrative.</p><h3>Initial order position</h3><table class="has-labels"><thead><tr><th>Particulars</th><th>Quantity</th></tr></thead><tbody><tr><td data-label="Particulars">Customer order</td><td data-label="Quantity">1,000 units</td></tr><tr><td data-label="Particulars">Available stock</td><td data-label="Quantity">600 units</td></tr><tr><td data-label="Particulars">Immediate delivery</td><td data-label="Quantity">600 units</td></tr><tr><td data-label="Particulars">Pending balance</td><td data-label="Quantity">400 units</td></tr></tbody></table><h3>First delivery</h3><p>The distributor confirms that 600 units can be delivered immediately. The warehouse prepares the shipment and records the delivered quantity against the original Sales Order.</p><p>The customer receives the first shipment, and the distributor retains visibility of the remaining 400 units.</p><h3>Replenishment</h3><p>The purchasing team reviews the shortage and confirms that 400 units are expected from the supplier. The expected arrival date is recorded for follow-up.</p><p>If the supplier changes the delivery date, the sales team should be able to review the impact and update the customer.</p><h3>Second delivery</h3><p>When the remaining 400 units are received, checked and made available for sale, the distributor prepares the second Delivery Note against the original Sales Order.</p><table class="has-labels"><thead><tr><th>Fulfilment Stage</th><th>Delivered</th><th>Remaining</th></tr></thead><tbody><tr><td data-label="Fulfilment Stage">After order confirmation</td><td data-label="Delivered">0</td><td data-label="Remaining">1,000</td></tr><tr><td data-label="Fulfilment Stage">After first delivery</td><td data-label="Delivered">600</td><td data-label="Remaining">400</td></tr><tr><td data-label="Fulfilment Stage">After second delivery</td><td data-label="Delivered">1,000</td><td data-label="Remaining">0</td></tr></tbody></table><p>The original Sales Order provides the reference for both deliveries. This makes it easier for the sales, warehouse and finance teams to understand what was ordered, what was delivered and what remains.</p><h2>4. A Controlled Process for Managing Partial Deliveries</h2><p>A good partial delivery process should define what happens from the moment a customer order is accepted until the final quantity is delivered or the outstanding balance is formally closed.</p><h3>Step 1: Confirm the complete customer requirement</h3><p>Record the total quantity, Item details, agreed rate, requested delivery date, delivery address and payment terms.</p><p>If the customer is willing to accept split shipments, record that agreement as part of the order process.</p><h3>Step 2: Check available stock by warehouse</h3><p>Do not rely only on the total stock figure across the business. Check the stock available in the warehouse that will fulfil the order.</p><p>Consider:</p><ul><li>Actual quantity in the warehouse.</li><li>Stock already reserved for other orders.</li><li>Stock in quality inspection or on hold.</li><li>Incoming Purchase Orders.</li><li>Expected transfers from other warehouses.</li><li>Stock that can realistically be dispatched by the promised date.</li></ul><h3>Step 3: Agree on the delivery split</h3><p>Decide how much can be delivered immediately and how much will remain pending.</p><p>The customer should understand:</p><ul><li>Quantity available now.</li><li>Quantity to be delivered later.</li><li>Expected date for the remaining quantity.</li><li>Whether separate transport or delivery charges apply.</li><li>Whether the customer accepts multiple deliveries.</li></ul><h3>Step 4: Record the first delivery</h3><p>The warehouse prepares and dispatches the available quantity. The delivery document should show the actual Items and quantities leaving the warehouse.</p><p>The delivered quantity should be recorded against the original Sales Order so the outstanding balance can be calculated from the transaction history.</p><h3>Step 5: Create a replenishment action for the shortage</h3><p>The purchasing or inventory team reviews the unfulfilled quantity and determines how it will be supplied.</p><p>Possible actions include:</p><ul><li>Creating a purchase requirement.</li><li>Placing a Purchase Order with the supplier.</li><li>Transferring stock from another warehouse.</li><li>Checking alternative suppliers.</li><li>Allocating newly received stock to the pending order.</li></ul><h3>Step 6: Track the outstanding balance</h3><p>Every pending quantity should have an owner and a next action.</p><p>For example:</p><table class="has-labels"><thead><tr><th>Tracking Field</th><th>Illustrative Value</th></tr></thead><tbody><tr><td data-label="Tracking Field">Customer</td><td data-label="Illustrative Value">ABC Wholesale LLC</td></tr><tr><td data-label="Tracking Field">Sales Order</td><td data-label="Illustrative Value">SO-00045</td></tr><tr><td data-label="Tracking Field">Item</td><td data-label="Illustrative Value">Product A</td></tr><tr><td data-label="Tracking Field">Ordered Quantity</td><td data-label="Illustrative Value">1,000</td></tr><tr><td data-label="Tracking Field">Delivered Quantity</td><td data-label="Illustrative Value">600</td></tr><tr><td data-label="Tracking Field">Pending Quantity</td><td data-label="Illustrative Value">400</td></tr><tr><td data-label="Tracking Field">Expected Replenishment</td><td data-label="Illustrative Value">15 April (illustrative)</td></tr><tr><td data-label="Tracking Field">Responsible Team</td><td data-label="Illustrative Value">Purchasing</td></tr><tr><td data-label="Tracking Field">Next Action</td><td data-label="Illustrative Value">Confirm supplier dispatch</td></tr></tbody></table><h3>Step 7: Deliver the remaining quantity</h3><p>Once the goods are received and available, create the next delivery against the same open Sales Order.</p><p>The business should verify that the quantity being dispatched does not exceed the remaining requirement and that the correct warehouse, Item, batch or serial details are selected.</p><h3>Step 8: Close the order only when the balance is resolved</h3><p>If the customer accepts the full quantity, complete the remaining delivery and billing process.</p><p>If the customer no longer wants the outstanding quantity, obtain confirmation and close the remaining balance according to the company&#39;s policy. Do not leave old backorders open indefinitely.</p><h2>5. Managing Partial Deliveries in ERPNext</h2><p>ERPNext supports partial fulfilment through a connected Sales Order and Delivery Note workflow. One submitted Sales Order can be fulfilled through multiple Delivery Notes, each recording the quantity actually dispatched.</p><h3>Step 1: Create and submit the Sales Order</h3><p>Create the Sales Order with the complete customer requirement:</p><ul><li>Customer and Company.</li><li>Items and quantities.</li><li>Rates and applicable taxes.</li><li>Delivery dates.</li><li>Source warehouse.</li><li>Shipping and payment terms.</li></ul><p>Once the order is confirmed, submit it so the downstream fulfilment process can begin.</p><h3>Step 2: Create the first Delivery Note</h3><p>Open the submitted Sales Order and use the Create action to prepare a Delivery Note.</p><p>ERPNext carries forward the relevant unshipped Item details. The warehouse team can adjust the quantities to reflect what is actually being dispatched.</p><p>For example, if the Sales Order contains 1,000 units and only 600 are ready, the Delivery Note can be prepared for 600 units.</p><h3>Step 3: Submit the Delivery Note</h3><p>After checking the actual shipment, submit the Delivery Note.</p><p>For a stock-updating Delivery Note, submission records the stock movement and updates the pending quantity on the Sales Order.</p><h3>Step 4: Create another Delivery Note for the balance</h3><p>When the remaining goods become available, create another Delivery Note from the same Sales Order.</p><p>ERPNext carries forward the outstanding unshipped quantity, allowing the warehouse to record the second shipment without creating an unrelated customer order.</p><h3>Step 5: Review fulfilment progress</h3><p>The Sales Order provides delivery and billing progress information. The business can review the delivered percentage, billed percentage and order status to understand what remains.</p><table class="has-labels"><thead><tr><th>ERPNext Document</th><th>Purpose</th></tr></thead><tbody><tr><td data-label="ERPNext Document">Sales Order</td><td data-label="Purpose">Records the complete customer commitment.</td></tr><tr><td data-label="ERPNext Document">Delivery Note 1</td><td data-label="Purpose">Records the first partial shipment.</td></tr><tr><td data-label="ERPNext Document">Delivery Note 2</td><td data-label="Purpose">Records the later shipment against the remaining quantity.</td></tr><tr><td data-label="ERPNext Document">Sales Invoice</td><td data-label="Purpose">Records the amount billed to the customer.</td></tr><tr><td data-label="ERPNext Document">Payment Entry</td><td data-label="Purpose">Records customer payment and settlement.</td></tr></tbody></table><p>Read the official <a href="https://docs.frappe.io/erpnext/delivery-note">ERPNext Delivery Note documentation</a> and <a href="https://docs.frappe.io/erpnext/sales-order">Sales Order documentation</a> for the supported workflow and document behaviour.</p><h3>What ERPNext tracks—and what the business must still define</h3><p>ERPNext tracks the Sales Order&#39;s delivered and billed progress through linked transactions. However, a distributor may need additional rules for how it manages customer backorders.</p><p>For example, the business may want:</p><ul><li>A reason code for every unfulfilled quantity.</li><li>A mandatory expected replenishment date.</li><li>Automatic reminders for overdue backorders.</li><li>Priority rules for allocating newly received stock.</li><li>Customer confirmation before a delayed balance is released.</li><li>A backorder dashboard grouped by age, customer or Item.</li><li>Escalation when the supplier delivery date changes.</li></ul><p>These requirements should be assessed during implementation. Some can be handled through standard fields, reports and workflows; others may need additional configuration or custom development.</p><h2>6. Using Stock Reservation to Protect Customer Orders</h2><p>A distributor may have enough physical stock to fulfil several orders, but not enough stock to fulfil all of them at the same time.</p><p>If stock is not reserved or allocated according to a clear policy, the same available quantity may be promised to multiple customers.</p><h3>What is stock reservation?</h3><p>Stock reservation means setting aside a specific quantity of inventory for a particular purpose or customer order.</p><p>ERPNext introduced Stock Reservation in Version 15. When enabled and configured, stock can be reserved against a Sales Order or through a Pick List workflow.</p><h3>Example</h3><table class="has-labels"><thead><tr><th>Particulars</th><th>Quantity</th></tr></thead><tbody><tr><td data-label="Particulars">Physical stock available</td><td data-label="Quantity">500</td></tr><tr><td data-label="Particulars">Reserved for Customer A</td><td data-label="Quantity">300</td></tr><tr><td data-label="Particulars">Reserved for Customer B</td><td data-label="Quantity">150</td></tr><tr><td data-label="Particulars">Unreserved quantity</td><td data-label="Quantity">50</td></tr></tbody></table><p>Although the warehouse physically holds 500 units, only 50 units remain unreserved in this example.</p><p>Sales teams should not treat the entire physical stock balance as freely available for new customer commitments.</p><h3>When stock reservation is useful</h3><ul><li>High-volume wholesale distribution.</li><li>Products with limited availability.</li><li>Customers with confirmed delivery schedules.</li><li>Items shared across multiple branches.</li><li>Orders that require batch or serial number control.</li><li>Products with seasonal or project-based demand.</li></ul><p>Stock reservation is not a substitute for a complete allocation policy. The business still needs to decide which orders receive priority, when reservations expire and how cancelled or delayed orders release reserved stock.</p><p>See the official <a href="https://docs.frappe.io/erpnext/stock-reservation">ERPNext Stock Reservation documentation</a> for version requirements and setup.</p><h2>7. Managing Backorders and Replenishment</h2><p>A backorder becomes useful operational information only when the business knows how the outstanding quantity will be fulfilled.</p><p>The inventory or purchasing team should be able to distinguish between a shortage that is already covered by an incoming Purchase Order and a shortage that still needs a procurement decision.</p><h3>Step 1: Identify the shortage</h3><p>Compare the customer requirement with available stock in the relevant warehouse, considering reserved stock and other commitments.</p><h3>Step 2: Review projected inventory</h3><p>ERPNext&#39;s projected quantity considers stock-related quantities such as actual stock, planned quantities, requested quantities, ordered quantities and reserved quantities.</p><p>This provides a broader view than checking the physical stock balance alone.</p><h3>Step 3: Decide how to replenish</h3><p>The distributor may choose to:</p><ul><li>Raise a Material Request.</li><li>Place a Purchase Order with an existing supplier.</li><li>Compare alternative suppliers.</li><li>Transfer stock from another warehouse.</li><li>Use available stock from a permitted substitute Item, with customer approval.</li><li>Revise the promised delivery schedule.</li></ul><h3>Step 4: Link replenishment to customer demand</h3><p>Where the purchasing process supports it, retain a clear reference between the customer requirement and the replenishment transaction.</p><p>This makes it easier to identify which incoming stock is intended to fulfil a specific customer order and reduces the risk of treating all incoming stock as uncommitted inventory.</p><h3>Step 5: Monitor supplier commitments</h3><p>Track supplier confirmation, expected dispatch, shipment status, expected arrival and actual receipt.</p><p>If the supplier delays delivery, the sales team should receive the updated information before promising a new date to the customer.</p><h3>Step 6: Allocate incoming stock</h3><p>When goods arrive, review outstanding customer orders and apply the company&#39;s stock allocation rules.</p><p>The business should consider:</p><ul><li>Customer priority.</li><li>Original order date.</li><li>Contractual delivery commitments.</li><li>Urgency and commercial importance.</li><li>Credit or payment status.</li><li>Product batch, expiry or specification requirements.</li></ul><p><strong>Important:</strong> ERPNext&#39;s projected quantity helps users understand supply and demand, but it does not automatically decide every customer allocation or guarantee that an incoming Purchase Order will be assigned to a particular backorder. Define the allocation policy and verify the required workflow.</p><h2>8. Managing Invoicing and Customer Payments</h2><p>Partial delivery also creates a billing decision. A distributor must know whether the customer is invoiced for each shipment or receives one invoice after the complete order is delivered.</p><p>The correct approach depends on the customer&#39;s agreement, commercial terms, tax requirements and the company&#39;s invoicing policy.</p><h3>Option A: Invoice each partial delivery</h3><p>The distributor creates a Sales Invoice for the quantity delivered in each shipment.</p><p>For example:</p><table class="has-labels"><thead><tr><th>Shipment</th><th>Delivered</th><th>Invoice Quantity</th></tr></thead><tbody><tr><td data-label="Shipment">First delivery</td><td data-label="Delivered">600 units</td><td data-label="Invoice Quantity">600 units</td></tr><tr><td data-label="Shipment">Second delivery</td><td data-label="Delivered">400 units</td><td data-label="Invoice Quantity">400 units</td></tr><tr><td data-label="Shipment"><strong>Total</strong></td><td data-label="Delivered"><strong>1,000 units</strong></td><td data-label="Invoice Quantity"><strong>1,000 units</strong></td></tr></tbody></table><p>This approach gives the customer a clear invoice for each shipment and allows finance to track receivables as deliveries occur.</p><h3>Option B: Invoice after full delivery</h3><p>Some businesses prefer to complete all deliveries first and raise one invoice for the entire order, where the agreed terms and applicable rules allow it.</p><p>In this situation, the business should still maintain accurate delivery records for each shipment and ensure that the final invoice reflects the correct delivered quantity and agreed charges.</p><h3>ERPNext billing considerations</h3><p>ERPNext allows Sales Invoices to be created from a Sales Order or Delivery Note. A business can invoice only the quantities ready for billing and create multiple invoices against one Sales Order when required.</p><p>When the Delivery Note has already updated stock, the invoice should follow the appropriate linked-document flow rather than updating stock a second time.</p><p>Review the official <a href="https://docs.frappe.io/erpnext/sales-invoice">ERPNext Sales Invoice documentation</a> and <a href="https://docs.frappe.io/erpnext/invoice-from-sales-order-or-delivery-note">invoice-from-order guidance</a>.</p><h3>Do not confuse a backorder with an advance invoice</h3><p>An outstanding quantity does not automatically mean that the customer should be invoiced for goods that have not been delivered.</p><p>Advance payments, deposits, milestone billing and other arrangements should be handled according to the actual contract and applicable accounting and tax requirements.</p><h2>9. Keeping Customers Informed</h2><p>A customer may accept a partial delivery if the business communicates clearly. The same customer may become dissatisfied if the outstanding balance is not explained or the expected date keeps changing without notice.</p><p>Customer communication should be part of the fulfilment process, not an informal activity that depends on individual sales representatives remembering to follow up.</p><h3>What should a partial delivery confirmation include?</h3><ul><li>Original Sales Order reference.</li><li>Quantity ordered.</li><li>Quantity dispatched.</li><li>Quantity remaining.</li><li>Delivery Note or shipment reference.</li><li>Expected date for the remaining quantity.</li><li>Any change in delivery charges or terms.</li><li>Contact details for questions or confirmation.</li></ul><h3>What should happen when the expected date changes?</h3><p>If a supplier delay changes the expected replenishment date, the purchasing team should update the relevant internal record and notify sales. Sales should then communicate the revised date to the customer.</p><p>If the customer no longer requires the outstanding quantity, the business should obtain confirmation and close the balance through the approved process.</p><h3>Example customer update</h3><p>&quot;Your order for 1,000 units has been confirmed. We have dispatched 600 units, and the remaining 400 units are expected to be available for delivery on the revised agreed date. We will confirm the second shipment once the goods have been received and checked.&quot;</p><p>This type of communication gives the customer a clear view of what has been fulfilled and what remains.</p><h2>10. Reports and Indicators Distributors Should Monitor</h2><p>Wholesale distributors should monitor partial fulfilment and backorders at both the customer and Item level.</p><div class="def-rows"><div class="def-row"><div><h3>1. Open Sales Orders</h3></div><p>Shows submitted orders that still require delivery or billing. Review the order status, delivery date and outstanding quantities.</p></div><div class="def-row"><div><h3>2. Pending Delivery Quantity</h3></div><p>Shows the quantity ordered but not yet delivered. This should be reviewed by customer, Item, warehouse and expected date.</p></div><div class="def-row"><div><h3>3. Backorder Ageing</h3></div><p>Groups outstanding quantities by how long they have remained unfulfilled. This may require a custom report or dashboard based on the business&#39;s backorder definition.</p></div><div class="def-row"><div><h3>4. Stock Projected Quantity</h3></div><p>Provides visibility into actual, requested, ordered and reserved stock quantities, helping inventory teams understand potential shortages and replenishment.</p></div><div class="def-row"><div><h3>5. Purchase Order and Supplier Delivery Tracking</h3></div><p>Helps purchasing teams identify whether incoming supply is likely to meet the expected customer delivery date.</p></div><div class="def-row"><div><h3>6. Partial Delivery Performance</h3></div><p>Shows how frequently orders are split and how much of each order is delivered on the first shipment.</p></div><div class="def-row"><div><h3>7. On-Time Fulfilment</h3></div><p>Measures whether orders or agreed shipment stages are delivered by their committed dates. The business should define whether this is measured per order or per delivery stage.</p></div><div class="def-row"><div><h3>8. Customer Order Completion</h3></div><p>Shows which customers have a large number of open balances, repeated delivery delays or unresolved backorders.</p></div></div><table class="has-labels"><thead><tr><th>Management Question</th><th>Useful Information</th></tr></thead><tbody><tr><td data-label="Management Question">Which orders are still incomplete?</td><td data-label="Useful Information">Open Sales Orders and pending delivery quantities.</td></tr><tr><td data-label="Management Question">Which backorders are overdue?</td><td data-label="Useful Information">Outstanding quantity, original date and revised expected date.</td></tr><tr><td data-label="Management Question">Which Items create the most shortages?</td><td data-label="Useful Information">Item-wise pending demand and projected stock.</td></tr><tr><td data-label="Management Question">Which suppliers are delaying fulfilment?</td><td data-label="Useful Information">Purchase Order delivery dates versus actual receipt dates.</td></tr><tr><td data-label="Management Question">Which customers are most affected?</td><td data-label="Useful Information">Customer-wise open quantities and delay history.</td></tr><tr><td data-label="Management Question">Are partial shipments increasing?</td><td data-label="Useful Information">Orders split across multiple Delivery Notes.</td></tr><tr><td data-label="Management Question">Which orders need management attention?</td><td data-label="Useful Information">Ageing, value, priority and unresolved delivery commitments.</td></tr></tbody></table><h2>11. Common Mistakes in Partial Delivery Management</h2><div class="def-rows"><div class="def-row"><div><h3>1. Creating a new Sales Order for every shipment</h3></div><p>If each partial shipment is recorded as a separate order without a clear relationship to the original customer commitment, it becomes harder to understand the total order history and remaining balance.</p></div><div class="def-row"><div><h3>2. Treating physical stock as available stock</h3></div><p>Physical quantity may already be reserved or committed to other customers. Sales teams should check the relevant warehouse and reservation position before promising stock.</p></div><div class="def-row"><div><h3>3. Not recording the actual delivered quantity</h3></div><p>The delivery document should reflect what physically left the warehouse, not the quantity originally ordered or the quantity the team intended to dispatch.</p></div><div class="def-row"><div><h3>4. Failing to create a replenishment action</h3></div><p>An open backorder without a purchase, transfer or other supply plan can remain pending indefinitely.</p></div><div class="def-row"><div><h3>5. Promising dates without supplier confirmation</h3></div><p>Expected dates should be based on available information and updated when supplier commitments change.</p></div><div class="def-row"><div><h3>6. Invoicing quantities that have not been delivered without an agreed billing basis</h3></div><p>Billing must follow the customer&#39;s agreed terms and applicable requirements. A pending delivery should not be treated as delivered merely to complete the order.</p></div><div class="def-row"><div><h3>7. Leaving cancelled balances open</h3></div><p>If the customer no longer wants the remaining quantity, obtain confirmation and close the balance. Otherwise, reports may continue to show demand that no longer exists.</p></div><div class="def-row"><div><h3>8. Not reviewing old backorders</h3></div><p>Old pending quantities can distort demand planning and purchasing decisions. Review them regularly and confirm whether they are still valid.</p></div></div><h2>12. Best Practices for Wholesale Distributors</h2><div class="def-rows"><div class="def-row"><div><h3>1. Keep one original Sales Order as the fulfilment reference</h3></div><p>Use linked delivery documents to record each shipment against the customer&#39;s original requirement wherever the workflow supports it.</p></div><div class="def-row"><div><h3>2. Define a clear partial delivery policy</h3></div><p>Decide when split shipments are allowed, whether customer approval is required and how delivery charges are handled.</p></div><div class="def-row"><div><h3>3. Check stock by warehouse</h3></div><p>Review actual and reserved quantities before committing stock to a new order.</p></div><div class="def-row"><div><h3>4. Assign ownership of every backorder</h3></div><p>Each outstanding balance should have a responsible team, next action and expected date.</p></div><div class="def-row"><div><h3>5. Connect backorders with replenishment</h3></div><p>Purchasing should understand the shortage and its customer impact. Incoming stock should be reviewed against open customer commitments.</p></div><div class="def-row"><div><h3>6. Use stock reservation where appropriate</h3></div><p>Reserve stock for confirmed customer requirements when the business needs stronger allocation control. Establish rules for releasing expired or cancelled reservations.</p></div><div class="def-row"><div><h3>7. Separate delivery progress from billing progress</h3></div><p>An order can be delivered but not fully billed, or billed according to an agreed arrangement while fulfilment is still in progress. Monitor both statuses.</p></div><div class="def-row"><div><h3>8. Review backorder ageing regularly</h3></div><p>Set a review frequency that suits the business. Escalate overdue balances and confirm whether the customer still requires them.</p></div><div class="def-row"><div><h3>9. Communicate delivery changes proactively</h3></div><p>Notify customers when a shipment is split, delayed or rescheduled. Keep the revised promise date visible to sales and operations.</p></div><div class="def-row"><div><h3>10. Configure ERP workflows around actual operations</h3></div><p>ERPNext can support the core Sales Order, Delivery Note, Stock Reservation and Sales Invoice process. More specialised requirements—such as backorder ageing, priority allocation, automatic notifications or supplier-to-customer commitment tracking—should be assessed and configured for the business.</p></div></div><h2>Bring Better Control to Wholesale Order Fulfilment</h2><p>Partial deliveries and backorders are part of everyday wholesale distribution. The challenge is ensuring that every shipment, outstanding quantity and replenishment action remains visible to the teams responsible for completing the order.</p><p>An integrated ERP process can connect Sales Orders, warehouse dispatch, stock availability, purchasing, customer invoicing and delivery reporting—helping distributors reduce manual follow-up and improve fulfilment visibility.</p><p>Craft Interactive helps businesses assess their distribution workflows and implement ERPNext around their sales, inventory, purchasing and finance requirements.</p><p>Explore <a href="../industries/trading.html">ERPNext for trading businesses</a>, learn about our <a href="../erpnext/implementation.html">ERPNext implementation services</a>, or <a href="../contact.html">contact Craft Interactive</a> to discuss your wholesale distribution requirements.</p><h2>Further Reading and Official References</h2><ul><li><a href="https://docs.frappe.io/erpnext/sales-order">ERPNext – Sales Order</a></li><li><a href="https://docs.frappe.io/erpnext/delivery-note">ERPNext – Delivery Note and Partial Deliveries</a></li><li><a href="https://docs.frappe.io/erpnext/selling">ERPNext – Introduction to Selling Module</a></li><li><a href="https://docs.frappe.io/erpnext/stock-reservation">ERPNext – Stock Reservation</a></li><li><a href="https://docs.frappe.io/erpnext/stock-level-report">ERPNext – Stock Level Report</a></li><li><a href="https://docs.frappe.io/erpnext/projected-quantity">ERPNext – Projected Quantity</a></li><li><a href="https://docs.frappe.io/erpnext/sales-invoice">ERPNext – Sales Invoice</a></li><li><a href="https://docs.frappe.io/erpnext/close-sales-order">ERPNext – Close Sales Order</a></li></ul><p>ERPNext functionality can vary by version, installed applications, settings, permissions and custom configuration. Standard Sales Order and Delivery Note workflows support partial fulfilment. Backorder prioritisation, ageing, automated reminders and allocation policies should be validated against the distributor&#39;s actual requirements before implementation.</p>
+      
+    </article>
+  </section>
+
+  <section phx-r class="container-x gap-section">
+    <div phx-r id="talk" class="form-panel grid gap-10 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] scroll-mt-28">
+  <div>
+    <p class="eyebrow">Free consultation</p>
+    <h2 class="t-3 mt-3 max-w-[18ch]">Talk to a consultant</h2>
+    <p class="t-body mt-4 max-w-[34ch]">
+      A certified consultant calls you back within one business day.
+    </p>
+  </div>
+  <form action="https://craftinteractive.ae/leads" method="post" class="grid gap-3.5 sm:grid-cols-2">
+    <input type="hidden" name="_csrf_token" value="AVAMMTsTJiMrUHANWiAhBCEtFRkLCyd4R2hzPZUWD46c-hHnKFpng8K2">
+    <input type="hidden" name="lead[kind]" value="consultant">
+    <input type="hidden" name="lead[source_path]" value="/blog/manage-partial-deliveries-backorders-wholesale-distribution">
+    <input type="hidden" name="t" value="SFMyNTY.g2gDYmsW73BuBgBXTpdRogFiAAFRgA.iSFplirgs92v2wBur_4YAXbcRCSYVAH_ReD1utu6sIU">
+    <div class="hp-field" aria-hidden="true">
+      <label for="cp-website-url">Leave empty</label>
+      <input id="cp-website-url" type="text" name="website_url" tabindex="-1" autocomplete="off">
+    </div>
+    <div class="field">
+      <label for="cp-name">Full name</label>
+      <input id="cp-name" name="lead[name]" required autocomplete="name">
+    </div>
+    <div class="field">
+      <label for="cp-email">Work email</label>
+      <input id="cp-email" type="email" name="lead[email]" required autocomplete="email">
+    </div>
+    <div class="field">
+      <label for="cp-phone">Phone</label>
+      <input id="cp-phone" type="tel" name="lead[phone]" autocomplete="tel" placeholder="+971">
+    </div>
+    <div class="field">
+      <label for="cp-company">Company</label>
+      <input id="cp-company" name="lead[company]" autocomplete="organization">
+    </div>
+    <div class="sm:col-span-2 flex flex-wrap items-center gap-x-5 gap-y-3 mt-2">
+      <button type="submit" class="button-primary wpforms-submit">Request a call</button>
+      <p class="text-[13px] text-muted">
+        We only use your details to reply. <a href="../privacy.html" class="underline">Privacy</a>
+      </p>
+    </div>
+  </form>
+</div>
+  </section>
+
+  <section phx-r class="container-x gap-section">
+    
+<section phx-r class="faq-block">
+  <h2 class="t-2 text-center mx-auto max-w-[18ch]" data-rise>Frequently asked questions</h2>
+  <div class="faq mt-12" data-rise>
+    <details>
+      <summary>What is a partial delivery in wholesale distribution?</summary>
+      <div class="answer">A partial delivery occurs when a distributor ships only part of the quantity ordered by a customer. The remaining quantity is delivered later or resolved through an agreed change to the order.</div>
+    </details><details>
+      <summary>What is a backorder?</summary>
+      <div class="answer">A backorder is a customer-ordered quantity that cannot currently be fulfilled from available stock but is expected to be supplied later. The business should track its expected fulfilment date and replenishment plan.</div>
+    </details><details>
+      <summary>Can one ERPNext Sales Order have multiple Delivery Notes?</summary>
+      <div class="answer">Yes. ERPNext supports creating multiple Delivery Notes against one submitted Sales Order. Each Delivery Note can record the quantity dispatched at that stage, and the Sales Order's delivery progress is updated.</div>
+    </details><details>
+      <summary>Does ERPNext automatically manage backorders?</summary>
+      <div class="answer">ERPNext tracks delivered and pending quantities on Sales Orders. A complete backorder management policy—including reason codes, priority rules, ageing alerts, customer updates and allocation decisions—may require additional configuration or customisation.</div>
+    </details><details>
+      <summary>Can I deliver part of an order now and the balance later?</summary>
+      <div class="answer">Yes. Create a Delivery Note for the quantity available now and another Delivery Note against the same Sales Order when the remaining stock is ready.</div>
+    </details><details>
+      <summary>How does ERPNext know how much is still pending?</summary>
+      <div class="answer">ERPNext updates the Sales Order's delivered progress when linked Delivery Notes are submitted. The remaining quantity can be reviewed through the Sales Order and related delivery information.</div>
+    </details><details>
+      <summary>Can ERPNext reserve stock for a customer order?</summary>
+      <div class="answer">Yes. ERPNext Stock Reservation, introduced in Version 15, can reserve stock against Sales Orders or through Pick Lists when the feature is enabled and configured.</div>
+    </details><details>
+      <summary>Should I create a new Sales Order for the remaining quantity?</summary>
+      <div class="answer">Usually, if the remaining quantity belongs to the same customer commitment, it is clearer to keep it against the original open Sales Order and create the next Delivery Note from that order. A new Sales Order may be appropriate if the customer has placed a genuinely new order or the original commitment has been formally changed.</div>
+    </details><details>
+      <summary>Can I invoice each partial delivery separately?</summary>
+      <div class="answer">Yes. ERPNext supports creating Sales Invoices from Delivery Notes or Sales Orders for the quantities ready for billing. The invoice process should follow the agreed commercial terms and applicable tax requirements.</div>
+    </details><details>
+      <summary>What should I do if the customer no longer wants the remaining quantity?</summary>
+      <div class="answer">After confirming the customer's instruction and completing any accepted delivery or billing, close the Sales Order's outstanding balance. Closing is different from cancelling: it ends the remaining fulfilment while preserving the completed transaction history.</div>
+    </details><details>
+      <summary>How can I identify old backorders?</summary>
+      <div class="answer">Review open Sales Orders, pending delivery quantities and delivery dates. A dedicated backorder ageing report may be useful where the business needs to group outstanding quantities by age, customer, Item or expected replenishment date.</div>
+    </details><details>
+      <summary>What is the biggest risk in managing backorders manually?</summary>
+      <div class="answer">The main risk is losing visibility of the outstanding customer commitment. Without a shared record, the remaining quantity may be forgotten, promised more than once, replenished too late or invoiced incorrectly.</div>
+    </details>
+  </div>
+</section>
+  </section>
+
+  <section phx-r class="container-x gap-section">
+
+    <div phx-r class="section-head " data-rise>
+  <div>
+    
+    <h2 class="t-2">More articles</h2>
+    
+  </div>
+  <div class="shrink-0">
+        <a phx-r href="../blog.html" class="button-soft has-arrow">View all</a>
+      </div>
+</div>
+
+        <div class="mt-12 grid gap-x-5 gap-y-14 sm:grid-cols-2" data-rise-stagger>
+          <div data-rise>
+            <a phx-r href="wholesale-distribution.html" class="post-card group">
+  <div class="frame">
+    <img phx-r src="../media/stock/finance-accounting-businessman-writing-his-desk-office-1000.webp" srcset="media/stock/finance-accounting-businessman-writing-his-desk-office-1000.webp 1000w, /media/stock/finance-accounting-businessman-writing-his-desk-office.webp 2000w" sizes="(min-width: 1024px) 520px, 90vw" alt="Businessman writing at his desk in an office" loading="lazy" decoding="async" class="is-stock ">
+
+  </div>
+  <span class="tag">Industries</span>
+  <h3>Wholesale Distribution</h3>
+  
+  <span class="hover-more">Read article →</span>
+  <p class="meta">
+    September 18, 2026
+  </p>
+</a>
+          </div><div data-rise>
+            <a phx-r href="manage-back-to-back-sales-purchase-orders-trading-company.html" class="post-card group">
+  <div class="frame">
+    <img phx-r src="../media/stock/warehouse-logistics-two-workers-hard-hats-tablet-container-1000.webp" srcset="media/stock/warehouse-logistics-two-workers-hard-hats-tablet-container-1000.webp 1000w, /media/stock/warehouse-logistics-two-workers-hard-hats-tablet-container.webp 2000w" sizes="(min-width: 1024px) 520px, 90vw" alt="Two workers in hard hats with a tablet at a container terminal" loading="lazy" decoding="async" class="is-stock ">
+
+  </div>
+  <span class="tag">Industries</span>
+  <h3>How to Manage Back-to-Back Sales and Purchase Orders in a Trading Company</h3>
+  <p class="ex line-clamp-2">Learn how trading companies manage back-to-back Sales and Purchase Orders, supplier procurement, stock, delivery, costs and margins using ERPNext.</p>
+  <span class="hover-more">Read article →</span>
+  <p class="meta">
+    December 4, 2026
+  </p>
+</a>
+          </div><div data-rise>
+            <a phx-r href="manage-customer-credit-limits-multiple-branches.html" class="post-card group">
+  <div class="frame">
+    <img phx-r src="../media/stock/retail-pos-bright-modern-retail-store-display-tables-1000.webp" srcset="media/stock/retail-pos-bright-modern-retail-store-display-tables-1000.webp 1000w, /media/stock/retail-pos-bright-modern-retail-store-display-tables.webp 2000w" sizes="(min-width: 1024px) 520px, 90vw" alt="Bright modern retail store with display tables" loading="lazy" decoding="async" class="is-stock ">
+
+  </div>
+  <span class="tag">ERP guides</span>
+  <h3>How to Manage Customer Credit Limits Across Multiple Branches</h3>
+  
+  <span class="hover-more">Read article →</span>
+  <p class="meta">
+    December 4, 2026
+  </p>
+</a>
+          </div><div data-rise>
+            <a phx-r href="manage-subcontracted-manufacturing-job-work.html" class="post-card group">
+  <div class="frame">
+    <img phx-r src="../media/stock/manufacturing-two-workers-hard-hats-safety-vests-1000.webp" srcset="media/stock/manufacturing-two-workers-hard-hats-safety-vests-1000.webp 1000w, /media/stock/manufacturing-two-workers-hard-hats-safety-vests.webp 2000w" sizes="(min-width: 1024px) 520px, 90vw" alt="Two workers in hard hats and safety vests reviewing a tablet in a factory" loading="lazy" decoding="async" class="is-stock ">
+
+  </div>
+  <span class="tag">Industries</span>
+  <h3>How to Manage Subcontracted Manufacturing and Job Work</h3>
+  <p class="ex line-clamp-2">Learn how to manage subcontracted manufacturing: send materials to job workers, track stock at the subcontractor, receive and cost finished goods in ERPNext.</p>
+  <span class="hover-more">Read article →</span>
+  <p class="meta">
+    December 1, 2026
+  </p>
+</a>
+          </div>
+        </div>
+
+  </section>
+
+  
+  <section phx-r class="cta-wrap cta-v-center">
+  
+      <div class="container-x cta-close" data-rise>
+        <h2 class="t-1">See what your business looks like when every team works from one system</h2>
+        <p class="t-lede mt-7">A 45-minute ERPNext demo built around your own processes, run by a certified consultant.</p>
+        <div class="mt-10 flex flex-wrap justify-center gap-2">
+          <a href="../erpnext/demo.html" class="button-primary">Book an ERPNext demo</a>
+          <a href="../contact.html" class="button-soft has-arrow">
+            Talk to a consultant
+          </a>
+        </div>
+      </div>
+  
+</section>
+
+  </main>
+</div>
+<footer phx-r class="site-footer is-reveal">
+  <div class="container-x pt-20 lg:pt-20">
+    <div class="grid gap-14 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,2.2fr)]">
+      <div>
+        <a href="../index.html" class="logo-plate" aria-label="Craft Interactive home"><img phx-r src="../images/craft-logo.png" alt="Craft Interactive" width="226" height="43" class="logo w-auto select-none h-[22px]"></a>
+        <p class="foot-meta mt-6 max-w-[26ch] !text-[15px] leading-snug">
+          ERPNext Gold Partner in the UAE. Implementation, customisation, migration and support since 2017.
+        </p>
+        <ul class="mt-8 grid gap-2.5">
+          <li><a href="tel:+97145801123">+971 4 580 1123</a></li>
+          <li><a href="mailto:hello@craftinteractive.ae">hello@craftinteractive.ae</a></li>
+          <li>
+            <a href="https://wa.me/971562598881" rel="noopener" target="_blank">WhatsApp</a>
+          </li>
+        </ul>
+      </div>
+      <div class="grid gap-10 grid-cols-2 sm:grid-cols-3 lg:grid-cols-5">
+        <div>
+          <h3>ERPNext</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../erpnext.html">Overview</a></li><li><a href="../erpnext/implementation.html">Implementation</a></li><li><a href="../erpnext/customization.html">Customization</a></li><li><a href="../erpnext/migration.html">Migration</a></li><li><a href="../erpnext/hosting.html">Hosting</a></li><li><a href="../erpnext/health-check.html">Health check</a></li><li><a href="../erpnext/ai.html">AI for ERPNext</a></li><li><a href="../erpnext/pricing.html">Pricing</a></li>
+          </ul>
+        </div><div>
+          <h3>Industries</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../industries/trading.html">Trading</a></li><li><a href="../industries/manufacturing.html">Manufacturing</a></li><li><a href="../industries/construction.html">Construction</a></li><li><a href="../industries/healthcare.html">Healthcare</a></li><li><a href="../industries.html">All industries</a></li>
+          </ul>
+        </div><div>
+          <h3>Products</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../products/nexgpos.html">NexGPOS</a></li><li><a href="../products/one-system.html">ONE SYSTEM</a></li><li><a href="../products/properle.html">ProperLE</a></li><li><a href="../products/complyle.html">ComplyLE</a></li>
+          </ul>
+        </div><div>
+          <h3>Learn</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../learn.html">ERP Compass</a></li><li><a href="../learn/start5c9a.html">ERP essentials</a></li><li><a href="../learn/start46a8.html">Module tour</a></li><li><a href="../learn/start54bf.html">Requirements builder</a></li><li><a href="../erp-readiness.html">Readiness check</a></li><li><a href="../tools.html">Free tax tools</a></li>
+          </ul>
+        </div><div>
+          <h3>Company</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../about.html">About us</a></li><li><a href="../case-studies.html">Case studies</a></li><li><a href="../customers.html">Customers</a></li><li><a href="../careers.html">Careers</a></li><li><a href="../blog.html">Blog</a></li><li><a href="../locations.html">Locations</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="mt-12 grid gap-6 md:grid-cols-3 foot-meta leading-relaxed">
+      <p>
+        <b class="font-semibold text-white">Dubai</b><br>Office 204, Bin Khedia Building, Sheikh Rashid Road, Al Garhoud, Dubai, UAE
+      </p><p>
+        <b class="font-semibold text-white">Abu Dhabi</b><br>Office A33, Khalidiya Tower A, Abu Dhabi, UAE
+      </p><p>
+        <b class="font-semibold text-white">Kozhikode, India</b><br>F5-6, FCC Building, Mavoor Road, Arayedathpalam, Kozhikode 673 016, Kerala · +91 98464 99464
+      </p>
+    </div>
+    <div class="mt-10 flex flex-col md:flex-row gap-4 justify-between foot-meta">
+      <p>© 2026 Craft Interactive Technology LLC.</p>
+      <div class="flex flex-wrap gap-6">
+        <a href="../privacy.html">Privacy</a>
+        <a href="../credits.html">Photo credits</a>
+        <a href="https://www.linkedin.com/company/craft-interactive-technology" rel="noopener" target="_blank">LinkedIn</a>
+        <a href="https://www.facebook.com/craftinteractivetechnology/" rel="noopener" target="_blank">Facebook</a>
+      </div>
+    </div>
+  </div>
+  <p id="footer-wordmark" class="wordmark" aria-hidden="true" data-wordmark phx-update="ignore">
+    Craft Interactive
+  </p>
+</footer>
+<details phx-r class="wa-float">
+  <summary aria-label="Chat with us on WhatsApp">
+    <span class="wa-icon"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.04 3C8.86 3 3.02 8.83 3.02 16c0 2.3.6 4.53 1.74 6.5L3 29l6.68-1.74A13 13 0 0 0 16.04 29C23.2 29 29.05 23.17 29.05 16S23.2 3 16.04 3Zm0 23.8c-2 0-3.94-.53-5.64-1.54l-.4-.24-3.96 1.03 1.06-3.86-.26-.4a10.75 10.75 0 0 1-1.65-5.78c0-5.96 4.86-10.8 10.85-10.8 5.98 0 10.84 4.84 10.84 10.8 0 5.95-4.86 10.8-10.84 10.8Zm5.95-8.09c-.33-.16-1.93-.95-2.23-1.06-.3-.11-.52-.16-.73.16-.22.33-.84 1.06-1.03 1.27-.19.22-.38.25-.71.08-.33-.16-1.38-.5-2.63-1.62a9.86 9.86 0 0 1-1.82-2.26c-.19-.33-.02-.5.14-.67.15-.15.33-.38.49-.57.17-.19.22-.33.33-.54.11-.22.05-.41-.03-.57-.08-.16-.73-1.76-1-2.41-.27-.64-.54-.55-.73-.56h-.63c-.22 0-.57.08-.87.41-.3.33-1.14 1.11-1.14 2.71s1.17 3.15 1.33 3.36c.16.22 2.3 3.5 5.56 4.91.78.33 1.39.53 1.86.68.78.25 1.49.21 2.05.13.63-.09 1.93-.79 2.2-1.55.27-.76.27-1.41.19-1.55-.08-.13-.3-.22-.63-.38Z"></path></svg></span>
+  </summary>
+  <div class="wa-card" role="dialog" aria-label="Start a conversation on WhatsApp">
+    <div class="wa-card-head">
+      <b>Start a conversation</b>
+      <span>Hi! Click below to chat with us on WhatsApp.</span>
+    </div>
+    <a href="https://wa.me/971562598881" target="_blank" rel="noopener" class="wa-account">
+      <span class="wa-avatar"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.04 3C8.86 3 3.02 8.83 3.02 16c0 2.3.6 4.53 1.74 6.5L3 29l6.68-1.74A13 13 0 0 0 16.04 29C23.2 29 29.05 23.17 29.05 16S23.2 3 16.04 3Zm0 23.8c-2 0-3.94-.53-5.64-1.54l-.4-.24-3.96 1.03 1.06-3.86-.26-.4a10.75 10.75 0 0 1-1.65-5.78c0-5.96 4.86-10.8 10.85-10.8 5.98 0 10.84 4.84 10.84 10.8 0 5.95-4.86 10.8-10.84 10.8Zm5.95-8.09c-.33-.16-1.93-.95-2.23-1.06-.3-.11-.52-.16-.73.16-.22.33-.84 1.06-1.03 1.27-.19.22-.38.25-.71.08-.33-.16-1.38-.5-2.63-1.62a9.86 9.86 0 0 1-1.82-2.26c-.19-.33-.02-.5.14-.67.15-.15.33-.38.49-.57.17-.19.22-.33.33-.54.11-.22.05-.41-.03-.57-.08-.16-.73-1.76-1-2.41-.27-.64-.54-.55-.73-.56h-.63c-.22 0-.57.08-.87.41-.3.33-1.14 1.11-1.14 2.71s1.17 3.15 1.33 3.36c.16.22 2.3 3.5 5.56 4.91.78.33 1.39.53 1.86.68.78.25 1.49.21 2.05.13.63-.09 1.93-.79 2.2-1.55.27-.76.27-1.41.19-1.55-.08-.13-.3-.22-.63-.38Z"></path></svg></span>
+      <span class="grid">
+        <b>Craft Interactive</b>
+        <span>Sales &amp; Support · +971 56 259 8881</span>
+      </span>
+    </a>
+  </div>
+</details>
+<div phx-r id="flash-group" aria-live="polite">
+  
+  
+
+  <div phx-r id="client-error" phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;key&quot;:&quot;error&quot;},&quot;event&quot;:&quot;lv:clear-flash&quot;}],[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}]]" role="alert" class="toast toast-top toast-end z-50" hidden phx-connected="[[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}],[&quot;set_attr&quot;,{&quot;attr&quot;:[&quot;hidden&quot;,&quot;&quot;]}]]" phx-disconnected="[[&quot;show&quot;,{&quot;time&quot;:300,&quot;to&quot;:&quot;.phx-client-error #client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-out&quot;,&quot;duration-300&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;]]}],[&quot;remove_attr&quot;,{&quot;attr&quot;:&quot;hidden&quot;,&quot;to&quot;:&quot;.phx-client-error #client-error&quot;}]]">
+  <div class="alert w-80 sm:w-96 max-w-80 sm:max-w-96 text-wrap alert-error">
+    
+    <span phx-r class="hero-exclamation-circle size-5 shrink-0"></span>
+    <div>
+      <p class="font-semibold">We can&#39;t find the internet</p>
+      <p>
+    Attempting to reconnect
+    <span phx-r class="hero-arrow-path ml-1 size-3 motion-safe:animate-spin"></span>
+  </p>
+    </div>
+    <div class="flex-1"></div>
+    <button type="button" class="group self-start cursor-pointer" aria-label="close">
+      <span phx-r class="hero-x-mark size-5 opacity-40 group-hover:opacity-70"></span>
+    </button>
+  </div>
+</div>
+
+  <div phx-r id="server-error" phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;key&quot;:&quot;error&quot;},&quot;event&quot;:&quot;lv:clear-flash&quot;}],[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}]]" role="alert" class="toast toast-top toast-end z-50" hidden phx-connected="[[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}],[&quot;set_attr&quot;,{&quot;attr&quot;:[&quot;hidden&quot;,&quot;&quot;]}]]" phx-disconnected="[[&quot;show&quot;,{&quot;time&quot;:300,&quot;to&quot;:&quot;.phx-server-error #server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-out&quot;,&quot;duration-300&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;]]}],[&quot;remove_attr&quot;,{&quot;attr&quot;:&quot;hidden&quot;,&quot;to&quot;:&quot;.phx-server-error #server-error&quot;}]]">
+  <div class="alert w-80 sm:w-96 max-w-80 sm:max-w-96 text-wrap alert-error">
+    
+    <span phx-r class="hero-exclamation-circle size-5 shrink-0"></span>
+    <div>
+      <p class="font-semibold">Something went wrong!</p>
+      <p>
+    Attempting to reconnect
+    <span phx-r class="hero-arrow-path ml-1 size-3 motion-safe:animate-spin"></span>
+  </p>
+    </div>
+    <div class="flex-1"></div>
+    <button type="button" class="group self-start cursor-pointer" aria-label="close">
+      <span phx-r class="hero-x-mark size-5 opacity-40 group-hover:opacity-70"></span>
+    </button>
+  </div>
+</div>
+</div>
+  </body>
+
+<!-- Mirrored from craftinteractive.ae/blog/manage-partial-deliveries-backorders-wholesale-distribution by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 07 Dec 2026 17:44:35 GMT -->
+</html>

@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html phx-r lang="en">
+  
+<!-- Mirrored from craftinteractive.ae/blog/erp-for-importers-supplier-currency-freight-customs-costs by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 07 Dec 2026 17:44:35 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="csrf-token" content="HzAwAiQjBwMoLSkNBCwKBgY0J1pBY1s-LRTIOjtwGIocsdcll_B--P7t">
+    <script>
+      document.documentElement.classList.add("js")
+    </script>
+
+    <title>ERP for Importers: Managing Supplier Currency, Freight &amp; Customs Costs</title>
+    <meta name="description" content="Learn how importers manage supplier currency, exchange rates, freight, customs duty and landed costs using an integrated ERP system such as ERPNext.">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="canonical" href="erp-for-importers-supplier-currency-freight-customs-costs.html">
+    <meta property="og:locale" content="en_GB">
+    <meta property="og:site_name" content="Craft Interactive">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="ERP for Importers: Managing Supplier Currency, Freight &amp; Customs Costs">
+    <meta property="og:description" content="Learn how importers manage supplier currency, exchange rates, freight, customs duty and landed costs using an integrated ERP system such as ERPNext.">
+    <meta property="og:url" content="https://craftinteractive.ae/blog/erp-for-importers-supplier-currency-freight-customs-costs">
+    <meta property="og:image" content="https://craftinteractive.ae/wp-content/uploads/craft/2026/11/erp-for-importers-supplier-currency-freight-customs-741a52.webp">
+    <meta property="article:published_time" content="2026-11-25T07:54:43Z">
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@interactive_llc">
+    <meta name="ga4-id" content="G-YEJD1QXS1N">
+    <meta name="gtm-ids" content="GTM-WDVMHHL,GTM-KC745299">
+    <link rel="icon" href="../wp-content/uploads/2024/01/favicon.png" sizes="32x32">
+    <link rel="apple-touch-icon" href="../wp-content/uploads/2024/01/favicon.png">
+    <link rel="alternate" type="application/rss+xml" title="Craft Interactive blog" href="feed.xml">
+    <link rel="preload" href="../fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link phx-track-static rel="stylesheet" href="../assets/css/app-ed244cbe6f5b694e370d7f3688901a9024ad.css">
+    
+    <script defer phx-track-static type="text/javascript" src="../assets/js/app-3143a9c4241a40d0eb10b75fbce6d38624ad.js">
+    </script>
+    <script type="application/ld+json">
+{"@context":"https://schema.org","@id":"https://craftinteractive.ae/#organization","@type":"Organization","address":{"@type":"PostalAddress","addressCountry":"AE","addressLocality":"Dubai","streetAddress":"Office 204, Bin Khedia Building, Sheikh Rashid Road, Al Garhoud"},"email":"hello@craftinteractive.ae","legalName":"Craft Interactive Technology LLC","logo":"https://craftinteractive.ae/images/craft-logo.png","name":"Craft Interactive","sameAs":["https://www.linkedin.com/company/craft-interactive-technology","https://www.facebook.com/craftinteractivetechnology/"],"telephone":"+971 4 580 1123","url":"https://craftinteractive.ae/"}
+    </script>
+
+      <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://craftinteractive.ae/","name":"Home","position":1},{"@type":"ListItem","item":"https://craftinteractive.ae/blog","name":"Blog","position":2},{"@type":"ListItem","name":"ERP for Importers: Managing Supplier Currency, Freight and Customs Costs","position":3}]}
+      </script>
+
+      <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Organization","name":"Craft Interactive","url":"https://craftinteractive.ae/"},"datePublished":"2026-11-25T07:54:43Z","description":"Learn how importers manage supplier currency, exchange rates, freight, customs duty and landed costs using an integrated ERP system such as ERPNext.","headline":"ERP for Importers: Managing Supplier Currency, Freight and Customs Costs","image":"https://craftinteractive.ae/wp-content/uploads/craft/2026/11/erp-for-importers-supplier-currency-freight-customs-741a52.webp","mainEntityOfPage":"https://craftinteractive.ae/blog/erp-for-importers-supplier-currency-freight-customs-costs","publisher":{"@id":"https://craftinteractive.ae/#organization"}}
+      </script>
+
+      <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Landed cost is the total cost associated with acquiring goods and bringing them into inventory, including the purchase price and relevant attributable expenses such as freight, insurance, customs duty and clearing costs, subject to the business's accounting policy."},"name":"What is landed cost in import business?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Supplier price represents the amount charged for the goods. Landed cost may include additional costs incurred to transport, insure, clear and bring those goods into inventory."},"name":"Why is supplier price different from landed cost?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"ERPNext supports foreign currency purchasing and accounting transactions. The Supplier, transaction currency, exchange rate, accounts and payment process should be configured appropriately. The company-currency equivalent is recorded based on the applicable transaction exchange rate."},"name":"How do importers manage foreign currency purchases in ERPNext?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Yes. ERPNext supports multi-currency transactions. The Purchase Order and Purchase Invoice can use a foreign currency while the company accounting records retain their base-currency values, subject to appropriate currency and account configuration."},"name":"Can ERPNext record purchases in USD while the company accounts are in AED?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Relevant additional charges can be recorded on appropriate buying documents or allocated to stock using a Landed Cost Voucher. The correct workflow depends on when the charges are known, who invoices them and whether they should affect inventory valuation or be recorded separately."},"name":"How does ERPNext handle freight and customs charges?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"A Landed Cost Voucher helps allocate eligible additional costs to Items received through relevant stock transactions. This helps update inventory valuation and, where applicable, related stock accounting."},"name":"What is the purpose of a Landed Cost Voucher?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Yes. This is one of the common reasons for using a Landed Cost Voucher. Freight, customs or clearing costs may become available after the goods have been received. The relevant document links and stock conditions must be verified before processing."},"name":"Can landed costs be added after goods have been received?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Freight that is directly attributable to bringing inventory to its present location and condition may be included according to the applicable accounting policy. Freight relating to selling or distributing goods may be treated differently. Businesses should establish a consistent policy."},"name":"Should freight be included in inventory valuation?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Customs duty may be an attributable cost of imported inventory depending on the applicable rules and accounting policy. Import VAT may have a different treatment and should not automatically be treated as inventory cost."},"name":"Should customs duty be included in landed cost?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"The company should record the applicable transaction exchange rate and track differences that arise when the supplier payable is settled at another rate. These exchange differences should be recorded separately from inventory-related freight, customs and clearing costs according to the accounting configuration and policy."},"name":"How should importers handle exchange rate differences?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"ERPNext supports landed-cost allocation through its buying and stock workflows. However, businesses must configure the relevant transactions, charges, expense accounts, allocation methods and costing processes. Special allocation rules may require additional configuration or customisation."},"name":"Can ERPNext calculate the landed cost of every imported Item automatically?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Landed cost affects inventory cost and can provide a more accurate basis for pricing and margin analysis. However, ERPNext does not automatically determine the final selling price in every business scenario simply because landed cost has been recorded. Pricing rules, margins and selling price updates remain part of the company's commercial process."},"name":"Does landed cost affect selling price?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"One of the most common mistakes is evaluating profitability using only the supplier's purchase price while freight, customs, insurance, clearing charges, currency differences and other relevant costs remain unaccounted for."},"name":"What is the biggest mistake importers make in costing?"}]}
+      </script>
+
+  </head>
+  <body class="site">
+    <a phx-r href="#main" class="skip-link">Skip to content</a>
+<div phx-r class="page-sheet">
+  <header phx-r class="site-header" id="site-header">
+  <div class="container-x bar">
+    <div class="left">
+      <a href="../index.html" class="shrink-0" aria-label="Craft Interactive home">
+        <img phx-r src="../images/craft-logo.png" alt="Craft Interactive" width="226" height="43" class="logo w-auto select-none h-[24px] lg:h-[27px]">
+      </a>
+      <nav class="main-nav hidden lg:flex " aria-label="Main">
+        <div class="nav-item">
+          <a href="../erpnext.html" class="nav-trigger ">
+            ERPNext
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">ERPNext</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-2">
+                  <a href="../erpnext.html" class="mega-link">
+                    <b>ERPNext overview</b>
+                    <span class="d">The open-source ERP we implement</span>
+                  </a><a href="../how-erpnext-works.html" class="mega-link">
+                    <b>How it works</b>
+                    <span class="d">Watch a company run itself, in 3D</span>
+                  </a><a href="../erpnext/implementation.html" class="mega-link">
+                    <b>Implementation</b>
+                    <span class="d">Discovery to go-live, run by certified consultants</span>
+                  </a><a href="../erpnext/customization.html" class="mega-link">
+                    <b>Customization</b>
+                    <span class="d">Workflows, reports and apps around your process</span>
+                  </a><a href="../erpnext/migration.html" class="mega-link">
+                    <b>Migration</b>
+                    <span class="d">Move from Tally, QuickBooks, SAP or spreadsheets</span>
+                  </a><a href="../erpnext/hosting.html" class="mega-link">
+                    <b>Hosting</b>
+                    <span class="d">Managed cloud with backups and monitoring</span>
+                  </a><a href="../erpnext/health-check.html" class="mega-link">
+                    <b>Health check</b>
+                    <span class="d">A written review of the ERPNext you already have</span>
+                  </a><a href="../erpnext/ai.html" class="mega-link">
+                    <b>AI for ERPNext</b>
+                    <span class="d">Documents read into entries, questions in plain words</span>
+                  </a><a href="../erpnext/pricing.html" class="mega-link">
+                    <b>Pricing</b>
+                    <span class="d">What an ERPNext project really costs</span>
+                  </a><a href="../erpnext/why-erpnext.html" class="mega-link">
+                    <b>Why ERPNext</b>
+                    <span class="d">How it compares with other ERP systems</span>
+                  </a>
+                </div>
+                <a phx-r href="../erpnext/demo.html" class="mega-feature">
+  <span>
+    <b>Book an ERPNext demo</b>
+    <span>A live walkthrough built around your business</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../industries.html" class="nav-trigger ">
+            Industries
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Industries</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-3">
+                  <a href="../industries/trading.html" class="mega-link">
+                    <b>Trading</b>
+                    
+                  </a><a href="../industries/distribution.html" class="mega-link">
+                    <b>Distribution</b>
+                    
+                  </a><a href="../industries/wholesale-retail.html" class="mega-link">
+                    <b>Wholesale &amp; retail</b>
+                    
+                  </a><a href="../industries/manufacturing.html" class="mega-link">
+                    <b>Manufacturing</b>
+                    
+                  </a><a href="../industries/construction.html" class="mega-link">
+                    <b>Construction</b>
+                    
+                  </a><a href="../industries/engineering.html" class="mega-link">
+                    <b>Engineering</b>
+                    
+                  </a><a href="../industries/oil-gas.html" class="mega-link">
+                    <b>Oil &amp; gas</b>
+                    
+                  </a><a href="../industries/energy-electrical.html" class="mega-link">
+                    <b>Energy &amp; electrical</b>
+                    
+                  </a><a href="../industries/healthcare.html" class="mega-link">
+                    <b>Healthcare</b>
+                    
+                  </a><a href="../industries/food.html" class="mega-link">
+                    <b>Food</b>
+                    
+                  </a><a href="../industries/bakery.html" class="mega-link">
+                    <b>Bakery</b>
+                    
+                  </a><a href="../industries/fmcg.html" class="mega-link">
+                    <b>FMCG</b>
+                    
+                  </a><a href="../industries/facilities-management.html" class="mega-link">
+                    <b>Facilities management</b>
+                    
+                  </a><a href="../industries/education.html" class="mega-link">
+                    <b>Education</b>
+                    
+                  </a><a href="../industries/financial-services.html" class="mega-link">
+                    <b>Financial services</b>
+                    
+                  </a><a href="../industries/fintech.html" class="mega-link">
+                    <b>Fintech</b>
+                    
+                  </a><a href="../industries/accounting-firms.html" class="mega-link">
+                    <b>Accounting firms</b>
+                    
+                  </a><a href="../industries.html" class="mega-link">
+                    <b>All industries</b>
+                    
+                  </a>
+                </div>
+                <a phx-r href="../industries.html" class="mega-feature">
+  <span>
+    <b>17 industries</b>
+    <span>ERP shaped around how your sector works</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../products.html" class="nav-trigger ">
+            Products
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Products</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-1">
+                  <a href="../products/nexgpos.html" class="mega-link">
+                    <b>NexGPOS</b>
+                    <span class="d">Point of sale for UAE retail</span>
+                  </a><a href="../products/one-system.html" class="mega-link">
+                    <b>ONE SYSTEM</b>
+                    <span class="d">ERP for startups and SMEs</span>
+                  </a><a href="../products/properle.html" class="mega-link">
+                    <b>ProperLE</b>
+                    <span class="d">Property and lease management</span>
+                  </a><a href="../products/complyle.html" class="mega-link">
+                    <b>ComplyLE</b>
+                    <span class="d">UAE VAT, corporate tax, e-invoicing and WPS</span>
+                  </a>
+                </div>
+                <a phx-r href="../products.html" class="mega-feature">
+  <span>
+    <b>Our own products</b>
+    <span>POS, property and SME software on ERPNext</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../learn.html" class="nav-trigger ">
+            Learn
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Learn</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-2">
+                  <a href="../learn.html" class="mega-link">
+                    <b>ERP Compass</b>
+                    <span class="d">Free interactive guides for planning your ERP</span>
+                  </a><a href="../learn/start5c9a.html" class="mega-link">
+                    <b>ERP essentials</b>
+                    <span class="d">Why one system changes how a business runs</span>
+                  </a><a href="../learn/start858d.html" class="mega-link">
+                    <b>Why open-source ERPNext</b>
+                    <span class="d">No licence fees, no lock-in</span>
+                  </a><a href="../processes.html" class="mega-link">
+                    <b>Process maps</b>
+                    <span class="d">Every business process, step by step, by industry</span>
+                  </a><a href="../learn/start46a8.html" class="mega-link">
+                    <b>ERPNext module tour</b>
+                    <span class="d">Every module, with a scenario quiz</span>
+                  </a><a href="../learn/start54bf.html" class="mega-link">
+                    <b>Requirements builder</b>
+                    <span class="d">A phased ERP plan for your business</span>
+                  </a><a href="../erp-readiness.html" class="mega-link">
+                    <b>Readiness check</b>
+                    <span class="d">Eight questions, a score and advice</span>
+                  </a><a href="../tools.html" class="mega-link">
+                    <b>Free tax tools</b>
+                    <span class="d">VAT, corporate tax and e-invoicing, checked for the UAE</span>
+                  </a><a href="../erp-guides.html" class="mega-link">
+                    <b>ERP software guides</b>
+                    <span class="d">Choosing ERP and accounting software in the UAE</span>
+                  </a><a href="../blog.html" class="mega-link">
+                    <b>Blog</b>
+                    <span class="d">Guides and ERP insights</span>
+                  </a>
+                </div>
+                <a phx-r href="../learn.html" class="mega-feature">
+  <span>
+    <b>ERP Compass</b>
+    <span>Free guides, quizzes and certificates</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../about.html" class="nav-trigger ">
+            Company
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Company</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-2">
+                  <a href="../about.html" class="mega-link">
+                    <b>About us</b>
+                    <span class="d">Who we are and how we work</span>
+                  </a><a href="../partners/erpnext-gold-partner.html" class="mega-link">
+                    <b>Gold partner</b>
+                    <span class="d">Our ERPNext partnership</span>
+                  </a><a href="../case-studies.html" class="mega-link">
+                    <b>Case studies</b>
+                    <span class="d">Projects we have delivered</span>
+                  </a><a href="../customers.html" class="mega-link">
+                    <b>Customers</b>
+                    <span class="d">Companies running on our ERP</span>
+                  </a><a href="../locations.html" class="mega-link">
+                    <b>Locations</b>
+                    <span class="d">Dubai, Abu Dhabi, Oman, KSA and more</span>
+                  </a><a href="../careers.html" class="mega-link">
+                    <b>Careers</b>
+                    <span class="d">Join the team</span>
+                  </a><a href="../resources.html" class="mega-link">
+                    <b>Resources</b>
+                    <span class="d">Learn ERPNext</span>
+                  </a>
+                </div>
+                <a phx-r href="../about.html" class="mega-feature">
+  <span>
+    <b>About Craft</b>
+    <span>ERPNext Gold Partner since 2017</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </div>
+    <div class="hidden lg:flex items-center gap-2">
+      <a href="../search.html" class="nav-search" id="nav-search-button" data-search-open aria-label="Search the site" title="Search the site" aria-controls="site-search" aria-expanded="false">
+        <span phx-r class="hero-magnifying-glass size-[21px]"></span>
+      </a>
+      <a href="../contact.html" class="nav-trigger ">
+        Contact
+      </a>
+      <a href="../erpnext/demo.html" class="button-primary button-sm">Book a demo</a>
+    </div>
+    <a href="../search.html" class="nav-search lg:hidden ml-auto" id="nav-search-button-mobile" data-search-open aria-label="Search the site" aria-controls="site-search" aria-expanded="false">
+      <span phx-r class="hero-magnifying-glass size-6"></span>
+    </a>
+    <details class="mobile-nav lg:hidden">
+      <summary class="p-2 -mr-2 cursor-pointer" aria-label="Menu">
+        <span phx-r class="hero-bars-2 ic-open size-6 text-ink"></span>
+        <span phx-r class="hero-x-mark ic-close size-6 text-ink"></span>
+      </summary>
+      <div class="mobile-panel fixed inset-x-0 top-[72px] bottom-0 bg-white overflow-y-auto">
+        <div class="container-x pb-10">
+          <div class="mobile-search" id="mobile-search" data-site-search phx-update="ignore" data-text-empty="Nothing found for" data-text-hint="Try another word, or" data-text-ask="ask us" data-text-all="See all results">
+            <form phx-r action="https://craftinteractive.ae/search" method="get" role="search" class="search-box">
+  <span phx-r class="hero-magnifying-glass size-5 shrink-0 text-muted"></span>
+  <label for="mobile-search-input" class="sr-only">Search the site</label>
+  <input id="mobile-search-input" type="search" name="q" data-search-input placeholder="Search the site" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="mobile-search-results">
+  
+</form>
+<div phx-r class="search-results" id="mobile-search-results" role="listbox" data-search-results></div>
+          </div>
+          <details class="mobile-group">
+            <summary>ERPNext</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../erpnext.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERPNext overview
+              </a><a href="../how-erpnext-works.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                How it works
+              </a><a href="../erpnext/implementation.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Implementation
+              </a><a href="../erpnext/customization.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Customization
+              </a><a href="../erpnext/migration.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Migration
+              </a><a href="../erpnext/hosting.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Hosting
+              </a><a href="../erpnext/health-check.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Health check
+              </a><a href="../erpnext/ai.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                AI for ERPNext
+              </a><a href="../erpnext/pricing.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Pricing
+              </a><a href="../erpnext/why-erpnext.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Why ERPNext
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Industries</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../industries/trading.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Trading
+              </a><a href="../industries/distribution.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Distribution
+              </a><a href="../industries/wholesale-retail.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Wholesale &amp; retail
+              </a><a href="../industries/manufacturing.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Manufacturing
+              </a><a href="../industries/construction.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Construction
+              </a><a href="../industries/engineering.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Engineering
+              </a><a href="../industries/oil-gas.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Oil &amp; gas
+              </a><a href="../industries/energy-electrical.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Energy &amp; electrical
+              </a><a href="../industries/healthcare.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Healthcare
+              </a><a href="../industries/food.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Food
+              </a><a href="../industries/bakery.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Bakery
+              </a><a href="../industries/fmcg.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                FMCG
+              </a><a href="../industries/facilities-management.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Facilities management
+              </a><a href="../industries/education.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Education
+              </a><a href="../industries/financial-services.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Financial services
+              </a><a href="../industries/fintech.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Fintech
+              </a><a href="../industries/accounting-firms.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Accounting firms
+              </a><a href="../industries.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                All industries
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Products</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../products/nexgpos.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                NexGPOS
+              </a><a href="../products/one-system.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ONE SYSTEM
+              </a><a href="../products/properle.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ProperLE
+              </a><a href="../products/complyle.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ComplyLE
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Learn</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../learn.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERP Compass
+              </a><a href="../learn/start5c9a.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERP essentials
+              </a><a href="../learn/start858d.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Why open-source ERPNext
+              </a><a href="../processes.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Process maps
+              </a><a href="../learn/start46a8.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERPNext module tour
+              </a><a href="../learn/start54bf.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Requirements builder
+              </a><a href="../erp-readiness.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Readiness check
+              </a><a href="../tools.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Free tax tools
+              </a><a href="../erp-guides.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERP software guides
+              </a><a href="../blog.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Blog
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Company</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../about.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                About us
+              </a><a href="../partners/erpnext-gold-partner.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Gold partner
+              </a><a href="../case-studies.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Case studies
+              </a><a href="../customers.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Customers
+              </a><a href="../locations.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Locations
+              </a><a href="../careers.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Careers
+              </a><a href="../resources.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Resources
+              </a>
+            </div>
+          </details>
+          <div class="grid gap-3 pt-8">
+            <a href="../erpnext/demo.html" class="button-primary">Book a demo</a>
+            <a href="../contact.html" class="button-soft">Contact us</a>
+            <p class="flex justify-center gap-6 pt-3 text-[15px] font-semibold">
+              <a href="tel:+97145801123">Call us</a>
+              <a href="https://wa.me/971562598881" rel="noopener" target="_blank">WhatsApp</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </details>
+  </div>
+  <div class="search-panel" id="site-search" data-site-search data-search-panel phx-update="ignore" data-text-empty="Nothing found for" data-text-hint="Try another word, or" data-text-ask="ask us" data-text-all="See all results" role="dialog" aria-label="Search the site">
+    <div class="container-mid">
+      <form phx-r action="https://craftinteractive.ae/search" method="get" role="search" class="search-box">
+  <span phx-r class="hero-magnifying-glass size-5 shrink-0 text-muted"></span>
+  <label for="site-search-input" class="sr-only">Search the site</label>
+  <input id="site-search-input" type="search" name="q" data-search-input placeholder="Search ERPNext features, industries, guides…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="site-search-results">
+  <button type="button" class="search-close" data-search-close>
+    <kbd>Esc</kbd><span class="sr-only">Close search</span>
+  </button>
+</form>
+<div phx-r class="search-results" id="site-search-results" role="listbox" data-search-results></div>
+      <div class="search-popular" data-search-popular>
+        <span>Popular:</span>
+        <a href="../search81eb.html?q=VAT" data-search-term="VAT">
+          VAT
+        </a><a href="../search7f4f.html?q=Payroll" data-search-term="Payroll">
+          Payroll
+        </a><a href="../search7156.html?q=Manufacturing" data-search-term="Manufacturing">
+          Manufacturing
+        </a><a href="../search7da5.html?q=Inventory" data-search-term="Inventory">
+          Inventory
+        </a><a href="../search1893.html?q=CRM" data-search-term="CRM">
+          CRM
+        </a><a href="../search5258.html?q=E-invoicing" data-search-term="E-invoicing">
+          E-invoicing
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+  <main id="main">
+    
+
+  <section phx-r class="site-hero !pb-14 lg:!pb-20 art-v-center">
+    <div class="container-x text-center grid justify-items-center">
+      <nav aria-label="Breadcrumb" class="crumbs">
+        <a href="../blog.html">Blog</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page" class="truncate max-w-[52vw] sm:max-w-[32ch]">ERP for Importers: Managing Supplier Currency, Freight and Customs Costs</span>
+      </nav>
+      <h1 data-title-reveal class="mt-8 lg:mt-10 t-1 max-w-[18ch] mx-auto">
+        ERP for Importers: Managing Supplier Currency, Freight and Customs Costs
+      </h1>
+      <p class="mt-8 t-small flex flex-wrap gap-x-2 gap-y-1 justify-center">
+        <span class="tabular-nums">25 November 2026</span>
+        <span aria-hidden="true">·</span>
+        <span>22 min read</span>
+      </p>
+      
+    </div>
+  </section>
+
+  <section phx-r class="container-x">
+    <div class="grid justify-items-center" data-after-title>
+      <div phx-r class="frame w-full max-w-[1045px] aspect-[21/9] max-md:aspect-[4/3]">
+  <img phx-r src="../media/stock/warehouse-logistics-man-using-laptop-standing-desk-warehouse-1000.webp" srcset="media/stock/warehouse-logistics-man-using-laptop-standing-desk-warehouse-1000.webp 1000w, /media/stock/warehouse-logistics-man-using-laptop-standing-desk-warehouse.webp 2000w" sizes="(min-width: 1100px) 1045px, 100vw" alt="Man using a laptop at a standing desk in a warehouse" loading="eager" decoding="async" class="is-stock ">
+
+</div>
+    </div>
+    <article class="prose-craft min-w-0 mt-16 lg:mt-24">
+      <p>For importers, the purchase price quoted by an overseas supplier is only the beginning of the cost calculation. Currency fluctuations, international freight, customs duty, insurance, clearing charges and other expenses determine what the goods actually cost when they reach the warehouse.</p><p>If these costs are recorded separately and not connected to the purchased items, businesses may struggle to calculate accurate inventory value, determine selling prices, evaluate margins and understand the profitability of individual shipments.</p><p>A connected ERP process can help importers maintain supplier purchase information, track foreign currency transactions, record goods received, account for additional import expenses and distribute relevant costs across inventory.</p><p>For UAE importers, this becomes particularly important when purchasing in USD, EUR, CNY or other foreign currencies while maintaining company accounts and stock valuation in AED.</p><p><strong>The key principle:</strong> Do not evaluate an imported product using only the supplier&#39;s invoice price. Understand the complete cost of bringing the product into your inventory—and establish a consistent method of allocating those costs.</p><h2>1. Why Import Costing Is More Complicated Than Supplier Pricing</h2><p>When a local supplier sells goods, the cost structure may be relatively straightforward. The purchase price, delivery charge and applicable tax are generally visible at the time of purchase.</p><p>An international purchase can involve multiple commercial and operational stages, each introducing a different cost or financial consideration.</p><p>A typical import shipment may involve:</p><ul><li>Supplier quotation in a foreign currency.</li><li>Purchase order and agreed payment terms.</li><li>Advance payment or deposit.</li><li>Balance payment before shipment or after shipment.</li><li>International shipping.</li><li>Marine insurance.</li><li>Customs clearance.</li><li>Customs duty.</li><li>Port, terminal or handling charges.</li><li>Clearing agent charges.</li><li>Local transportation.</li><li>Warehouse receiving and inspection.</li></ul><p>These expenses may be invoiced by different parties at different times. The supplier invoice may arrive before the goods. Freight may be invoiced during transit. Customs charges may become available only when the shipment arrives. The clearing agent&#39;s final invoice may arrive after the goods have already been received into the warehouse.</p><p>If the business records the goods at the supplier&#39;s price and later records every additional expense separately without allocating relevant costs to the items, the inventory valuation may not reflect the actual cost of acquisition.</p><h3>What importers commonly struggle with</h3><table class="has-labels"><thead><tr><th>Challenge</th><th>Business Impact</th></tr></thead><tbody><tr><td data-label="Challenge">Supplier invoices in foreign currencies</td><td data-label="Business Impact">Purchase cost in AED changes depending on the applicable exchange rate.</td></tr><tr><td data-label="Challenge">Different exchange rates across the purchase cycle</td><td data-label="Business Impact">Differences may arise between the Purchase Order, invoice and payment.</td></tr><tr><td data-label="Challenge">Freight billed separately</td><td data-label="Business Impact">Product cost may be understated if shipping is not allocated appropriately.</td></tr><tr><td data-label="Challenge">Customs duty received later</td><td data-label="Business Impact">Inventory may initially be valued without the full import cost.</td></tr><tr><td data-label="Challenge">Clearing and handling invoices</td><td data-label="Business Impact">Additional costs may remain disconnected from the purchased Items.</td></tr><tr><td data-label="Challenge">Multiple shipments against one purchase</td><td data-label="Business Impact">Cost allocation and quantity reconciliation become more difficult.</td></tr><tr><td data-label="Challenge">Multiple suppliers and currencies</td><td data-label="Business Impact">Finance teams must reconcile transactions across currencies and vendors.</td></tr><tr><td data-label="Challenge">Manual costing spreadsheets</td><td data-label="Business Impact">Costs may be duplicated, missed or allocated inconsistently.</td></tr></tbody></table><p>The solution is not simply to record more expenses. It is to connect these expenses to the relevant shipment, Purchase Receipt and inventory Items, while preserving the accounting trail.</p><h2>2. What Is Landed Cost?</h2><p>Landed cost represents the cost associated with acquiring goods and bringing them to the point where they are available for use or sale, according to the company&#39;s inventory-costing policy.</p><p>For an importer, this usually means considering the purchase price together with relevant costs incurred to bring the goods into the business&#39;s inventory.</p><h3>Common components of landed cost</h3><table class="has-labels"><thead><tr><th>Cost Component</th><th>Typical Description</th></tr></thead><tbody><tr><td data-label="Cost Component">Supplier Purchase Price</td><td data-label="Typical Description">Cost of the goods purchased from the overseas supplier.</td></tr><tr><td data-label="Cost Component">Foreign Currency Conversion</td><td data-label="Typical Description">Conversion of the supplier transaction into the company&#39;s reporting currency.</td></tr><tr><td data-label="Cost Component">International Freight</td><td data-label="Typical Description">Shipping cost by sea, air, road or other transportation method.</td></tr><tr><td data-label="Cost Component">Marine Insurance</td><td data-label="Typical Description">Insurance coverage associated with the shipment.</td></tr><tr><td data-label="Cost Component">Customs Duty</td><td data-label="Typical Description">Import duty applicable to the goods under the relevant customs rules.</td></tr><tr><td data-label="Cost Component">Customs Clearance</td><td data-label="Typical Description">Charges paid for clearance services.</td></tr><tr><td data-label="Cost Component">Port and Terminal Charges</td><td data-label="Typical Description">Applicable handling, terminal, port or related charges.</td></tr><tr><td data-label="Cost Component">Local Transportation</td><td data-label="Typical Description">Transportation from the port or clearing location to the receiving warehouse, where attributable to the inventory.</td></tr><tr><td data-label="Cost Component">Other Import Costs</td><td data-label="Typical Description">Other directly attributable costs, subject to the business&#39;s accounting policy.</td></tr></tbody></table><p>Not every expense should automatically be capitalised into inventory. Businesses should establish an accounting policy for costs that are included in inventory valuation and costs that should be recognised separately as expenses.</p><p>For example, certain bank fees, administrative expenses, storage charges arising from delays, penalties, financing costs or other expenses may require different treatment depending on their nature and the applicable accounting policy.</p><h3>Why landed cost matters</h3><p>Landed cost directly influences how a business evaluates its inventory and pricing decisions.</p><ul><li>Determines the actual cost of imported products.</li><li>Improves selling-price calculations.</li><li>Helps evaluate gross margin.</li><li>Supports supplier comparison.</li><li>Helps identify expensive shipping routes.</li><li>Allows comparison of import batches.</li><li>Provides better visibility into product profitability.</li><li>Improves stock valuation and cost of goods sold accuracy.</li></ul><p>A supplier offering a lower product price may not necessarily be the most economical supplier after freight, duty, insurance, payment terms and currency exposure are considered.</p><h2>3. Understanding Supplier Currency and Exchange Rate Exposure</h2><p>Many importers purchase goods in USD, EUR, CNY, GBP or other currencies, while their accounting records and management reports are maintained in AED.</p><p>This creates a foreign currency exposure that should be considered throughout the purchasing and payment process.</p><h3>Supplier quotation in USD</h3><p>Suppose a supplier quotes USD 20,000 for an import shipment.</p><p>At the time the quotation is received, the buyer may calculate an estimated AED cost using the current exchange rate. However, the actual rate used for accounting and payment may differ depending on the company&#39;s policy, the transaction date, bank rate and payment arrangement.</p><p>The company should distinguish between:</p><ul><li>The quotation exchange rate used for planning.</li><li>The Purchase Order exchange rate.</li><li>The supplier invoice exchange rate used for accounting.</li><li>The payment exchange rate applied by the bank.</li><li>The rate used to evaluate open foreign currency balances at period end, where applicable.</li></ul><h3>Why the exchange rate should be recorded—not assumed</h3><p>When a foreign currency Purchase Invoice is recorded, the transaction currency and the applicable exchange rate determine the value recorded in the company&#39;s accounting currency.</p><p>If the company pays the supplier at a different rate from the rate used when recording the invoice, an exchange difference may arise.</p><p>For example, a supplier payable recorded at one AED equivalent may be settled later at a slightly different AED equivalent. That difference is generally recognised as an exchange gain or loss according to the configured accounting process.</p><h3>Example of exchange rate impact</h3><table class="has-labels"><thead><tr><th>Particulars</th><th>Illustrative Value</th></tr></thead><tbody><tr><td data-label="Particulars">Supplier Invoice</td><td data-label="Illustrative Value">USD 20,000</td></tr><tr><td data-label="Particulars">Exchange Rate at Invoice Recording</td><td data-label="Illustrative Value">1 USD = AED 3.6725</td></tr><tr><td data-label="Particulars">Invoice Value in AED</td><td data-label="Illustrative Value">AED 73,450</td></tr><tr><td data-label="Particulars">Exchange Rate at Payment</td><td data-label="Illustrative Value">1 USD = AED 3.6750</td></tr><tr><td data-label="Particulars">Payment Value in AED</td><td data-label="Illustrative Value">AED 73,500</td></tr><tr><td data-label="Particulars">Illustrative Exchange Difference</td><td data-label="Illustrative Value">AED 50</td></tr></tbody></table><p>In this example, the business pays AED 50 more than the original AED-equivalent payable due to the change in exchange rate.</p><p>The exchange difference is a financial settlement effect. It should not automatically be confused with freight, customs duty or other inventory-related costs.</p><p><strong>Import costing distinction:</strong> Exchange rate differences arising from settlement of supplier invoices and additional costs associated with bringing inventory into the warehouse are two different cost considerations. They should be reviewed and recorded according to the company&#39;s accounting policy rather than mixed into one unexplained import-cost figure.</p><h2>4. A Practical Import Costing Example</h2><p>Consider a UAE trading company importing 100 units of a product from an overseas supplier.</p><p>The supplier invoices the goods in USD. The shipment arrives in the UAE, and the company incurs freight, insurance, customs duty and clearing charges.</p><p>The following figures are illustrative only.</p><h3>Step 1: Record the supplier purchase</h3><table class="has-labels"><thead><tr><th>Particulars</th><th>Value</th></tr></thead><tbody><tr><td data-label="Particulars">Quantity</td><td data-label="Value">100 units</td></tr><tr><td data-label="Particulars">Supplier Invoice</td><td data-label="Value">USD 20,000</td></tr><tr><td data-label="Particulars">Exchange Rate</td><td data-label="Value">1 USD = AED 3.6725</td></tr><tr><td data-label="Particulars">Supplier Cost in AED</td><td data-label="Value">AED 73,450</td></tr><tr><td data-label="Particulars">Initial Cost per Unit</td><td data-label="Value">AED 734.50</td></tr></tbody></table><h3>Step 2: Add the additional import expenses</h3><table class="has-labels"><thead><tr><th>Expense</th><th>Illustrative Amount (AED)</th></tr></thead><tbody><tr><td data-label="Expense">International Freight</td><td data-label="Illustrative Amount (AED)">4,500</td></tr><tr><td data-label="Expense">Marine Insurance</td><td data-label="Illustrative Amount (AED)">750</td></tr><tr><td data-label="Expense">Customs Duty</td><td data-label="Illustrative Amount (AED)">3,672.50</td></tr><tr><td data-label="Expense">Clearing Charges</td><td data-label="Illustrative Amount (AED)">1,200</td></tr><tr><td data-label="Expense"><strong>Total Additional Costs</strong></td><td data-label="Illustrative Amount (AED)"><strong>10,122.50</strong></td></tr></tbody></table><h3>Step 3: Calculate the total landed cost</h3><table class="has-labels"><thead><tr><th>Cost Component</th><th>Amount (AED)</th></tr></thead><tbody><tr><td data-label="Cost Component">Supplier Cost</td><td data-label="Amount (AED)">73,450.00</td></tr><tr><td data-label="Cost Component">Freight</td><td data-label="Amount (AED)">4,500.00</td></tr><tr><td data-label="Cost Component">Insurance</td><td data-label="Amount (AED)">750.00</td></tr><tr><td data-label="Cost Component">Customs Duty</td><td data-label="Amount (AED)">3,672.50</td></tr><tr><td data-label="Cost Component">Clearing Charges</td><td data-label="Amount (AED)">1,200.00</td></tr><tr><td data-label="Cost Component"><strong>Total Landed Cost</strong></td><td data-label="Amount (AED)"><strong>83,572.50</strong></td></tr></tbody></table><h3>Step 4: Calculate the landed cost per unit</h3><p>For 100 units:</p><p class="run-in"><strong>AED 83,572.50 ÷ 100 = AED 835.725 per unit</strong></p><table class="has-labels"><thead><tr><th>Cost Measure</th><th>Per Unit</th></tr></thead><tbody><tr><td data-label="Cost Measure">Supplier Cost</td><td data-label="Per Unit">AED 734.50</td></tr><tr><td data-label="Cost Measure">Additional Import Costs</td><td data-label="Per Unit">AED 101.225</td></tr><tr><td data-label="Cost Measure"><strong>Landed Cost</strong></td><td data-label="Per Unit"><strong>AED 835.725</strong></td></tr></tbody></table><p>The business initially purchased the item for AED 734.50 per unit, but its illustrative landed cost is approximately AED 835.73 per unit after the relevant import costs are allocated.</p><p>If the company calculates its sales price using only the supplier price, it may underestimate the cost of goods and overstate the expected gross margin.</p><p>The same calculation becomes more complicated when a shipment contains multiple products with different quantities, unit values, freight characteristics, customs classifications or allocation rules.</p><p><strong>Illustrative calculation only:</strong> Customs duty has been included as a sample amount, not as a UAE customs duty rate or a statement of actual duty payable. The applicable duty, VAT treatment, customs valuation basis and recoverability must be verified for the actual import, goods, origin and transaction.</p><h2>5. How Freight, Customs and Clearing Costs Affect Inventory</h2><p>Additional import costs do not always affect every product equally. A business must decide how to allocate these costs across the goods included in a shipment.</p><p>The allocation method should reflect the nature of the cost and the company&#39;s accounting policy.</p><h3>Allocation based on item value</h3><p>Value-based allocation is useful when additional costs are expected to relate more closely to the monetary value of the items.</p><p>For example, if two products have different purchase values, the more expensive product may receive a larger share of the freight or insurance cost when allocation is based on value.</p><h3>Allocation based on quantity</h3><p>Quantity-based allocation distributes the additional cost based on the number of units.</p><p>This may be appropriate for certain charges where the quantity of goods is a reasonable basis for allocation.</p><h3>Other possible allocation considerations</h3><p>Some businesses may require allocation based on:</p><ul><li>Weight.</li><li>Volume.</li><li>Quantity.</li><li>Item value.</li><li>Shipment-specific cost calculations.</li><li>Custom allocation rules.</li></ul><p>Not every method is available as a standard selection in every ERP transaction. If the business requires weight, volume or a specialised allocation basis, the implementation team should verify standard functionality and determine whether additional configuration or customisation is required.</p><h3>Example of value-based allocation</h3><p>Suppose a shipment contains two Items:</p><table class="has-labels"><thead><tr><th>Item</th><th>Supplier Value</th><th>Share of Shipment Value</th></tr></thead><tbody><tr><td data-label="Item">Item A</td><td data-label="Supplier Value">AED 60,000</td><td data-label="Share of Shipment Value">60%</td></tr><tr><td data-label="Item">Item B</td><td data-label="Supplier Value">AED 40,000</td><td data-label="Share of Shipment Value">40%</td></tr><tr><td data-label="Item"><strong>Total</strong></td><td data-label="Supplier Value"><strong>AED 100,000</strong></td><td data-label="Share of Shipment Value"><strong>100%</strong></td></tr></tbody></table><p>If AED 10,000 of eligible additional costs are allocated based on item value:</p><table class="has-labels"><thead><tr><th>Item</th><th>Allocated Additional Cost</th><th>Total Cost</th></tr></thead><tbody><tr><td data-label="Item">Item A</td><td data-label="Allocated Additional Cost">AED 6,000</td><td data-label="Total Cost">AED 66,000</td></tr><tr><td data-label="Item">Item B</td><td data-label="Allocated Additional Cost">AED 4,000</td><td data-label="Total Cost">AED 44,000</td></tr><tr><td data-label="Item"><strong>Total</strong></td><td data-label="Allocated Additional Cost"><strong>AED 10,000</strong></td><td data-label="Total Cost"><strong>AED 110,000</strong></td></tr></tbody></table><p>The business can then review the cost per Item, compare it with its selling price and assess whether the import remains commercially viable.</p><h3>Customs duty and import VAT are not the same</h3><p>Importers should distinguish customs duty from VAT. They are different tax and import-related amounts, with different accounting and compliance considerations.</p><p>A customs duty amount may form part of inventory cost where required by the applicable accounting policy. Import VAT may have a different treatment depending on the business&#39;s VAT status, import arrangement, supporting documentation and recoverability.</p><p>Do not automatically combine every customs or tax amount into inventory valuation. Review the correct treatment with the company&#39;s accountant or tax adviser and verify the relevant UAE requirements.</p><h2>6. Managing the Import Process in ERPNext</h2><p>ERPNext can support an import workflow by connecting supplier purchasing, foreign currency documents, goods receipt, supplier invoices, additional expenses and inventory valuation.</p><p>Rather than recording every activity independently, the business can create a transaction flow that retains references between the purchasing and stock documents.</p><h3>Step 1: Maintain the Supplier master</h3><p>Before placing an import order, the Supplier record should contain the relevant commercial defaults.</p><p>These may include:</p><ul><li>Supplier name and contact information.</li><li>Supplier billing currency.</li><li>Payment terms.</li><li>Buying price list.</li><li>Supplier-specific Item Prices, where required.</li><li>Default payable account and company settings.</li><li>Supplier bank and payment details, where maintained.</li></ul><p>Setting the supplier&#39;s billing currency helps make new purchase transactions consistent with the supplier&#39;s normal commercial arrangement.</p><h3>Step 2: Create the Purchase Order in the supplier&#39;s currency</h3><p>The Purchase Order records the commercial commitment to the overseas supplier.</p><p>It should include:</p><ul><li>Supplier.</li><li>Items and quantities.</li><li>Supplier rates.</li><li>Transaction currency.</li><li>Exchange rate used for the company-currency equivalent.</li><li>Expected delivery date.</li><li>Warehouse or destination.</li><li>Payment terms.</li><li>Relevant quotation and shipment references.</li></ul><p>The Purchase Order provides a reference for later receiving and invoicing. It also helps purchasing teams compare the actual supplier invoice with the approved commercial terms.</p><h3>Step 3: Record the Purchase Receipt</h3><p>When the goods arrive, the warehouse team records the quantity received through a Purchase Receipt.</p><p>This is where the business verifies the actual shipment against the Purchase Order.</p><p>The receiving process may include:</p><ul><li>Quantity received.</li><li>Rejected or damaged quantity.</li><li>Warehouse destination.</li><li>Item inspection.</li><li>Batch or serial number details.</li><li>Supplier delivery references.</li><li>Shipment or container information.</li></ul><p>The Purchase Receipt creates the operational record of goods received. It is not the same as recording the supplier&#39;s payable, which is generally established through the Purchase Invoice.</p><h3>Step 4: Record the Purchase Invoice</h3><p>The supplier&#39;s invoice records the payable amount owed to the overseas supplier.</p><p>The Purchase Invoice should be checked against:</p><ul><li>The Purchase Order.</li><li>The Purchase Receipt, where applicable.</li><li>Supplier invoice number.</li><li>Supplier invoice date.</li><li>Quantity billed.</li><li>Rate and currency.</li><li>Exchange rate.</li><li>Payment terms.</li><li>Any supplier-billed charges.</li></ul><p>This comparison helps identify discrepancies before the invoice is submitted.</p><h3>Step 5: Record freight and additional import expenses</h3><p>Freight may be invoiced by a shipping company. Customs charges may be paid to a relevant authority or through a clearing agent. Insurance may be paid to an insurance provider. Local transportation may be invoiced by a separate vendor.</p><p>These costs should be recorded using the appropriate supplier invoices, expense accounts, tax treatment and supporting documents.</p><p>The business should identify which additional expenses are eligible to be included in inventory valuation and which should remain separate expenses.</p><h3>Step 6: Allocate relevant costs to the imported goods</h3><p>Once the goods have been received and the relevant additional costs are known, the business can allocate eligible costs to the inventory Items using an appropriate costing process.</p><p>In ERPNext, a Landed Cost Voucher can help distribute additional charges across Items from relevant Purchase Receipts or Purchase Invoices, subject to the document requirements and configuration.</p><h3>Step 7: Review the final inventory valuation</h3><p>After the relevant landed costs are applied, the business should review:</p><ul><li>Item valuation rate.</li><li>Stock value.</li><li>Allocated additional costs.</li><li>Warehouse stock.</li><li>Cost of goods sold impact, where applicable.</li><li>Accounting ledger entries.</li><li>Remaining costs not yet received or allocated.</li></ul><p>This review helps finance and inventory teams understand whether the cost recorded in the system reflects the import transaction as intended.</p><h2>7. How Landed Cost Vouchers Work</h2><p>A Landed Cost Voucher is an ERPNext document used to allocate eligible additional costs to received inventory, helping update the valuation of the purchased Items.</p><p>It is particularly useful for importers when freight, customs duty, insurance or clearing expenses become known after the goods have already been received.</p><h3>When should an importer use a Landed Cost Voucher?</h3><ul><li>Freight invoices arrive after goods are received.</li><li>Customs duty amounts are confirmed after clearance.</li><li>Clearing agent invoices are received later.</li><li>Insurance costs need to be allocated to inventory.</li><li>Multiple additional charges need to be distributed across a shipment.</li><li>The business needs to update Item valuation after receipt.</li></ul><h3>Typical Landed Cost Voucher workflow</h3><ol><li>Complete the Purchase Order.</li><li>Receive the goods through a Purchase Receipt or applicable stock-updating purchase document.</li><li>Record the relevant supplier invoices for the additional costs.</li><li>Create the Landed Cost Voucher against the applicable receipt or invoice.</li><li>Fetch the Items from the relevant document.</li><li>Add the additional cost amounts and expense accounts.</li><li>Choose the applicable charge allocation basis.</li><li>Review the allocation across Items.</li><li>Submit the Landed Cost Voucher.</li><li>Verify the updated Item valuation and accounting impact.</li></ol><h3>How additional costs are distributed</h3><p>ERPNext&#39;s standard Landed Cost Voucher supports allocation of additional charges based on options such as quantity or Item amount, depending on the document and configuration.</p><p>For example, a freight charge may be distributed according to the relative value of Items, while another charge may be allocated based on quantity. The appropriate basis should be selected according to the cost&#39;s nature and the business&#39;s approved costing policy.</p><h3>What happens when the Landed Cost Voucher is submitted?</h3><p>When the document is submitted, ERPNext updates the applicable Item valuation rates. For perpetual inventory, the system can also create the relevant stock-accounting adjustments.</p><p>The valuation impact should be reviewed, particularly when some of the Items have already been sold or transferred after receipt. Inventory reposting and related accounting effects should be tested for the ERPNext version and transaction scenario being used.</p><p>Learn more about the <a href="https://docs.frappe.io/erpnext/landed-cost-voucher">ERPNext Landed Cost Voucher</a>.</p><h2>8. Landed Cost Versus Cash Outflow</h2><p>An important distinction for importers is that landed cost and cash outflow are related but different concepts.</p><p>Landed cost helps determine the cost associated with the inventory. Cash outflow shows how much the company has paid, when it paid and through which bank or cash account.</p><p>A business may receive goods in January, record the supplier invoice in January, receive a freight invoice in February, pay customs duty during clearance and settle the supplier in March.</p><p>The inventory may be received and sold before all import-related invoices are paid.</p><table class="has-labels"><thead><tr><th>Transaction</th><th>Operational / Accounting Purpose</th></tr></thead><tbody><tr><td data-label="Transaction">Purchase Order</td><td data-label="Operational / Accounting Purpose">Records the approved purchase commitment.</td></tr><tr><td data-label="Transaction">Purchase Receipt</td><td data-label="Operational / Accounting Purpose">Records the physical goods received.</td></tr><tr><td data-label="Transaction">Purchase Invoice</td><td data-label="Operational / Accounting Purpose">Records the supplier payable.</td></tr><tr><td data-label="Transaction">Freight Invoice</td><td data-label="Operational / Accounting Purpose">Records the freight provider&#39;s charge.</td></tr><tr><td data-label="Transaction">Customs / Clearing Invoice</td><td data-label="Operational / Accounting Purpose">Records the applicable import or clearance costs.</td></tr><tr><td data-label="Transaction">Landed Cost Voucher</td><td data-label="Operational / Accounting Purpose">Allocates eligible additional costs to received Items.</td></tr><tr><td data-label="Transaction">Payment Entry</td><td data-label="Operational / Accounting Purpose">Records settlement of the relevant payable.</td></tr></tbody></table><p>This separation is important for financial reporting. The company should not confuse the date an expense becomes known, the date it is recognised, the date it is allocated to inventory and the date it is paid.</p><h3>Why importers need both costing and cash-flow visibility</h3><ul><li>Inventory may be received before the supplier is paid.</li><li>Freight may be paid before goods arrive.</li><li>Customs duty may be paid during clearance.</li><li>Clearing invoices may arrive after stock is available.</li><li>Foreign currency settlement may create exchange differences.</li><li>Unsold inventory may continue to carry costs in stock valuation.</li><li>Goods sold may affect cost of goods sold after valuation adjustments.</li></ul><p>A business therefore needs a connected view of inventory cost, payables, payments and cash flow—not simply one landed-cost spreadsheet.</p><h2>9. Common Import Costing Mistakes</h2><div class="def-rows"><div class="def-row"><div><h3>1. Using the supplier price as the final product cost</h3></div><p>Supplier pricing does not necessarily represent the complete cost of acquiring inventory. Freight, customs, insurance and other attributable charges may be missing.</p></div><div class="def-row"><div><h3>2. Using one exchange rate throughout the entire process without a policy</h3></div><p>The Purchase Order, invoice and payment may occur on different dates. Businesses should establish how exchange rates are selected and recorded rather than assuming every transaction uses the same rate.</p></div><div class="def-row"><div><h3>3. Recording freight as a general expense without evaluating inventory impact</h3></div><p>Some freight charges are directly attributable to bringing goods into inventory. Others may relate to distribution, delivery to customers or separate services. Their accounting treatment should not be assumed to be identical.</p></div><div class="def-row"><div><h3>4. Waiting for every cost before receiving goods</h3></div><p>Importers may delay receiving inventory because freight, customs or clearing invoices have not yet arrived. This can unnecessarily delay warehouse visibility and stock availability.</p></div></div><p>Where the process allows, record goods receipt and apply relevant additional costs when they become available using the appropriate accounting workflow.</p><h3>5. Allocating costs using an unsuitable method</h3><p>A cost allocated equally across all units may distort the valuation of Items with different weights, quantities, values or shipping characteristics.</p><p>The allocation basis should reflect the type of cost and be consistently applied.</p><div class="def-rows"><div class="def-row"><div><h3>6. Double-counting freight or customs charges</h3></div><p>A charge recorded on the Purchase Receipt or Purchase Invoice should not be added again through a Landed Cost Voucher. Duplicate allocation can overstate inventory valuation and distort margins.</p></div><div class="def-row"><div><h3>7. Confusing import VAT with customs duty</h3></div><p>Import VAT and customs duty should not be treated as interchangeable. Their treatment depends on the applicable rules and the business&#39;s circumstances. Confirm how recoverable VAT and other tax amounts should be recorded before including them in inventory cost.</p></div><div class="def-row"><div><h3>8. Not reconciling the shipment</h3></div><p>A shipment may contain shortages, damaged goods, partial receipts, supplier discrepancies or additional charges that were not part of the original quotation.</p></div></div><p>Without reconciliation, businesses may allocate costs to the wrong quantities or calculate cost per unit incorrectly.</p><h3>9. Maintaining landed cost in spreadsheets only</h3><p>Spreadsheets may be useful for planning and analysis, but they become difficult to maintain when multiple Purchase Orders, receipts, shipments, currencies and supplier invoices are involved.</p><p>The business should ensure that the final costing is traceable to the underlying ERP documents and accounting records.</p><h2>10. Reports Importers Should Review</h2><p>A well-managed import process should give purchasing, warehouse and finance teams visibility into the cost and status of each import transaction.</p><div class="def-rows"><div class="def-row"><div><h3>1. Purchase Order versus Purchase Invoice</h3></div><p>Compare ordered rates and quantities with actual supplier invoicing. Identify price discrepancies, currency differences and quantity variations.</p></div><div class="def-row"><div><h3>2. Purchase Receipt and Pending Receipt Report</h3></div><p>Track what has been received, what remains pending and whether the shipment has been received in full.</p></div><div class="def-row"><div><h3>3. Item Valuation Report</h3></div><p>Review the valuation rate of imported Items after applicable additional costs have been allocated.</p></div><div class="def-row"><div><h3>4. Stock Ledger</h3></div><p>Review stock movements and valuation changes associated with the import.</p></div><div class="def-row"><div><h3>5. Landed Cost Allocation Report</h3></div><p>Review the additional costs allocated to each Item, shipment or receipt. Depending on reporting requirements, this may require a custom report or dashboard.</p></div><div class="def-row"><div><h3>6. Accounts Payable Ageing</h3></div><p>Monitor outstanding supplier invoices, payment due dates, foreign currency payables and overdue supplier balances.</p></div><div class="def-row"><div><h3>7. Exchange Gain and Loss Report</h3></div><p>Review exchange differences arising from settlement of foreign currency transactions and period-end revaluation, where applicable.</p></div><div class="def-row"><div><h3>8. Shipment Cost Analysis</h3></div><p>Compare supplier cost, freight, customs, insurance and clearing costs across import shipments.</p></div></div><table class="has-labels"><thead><tr><th>Management Question</th><th>Required Visibility</th></tr></thead><tbody><tr><td data-label="Management Question">What did this shipment actually cost?</td><td data-label="Required Visibility">Supplier invoice plus allocated import costs.</td></tr><tr><td data-label="Management Question">Which supplier is more economical?</td><td data-label="Required Visibility">Supplier price, currency exposure, freight and total landed cost.</td></tr><tr><td data-label="Management Question">Which products have the highest import cost?</td><td data-label="Required Visibility">Item-level landed cost and stock valuation.</td></tr><tr><td data-label="Management Question">Are import costs increasing?</td><td data-label="Required Visibility">Shipment-level freight, duty and clearing trends.</td></tr><tr><td data-label="Management Question">How much do we owe overseas suppliers?</td><td data-label="Required Visibility">Foreign currency accounts payable and due dates.</td></tr><tr><td data-label="Management Question">Did the exchange rate affect our purchase?</td><td data-label="Required Visibility">Invoice conversion rate, payment rate and exchange difference.</td></tr><tr><td data-label="Management Question">What is the actual margin?</td><td data-label="Required Visibility">Sales price compared with appropriately updated inventory cost.</td></tr><tr><td data-label="Management Question">Which costs are still missing?</td><td data-label="Required Visibility">Receipts with pending freight, duty or clearing invoices.</td></tr></tbody></table><h2>11. Best Practices for Managing Imports</h2><div class="def-rows"><div class="def-row"><div><h3>1. Establish an import costing policy</h3></div><p>Define which costs form part of inventory valuation, how they are allocated, when they are recognised and how late-arriving expenses are handled.</p></div><div class="def-row"><div><h3>2. Maintain supplier currency consistently</h3></div><p>Configure supplier billing currencies and buying price lists appropriately. Confirm that purchasing, invoice and payment processes support the currencies used in actual supplier transactions.</p></div><div class="def-row"><div><h3>3. Record the applicable exchange rate on transactions</h3></div><p>Maintain a documented rate policy and review the rate on the Purchase Order, Purchase Invoice and Payment Entry as applicable.</p></div><div class="def-row"><div><h3>4. Connect Purchase Orders with goods receipts</h3></div><p>Retain the transaction link between the approved purchase, the received goods and the supplier invoice wherever the process supports it.</p></div><div class="def-row"><div><h3>5. Track shipments and receipts</h3></div><p>Maintain references to shipment documents, expected delivery dates, partial receipts, container or shipment details and warehouse destinations.</p></div><div class="def-row"><div><h3>6. Record import costs with their supporting documents</h3></div><p>Maintain freight, customs, insurance and clearing invoices under the appropriate suppliers and expense accounts. Avoid unsupported spreadsheet-only adjustments.</p></div><div class="def-row"><div><h3>7. Use a consistent allocation basis</h3></div><p>Document when charges are allocated by Item value, quantity or another approved basis. Avoid making ad hoc decisions for each shipment.</p></div><div class="def-row"><div><h3>8. Apply landed cost after the relevant charges are known</h3></div><p>Use the appropriate workflow to update stock valuation when additional costs arrive after the receipt.</p></div><div class="def-row"><div><h3>9. Reconcile shipment costs</h3></div><p>Compare the expected import costs with actual invoices and identify differences. Review missing charges and duplicate expenses before finalising the shipment costing.</p></div><div class="def-row"><div><h3>10. Review profitability after costing</h3></div><p>Evaluate selling prices, margins and purchasing decisions using the appropriate inventory valuation—not simply the supplier&#39;s original quotation.</p></div></div><h2>Bring Purchasing, Inventory and Import Costing Together</h2><p>For importers, the purchasing process does not end when the supplier confirms an order. Foreign currency, supplier invoices, freight, customs, clearing expenses, goods receipt and final inventory valuation all influence how the business understands its costs.</p><p>An integrated ERP process helps connect purchasing, stock receipt, supplier accounting, import expenses and inventory valuation—giving finance, purchasing and warehouse teams a clearer view of the complete transaction.</p><p>Craft Interactive helps businesses assess their purchasing and inventory workflows, implement ERPNext and structure reporting around their operational requirements.</p><p>Explore our <a href="../erpnext/implementation.html">ERPNext implementation services</a>, learn <a href="../erpnext/why-erpnext.html">why ERPNext may be suitable for your business</a>, or discuss your requirements with our team through the <a href="../contact.html">Craft Interactive contact page</a>.</p><h2>Further Reading and Official References</h2><ul><li><a href="https://docs.frappe.io/erpnext/multi-currency-accounting">ERPNext – Multi Currency Accounting</a></li><li><a href="https://docs.frappe.io/erpnext/multi-currency-setup">ERPNext – Multi Currency Setup</a></li><li><a href="https://docs.frappe.io/erpnext/currency-exchange">ERPNext – Currency Exchange</a></li><li><a href="https://docs.frappe.io/erpnext/supplier">ERPNext – Supplier</a></li><li><a href="https://docs.frappe.io/erpnext/purchase-invoice">ERPNext – Purchase Invoice</a></li><li><a href="https://docs.frappe.io/erpnext/purchase-receipt">ERPNext – Purchase Receipt</a></li><li><a href="https://docs.frappe.io/erpnext/landed-cost-voucher">ERPNext – Landed Cost Voucher</a></li><li><a href="https://docs.frappe.io/erpnext/purchase-taxes-and-charges-template">ERPNext – Purchase Taxes and Charges Template</a></li></ul><p>ERPNext functionality and accounting treatment may vary by version, configuration, accounting policy and transaction type. Landed-cost allocation should be reviewed for the actual import workflow. Customs duty, VAT, foreign exchange, inventory valuation and financial reporting should be validated with the organisation&#39;s accountant or relevant UAE tax/customs adviser.</p>
+      
+    </article>
+  </section>
+
+  <section phx-r class="container-x gap-section">
+    <div phx-r id="talk" class="form-panel grid gap-10 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] scroll-mt-28">
+  <div>
+    <p class="eyebrow">Free consultation</p>
+    <h2 class="t-3 mt-3 max-w-[18ch]">Talk to a consultant</h2>
+    <p class="t-body mt-4 max-w-[34ch]">
+      A certified consultant calls you back within one business day.
+    </p>
+  </div>
+  <form action="https://craftinteractive.ae/leads" method="post" class="grid gap-3.5 sm:grid-cols-2">
+    <input type="hidden" name="_csrf_token" value="HzAwAiQjBwMoLSkNBCwKBgY0J1pBY1s-LRTIOjtwGIocsdcll_B--P7t">
+    <input type="hidden" name="lead[kind]" value="consultant">
+    <input type="hidden" name="lead[source_path]" value="/blog/erp-for-importers-supplier-currency-freight-customs-costs">
+    <input type="hidden" name="t" value="SFMyNTY.g2gDYmsW73FuBgBBUpdRogFiAAFRgA.cHm21xGdeFkFNH650tP0OCQZil9GrEqm44fXKGH5IJE">
+    <div class="hp-field" aria-hidden="true">
+      <label for="cp-website-url">Leave empty</label>
+      <input id="cp-website-url" type="text" name="website_url" tabindex="-1" autocomplete="off">
+    </div>
+    <div class="field">
+      <label for="cp-name">Full name</label>
+      <input id="cp-name" name="lead[name]" required autocomplete="name">
+    </div>
+    <div class="field">
+      <label for="cp-email">Work email</label>
+      <input id="cp-email" type="email" name="lead[email]" required autocomplete="email">
+    </div>
+    <div class="field">
+      <label for="cp-phone">Phone</label>
+      <input id="cp-phone" type="tel" name="lead[phone]" autocomplete="tel" placeholder="+971">
+    </div>
+    <div class="field">
+      <label for="cp-company">Company</label>
+      <input id="cp-company" name="lead[company]" autocomplete="organization">
+    </div>
+    <div class="sm:col-span-2 flex flex-wrap items-center gap-x-5 gap-y-3 mt-2">
+      <button type="submit" class="button-primary wpforms-submit">Request a call</button>
+      <p class="text-[13px] text-muted">
+        We only use your details to reply. <a href="../privacy.html" class="underline">Privacy</a>
+      </p>
+    </div>
+  </form>
+</div>
+  </section>
+
+  <section phx-r class="container-x gap-section">
+    <section phx-r class="faq-block grid gap-10 lg:grid-cols-[minmax(0,0.75fr)_minmax(0,1.25fr)]">
+  <div class="lg:sticky lg:top-32 self-start" data-rise>
+    <h2 class="t-2 max-w-[14ch]">Frequently asked questions</h2>
+    <a href="../contact.html" class="button-soft mt-8">Ask us anything else</a>
+  </div>
+  <div class="faq !mx-0 !max-w-none" data-rise>
+    <details>
+      <summary>What is landed cost in import business?</summary>
+      <div class="answer">Landed cost is the total cost associated with acquiring goods and bringing them into inventory, including the purchase price and relevant attributable expenses such as freight, insurance, customs duty and clearing costs, subject to the business's accounting policy.</div>
+    </details><details>
+      <summary>Why is supplier price different from landed cost?</summary>
+      <div class="answer">Supplier price represents the amount charged for the goods. Landed cost may include additional costs incurred to transport, insure, clear and bring those goods into inventory.</div>
+    </details><details>
+      <summary>How do importers manage foreign currency purchases in ERPNext?</summary>
+      <div class="answer">ERPNext supports foreign currency purchasing and accounting transactions. The Supplier, transaction currency, exchange rate, accounts and payment process should be configured appropriately. The company-currency equivalent is recorded based on the applicable transaction exchange rate.</div>
+    </details><details>
+      <summary>Can ERPNext record purchases in USD while the company accounts are in AED?</summary>
+      <div class="answer">Yes. ERPNext supports multi-currency transactions. The Purchase Order and Purchase Invoice can use a foreign currency while the company accounting records retain their base-currency values, subject to appropriate currency and account configuration.</div>
+    </details><details>
+      <summary>How does ERPNext handle freight and customs charges?</summary>
+      <div class="answer">Relevant additional charges can be recorded on appropriate buying documents or allocated to stock using a Landed Cost Voucher. The correct workflow depends on when the charges are known, who invoices them and whether they should affect inventory valuation or be recorded separately.</div>
+    </details><details>
+      <summary>What is the purpose of a Landed Cost Voucher?</summary>
+      <div class="answer">A Landed Cost Voucher helps allocate eligible additional costs to Items received through relevant stock transactions. This helps update inventory valuation and, where applicable, related stock accounting.</div>
+    </details><details>
+      <summary>Can landed costs be added after goods have been received?</summary>
+      <div class="answer">Yes. This is one of the common reasons for using a Landed Cost Voucher. Freight, customs or clearing costs may become available after the goods have been received. The relevant document links and stock conditions must be verified before processing.</div>
+    </details><details>
+      <summary>Should freight be included in inventory valuation?</summary>
+      <div class="answer">Freight that is directly attributable to bringing inventory to its present location and condition may be included according to the applicable accounting policy. Freight relating to selling or distributing goods may be treated differently. Businesses should establish a consistent policy.</div>
+    </details><details>
+      <summary>Should customs duty be included in landed cost?</summary>
+      <div class="answer">Customs duty may be an attributable cost of imported inventory depending on the applicable rules and accounting policy. Import VAT may have a different treatment and should not automatically be treated as inventory cost.</div>
+    </details><details>
+      <summary>How should importers handle exchange rate differences?</summary>
+      <div class="answer">The company should record the applicable transaction exchange rate and track differences that arise when the supplier payable is settled at another rate. These exchange differences should be recorded separately from inventory-related freight, customs and clearing costs according to the accounting configuration and policy.</div>
+    </details><details>
+      <summary>Can ERPNext calculate the landed cost of every imported Item automatically?</summary>
+      <div class="answer">ERPNext supports landed-cost allocation through its buying and stock workflows. However, businesses must configure the relevant transactions, charges, expense accounts, allocation methods and costing processes. Special allocation rules may require additional configuration or customisation.</div>
+    </details><details>
+      <summary>Does landed cost affect selling price?</summary>
+      <div class="answer">Landed cost affects inventory cost and can provide a more accurate basis for pricing and margin analysis. However, ERPNext does not automatically determine the final selling price in every business scenario simply because landed cost has been recorded. Pricing rules, margins and selling price updates remain part of the company's commercial process.</div>
+    </details><details>
+      <summary>What is the biggest mistake importers make in costing?</summary>
+      <div class="answer">One of the most common mistakes is evaluating profitability using only the supplier's purchase price while freight, customs, insurance, clearing charges, currency differences and other relevant costs remain unaccounted for.</div>
+    </details>
+  </div>
+</section>
+
+  </section>
+
+  <section phx-r class="container-x gap-section">
+
+    <div phx-r class="section-head " data-rise>
+  <div>
+    
+    <h2 class="t-2">More articles</h2>
+    
+  </div>
+  <div class="shrink-0">
+        <a phx-r href="../blog.html" class="button-soft has-arrow">View all</a>
+      </div>
+</div>
+
+        <div class="mt-12">
+          <div phx-r class="rows-hover">
+  <a href="landed-cost-uae-importers-erpnext.html" class="link-row group !py-5">
+    <span class="flex items-center gap-5 min-w-0">
+      <span class="frame w-28 sm:w-40 aspect-[16/10] shrink-0 !rounded-[12px]">
+        <img phx-r src="../media/stock/tax-einvoicing-desk-open-ledger-glasses-calculator-1000.webp" srcset="media/stock/tax-einvoicing-desk-open-ledger-glasses-calculator-1000.webp 1000w, /media/stock/tax-einvoicing-desk-open-ledger-glasses-calculator.webp 2000w" sizes="160px" alt="Desk with an open ledger, glasses and a calculator" loading="lazy" decoding="async" class="is-stock ">
+
+      </span>
+      <span class="grid gap-1.5 min-w-0">
+        <span class="row-title line-clamp-2">Landed Cost for UAE Importers: What Each Item Really Costs</span>
+        <span class="row-text">
+          <span>
+            ERP guides · 
+          </span>
+          <span>
+            November 6, 2026
+          </span>
+        </span>
+      </span>
+    </span>
+    <span phx-r class="hero-arrow-right arrow size-5 shrink-0 hidden sm:block"></span>
+  </a><a href="suppliers-bulk-discount-may-look-attractive-should-you-buy-more.html" class="link-row group !py-5">
+    <span class="flex items-center gap-5 min-w-0">
+      <span class="frame w-28 sm:w-40 aspect-[16/10] shrink-0 !rounded-[12px]">
+        <img phx-r src="../media/stock/finance-accounting-two-businessmen-discussing-charts-laptop-1000.webp" srcset="media/stock/finance-accounting-two-businessmen-discussing-charts-laptop-1000.webp 1000w, /media/stock/finance-accounting-two-businessmen-discussing-charts-laptop.webp 2000w" sizes="160px" alt="Two businessmen discussing charts on a laptop" loading="lazy" decoding="async" class="is-stock ">
+
+      </span>
+      <span class="grid gap-1.5 min-w-0">
+        <span class="row-title line-clamp-2">Supplier’s bulk discount may look attractive, should you buy more?</span>
+        <span class="row-text">
+          <span>
+            ERP guides · 
+          </span>
+          <span>
+            November 10, 2026
+          </span>
+        </span>
+      </span>
+    </span>
+    <span phx-r class="hero-arrow-right arrow size-5 shrink-0 hidden sm:block"></span>
+  </a><a href="order-changes-after-production-starts.html" class="link-row group !py-5">
+    <span class="flex items-center gap-5 min-w-0">
+      <span class="frame w-28 sm:w-40 aspect-[16/10] shrink-0 !rounded-[12px]">
+        <img phx-r src="../media/stock/manufacturing-cnc-machine-cutting-aluminium-part-1000.webp" srcset="media/stock/manufacturing-cnc-machine-cutting-aluminium-part-1000.webp 1000w, /media/stock/manufacturing-cnc-machine-cutting-aluminium-part.webp 2000w" sizes="160px" alt="CNC machine cutting an aluminium part" loading="lazy" decoding="async" class="is-stock ">
+
+      </span>
+      <span class="grid gap-1.5 min-w-0">
+        <span class="row-title line-clamp-2">Order Changes After Production Starts: Costs and ERPNext</span>
+        <span class="row-text">
+          <span>
+            ERPNext · 
+          </span>
+          <span>
+            November 5, 2026
+          </span>
+        </span>
+      </span>
+    </span>
+    <span phx-r class="hero-arrow-right arrow size-5 shrink-0 hidden sm:block"></span>
+  </a><a href="manage-back-to-back-sales-purchase-orders-trading-company.html" class="link-row group !py-5">
+    <span class="flex items-center gap-5 min-w-0">
+      <span class="frame w-28 sm:w-40 aspect-[16/10] shrink-0 !rounded-[12px]">
+        <img phx-r src="../media/stock/warehouse-logistics-two-workers-hard-hats-tablet-container-1000.webp" srcset="media/stock/warehouse-logistics-two-workers-hard-hats-tablet-container-1000.webp 1000w, /media/stock/warehouse-logistics-two-workers-hard-hats-tablet-container.webp 2000w" sizes="160px" alt="Two workers in hard hats with a tablet at a container terminal" loading="lazy" decoding="async" class="is-stock ">
+
+      </span>
+      <span class="grid gap-1.5 min-w-0">
+        <span class="row-title line-clamp-2">How to Manage Back-to-Back Sales and Purchase Orders in a Trading Company</span>
+        <span class="row-text">
+          <span>
+            Industries · 
+          </span>
+          <span>
+            December 4, 2026
+          </span>
+        </span>
+      </span>
+    </span>
+    <span phx-r class="hero-arrow-right arrow size-5 shrink-0 hidden sm:block"></span>
+  </a>
+</div>
+        </div>
+
+  </section>
+
+  
+  <section phx-r class="cta-wrap cta-v-center">
+  
+      <div class="container-x cta-close" data-rise>
+        <h2 class="t-1">See what your business looks like when every team works from one system</h2>
+        <p class="t-lede mt-7">A 45-minute ERPNext demo built around your own processes, run by a certified consultant.</p>
+        <div class="mt-10 flex flex-wrap justify-center gap-2">
+          <a href="../erpnext/demo.html" class="button-primary">Book an ERPNext demo</a>
+          <a href="../contact.html" class="button-soft has-arrow">
+            Talk to a consultant
+          </a>
+        </div>
+      </div>
+  
+</section>
+
+  </main>
+</div>
+<footer phx-r class="site-footer is-reveal">
+  <div class="container-x pt-20 lg:pt-20">
+    <div class="grid gap-14 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,2.2fr)]">
+      <div>
+        <a href="../index.html" class="logo-plate" aria-label="Craft Interactive home"><img phx-r src="../images/craft-logo.png" alt="Craft Interactive" width="226" height="43" class="logo w-auto select-none h-[22px]"></a>
+        <p class="foot-meta mt-6 max-w-[26ch] !text-[15px] leading-snug">
+          ERPNext Gold Partner in the UAE. Implementation, customisation, migration and support since 2017.
+        </p>
+        <ul class="mt-8 grid gap-2.5">
+          <li><a href="tel:+97145801123">+971 4 580 1123</a></li>
+          <li><a href="mailto:hello@craftinteractive.ae">hello@craftinteractive.ae</a></li>
+          <li>
+            <a href="https://wa.me/971562598881" rel="noopener" target="_blank">WhatsApp</a>
+          </li>
+        </ul>
+      </div>
+      <div class="grid gap-10 grid-cols-2 sm:grid-cols-3 lg:grid-cols-5">
+        <div>
+          <h3>ERPNext</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../erpnext.html">Overview</a></li><li><a href="../erpnext/implementation.html">Implementation</a></li><li><a href="../erpnext/customization.html">Customization</a></li><li><a href="../erpnext/migration.html">Migration</a></li><li><a href="../erpnext/hosting.html">Hosting</a></li><li><a href="../erpnext/health-check.html">Health check</a></li><li><a href="../erpnext/ai.html">AI for ERPNext</a></li><li><a href="../erpnext/pricing.html">Pricing</a></li>
+          </ul>
+        </div><div>
+          <h3>Industries</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../industries/trading.html">Trading</a></li><li><a href="../industries/manufacturing.html">Manufacturing</a></li><li><a href="../industries/construction.html">Construction</a></li><li><a href="../industries/healthcare.html">Healthcare</a></li><li><a href="../industries.html">All industries</a></li>
+          </ul>
+        </div><div>
+          <h3>Products</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../products/nexgpos.html">NexGPOS</a></li><li><a href="../products/one-system.html">ONE SYSTEM</a></li><li><a href="../products/properle.html">ProperLE</a></li><li><a href="../products/complyle.html">ComplyLE</a></li>
+          </ul>
+        </div><div>
+          <h3>Learn</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../learn.html">ERP Compass</a></li><li><a href="../learn/start5c9a.html">ERP essentials</a></li><li><a href="../learn/start46a8.html">Module tour</a></li><li><a href="../learn/start54bf.html">Requirements builder</a></li><li><a href="../erp-readiness.html">Readiness check</a></li><li><a href="../tools.html">Free tax tools</a></li>
+          </ul>
+        </div><div>
+          <h3>Company</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../about.html">About us</a></li><li><a href="../case-studies.html">Case studies</a></li><li><a href="../customers.html">Customers</a></li><li><a href="../careers.html">Careers</a></li><li><a href="../blog.html">Blog</a></li><li><a href="../locations.html">Locations</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="mt-12 grid gap-6 md:grid-cols-3 foot-meta leading-relaxed">
+      <p>
+        <b class="font-semibold text-white">Dubai</b><br>Office 204, Bin Khedia Building, Sheikh Rashid Road, Al Garhoud, Dubai, UAE
+      </p><p>
+        <b class="font-semibold text-white">Abu Dhabi</b><br>Office A33, Khalidiya Tower A, Abu Dhabi, UAE
+      </p><p>
+        <b class="font-semibold text-white">Kozhikode, India</b><br>F5-6, FCC Building, Mavoor Road, Arayedathpalam, Kozhikode 673 016, Kerala · +91 98464 99464
+      </p>
+    </div>
+    <div class="mt-10 flex flex-col md:flex-row gap-4 justify-between foot-meta">
+      <p>© 2026 Craft Interactive Technology LLC.</p>
+      <div class="flex flex-wrap gap-6">
+        <a href="../privacy.html">Privacy</a>
+        <a href="../credits.html">Photo credits</a>
+        <a href="https://www.linkedin.com/company/craft-interactive-technology" rel="noopener" target="_blank">LinkedIn</a>
+        <a href="https://www.facebook.com/craftinteractivetechnology/" rel="noopener" target="_blank">Facebook</a>
+      </div>
+    </div>
+  </div>
+  <p id="footer-wordmark" class="wordmark" aria-hidden="true" data-wordmark phx-update="ignore">
+    Craft Interactive
+  </p>
+</footer>
+<details phx-r class="wa-float">
+  <summary aria-label="Chat with us on WhatsApp">
+    <span class="wa-icon"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.04 3C8.86 3 3.02 8.83 3.02 16c0 2.3.6 4.53 1.74 6.5L3 29l6.68-1.74A13 13 0 0 0 16.04 29C23.2 29 29.05 23.17 29.05 16S23.2 3 16.04 3Zm0 23.8c-2 0-3.94-.53-5.64-1.54l-.4-.24-3.96 1.03 1.06-3.86-.26-.4a10.75 10.75 0 0 1-1.65-5.78c0-5.96 4.86-10.8 10.85-10.8 5.98 0 10.84 4.84 10.84 10.8 0 5.95-4.86 10.8-10.84 10.8Zm5.95-8.09c-.33-.16-1.93-.95-2.23-1.06-.3-.11-.52-.16-.73.16-.22.33-.84 1.06-1.03 1.27-.19.22-.38.25-.71.08-.33-.16-1.38-.5-2.63-1.62a9.86 9.86 0 0 1-1.82-2.26c-.19-.33-.02-.5.14-.67.15-.15.33-.38.49-.57.17-.19.22-.33.33-.54.11-.22.05-.41-.03-.57-.08-.16-.73-1.76-1-2.41-.27-.64-.54-.55-.73-.56h-.63c-.22 0-.57.08-.87.41-.3.33-1.14 1.11-1.14 2.71s1.17 3.15 1.33 3.36c.16.22 2.3 3.5 5.56 4.91.78.33 1.39.53 1.86.68.78.25 1.49.21 2.05.13.63-.09 1.93-.79 2.2-1.55.27-.76.27-1.41.19-1.55-.08-.13-.3-.22-.63-.38Z"></path></svg></span>
+  </summary>
+  <div class="wa-card" role="dialog" aria-label="Start a conversation on WhatsApp">
+    <div class="wa-card-head">
+      <b>Start a conversation</b>
+      <span>Hi! Click below to chat with us on WhatsApp.</span>
+    </div>
+    <a href="https://wa.me/971562598881" target="_blank" rel="noopener" class="wa-account">
+      <span class="wa-avatar"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.04 3C8.86 3 3.02 8.83 3.02 16c0 2.3.6 4.53 1.74 6.5L3 29l6.68-1.74A13 13 0 0 0 16.04 29C23.2 29 29.05 23.17 29.05 16S23.2 3 16.04 3Zm0 23.8c-2 0-3.94-.53-5.64-1.54l-.4-.24-3.96 1.03 1.06-3.86-.26-.4a10.75 10.75 0 0 1-1.65-5.78c0-5.96 4.86-10.8 10.85-10.8 5.98 0 10.84 4.84 10.84 10.8 0 5.95-4.86 10.8-10.84 10.8Zm5.95-8.09c-.33-.16-1.93-.95-2.23-1.06-.3-.11-.52-.16-.73.16-.22.33-.84 1.06-1.03 1.27-.19.22-.38.25-.71.08-.33-.16-1.38-.5-2.63-1.62a9.86 9.86 0 0 1-1.82-2.26c-.19-.33-.02-.5.14-.67.15-.15.33-.38.49-.57.17-.19.22-.33.33-.54.11-.22.05-.41-.03-.57-.08-.16-.73-1.76-1-2.41-.27-.64-.54-.55-.73-.56h-.63c-.22 0-.57.08-.87.41-.3.33-1.14 1.11-1.14 2.71s1.17 3.15 1.33 3.36c.16.22 2.3 3.5 5.56 4.91.78.33 1.39.53 1.86.68.78.25 1.49.21 2.05.13.63-.09 1.93-.79 2.2-1.55.27-.76.27-1.41.19-1.55-.08-.13-.3-.22-.63-.38Z"></path></svg></span>
+      <span class="grid">
+        <b>Craft Interactive</b>
+        <span>Sales &amp; Support · +971 56 259 8881</span>
+      </span>
+    </a>
+  </div>
+</details>
+<div phx-r id="flash-group" aria-live="polite">
+  
+  
+
+  <div phx-r id="client-error" phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;key&quot;:&quot;error&quot;},&quot;event&quot;:&quot;lv:clear-flash&quot;}],[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}]]" role="alert" class="toast toast-top toast-end z-50" hidden phx-connected="[[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}],[&quot;set_attr&quot;,{&quot;attr&quot;:[&quot;hidden&quot;,&quot;&quot;]}]]" phx-disconnected="[[&quot;show&quot;,{&quot;time&quot;:300,&quot;to&quot;:&quot;.phx-client-error #client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-out&quot;,&quot;duration-300&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;]]}],[&quot;remove_attr&quot;,{&quot;attr&quot;:&quot;hidden&quot;,&quot;to&quot;:&quot;.phx-client-error #client-error&quot;}]]">
+  <div class="alert w-80 sm:w-96 max-w-80 sm:max-w-96 text-wrap alert-error">
+    
+    <span phx-r class="hero-exclamation-circle size-5 shrink-0"></span>
+    <div>
+      <p class="font-semibold">We can&#39;t find the internet</p>
+      <p>
+    Attempting to reconnect
+    <span phx-r class="hero-arrow-path ml-1 size-3 motion-safe:animate-spin"></span>
+  </p>
+    </div>
+    <div class="flex-1"></div>
+    <button type="button" class="group self-start cursor-pointer" aria-label="close">
+      <span phx-r class="hero-x-mark size-5 opacity-40 group-hover:opacity-70"></span>
+    </button>
+  </div>
+</div>
+
+  <div phx-r id="server-error" phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;key&quot;:&quot;error&quot;},&quot;event&quot;:&quot;lv:clear-flash&quot;}],[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}]]" role="alert" class="toast toast-top toast-end z-50" hidden phx-connected="[[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}],[&quot;set_attr&quot;,{&quot;attr&quot;:[&quot;hidden&quot;,&quot;&quot;]}]]" phx-disconnected="[[&quot;show&quot;,{&quot;time&quot;:300,&quot;to&quot;:&quot;.phx-server-error #server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-out&quot;,&quot;duration-300&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;]]}],[&quot;remove_attr&quot;,{&quot;attr&quot;:&quot;hidden&quot;,&quot;to&quot;:&quot;.phx-server-error #server-error&quot;}]]">
+  <div class="alert w-80 sm:w-96 max-w-80 sm:max-w-96 text-wrap alert-error">
+    
+    <span phx-r class="hero-exclamation-circle size-5 shrink-0"></span>
+    <div>
+      <p class="font-semibold">Something went wrong!</p>
+      <p>
+    Attempting to reconnect
+    <span phx-r class="hero-arrow-path ml-1 size-3 motion-safe:animate-spin"></span>
+  </p>
+    </div>
+    <div class="flex-1"></div>
+    <button type="button" class="group self-start cursor-pointer" aria-label="close">
+      <span phx-r class="hero-x-mark size-5 opacity-40 group-hover:opacity-70"></span>
+    </button>
+  </div>
+</div>
+</div>
+  </body>
+
+<!-- Mirrored from craftinteractive.ae/blog/erp-for-importers-supplier-currency-freight-customs-costs by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 07 Dec 2026 17:44:35 GMT -->
+</html>

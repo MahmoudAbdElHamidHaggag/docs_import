@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html phx-r lang="en">
+  
+<!-- Mirrored from craftinteractive.ae/blog/erpnext-inventory-accuracy by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 07 Dec 2026 17:45:32 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="csrf-token" content="JiMhCFkdCzNdPCsMEXEBUgYRJEAaWF4AuAEC2TxG2Xmbf9h8lzA7vk2J">
+    <script>
+      document.documentElement.classList.add("js")
+    </script>
+
+    <title>ERPNext Inventory Accuracy | Multi-Warehouse Inventory | ERP AE</title>
+    <meta name="description" content="ERPNext inventory accuracy with practical controls for item masters, warehouses, receipts, transfers, picking, counts, batches &amp; valuation.">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="canonical" href="erpnext-inventory-accuracy.html">
+    <meta property="og:locale" content="en_GB">
+    <meta property="og:site_name" content="Craft Interactive">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="ERPNext Inventory Accuracy | Multi-Warehouse Inventory | ERP AE">
+    <meta property="og:description" content="ERPNext inventory accuracy with practical controls for item masters, warehouses, receipts, transfers, picking, counts, batches &amp; valuation.">
+    <meta property="og:url" content="https://craftinteractive.ae/blog/erpnext-inventory-accuracy">
+    <meta property="og:image" content="https://craftinteractive.ae/wp-content/uploads/2026/09/07-erpnext-inventory-accuracy-multi-warehouse-1.webp">
+    <meta property="article:published_time" content="2026-09-07T06:25:12Z">
+    <meta property="article:modified_time" content="2026-09-07T06:25:16Z">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@interactive_llc">
+    <meta name="ga4-id" content="G-YEJD1QXS1N">
+    <meta name="gtm-ids" content="GTM-WDVMHHL,GTM-KC745299">
+    <link rel="icon" href="../wp-content/uploads/2024/01/favicon.png" sizes="32x32">
+    <link rel="apple-touch-icon" href="../wp-content/uploads/2024/01/favicon.png">
+    <link rel="alternate" type="application/rss+xml" title="Craft Interactive blog" href="feed.xml">
+    <link rel="preload" href="../fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link phx-track-static rel="stylesheet" href="../assets/css/app-ed244cbe6f5b694e370d7f3688901a9024ad.css">
+    
+    <script defer phx-track-static type="text/javascript" src="../assets/js/app-3143a9c4241a40d0eb10b75fbce6d38624ad.js">
+    </script>
+    <script type="application/ld+json">
+{"@context":"https://schema.org","@id":"https://craftinteractive.ae/#organization","@type":"Organization","address":{"@type":"PostalAddress","addressCountry":"AE","addressLocality":"Dubai","streetAddress":"Office 204, Bin Khedia Building, Sheikh Rashid Road, Al Garhoud"},"email":"hello@craftinteractive.ae","legalName":"Craft Interactive Technology LLC","logo":"https://craftinteractive.ae/images/craft-logo.png","name":"Craft Interactive","sameAs":["https://www.linkedin.com/company/craft-interactive-technology","https://www.facebook.com/craftinteractivetechnology/"],"telephone":"+971 4 580 1123","url":"https://craftinteractive.ae/"}
+    </script>
+
+      <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://craftinteractive.ae/","name":"Home","position":1},{"@type":"ListItem","item":"https://craftinteractive.ae/blog","name":"Blog","position":2},{"@type":"ListItem","name":"ERPNext Inventory Accuracy","position":3}]}
+      </script>
+
+      <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Organization","name":"Craft Interactive","url":"https://craftinteractive.ae/"},"dateModified":"2026-09-07T06:25:16Z","datePublished":"2026-09-07T06:25:12Z","description":"ERPNext inventory accuracy with practical controls for item masters, warehouses, receipts, transfers, picking, counts, batches & valuation.","headline":"ERPNext Inventory Accuracy","image":"https://craftinteractive.ae/wp-content/uploads/2026/09/07-erpnext-inventory-accuracy-multi-warehouse-1.webp","mainEntityOfPage":"https://craftinteractive.ae/blog/erpnext-inventory-accuracy","publisher":{"@id":"https://craftinteractive.ae/#organization"}}
+      </script>
+
+  </head>
+  <body class="site">
+    <a phx-r href="#main" class="skip-link">Skip to content</a>
+<div phx-r class="page-sheet">
+  <header phx-r class="site-header" id="site-header">
+  <div class="container-x bar">
+    <div class="left">
+      <a href="../index.html" class="shrink-0" aria-label="Craft Interactive home">
+        <img phx-r src="../images/craft-logo.png" alt="Craft Interactive" width="226" height="43" class="logo w-auto select-none h-[24px] lg:h-[27px]">
+      </a>
+      <nav class="main-nav hidden lg:flex " aria-label="Main">
+        <div class="nav-item">
+          <a href="../erpnext.html" class="nav-trigger ">
+            ERPNext
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">ERPNext</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-2">
+                  <a href="../erpnext.html" class="mega-link">
+                    <b>ERPNext overview</b>
+                    <span class="d">The open-source ERP we implement</span>
+                  </a><a href="../how-erpnext-works.html" class="mega-link">
+                    <b>How it works</b>
+                    <span class="d">Watch a company run itself, in 3D</span>
+                  </a><a href="../erpnext/implementation.html" class="mega-link">
+                    <b>Implementation</b>
+                    <span class="d">Discovery to go-live, run by certified consultants</span>
+                  </a><a href="../erpnext/customization.html" class="mega-link">
+                    <b>Customization</b>
+                    <span class="d">Workflows, reports and apps around your process</span>
+                  </a><a href="../erpnext/migration.html" class="mega-link">
+                    <b>Migration</b>
+                    <span class="d">Move from Tally, QuickBooks, SAP or spreadsheets</span>
+                  </a><a href="../erpnext/hosting.html" class="mega-link">
+                    <b>Hosting</b>
+                    <span class="d">Managed cloud with backups and monitoring</span>
+                  </a><a href="../erpnext/health-check.html" class="mega-link">
+                    <b>Health check</b>
+                    <span class="d">A written review of the ERPNext you already have</span>
+                  </a><a href="../erpnext/ai.html" class="mega-link">
+                    <b>AI for ERPNext</b>
+                    <span class="d">Documents read into entries, questions in plain words</span>
+                  </a><a href="../erpnext/pricing.html" class="mega-link">
+                    <b>Pricing</b>
+                    <span class="d">What an ERPNext project really costs</span>
+                  </a><a href="../erpnext/why-erpnext.html" class="mega-link">
+                    <b>Why ERPNext</b>
+                    <span class="d">How it compares with other ERP systems</span>
+                  </a>
+                </div>
+                <a phx-r href="../erpnext/demo.html" class="mega-feature">
+  <span>
+    <b>Book an ERPNext demo</b>
+    <span>A live walkthrough built around your business</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../industries.html" class="nav-trigger ">
+            Industries
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Industries</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-3">
+                  <a href="../industries/trading.html" class="mega-link">
+                    <b>Trading</b>
+                    
+                  </a><a href="../industries/distribution.html" class="mega-link">
+                    <b>Distribution</b>
+                    
+                  </a><a href="../industries/wholesale-retail.html" class="mega-link">
+                    <b>Wholesale &amp; retail</b>
+                    
+                  </a><a href="../industries/manufacturing.html" class="mega-link">
+                    <b>Manufacturing</b>
+                    
+                  </a><a href="../industries/construction.html" class="mega-link">
+                    <b>Construction</b>
+                    
+                  </a><a href="../industries/engineering.html" class="mega-link">
+                    <b>Engineering</b>
+                    
+                  </a><a href="../industries/oil-gas.html" class="mega-link">
+                    <b>Oil &amp; gas</b>
+                    
+                  </a><a href="../industries/energy-electrical.html" class="mega-link">
+                    <b>Energy &amp; electrical</b>
+                    
+                  </a><a href="../industries/healthcare.html" class="mega-link">
+                    <b>Healthcare</b>
+                    
+                  </a><a href="../industries/food.html" class="mega-link">
+                    <b>Food</b>
+                    
+                  </a><a href="../industries/bakery.html" class="mega-link">
+                    <b>Bakery</b>
+                    
+                  </a><a href="../industries/fmcg.html" class="mega-link">
+                    <b>FMCG</b>
+                    
+                  </a><a href="../industries/facilities-management.html" class="mega-link">
+                    <b>Facilities management</b>
+                    
+                  </a><a href="../industries/education.html" class="mega-link">
+                    <b>Education</b>
+                    
+                  </a><a href="../industries/financial-services.html" class="mega-link">
+                    <b>Financial services</b>
+                    
+                  </a><a href="../industries/fintech.html" class="mega-link">
+                    <b>Fintech</b>
+                    
+                  </a><a href="../industries/accounting-firms.html" class="mega-link">
+                    <b>Accounting firms</b>
+                    
+                  </a><a href="../industries.html" class="mega-link">
+                    <b>All industries</b>
+                    
+                  </a>
+                </div>
+                <a phx-r href="../industries.html" class="mega-feature">
+  <span>
+    <b>17 industries</b>
+    <span>ERP shaped around how your sector works</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../products.html" class="nav-trigger ">
+            Products
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Products</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-1">
+                  <a href="../products/nexgpos.html" class="mega-link">
+                    <b>NexGPOS</b>
+                    <span class="d">Point of sale for UAE retail</span>
+                  </a><a href="../products/one-system.html" class="mega-link">
+                    <b>ONE SYSTEM</b>
+                    <span class="d">ERP for startups and SMEs</span>
+                  </a><a href="../products/properle.html" class="mega-link">
+                    <b>ProperLE</b>
+                    <span class="d">Property and lease management</span>
+                  </a><a href="../products/complyle.html" class="mega-link">
+                    <b>ComplyLE</b>
+                    <span class="d">UAE VAT, corporate tax, e-invoicing and WPS</span>
+                  </a>
+                </div>
+                <a phx-r href="../products.html" class="mega-feature">
+  <span>
+    <b>Our own products</b>
+    <span>POS, property and SME software on ERPNext</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../learn.html" class="nav-trigger ">
+            Learn
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Learn</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-2">
+                  <a href="../learn.html" class="mega-link">
+                    <b>ERP Compass</b>
+                    <span class="d">Free interactive guides for planning your ERP</span>
+                  </a><a href="../learn/start5c9a.html" class="mega-link">
+                    <b>ERP essentials</b>
+                    <span class="d">Why one system changes how a business runs</span>
+                  </a><a href="../learn/start858d.html" class="mega-link">
+                    <b>Why open-source ERPNext</b>
+                    <span class="d">No licence fees, no lock-in</span>
+                  </a><a href="../processes.html" class="mega-link">
+                    <b>Process maps</b>
+                    <span class="d">Every business process, step by step, by industry</span>
+                  </a><a href="../learn/start46a8.html" class="mega-link">
+                    <b>ERPNext module tour</b>
+                    <span class="d">Every module, with a scenario quiz</span>
+                  </a><a href="../learn/start54bf.html" class="mega-link">
+                    <b>Requirements builder</b>
+                    <span class="d">A phased ERP plan for your business</span>
+                  </a><a href="../erp-readiness.html" class="mega-link">
+                    <b>Readiness check</b>
+                    <span class="d">Eight questions, a score and advice</span>
+                  </a><a href="../tools.html" class="mega-link">
+                    <b>Free tax tools</b>
+                    <span class="d">VAT, corporate tax and e-invoicing, checked for the UAE</span>
+                  </a><a href="../erp-guides.html" class="mega-link">
+                    <b>ERP software guides</b>
+                    <span class="d">Choosing ERP and accounting software in the UAE</span>
+                  </a><a href="../blog.html" class="mega-link">
+                    <b>Blog</b>
+                    <span class="d">Guides and ERP insights</span>
+                  </a>
+                </div>
+                <a phx-r href="../learn.html" class="mega-feature">
+  <span>
+    <b>ERP Compass</b>
+    <span>Free guides, quizzes and certificates</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../about.html" class="nav-trigger ">
+            Company
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Company</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-2">
+                  <a href="../about.html" class="mega-link">
+                    <b>About us</b>
+                    <span class="d">Who we are and how we work</span>
+                  </a><a href="../partners/erpnext-gold-partner.html" class="mega-link">
+                    <b>Gold partner</b>
+                    <span class="d">Our ERPNext partnership</span>
+                  </a><a href="../case-studies.html" class="mega-link">
+                    <b>Case studies</b>
+                    <span class="d">Projects we have delivered</span>
+                  </a><a href="../customers.html" class="mega-link">
+                    <b>Customers</b>
+                    <span class="d">Companies running on our ERP</span>
+                  </a><a href="../locations.html" class="mega-link">
+                    <b>Locations</b>
+                    <span class="d">Dubai, Abu Dhabi, Oman, KSA and more</span>
+                  </a><a href="../careers.html" class="mega-link">
+                    <b>Careers</b>
+                    <span class="d">Join the team</span>
+                  </a><a href="../resources.html" class="mega-link">
+                    <b>Resources</b>
+                    <span class="d">Learn ERPNext</span>
+                  </a>
+                </div>
+                <a phx-r href="../about.html" class="mega-feature">
+  <span>
+    <b>About Craft</b>
+    <span>ERPNext Gold Partner since 2017</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </div>
+    <div class="hidden lg:flex items-center gap-2">
+      <a href="../search.html" class="nav-search" id="nav-search-button" data-search-open aria-label="Search the site" title="Search the site" aria-controls="site-search" aria-expanded="false">
+        <span phx-r class="hero-magnifying-glass size-[21px]"></span>
+      </a>
+      <a href="../contact.html" class="nav-trigger ">
+        Contact
+      </a>
+      <a href="../erpnext/demo.html" class="button-primary button-sm">Book a demo</a>
+    </div>
+    <a href="../search.html" class="nav-search lg:hidden ml-auto" id="nav-search-button-mobile" data-search-open aria-label="Search the site" aria-controls="site-search" aria-expanded="false">
+      <span phx-r class="hero-magnifying-glass size-6"></span>
+    </a>
+    <details class="mobile-nav lg:hidden">
+      <summary class="p-2 -mr-2 cursor-pointer" aria-label="Menu">
+        <span phx-r class="hero-bars-2 ic-open size-6 text-ink"></span>
+        <span phx-r class="hero-x-mark ic-close size-6 text-ink"></span>
+      </summary>
+      <div class="mobile-panel fixed inset-x-0 top-[72px] bottom-0 bg-white overflow-y-auto">
+        <div class="container-x pb-10">
+          <div class="mobile-search" id="mobile-search" data-site-search phx-update="ignore" data-text-empty="Nothing found for" data-text-hint="Try another word, or" data-text-ask="ask us" data-text-all="See all results">
+            <form phx-r action="https://craftinteractive.ae/search" method="get" role="search" class="search-box">
+  <span phx-r class="hero-magnifying-glass size-5 shrink-0 text-muted"></span>
+  <label for="mobile-search-input" class="sr-only">Search the site</label>
+  <input id="mobile-search-input" type="search" name="q" data-search-input placeholder="Search the site" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="mobile-search-results">
+  
+</form>
+<div phx-r class="search-results" id="mobile-search-results" role="listbox" data-search-results></div>
+          </div>
+          <details class="mobile-group">
+            <summary>ERPNext</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../erpnext.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERPNext overview
+              </a><a href="../how-erpnext-works.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                How it works
+              </a><a href="../erpnext/implementation.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Implementation
+              </a><a href="../erpnext/customization.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Customization
+              </a><a href="../erpnext/migration.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Migration
+              </a><a href="../erpnext/hosting.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Hosting
+              </a><a href="../erpnext/health-check.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Health check
+              </a><a href="../erpnext/ai.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                AI for ERPNext
+              </a><a href="../erpnext/pricing.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Pricing
+              </a><a href="../erpnext/why-erpnext.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Why ERPNext
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Industries</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../industries/trading.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Trading
+              </a><a href="../industries/distribution.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Distribution
+              </a><a href="../industries/wholesale-retail.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Wholesale &amp; retail
+              </a><a href="../industries/manufacturing.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Manufacturing
+              </a><a href="../industries/construction.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Construction
+              </a><a href="../industries/engineering.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Engineering
+              </a><a href="../industries/oil-gas.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Oil &amp; gas
+              </a><a href="../industries/energy-electrical.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Energy &amp; electrical
+              </a><a href="../industries/healthcare.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Healthcare
+              </a><a href="../industries/food.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Food
+              </a><a href="../industries/bakery.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Bakery
+              </a><a href="../industries/fmcg.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                FMCG
+              </a><a href="../industries/facilities-management.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Facilities management
+              </a><a href="../industries/education.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Education
+              </a><a href="../industries/financial-services.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Financial services
+              </a><a href="../industries/fintech.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Fintech
+              </a><a href="../industries/accounting-firms.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Accounting firms
+              </a><a href="../industries.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                All industries
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Products</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../products/nexgpos.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                NexGPOS
+              </a><a href="../products/one-system.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ONE SYSTEM
+              </a><a href="../products/properle.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ProperLE
+              </a><a href="../products/complyle.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ComplyLE
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Learn</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../learn.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERP Compass
+              </a><a href="../learn/start5c9a.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERP essentials
+              </a><a href="../learn/start858d.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Why open-source ERPNext
+              </a><a href="../processes.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Process maps
+              </a><a href="../learn/start46a8.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERPNext module tour
+              </a><a href="../learn/start54bf.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Requirements builder
+              </a><a href="../erp-readiness.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Readiness check
+              </a><a href="../tools.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Free tax tools
+              </a><a href="../erp-guides.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERP software guides
+              </a><a href="../blog.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Blog
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Company</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../about.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                About us
+              </a><a href="../partners/erpnext-gold-partner.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Gold partner
+              </a><a href="../case-studies.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Case studies
+              </a><a href="../customers.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Customers
+              </a><a href="../locations.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Locations
+              </a><a href="../careers.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Careers
+              </a><a href="../resources.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Resources
+              </a>
+            </div>
+          </details>
+          <div class="grid gap-3 pt-8">
+            <a href="../erpnext/demo.html" class="button-primary">Book a demo</a>
+            <a href="../contact.html" class="button-soft">Contact us</a>
+            <p class="flex justify-center gap-6 pt-3 text-[15px] font-semibold">
+              <a href="tel:+97145801123">Call us</a>
+              <a href="https://wa.me/971562598881" rel="noopener" target="_blank">WhatsApp</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </details>
+  </div>
+  <div class="search-panel" id="site-search" data-site-search data-search-panel phx-update="ignore" data-text-empty="Nothing found for" data-text-hint="Try another word, or" data-text-ask="ask us" data-text-all="See all results" role="dialog" aria-label="Search the site">
+    <div class="container-mid">
+      <form phx-r action="https://craftinteractive.ae/search" method="get" role="search" class="search-box">
+  <span phx-r class="hero-magnifying-glass size-5 shrink-0 text-muted"></span>
+  <label for="site-search-input" class="sr-only">Search the site</label>
+  <input id="site-search-input" type="search" name="q" data-search-input placeholder="Search ERPNext features, industries, guides…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="site-search-results">
+  <button type="button" class="search-close" data-search-close>
+    <kbd>Esc</kbd><span class="sr-only">Close search</span>
+  </button>
+</form>
+<div phx-r class="search-results" id="site-search-results" role="listbox" data-search-results></div>
+      <div class="search-popular" data-search-popular>
+        <span>Popular:</span>
+        <a href="../search81eb.html?q=VAT" data-search-term="VAT">
+          VAT
+        </a><a href="../search7f4f.html?q=Payroll" data-search-term="Payroll">
+          Payroll
+        </a><a href="../search7156.html?q=Manufacturing" data-search-term="Manufacturing">
+          Manufacturing
+        </a><a href="../search7da5.html?q=Inventory" data-search-term="Inventory">
+          Inventory
+        </a><a href="../search1893.html?q=CRM" data-search-term="CRM">
+          CRM
+        </a><a href="../search5258.html?q=E-invoicing" data-search-term="E-invoicing">
+          E-invoicing
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+  <main id="main">
+    
+
+  <section phx-r class="site-hero !pb-14 lg:!pb-20 art-v-center">
+    <div class="container-x text-center grid justify-items-center">
+      <nav aria-label="Breadcrumb" class="crumbs">
+        <a href="../blog.html">Blog</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page" class="truncate max-w-[52vw] sm:max-w-[32ch]">ERPNext Inventory Accuracy</span>
+      </nav>
+      <h1 data-title-reveal class="mt-8 lg:mt-10 t-hero max-w-[18ch] mx-auto">
+        ERPNext Inventory Accuracy
+      </h1>
+      <p class="mt-8 t-small flex flex-wrap gap-x-2 gap-y-1 justify-center">
+        <span class="tabular-nums">7 September 2026</span>
+        <span aria-hidden="true">·</span>
+        <span>9 min read</span>
+      </p>
+      
+    </div>
+  </section>
+
+  <section phx-r class="container-x">
+    <div class="grid justify-items-center" data-after-title>
+      <div phx-r class="frame w-full max-w-[1045px] aspect-[21/9] max-md:aspect-[4/3]">
+  <img phx-r src="../media/stock/warehouse-logistics-man-using-laptop-standing-desk-warehouse-1000.webp" srcset="media/stock/warehouse-logistics-man-using-laptop-standing-desk-warehouse-1000.webp 1000w, /media/stock/warehouse-logistics-man-using-laptop-standing-desk-warehouse.webp 2000w" sizes="(min-width: 1100px) 1045px, 100vw" alt="Man using a laptop at a standing desk in a warehouse" loading="eager" decoding="async" class="is-stock ">
+
+</div>
+    </div>
+    <article class="prose-craft min-w-0 mt-16 lg:mt-24">
+      <p class="kicker">Inventory control · Multi-warehouse operations</p><p>Accurate stock is not a month-end achievement. It is the result of every movement being recorded correctly.</p><p>When teams stop trusting ERP stock, they create parallel spreadsheets, message warehouse staff and order “just in case.” This guide shows how to rebuild inventory accuracy in ERPNext through clear masters, transaction discipline, counting, ownership and daily exception review.</p><ul class="chips"><li>Updated 4 September 2026 </li><li>Multi-warehouse controls </li><li>Operations + finance </li></ul><p>Reviewed by our ERPNext implementation team Grounded in standard stock transactions Suitable for trading, distribution, retail and manufacturing </p><div class="answer"><p><strong>Quick answer</strong>
+    Improving <strong>ERPNext inventory accuracy</strong> requires more than a Stock Reconciliation at month-end. Define one item code and UOM policy, build a warehouse tree that matches physical custody, record receipts and deliveries when the physical event occurs, control transfers and returns, use batch or serial tracking only where it adds traceability, count stock in manageable cycles and reconcile quantity as well as value. Most importantly, review exceptions daily so users do not learn to work around the system.
+  </p></div><h2 id="meaning">Inventory accuracy has more than one number</h2><p>A system can show the correct total quantity while still directing pickers to the wrong warehouse. It can show the right location but the wrong batch. It can match the physical count while carrying a valuation that finance cannot reconcile. A useful inventory-control programme therefore measures several dimensions together.</p><div class="cards"><div class="card"><h3>Quantity accuracy</h3><p>System quantity agrees with an independent physical count at a defined time.</p></div><div class="card"><h3>Location accuracy</h3><p>The item is stored in the warehouse, zone or bin represented by the transaction.</p></div><div class="card"><h3>Traceability accuracy</h3><p>Batch, serial, expiry and movement history identify the stock that actually moved.</p></div><div class="card"><h3>Valuation accuracy</h3><p>Stock value follows the approved valuation method and reconciles to accounting.</p></div><div class="card"><h3>Availability accuracy</h3><p>Users distinguish on-hand, reserved, ordered and projected quantities before promising supply.</p></div><div class="card"><h3>Ownership accuracy</h3><p>Every variance, negative balance and unposted movement has a named owner and due date.</p></div></div><h2 id="foundations">Five foundations to fix before counting faster</h2><div class="def-rows"><div class="def-row"><div><h3>One governed item master</h3></div><p>Prevent duplicates, agree naming and coding, control stock UOM, document conversion factors and classify stock, non-stock, batch and serial requirements correctly. An item-master error repeats in every receipt and delivery.</p></div><div class="def-row"><div><h3>A warehouse tree that reflects custody</h3></div><p>Use warehouses to represent meaningful responsibility and stock state—not every shelf label. Separate stores, transit, rejected, returns, work-in-progress and consignment positions only when the process can maintain them.</p></div><div class="def-row"><div><h3>A clear transaction for each physical event</h3></div><p>Define how purchases are received, sales are delivered, stock is transferred, repacked, consumed, returned, rejected and adjusted. Users should not choose a transaction type by guesswork.</p></div><div class="def-row"><div><h3>Roles and cut-off rules</h3></div><p>Assign who creates, submits, cancels and reconciles stock documents. Establish same-day posting and month-end cut-off rules so the system timestamp and physical movement do not drift silently.</p></div><div class="def-row"><div><h3>Exception review before correction</h3></div><p>Investigate why a balance is wrong before posting a reconciliation. Otherwise the adjustment clears the symptom while receiving, picking or transfer behaviour remains unchanged.</p></div></div><h2 id="movement">Control the stock movements that create most variances</h2><table class="has-labels"><thead><tr><th>Physical event</th><th>Typical ERPNext record</th><th>Control to test</th><th>Frequent failure</th></tr></thead><tbody><tr><td data-label="Physical event">Supplier delivery</td><td data-label="Typical ERPNext record">Purchase Receipt</td><td data-label="Control to test">Count, UOM, batch/serial, rejected quantity and receiving warehouse are verified before submission.</td><td data-label="Frequent failure">Receipt is posted from the supplier invoice without checking what arrived.</td></tr><tr><td data-label="Physical event">Customer dispatch</td><td data-label="Typical ERPNext record">Pick List and Delivery Note</td><td data-label="Control to test">Picked item and warehouse agree with the confirmed order; substitutions are approved.</td><td data-label="Frequent failure">Delivery is invoiced first and the warehouse movement is entered later.</td></tr><tr><td data-label="Physical event">Warehouse transfer</td><td data-label="Typical ERPNext record">Stock Entry / goods-in-transit process</td><td data-label="Control to test">Sender and receiver confirm quantity and timing; transit stock is monitored.</td><td data-label="Frequent failure">One location reduces stock while the destination never completes receipt.</td></tr><tr><td data-label="Physical event">Customer return</td><td data-label="Typical ERPNext record">Linked return transaction</td><td data-label="Control to test">Condition, warehouse, batch/serial and credit treatment are documented.</td><td data-label="Frequent failure">Returned goods go back to available stock before inspection.</td></tr><tr><td data-label="Physical event">Damage or expiry</td><td data-label="Typical ERPNext record">Approved stock movement or reconciliation</td><td data-label="Control to test">Reason, evidence, authority and accounting impact are retained.</td><td data-label="Frequent failure">Users delete or overwrite the history instead of recording the loss.</td></tr><tr><td data-label="Physical event">Count variance</td><td data-label="Typical ERPNext record">Stock Reconciliation</td><td data-label="Control to test">Count is independent, frozen or cut off, reviewed and approved.</td><td data-label="Frequent failure">The team changes ERP quantity to match an unverified count.</td></tr></tbody></table><div class="note"><p><strong>Control principle:</strong> record the event that happened, not the result you want the report to show. A Stock Reconciliation is appropriate for an evidenced correction; it should not replace delayed receipts, deliveries or transfers.</p></div><h2 id="warehouse">Design multi-warehouse inventory for clarity, not complexity</h2><p>ERPNext supports warehouse hierarchies and transfers, but more locations do not automatically create more control. Every virtual warehouse requires users to understand when stock enters, leaves and changes responsibility. If the physical team cannot explain a warehouse in one sentence, reconsider whether it belongs in the operational tree.</p><ul><li>Give each operational warehouse a responsible owner and a counting calendar.</li><li>Use naming that remains understandable in mobile lists, printed documents and reports.</li><li>Separate damaged or rejected stock from saleable stock before it becomes available to sales.</li><li>Monitor goods in transit and transfers awaiting receipt rather than treating dispatch as completion.</li><li>Restrict warehouse access where users should see or transact only for assigned operations.</li><li>Review negative stock policy carefully; from ERPNext version 15, negative stock is not available for serial and batch items even when the broader setting is enabled.</li></ul><h3>Batch and serial tracking: use the right level of identity</h3><p>Batch tracking is useful when groups of items share production, expiry or quality characteristics. Serial tracking gives individual identity. Both improve traceability only when receiving, picking, returns and adjustments consistently capture the correct number. Do not switch them on simply because a product is valuable; first define the business question the identifier must answer.</p><h2 id="counting">Build cycle counting into operations</h2><p>An annual full count is a financial control, but it is too infrequent to teach the business where mistakes originate. Cycle counting selects manageable groups throughout the year so variances can be investigated while the underlying events are still recent.</p><table class="has-labels"><thead><tr><th>Count class</th><th>Suggested logic</th><th>Operational treatment</th></tr></thead><tbody><tr><td data-label="Count class">A items</td><td data-label="Suggested logic">High value, high movement or high customer impact</td><td data-label="Operational treatment">Count frequently; require tighter approval and root-cause review.</td></tr><tr><td data-label="Count class">B items</td><td data-label="Suggested logic">Moderate value and movement</td><td data-label="Operational treatment">Count on a regular rotation; trend repeated variances.</td></tr><tr><td data-label="Count class">C items</td><td data-label="Suggested logic">Lower value or slow movement</td><td data-label="Operational treatment">Count less frequently, but do not exclude them from governance.</td></tr><tr><td data-label="Count class">Exception items</td><td data-label="Suggested logic">Negative balance, repeated adjustment, expiry risk or complaint</td><td data-label="Operational treatment">Count immediately and review the surrounding transactions.</td></tr><tr><td data-label="Count class">New or changed items</td><td data-label="Suggested logic">New UOM, new warehouse or new integration</td><td data-label="Operational treatment">Validate early before errors accumulate across a larger volume.</td></tr></tbody></table><p>During the count, control movements or define a precise cut-off. Record the counter, reviewer, timestamp and evidence. When a variance appears, compare recent receipts, deliveries, transfers, returns, repacks, manufacturing movements and UOM conversions before adjusting stock.</p><h2 id="value">Quantity can match while inventory value is still wrong</h2><p>ERPNext records stock movements in the Stock Ledger and can maintain perpetual inventory, linking operational movements to accounting. Finance should routinely compare stock value with the corresponding account value, review valuation method, investigate backdated postings and confirm landed-cost allocation. Reposting can recalculate later values, but it does not replace disciplined dates and approvals.</p><div class="card"><p><strong>Daily</strong>Negative stock, failed movements and unsubmitted operational documents </p><p><strong>Weekly</strong>Transfer delays, fast-moving variances and ageing or expiry exceptions </p><p><strong>Monthly</strong>Stock ledger to general-ledger reconciliation and valuation review </p><p><strong>Quarterly</strong>Item policy, warehouse design, permissions and count accuracy trends </p></div><h2 id="reset">A 30-day inventory-accuracy reset</h2><div class="def-rows"><div class="def-row"><div><h3>Days 1–5: establish the baseline</h3></div><p>Identify material warehouses and item classes, export exception reports, select a cut-off date and agree how accuracy will be calculated.</p></div><div class="def-row"><div><h3>Days 6–10: repair the foundations</h3></div><p>Resolve duplicate items, UOM issues, unowned warehouses, incomplete batches and permissions that allow uncontrolled changes.</p></div><div class="def-row"><div><h3>Days 11–15: test transaction discipline</h3></div><p>Observe receiving, picking, transfers and returns. Compare written procedure with what users actually do under time pressure.</p></div><div class="def-row"><div><h3>Days 16–20: count and investigate</h3></div><p>Perform targeted counts for high-risk stock. Trace each material variance to a process, training, data or timing cause.</p></div><div class="def-row"><div><h3>Days 21–25: correct with evidence</h3></div><p>Post approved corrections, complete missing operational documents and document root causes. Do not merge all problems into one adjustment.</p></div><div class="def-row"><div><h3>Days 26–30: make the control repeatable</h3></div><p>Launch the cycle-count calendar, exception dashboard, owner review and escalation route. Measure whether variances stay corrected.</p></div></div><h2>Metrics that tell management whether stock is becoming more trustworthy</h2><ul><li>Count-line accuracy by warehouse and item class, using a consistent formula.</li><li>Value of adjustments as a percentage of inventory value.</li><li>Number and age of negative balances or incomplete transfers.</li><li>Orders delayed because system availability differed from physical availability.</li><li>Repeated variances by item, warehouse, user, transaction type and root cause.</li><li>Time from physical movement to submitted ERPNext transaction.</li></ul><h2>Make stock dependable enough for sales, purchasing and finance to use the same number</h2><p>We can review your warehouse structure, item masters, stock transactions, permissions, valuation flow and exception reports—then test the controls with the products and movements your team handles every day.</p><p class="btn-row"><a href="../contact.html" class="btn">Request an inventory workflow review</a><a href="../case-studies.html" class="btn">See ERPNext success stories</a></p><h2 id="faq">Frequently asked questions</h2><details><summary>How can ERPNext improve inventory accuracy?</summary><p>ERPNext provides linked receipts, deliveries, transfers, reservations, reconciliations, batch or serial tracking and stock-ledger reports. Accuracy improves when masters, roles, cut-off rules, counting and exception ownership are implemented around those features.</p></details><details><summary>What is Stock Reconciliation in ERPNext used for?</summary><p>Stock Reconciliation records an evidenced correction to quantity and, where applicable, valuation. It should not be used to hide missing receipts, deliveries, transfers or other operational transactions.</p></details><details><summary>Can ERPNext manage inventory across multiple warehouses?</summary><p>Yes. ERPNext supports warehouse hierarchies and stock transfers. Each warehouse still needs a clear purpose, owner, access policy, movement process and count schedule.</p></details><details><summary>Should every item use batch or serial tracking?</summary><p>No. Use batch tracking when grouped traceability such as expiry or production lot is required, and serial tracking when each unit needs identity. Extra tracking adds work and must answer a real business or compliance need.</p></details><details><summary>How often should inventory be counted?</summary><p>Frequency should reflect value, movement, risk and customer impact. High-risk items may be counted frequently, while lower-risk items follow a longer rotation. Annual counts alone are rarely enough to reveal process causes quickly.</p></details><details><summary>Why does ERPNext stock value differ from the accounting balance?</summary><p>Possible causes include incorrect account or warehouse setup, backdated transactions, valuation changes, incomplete documents, landed-cost treatment or reposting issues. Finance and stock teams should reconcile both ledgers and investigate the specific difference.</p></details><h2>Useful references</h2><ul><li><a href="https://docs.frappe.io/erpnext/stock-transactions" target="_blank" rel="noopener">Official ERPNext documentation: Stock transactions</a></li><li><a href="https://docs.frappe.io/erpnext/stock-settings" target="_blank" rel="noopener">Official ERPNext documentation: Stock Settings</a></li><li><a href="https://docs.frappe.io/erpnext/stock-ledger" target="_blank" rel="noopener">Official ERPNext documentation: Stock Ledger Report</a></li><li><a href="../case-studies.html">ERPNext customer success stories</a></li></ul><div class="note"><p>Reviewed on 4 September 2026. This article provides operational guidance. Inventory, valuation and accounting policies should be approved for the organization and tested in its current ERPNext version.</p></div>
+      
+    </article>
+  </section>
+
+  <section phx-r class="container-x gap-section">
+    <div phx-r id="talk" class="form-panel grid gap-10 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] scroll-mt-28">
+  <div>
+    <p class="eyebrow">Free consultation</p>
+    <h2 class="t-3 mt-3 max-w-[18ch]">Talk to a consultant</h2>
+    <p class="t-body mt-4 max-w-[34ch]">
+      A certified consultant calls you back within one business day.
+    </p>
+  </div>
+  <form action="https://craftinteractive.ae/leads" method="post" class="grid gap-3.5 sm:grid-cols-2">
+    <input type="hidden" name="_csrf_token" value="JiMhCFkdCzNdPCsMEXEBUgYRJEAaWF4AuAEC2TxG2Xmbf9h8lzA7vk2J">
+    <input type="hidden" name="lead[kind]" value="consultant">
+    <input type="hidden" name="lead[source_path]" value="/blog/erpnext-inventory-accuracy">
+    <input type="hidden" name="t" value="SFMyNTY.g2gDYmsW7-BuBgCmA5lRogFiAAFRgA.JbMeWuEPq5a98KEiPl0YTDRCTnZSp51lOtUeC_8M_mc">
+    <div class="hp-field" aria-hidden="true">
+      <label for="cp-website-url">Leave empty</label>
+      <input id="cp-website-url" type="text" name="website_url" tabindex="-1" autocomplete="off">
+    </div>
+    <div class="field">
+      <label for="cp-name">Full name</label>
+      <input id="cp-name" name="lead[name]" required autocomplete="name">
+    </div>
+    <div class="field">
+      <label for="cp-email">Work email</label>
+      <input id="cp-email" type="email" name="lead[email]" required autocomplete="email">
+    </div>
+    <div class="field">
+      <label for="cp-phone">Phone</label>
+      <input id="cp-phone" type="tel" name="lead[phone]" autocomplete="tel" placeholder="+971">
+    </div>
+    <div class="field">
+      <label for="cp-company">Company</label>
+      <input id="cp-company" name="lead[company]" autocomplete="organization">
+    </div>
+    <div class="sm:col-span-2 flex flex-wrap items-center gap-x-5 gap-y-3 mt-2">
+      <button type="submit" class="button-primary wpforms-submit">Request a call</button>
+      <p class="text-[13px] text-muted">
+        We only use your details to reply. <a href="../privacy.html" class="underline">Privacy</a>
+      </p>
+    </div>
+  </form>
+</div>
+  </section>
+
+  
+
+  <section phx-r class="container-x gap-section">
+
+    <div phx-r class="section-head " data-rise>
+  <div>
+    
+    <h2 class="t-2">More articles</h2>
+    
+  </div>
+  <div class="shrink-0">
+        <a phx-r href="../blog.html" class="button-soft has-arrow">View all</a>
+      </div>
+</div>
+
+        <div class="mt-12 grid gap-x-5 gap-y-14 sm:grid-cols-2" data-rise-stagger>
+          <div data-rise>
+            <a phx-r href="erpnext-inventory-accuracy-multi-warehouse.html" class="post-card group">
+  <div class="frame">
+    <img phx-r src="../media/stock/warehouse-logistics-warehouse-interior-shelves-packaged-goods-1000.webp" srcset="media/stock/warehouse-logistics-warehouse-interior-shelves-packaged-goods-1000.webp 1000w, /media/stock/warehouse-logistics-warehouse-interior-shelves-packaged-goods.webp 2000w" sizes="(min-width: 1024px) 520px, 90vw" alt="Warehouse interior with shelves of packaged goods" loading="lazy" decoding="async" class="is-stock ">
+
+  </div>
+  <span class="tag">ERPNext</span>
+  <h3>Inventory Accuracy in ERPNext</h3>
+  <p class="ex line-clamp-2">ERPNext inventory accuracy with practical controls for item masters, warehouses, receipts, transfers, picking, counts, batches &amp; valuation.</p>
+  <span class="hover-more">Read article →</span>
+  <p class="meta">
+    September 5, 2026
+  </p>
+</a>
+          </div><div data-rise>
+            <a phx-r href="automate-financial-accuracy.html" class="post-card group">
+  <div class="frame">
+    <img phx-r src="../media/stock/finance-accounting-businessman-writing-his-desk-office-1000.webp" srcset="media/stock/finance-accounting-businessman-writing-his-desk-office-1000.webp 1000w, /media/stock/finance-accounting-businessman-writing-his-desk-office.webp 2000w" sizes="(min-width: 1024px) 520px, 90vw" alt="Businessman writing at his desk in an office" loading="lazy" decoding="async" class="is-stock ">
+
+  </div>
+  <span class="tag">Accounting</span>
+  <h3>Manual Accounting Errors Increasing? Automate Financial Accuracy With ERPNext</h3>
+  <p class="ex line-clamp-2">Manual Accounting Errors Increasing? ERPNext help to automate financial accuracy &amp; ensures real-time reporting for decisions.</p>
+  <span class="hover-more">Read article →</span>
+  <p class="meta">
+    March 30, 2026
+  </p>
+</a>
+          </div><div data-rise>
+            <a phx-r href="inventory-control-using-erpnext.html" class="post-card group">
+  <div class="frame">
+    <img phx-r src="../media/stock/warehouse-logistics-two-staff-walking-talking-warehouse-aisle-1000.webp" srcset="media/stock/warehouse-logistics-two-staff-walking-talking-warehouse-aisle-1000.webp 1000w, /media/stock/warehouse-logistics-two-staff-walking-talking-warehouse-aisle.webp 2000w" sizes="(min-width: 1024px) 520px, 90vw" alt="Two staff walking and talking in a warehouse aisle" loading="lazy" decoding="async" class="is-stock ">
+
+  </div>
+  <span class="tag">ERPNext</span>
+  <h3>Inventory Control using ERPNext</h3>
+  <p class="ex line-clamp-2">Facing stock mismatches and inventory loss? ERPNext ensures real-time inventory visibility, reduces errors, and improves business control.</p>
+  <span class="hover-more">Read article →</span>
+  <p class="meta">
+    March 26, 2026
+  </p>
+</a>
+          </div><div data-rise>
+            <a phx-r href="track-consignment-stock-customer-owned-inventory.html" class="post-card group">
+  <div class="frame">
+    <img phx-r src="../media/stock/warehouse-logistics-long-warehouse-aisle-high-shelving-full-1000.webp" srcset="media/stock/warehouse-logistics-long-warehouse-aisle-high-shelving-full-1000.webp 1000w, /media/stock/warehouse-logistics-long-warehouse-aisle-high-shelving-full.webp 2000w" sizes="(min-width: 1024px) 520px, 90vw" alt="Long warehouse aisle with high shelving full of boxes" loading="lazy" decoding="async" class="is-stock ">
+
+  </div>
+  <span class="tag">ERP guides</span>
+  <h3>How to Track Consignment Stock and Customer-Owned Inventory</h3>
+  <p class="ex line-clamp-2">Learn how to track supplier consignment stock and customer-owned inventory, manage stock ownership and control warehouse movements using ERPNext.</p>
+  <span class="hover-more">Read article →</span>
+  <p class="meta">
+    November 27, 2026
+  </p>
+</a>
+          </div>
+        </div>
+
+  </section>
+
+  
+  <section phx-r class="cta-wrap cta-v-center">
+  
+      <div class="container-x cta-close" data-rise>
+        <h2 class="t-1">See what your business looks like when every team works from one system</h2>
+        <p class="t-lede mt-7">A 45-minute ERPNext demo built around your own processes, run by a certified consultant.</p>
+        <div class="mt-10 flex flex-wrap justify-center gap-2">
+          <a href="../erpnext/demo.html" class="button-primary">Book an ERPNext demo</a>
+          <a href="../contact.html" class="button-soft has-arrow">
+            Talk to a consultant
+          </a>
+        </div>
+      </div>
+  
+</section>
+
+  </main>
+</div>
+<footer phx-r class="site-footer is-reveal">
+  <div class="container-x pt-20 lg:pt-20">
+    <div class="grid gap-14 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,2.2fr)]">
+      <div>
+        <a href="../index.html" class="logo-plate" aria-label="Craft Interactive home"><img phx-r src="../images/craft-logo.png" alt="Craft Interactive" width="226" height="43" class="logo w-auto select-none h-[22px]"></a>
+        <p class="foot-meta mt-6 max-w-[26ch] !text-[15px] leading-snug">
+          ERPNext Gold Partner in the UAE. Implementation, customisation, migration and support since 2017.
+        </p>
+        <ul class="mt-8 grid gap-2.5">
+          <li><a href="tel:+97145801123">+971 4 580 1123</a></li>
+          <li><a href="mailto:hello@craftinteractive.ae">hello@craftinteractive.ae</a></li>
+          <li>
+            <a href="https://wa.me/971562598881" rel="noopener" target="_blank">WhatsApp</a>
+          </li>
+        </ul>
+      </div>
+      <div class="grid gap-10 grid-cols-2 sm:grid-cols-3 lg:grid-cols-5">
+        <div>
+          <h3>ERPNext</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../erpnext.html">Overview</a></li><li><a href="../erpnext/implementation.html">Implementation</a></li><li><a href="../erpnext/customization.html">Customization</a></li><li><a href="../erpnext/migration.html">Migration</a></li><li><a href="../erpnext/hosting.html">Hosting</a></li><li><a href="../erpnext/health-check.html">Health check</a></li><li><a href="../erpnext/ai.html">AI for ERPNext</a></li><li><a href="../erpnext/pricing.html">Pricing</a></li>
+          </ul>
+        </div><div>
+          <h3>Industries</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../industries/trading.html">Trading</a></li><li><a href="../industries/manufacturing.html">Manufacturing</a></li><li><a href="../industries/construction.html">Construction</a></li><li><a href="../industries/healthcare.html">Healthcare</a></li><li><a href="../industries.html">All industries</a></li>
+          </ul>
+        </div><div>
+          <h3>Products</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../products/nexgpos.html">NexGPOS</a></li><li><a href="../products/one-system.html">ONE SYSTEM</a></li><li><a href="../products/properle.html">ProperLE</a></li><li><a href="../products/complyle.html">ComplyLE</a></li>
+          </ul>
+        </div><div>
+          <h3>Learn</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../learn.html">ERP Compass</a></li><li><a href="../learn/start5c9a.html">ERP essentials</a></li><li><a href="../learn/start46a8.html">Module tour</a></li><li><a href="../learn/start54bf.html">Requirements builder</a></li><li><a href="../erp-readiness.html">Readiness check</a></li><li><a href="../tools.html">Free tax tools</a></li>
+          </ul>
+        </div><div>
+          <h3>Company</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../about.html">About us</a></li><li><a href="../case-studies.html">Case studies</a></li><li><a href="../customers.html">Customers</a></li><li><a href="../careers.html">Careers</a></li><li><a href="../blog.html">Blog</a></li><li><a href="../locations.html">Locations</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="mt-12 grid gap-6 md:grid-cols-3 foot-meta leading-relaxed">
+      <p>
+        <b class="font-semibold text-white">Dubai</b><br>Office 204, Bin Khedia Building, Sheikh Rashid Road, Al Garhoud, Dubai, UAE
+      </p><p>
+        <b class="font-semibold text-white">Abu Dhabi</b><br>Office A33, Khalidiya Tower A, Abu Dhabi, UAE
+      </p><p>
+        <b class="font-semibold text-white">Kozhikode, India</b><br>F5-6, FCC Building, Mavoor Road, Arayedathpalam, Kozhikode 673 016, Kerala · +91 98464 99464
+      </p>
+    </div>
+    <div class="mt-10 flex flex-col md:flex-row gap-4 justify-between foot-meta">
+      <p>© 2026 Craft Interactive Technology LLC.</p>
+      <div class="flex flex-wrap gap-6">
+        <a href="../privacy.html">Privacy</a>
+        <a href="../credits.html">Photo credits</a>
+        <a href="https://www.linkedin.com/company/craft-interactive-technology" rel="noopener" target="_blank">LinkedIn</a>
+        <a href="https://www.facebook.com/craftinteractivetechnology/" rel="noopener" target="_blank">Facebook</a>
+      </div>
+    </div>
+  </div>
+  <p id="footer-wordmark" class="wordmark" aria-hidden="true" data-wordmark phx-update="ignore">
+    Craft Interactive
+  </p>
+</footer>
+<details phx-r class="wa-float">
+  <summary aria-label="Chat with us on WhatsApp">
+    <span class="wa-icon"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.04 3C8.86 3 3.02 8.83 3.02 16c0 2.3.6 4.53 1.74 6.5L3 29l6.68-1.74A13 13 0 0 0 16.04 29C23.2 29 29.05 23.17 29.05 16S23.2 3 16.04 3Zm0 23.8c-2 0-3.94-.53-5.64-1.54l-.4-.24-3.96 1.03 1.06-3.86-.26-.4a10.75 10.75 0 0 1-1.65-5.78c0-5.96 4.86-10.8 10.85-10.8 5.98 0 10.84 4.84 10.84 10.8 0 5.95-4.86 10.8-10.84 10.8Zm5.95-8.09c-.33-.16-1.93-.95-2.23-1.06-.3-.11-.52-.16-.73.16-.22.33-.84 1.06-1.03 1.27-.19.22-.38.25-.71.08-.33-.16-1.38-.5-2.63-1.62a9.86 9.86 0 0 1-1.82-2.26c-.19-.33-.02-.5.14-.67.15-.15.33-.38.49-.57.17-.19.22-.33.33-.54.11-.22.05-.41-.03-.57-.08-.16-.73-1.76-1-2.41-.27-.64-.54-.55-.73-.56h-.63c-.22 0-.57.08-.87.41-.3.33-1.14 1.11-1.14 2.71s1.17 3.15 1.33 3.36c.16.22 2.3 3.5 5.56 4.91.78.33 1.39.53 1.86.68.78.25 1.49.21 2.05.13.63-.09 1.93-.79 2.2-1.55.27-.76.27-1.41.19-1.55-.08-.13-.3-.22-.63-.38Z"></path></svg></span>
+  </summary>
+  <div class="wa-card" role="dialog" aria-label="Start a conversation on WhatsApp">
+    <div class="wa-card-head">
+      <b>Start a conversation</b>
+      <span>Hi! Click below to chat with us on WhatsApp.</span>
+    </div>
+    <a href="https://wa.me/971562598881" target="_blank" rel="noopener" class="wa-account">
+      <span class="wa-avatar"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.04 3C8.86 3 3.02 8.83 3.02 16c0 2.3.6 4.53 1.74 6.5L3 29l6.68-1.74A13 13 0 0 0 16.04 29C23.2 29 29.05 23.17 29.05 16S23.2 3 16.04 3Zm0 23.8c-2 0-3.94-.53-5.64-1.54l-.4-.24-3.96 1.03 1.06-3.86-.26-.4a10.75 10.75 0 0 1-1.65-5.78c0-5.96 4.86-10.8 10.85-10.8 5.98 0 10.84 4.84 10.84 10.8 0 5.95-4.86 10.8-10.84 10.8Zm5.95-8.09c-.33-.16-1.93-.95-2.23-1.06-.3-.11-.52-.16-.73.16-.22.33-.84 1.06-1.03 1.27-.19.22-.38.25-.71.08-.33-.16-1.38-.5-2.63-1.62a9.86 9.86 0 0 1-1.82-2.26c-.19-.33-.02-.5.14-.67.15-.15.33-.38.49-.57.17-.19.22-.33.33-.54.11-.22.05-.41-.03-.57-.08-.16-.73-1.76-1-2.41-.27-.64-.54-.55-.73-.56h-.63c-.22 0-.57.08-.87.41-.3.33-1.14 1.11-1.14 2.71s1.17 3.15 1.33 3.36c.16.22 2.3 3.5 5.56 4.91.78.33 1.39.53 1.86.68.78.25 1.49.21 2.05.13.63-.09 1.93-.79 2.2-1.55.27-.76.27-1.41.19-1.55-.08-.13-.3-.22-.63-.38Z"></path></svg></span>
+      <span class="grid">
+        <b>Craft Interactive</b>
+        <span>Sales &amp; Support · +971 56 259 8881</span>
+      </span>
+    </a>
+  </div>
+</details>
+<div phx-r id="flash-group" aria-live="polite">
+  
+  
+
+  <div phx-r id="client-error" phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;key&quot;:&quot;error&quot;},&quot;event&quot;:&quot;lv:clear-flash&quot;}],[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}]]" role="alert" class="toast toast-top toast-end z-50" hidden phx-connected="[[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}],[&quot;set_attr&quot;,{&quot;attr&quot;:[&quot;hidden&quot;,&quot;&quot;]}]]" phx-disconnected="[[&quot;show&quot;,{&quot;time&quot;:300,&quot;to&quot;:&quot;.phx-client-error #client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-out&quot;,&quot;duration-300&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;]]}],[&quot;remove_attr&quot;,{&quot;attr&quot;:&quot;hidden&quot;,&quot;to&quot;:&quot;.phx-client-error #client-error&quot;}]]">
+  <div class="alert w-80 sm:w-96 max-w-80 sm:max-w-96 text-wrap alert-error">
+    
+    <span phx-r class="hero-exclamation-circle size-5 shrink-0"></span>
+    <div>
+      <p class="font-semibold">We can&#39;t find the internet</p>
+      <p>
+    Attempting to reconnect
+    <span phx-r class="hero-arrow-path ml-1 size-3 motion-safe:animate-spin"></span>
+  </p>
+    </div>
+    <div class="flex-1"></div>
+    <button type="button" class="group self-start cursor-pointer" aria-label="close">
+      <span phx-r class="hero-x-mark size-5 opacity-40 group-hover:opacity-70"></span>
+    </button>
+  </div>
+</div>
+
+  <div phx-r id="server-error" phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;key&quot;:&quot;error&quot;},&quot;event&quot;:&quot;lv:clear-flash&quot;}],[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}]]" role="alert" class="toast toast-top toast-end z-50" hidden phx-connected="[[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}],[&quot;set_attr&quot;,{&quot;attr&quot;:[&quot;hidden&quot;,&quot;&quot;]}]]" phx-disconnected="[[&quot;show&quot;,{&quot;time&quot;:300,&quot;to&quot;:&quot;.phx-server-error #server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-out&quot;,&quot;duration-300&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;]]}],[&quot;remove_attr&quot;,{&quot;attr&quot;:&quot;hidden&quot;,&quot;to&quot;:&quot;.phx-server-error #server-error&quot;}]]">
+  <div class="alert w-80 sm:w-96 max-w-80 sm:max-w-96 text-wrap alert-error">
+    
+    <span phx-r class="hero-exclamation-circle size-5 shrink-0"></span>
+    <div>
+      <p class="font-semibold">Something went wrong!</p>
+      <p>
+    Attempting to reconnect
+    <span phx-r class="hero-arrow-path ml-1 size-3 motion-safe:animate-spin"></span>
+  </p>
+    </div>
+    <div class="flex-1"></div>
+    <button type="button" class="group self-start cursor-pointer" aria-label="close">
+      <span phx-r class="hero-x-mark size-5 opacity-40 group-hover:opacity-70"></span>
+    </button>
+  </div>
+</div>
+</div>
+  </body>
+
+<!-- Mirrored from craftinteractive.ae/blog/erpnext-inventory-accuracy by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 07 Dec 2026 17:45:32 GMT -->
+</html>

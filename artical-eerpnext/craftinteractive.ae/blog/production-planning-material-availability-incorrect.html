@@ -1,0 +1,864 @@
+<!DOCTYPE html>
+<html phx-r lang="en">
+  
+<!-- Mirrored from craftinteractive.ae/blog/production-planning-material-availability-incorrect by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 07 Dec 2026 17:42:29 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="csrf-token" content="ZCoPKVoTGzYeCSpXEz4CAQkAIjtedgcg7Hkb1ZhBqml9dvkkckGL2Ekj">
+    <script>
+      document.documentElement.classList.add("js")
+    </script>
+
+    <title>Why Production Planning Fails When Material Availability Is Incorrect</title>
+    <meta name="description" content="Discover why production planning fails when material availability is incorrect. Learn how to manage stock accuracy, reservations, shortages and ERPNext planning.">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="canonical" href="production-planning-material-availability-incorrect.html">
+    <meta property="og:locale" content="en_GB">
+    <meta property="og:site_name" content="Craft Interactive">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Why Production Planning Fails When Material Availability Is Incorrect">
+    <meta property="og:description" content="Discover why production planning fails when material availability is incorrect. Learn how to manage stock accuracy, reservations, shortages and ERPNext planning.">
+    <meta property="og:url" content="https://craftinteractive.ae/blog/production-planning-material-availability-incorrect">
+    <meta property="og:image" content="https://craftinteractive.ae/wp-content/uploads/craft/2026/12/production-planning-material-availability-erpnext-bc5b1c.webp">
+    <meta property="article:published_time" content="2026-12-04T05:00:13Z">
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@interactive_llc">
+    <meta name="ga4-id" content="G-YEJD1QXS1N">
+    <meta name="gtm-ids" content="GTM-WDVMHHL,GTM-KC745299">
+    <link rel="icon" href="../wp-content/uploads/2024/01/favicon.png" sizes="32x32">
+    <link rel="apple-touch-icon" href="../wp-content/uploads/2024/01/favicon.png">
+    <link rel="alternate" type="application/rss+xml" title="Craft Interactive blog" href="feed.xml">
+    <link rel="preload" href="../fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link phx-track-static rel="stylesheet" href="../assets/css/app-ed244cbe6f5b694e370d7f3688901a9024ad.css">
+    
+    <script defer phx-track-static type="text/javascript" src="../assets/js/app-3143a9c4241a40d0eb10b75fbce6d38624ad.js">
+    </script>
+    <script type="application/ld+json">
+{"@context":"https://schema.org","@id":"https://craftinteractive.ae/#organization","@type":"Organization","address":{"@type":"PostalAddress","addressCountry":"AE","addressLocality":"Dubai","streetAddress":"Office 204, Bin Khedia Building, Sheikh Rashid Road, Al Garhoud"},"email":"hello@craftinteractive.ae","legalName":"Craft Interactive Technology LLC","logo":"https://craftinteractive.ae/images/craft-logo.png","name":"Craft Interactive","sameAs":["https://www.linkedin.com/company/craft-interactive-technology","https://www.facebook.com/craftinteractivetechnology/"],"telephone":"+971 4 580 1123","url":"https://craftinteractive.ae/"}
+    </script>
+
+      <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://craftinteractive.ae/","name":"Home","position":1},{"@type":"ListItem","item":"https://craftinteractive.ae/blog","name":"Blog","position":2},{"@type":"ListItem","name":"Why Production Planning Fails When Material Availability Is Incorrect","position":3}]}
+      </script>
+
+      <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Organization","name":"Craft Interactive","url":"https://craftinteractive.ae/"},"datePublished":"2026-12-04T05:00:13Z","description":"Discover why production planning fails when material availability is incorrect. Learn how to manage stock accuracy, reservations, shortages and ERPNext planning.","headline":"Why Production Planning Fails When Material Availability Is Incorrect","image":"https://craftinteractive.ae/wp-content/uploads/craft/2026/12/production-planning-material-availability-erpnext-bc5b1c.webp","mainEntityOfPage":"https://craftinteractive.ae/blog/production-planning-material-availability-incorrect","publisher":{"@id":"https://craftinteractive.ae/#organization"}}
+      </script>
+
+      <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Production planning fails because the schedule is based on inaccurate assumptions about stock quantities, reservations, warehouse locations, supplier deliveries or material requirements. The factory may be scheduled to produce goods without having all the usable materials needed to complete the work."},"name":"Why does production planning fail when material availability is incorrect?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Actual quantity represents the stock recorded as currently available in a warehouse. Projected quantity considers additional supply and demand transactions, including planned, requested, ordered and reserved quantities. Projected quantity is a planning measure, not a guarantee of physical availability at a particular time."},"name":"What is the difference between actual quantity and projected quantity?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"A Purchase Order does not increase actual warehouse stock. It can contribute to projected quantity as expected incoming supply. Stock is updated through the relevant receipt transaction, subject to the configured workflow."},"name":"Does a Purchase Order increase available stock?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"It depends on the production process. Some products can be manufactured in stages or in partial batches. Others require all components before work can begin. The planner should assess the BOM, production sequence, quality requirements and customer delivery commitment before releasing partial production."},"name":"Can production start when only some raw materials are available?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"ERPNext provides Production Plans, Projected Quantity, the Production Planning Report and Material Requests to help identify raw material requirements and shortages. The exact workflow depends on the installed version and configuration."},"name":"How does ERPNext identify material shortages?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Yes. ERPNext planning workflows can review stock by warehouse and provide options to identify material available in other warehouses for transfer. The planner should still consider transfer lead time and the correct source and destination locations."},"name":"Can ERPNext consider stock in multiple warehouses?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Stock reservation sets aside a quantity of inventory for a particular transaction or requirement. Reserved stock is protected from being used by unrelated transactions, subject to the configured workflow."},"name":"What is stock reservation in ERPNext?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Reservation depends on the version and settings. General stock reservation is documented from Version 15, while the dedicated production-plan and Work Order reservation workflows are documented as Version 16 features. Confirm the behaviour in the installed version."},"name":"Does ERPNext automatically reserve materials for every production plan?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"The frequency should depend on material value, movement volume, criticality and operational risk. Critical production materials may need frequent cycle counts, while other stock can follow a periodic counting schedule."},"name":"How often should inventory accuracy be checked?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"The Production Planning Report is useful for checking raw material and finished-goods availability against production requirements. The Stock Projected Qty report provides a broader view of stock, expected supply and demand. Using both gives planners a more complete picture."},"name":"What is the most important report for production material planning?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Maintain accurate BOMs and stock records, review projected quantities, monitor supplier lead times, reserve materials for priority orders and raise purchase or transfer requirements early enough to meet production dates."},"name":"How can manufacturers reduce emergency purchases?"}]}
+      </script>
+
+  </head>
+  <body class="site">
+    <a phx-r href="#main" class="skip-link">Skip to content</a>
+<div phx-r class="page-sheet">
+  <header phx-r class="site-header" id="site-header">
+  <div class="container-x bar">
+    <div class="left">
+      <a href="../index.html" class="shrink-0" aria-label="Craft Interactive home">
+        <img phx-r src="../images/craft-logo.png" alt="Craft Interactive" width="226" height="43" class="logo w-auto select-none h-[24px] lg:h-[27px]">
+      </a>
+      <nav class="main-nav hidden lg:flex " aria-label="Main">
+        <div class="nav-item">
+          <a href="../erpnext.html" class="nav-trigger ">
+            ERPNext
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">ERPNext</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-2">
+                  <a href="../erpnext.html" class="mega-link">
+                    <b>ERPNext overview</b>
+                    <span class="d">The open-source ERP we implement</span>
+                  </a><a href="../how-erpnext-works.html" class="mega-link">
+                    <b>How it works</b>
+                    <span class="d">Watch a company run itself, in 3D</span>
+                  </a><a href="../erpnext/implementation.html" class="mega-link">
+                    <b>Implementation</b>
+                    <span class="d">Discovery to go-live, run by certified consultants</span>
+                  </a><a href="../erpnext/customization.html" class="mega-link">
+                    <b>Customization</b>
+                    <span class="d">Workflows, reports and apps around your process</span>
+                  </a><a href="../erpnext/migration.html" class="mega-link">
+                    <b>Migration</b>
+                    <span class="d">Move from Tally, QuickBooks, SAP or spreadsheets</span>
+                  </a><a href="../erpnext/hosting.html" class="mega-link">
+                    <b>Hosting</b>
+                    <span class="d">Managed cloud with backups and monitoring</span>
+                  </a><a href="../erpnext/health-check.html" class="mega-link">
+                    <b>Health check</b>
+                    <span class="d">A written review of the ERPNext you already have</span>
+                  </a><a href="../erpnext/ai.html" class="mega-link">
+                    <b>AI for ERPNext</b>
+                    <span class="d">Documents read into entries, questions in plain words</span>
+                  </a><a href="../erpnext/pricing.html" class="mega-link">
+                    <b>Pricing</b>
+                    <span class="d">What an ERPNext project really costs</span>
+                  </a><a href="../erpnext/why-erpnext.html" class="mega-link">
+                    <b>Why ERPNext</b>
+                    <span class="d">How it compares with other ERP systems</span>
+                  </a>
+                </div>
+                <a phx-r href="../erpnext/demo.html" class="mega-feature">
+  <span>
+    <b>Book an ERPNext demo</b>
+    <span>A live walkthrough built around your business</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../industries.html" class="nav-trigger ">
+            Industries
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Industries</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-3">
+                  <a href="../industries/trading.html" class="mega-link">
+                    <b>Trading</b>
+                    
+                  </a><a href="../industries/distribution.html" class="mega-link">
+                    <b>Distribution</b>
+                    
+                  </a><a href="../industries/wholesale-retail.html" class="mega-link">
+                    <b>Wholesale &amp; retail</b>
+                    
+                  </a><a href="../industries/manufacturing.html" class="mega-link">
+                    <b>Manufacturing</b>
+                    
+                  </a><a href="../industries/construction.html" class="mega-link">
+                    <b>Construction</b>
+                    
+                  </a><a href="../industries/engineering.html" class="mega-link">
+                    <b>Engineering</b>
+                    
+                  </a><a href="../industries/oil-gas.html" class="mega-link">
+                    <b>Oil &amp; gas</b>
+                    
+                  </a><a href="../industries/energy-electrical.html" class="mega-link">
+                    <b>Energy &amp; electrical</b>
+                    
+                  </a><a href="../industries/healthcare.html" class="mega-link">
+                    <b>Healthcare</b>
+                    
+                  </a><a href="../industries/food.html" class="mega-link">
+                    <b>Food</b>
+                    
+                  </a><a href="../industries/bakery.html" class="mega-link">
+                    <b>Bakery</b>
+                    
+                  </a><a href="../industries/fmcg.html" class="mega-link">
+                    <b>FMCG</b>
+                    
+                  </a><a href="../industries/facilities-management.html" class="mega-link">
+                    <b>Facilities management</b>
+                    
+                  </a><a href="../industries/education.html" class="mega-link">
+                    <b>Education</b>
+                    
+                  </a><a href="../industries/financial-services.html" class="mega-link">
+                    <b>Financial services</b>
+                    
+                  </a><a href="../industries/fintech.html" class="mega-link">
+                    <b>Fintech</b>
+                    
+                  </a><a href="../industries/accounting-firms.html" class="mega-link">
+                    <b>Accounting firms</b>
+                    
+                  </a><a href="../industries.html" class="mega-link">
+                    <b>All industries</b>
+                    
+                  </a>
+                </div>
+                <a phx-r href="../industries.html" class="mega-feature">
+  <span>
+    <b>17 industries</b>
+    <span>ERP shaped around how your sector works</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../products.html" class="nav-trigger ">
+            Products
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Products</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-1">
+                  <a href="../products/nexgpos.html" class="mega-link">
+                    <b>NexGPOS</b>
+                    <span class="d">Point of sale for UAE retail</span>
+                  </a><a href="../products/one-system.html" class="mega-link">
+                    <b>ONE SYSTEM</b>
+                    <span class="d">ERP for startups and SMEs</span>
+                  </a><a href="../products/properle.html" class="mega-link">
+                    <b>ProperLE</b>
+                    <span class="d">Property and lease management</span>
+                  </a><a href="../products/complyle.html" class="mega-link">
+                    <b>ComplyLE</b>
+                    <span class="d">UAE VAT, corporate tax, e-invoicing and WPS</span>
+                  </a>
+                </div>
+                <a phx-r href="../products.html" class="mega-feature">
+  <span>
+    <b>Our own products</b>
+    <span>POS, property and SME software on ERPNext</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../learn.html" class="nav-trigger ">
+            Learn
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Learn</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-2">
+                  <a href="../learn.html" class="mega-link">
+                    <b>ERP Compass</b>
+                    <span class="d">Free interactive guides for planning your ERP</span>
+                  </a><a href="../learn/start5c9a.html" class="mega-link">
+                    <b>ERP essentials</b>
+                    <span class="d">Why one system changes how a business runs</span>
+                  </a><a href="../learn/start858d.html" class="mega-link">
+                    <b>Why open-source ERPNext</b>
+                    <span class="d">No licence fees, no lock-in</span>
+                  </a><a href="../processes.html" class="mega-link">
+                    <b>Process maps</b>
+                    <span class="d">Every business process, step by step, by industry</span>
+                  </a><a href="../learn/start46a8.html" class="mega-link">
+                    <b>ERPNext module tour</b>
+                    <span class="d">Every module, with a scenario quiz</span>
+                  </a><a href="../learn/start54bf.html" class="mega-link">
+                    <b>Requirements builder</b>
+                    <span class="d">A phased ERP plan for your business</span>
+                  </a><a href="../erp-readiness.html" class="mega-link">
+                    <b>Readiness check</b>
+                    <span class="d">Eight questions, a score and advice</span>
+                  </a><a href="../tools.html" class="mega-link">
+                    <b>Free tax tools</b>
+                    <span class="d">VAT, corporate tax and e-invoicing, checked for the UAE</span>
+                  </a><a href="../erp-guides.html" class="mega-link">
+                    <b>ERP software guides</b>
+                    <span class="d">Choosing ERP and accounting software in the UAE</span>
+                  </a><a href="../blog.html" class="mega-link">
+                    <b>Blog</b>
+                    <span class="d">Guides and ERP insights</span>
+                  </a>
+                </div>
+                <a phx-r href="../learn.html" class="mega-feature">
+  <span>
+    <b>ERP Compass</b>
+    <span>Free guides, quizzes and certificates</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../about.html" class="nav-trigger ">
+            Company
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Company</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-2">
+                  <a href="../about.html" class="mega-link">
+                    <b>About us</b>
+                    <span class="d">Who we are and how we work</span>
+                  </a><a href="../partners/erpnext-gold-partner.html" class="mega-link">
+                    <b>Gold partner</b>
+                    <span class="d">Our ERPNext partnership</span>
+                  </a><a href="../case-studies.html" class="mega-link">
+                    <b>Case studies</b>
+                    <span class="d">Projects we have delivered</span>
+                  </a><a href="../customers.html" class="mega-link">
+                    <b>Customers</b>
+                    <span class="d">Companies running on our ERP</span>
+                  </a><a href="../locations.html" class="mega-link">
+                    <b>Locations</b>
+                    <span class="d">Dubai, Abu Dhabi, Oman, KSA and more</span>
+                  </a><a href="../careers.html" class="mega-link">
+                    <b>Careers</b>
+                    <span class="d">Join the team</span>
+                  </a><a href="../resources.html" class="mega-link">
+                    <b>Resources</b>
+                    <span class="d">Learn ERPNext</span>
+                  </a>
+                </div>
+                <a phx-r href="../about.html" class="mega-feature">
+  <span>
+    <b>About Craft</b>
+    <span>ERPNext Gold Partner since 2017</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </div>
+    <div class="hidden lg:flex items-center gap-2">
+      <a href="../search.html" class="nav-search" id="nav-search-button" data-search-open aria-label="Search the site" title="Search the site" aria-controls="site-search" aria-expanded="false">
+        <span phx-r class="hero-magnifying-glass size-[21px]"></span>
+      </a>
+      <a href="../contact.html" class="nav-trigger ">
+        Contact
+      </a>
+      <a href="../erpnext/demo.html" class="button-primary button-sm">Book a demo</a>
+    </div>
+    <a href="../search.html" class="nav-search lg:hidden ml-auto" id="nav-search-button-mobile" data-search-open aria-label="Search the site" aria-controls="site-search" aria-expanded="false">
+      <span phx-r class="hero-magnifying-glass size-6"></span>
+    </a>
+    <details class="mobile-nav lg:hidden">
+      <summary class="p-2 -mr-2 cursor-pointer" aria-label="Menu">
+        <span phx-r class="hero-bars-2 ic-open size-6 text-ink"></span>
+        <span phx-r class="hero-x-mark ic-close size-6 text-ink"></span>
+      </summary>
+      <div class="mobile-panel fixed inset-x-0 top-[72px] bottom-0 bg-white overflow-y-auto">
+        <div class="container-x pb-10">
+          <div class="mobile-search" id="mobile-search" data-site-search phx-update="ignore" data-text-empty="Nothing found for" data-text-hint="Try another word, or" data-text-ask="ask us" data-text-all="See all results">
+            <form phx-r action="https://craftinteractive.ae/search" method="get" role="search" class="search-box">
+  <span phx-r class="hero-magnifying-glass size-5 shrink-0 text-muted"></span>
+  <label for="mobile-search-input" class="sr-only">Search the site</label>
+  <input id="mobile-search-input" type="search" name="q" data-search-input placeholder="Search the site" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="mobile-search-results">
+  
+</form>
+<div phx-r class="search-results" id="mobile-search-results" role="listbox" data-search-results></div>
+          </div>
+          <details class="mobile-group">
+            <summary>ERPNext</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../erpnext.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERPNext overview
+              </a><a href="../how-erpnext-works.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                How it works
+              </a><a href="../erpnext/implementation.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Implementation
+              </a><a href="../erpnext/customization.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Customization
+              </a><a href="../erpnext/migration.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Migration
+              </a><a href="../erpnext/hosting.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Hosting
+              </a><a href="../erpnext/health-check.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Health check
+              </a><a href="../erpnext/ai.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                AI for ERPNext
+              </a><a href="../erpnext/pricing.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Pricing
+              </a><a href="../erpnext/why-erpnext.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Why ERPNext
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Industries</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../industries/trading.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Trading
+              </a><a href="../industries/distribution.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Distribution
+              </a><a href="../industries/wholesale-retail.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Wholesale &amp; retail
+              </a><a href="../industries/manufacturing.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Manufacturing
+              </a><a href="../industries/construction.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Construction
+              </a><a href="../industries/engineering.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Engineering
+              </a><a href="../industries/oil-gas.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Oil &amp; gas
+              </a><a href="../industries/energy-electrical.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Energy &amp; electrical
+              </a><a href="../industries/healthcare.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Healthcare
+              </a><a href="../industries/food.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Food
+              </a><a href="../industries/bakery.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Bakery
+              </a><a href="../industries/fmcg.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                FMCG
+              </a><a href="../industries/facilities-management.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Facilities management
+              </a><a href="../industries/education.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Education
+              </a><a href="../industries/financial-services.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Financial services
+              </a><a href="../industries/fintech.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Fintech
+              </a><a href="../industries/accounting-firms.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Accounting firms
+              </a><a href="../industries.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                All industries
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Products</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../products/nexgpos.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                NexGPOS
+              </a><a href="../products/one-system.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ONE SYSTEM
+              </a><a href="../products/properle.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ProperLE
+              </a><a href="../products/complyle.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ComplyLE
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Learn</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../learn.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERP Compass
+              </a><a href="../learn/start5c9a.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERP essentials
+              </a><a href="../learn/start858d.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Why open-source ERPNext
+              </a><a href="../processes.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Process maps
+              </a><a href="../learn/start46a8.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERPNext module tour
+              </a><a href="../learn/start54bf.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Requirements builder
+              </a><a href="../erp-readiness.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Readiness check
+              </a><a href="../tools.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Free tax tools
+              </a><a href="../erp-guides.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERP software guides
+              </a><a href="../blog.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Blog
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Company</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../about.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                About us
+              </a><a href="../partners/erpnext-gold-partner.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Gold partner
+              </a><a href="../case-studies.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Case studies
+              </a><a href="../customers.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Customers
+              </a><a href="../locations.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Locations
+              </a><a href="../careers.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Careers
+              </a><a href="../resources.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Resources
+              </a>
+            </div>
+          </details>
+          <div class="grid gap-3 pt-8">
+            <a href="../erpnext/demo.html" class="button-primary">Book a demo</a>
+            <a href="../contact.html" class="button-soft">Contact us</a>
+            <p class="flex justify-center gap-6 pt-3 text-[15px] font-semibold">
+              <a href="tel:+97145801123">Call us</a>
+              <a href="https://wa.me/971562598881" rel="noopener" target="_blank">WhatsApp</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </details>
+  </div>
+  <div class="search-panel" id="site-search" data-site-search data-search-panel phx-update="ignore" data-text-empty="Nothing found for" data-text-hint="Try another word, or" data-text-ask="ask us" data-text-all="See all results" role="dialog" aria-label="Search the site">
+    <div class="container-mid">
+      <form phx-r action="https://craftinteractive.ae/search" method="get" role="search" class="search-box">
+  <span phx-r class="hero-magnifying-glass size-5 shrink-0 text-muted"></span>
+  <label for="site-search-input" class="sr-only">Search the site</label>
+  <input id="site-search-input" type="search" name="q" data-search-input placeholder="Search ERPNext features, industries, guides…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="site-search-results">
+  <button type="button" class="search-close" data-search-close>
+    <kbd>Esc</kbd><span class="sr-only">Close search</span>
+  </button>
+</form>
+<div phx-r class="search-results" id="site-search-results" role="listbox" data-search-results></div>
+      <div class="search-popular" data-search-popular>
+        <span>Popular:</span>
+        <a href="../search81eb.html?q=VAT" data-search-term="VAT">
+          VAT
+        </a><a href="../search7f4f.html?q=Payroll" data-search-term="Payroll">
+          Payroll
+        </a><a href="../search7156.html?q=Manufacturing" data-search-term="Manufacturing">
+          Manufacturing
+        </a><a href="../search7da5.html?q=Inventory" data-search-term="Inventory">
+          Inventory
+        </a><a href="../search1893.html?q=CRM" data-search-term="CRM">
+          CRM
+        </a><a href="../search5258.html?q=E-invoicing" data-search-term="E-invoicing">
+          E-invoicing
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+  <main id="main">
+    
+
+  <section phx-r class="site-hero !pb-14 lg:!pb-20 art-v-center">
+    <div class="container-x text-center grid justify-items-center">
+      <nav aria-label="Breadcrumb" class="crumbs">
+        <a href="../blog.html">Blog</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page" class="truncate max-w-[52vw] sm:max-w-[32ch]">Why Production Planning Fails When Material Availability Is Incorrect</span>
+      </nav>
+      <h1 data-title-reveal class="mt-8 lg:mt-10 t-hero max-w-[18ch] mx-auto">
+        Why Production Planning Fails When Material Availability Is Incorrect
+      </h1>
+      <p class="mt-8 t-small flex flex-wrap gap-x-2 gap-y-1 justify-center">
+        <span class="tabular-nums">4 December 2026</span>
+        <span aria-hidden="true">·</span>
+        <span>18 min read</span>
+      </p>
+      
+    </div>
+  </section>
+
+  <section phx-r class="container-x">
+    <div class="grid justify-items-center" data-after-title>
+      <div phx-r class="frame w-full max-w-[1045px] aspect-[21/9] max-md:aspect-[4/3]">
+  <img phx-r src="../media/stock/manufacturing-industrial-robot-arm-factory-production-line-1000.webp" srcset="media/stock/manufacturing-industrial-robot-arm-factory-production-line-1000.webp 1000w, /media/stock/manufacturing-industrial-robot-arm-factory-production-line.webp 2000w" sizes="(min-width: 1100px) 1045px, 100vw" alt="Industrial robot arm on a factory production line" loading="eager" decoding="async" class="is-stock ">
+
+</div>
+    </div>
+    <article class="prose-craft min-w-0 mt-16 lg:mt-24">
+      <p class="lede">A production plan is only as reliable as the material information behind it. When stock records, reservations, warehouse quantities or expected purchase deliveries are inaccurate, production schedules become difficult to execute.</p><p>A manufacturer may have confirmed customer orders, available machines and a production schedule approved by management. Yet the factory may still be unable to start because a critical raw material is missing.</p><p>Sometimes the material exists physically but is reserved for another order. Sometimes it is available in a different warehouse, waiting for inspection or recorded under an incorrect unit of measure. In other cases, a purchase order is treated as available stock even though the supplier has not delivered it.</p><p>These problems create a gap between planned production and actual production. Employees wait for materials, machines remain idle, purchasing teams make urgent decisions and customer delivery dates become harder to meet.</p><p>The underlying issue is often not simply insufficient inventory. It is inaccurate visibility into what is available, what is committed, what is expected to arrive and when it can realistically be used.</p><p><strong>The key principle:</strong> Production planning must consider usable material availability at the correct warehouse and required date—not just the quantity shown in a general stock balance.</p><h2>1. What Does Material Availability Mean in Production Planning?</h2><p>Material availability is the quantity of raw materials, components and sub-assemblies that can be used for a particular production requirement at the time they are needed.</p><p>It is not necessarily the same as the total stock recorded in the inventory system.</p><p>A material may appear in stock but still be unavailable for a production order because:</p><ul><li>It has already been reserved for another customer or production order.</li><li>It is stored in a warehouse that the production team cannot use.</li><li>It is awaiting quality inspection or approval.</li><li>It is damaged, expired or otherwise unsuitable.</li><li>It is allocated to a subcontractor or another operational requirement.</li><li>Its batch, serial number or specification does not meet the production requirement.</li></ul><h3>Four questions every production planner should ask</h3><ol><li><strong>Is the material physically available?</strong> Does the stock actually exist and match the system balance?</li><li><strong>Is it usable?</strong> Has it passed inspection and does it meet the required specification?</li><li><strong>Is it free to use?</strong> Has it already been reserved or committed to another requirement?</li><li><strong>Will it be available on time?</strong> If it must be purchased or transferred, will it arrive before production needs it?</li></ol><p>A reliable production plan needs answers to all four questions.</p><h2>2. Why Production Planning Fails When Material Information Is Incorrect</h2><h3>1. Inventory records do not match physical stock</h3><p>The system may show 500 units of a component, while the warehouse physically has only 420.</p><p>This difference can arise from delayed stock entries, unrecorded material issues, incorrect receipts, manual adjustments or transactions posted to the wrong warehouse.</p><p>If the production planner uses the recorded quantity without verifying its accuracy, the resulting plan may promise more production than the factory can support.</p><h3>2. Reserved stock is treated as freely available</h3><p>A material may be physically present but already committed to another requirement.</p><p>For example, a business has 300 units of a component. Of these, 200 are reserved for an earlier customer order. A planner who considers all 300 units available may approve a second production order that cannot be completed as scheduled.</p><p>Reservation and allocation rules help prevent the same stock from being promised to multiple requirements.</p><h3>3. Material is available in the wrong warehouse</h3><p>A business may operate multiple warehouses, branches or production locations. Stock in one location does not automatically mean that it is available at another.</p><p>A component may be available in a central warehouse while the production line is waiting for it at a factory warehouse.</p><p>If the planning process does not consider warehouse-level availability and transfer lead time, production may be scheduled before the material can reach the required location.</p><h3>4. Purchase orders are mistaken for received stock</h3><p>A submitted Purchase Order represents an expected supply commitment. It does not mean the goods have physically arrived or passed inspection.</p><p>A production plan that depends on incoming material must consider:</p><ul><li>Supplier confirmation.</li><li>Expected delivery date.</li><li>Transport or customs delays, where relevant.</li><li>Receiving and inspection time.</li><li>Whether the goods will be delivered to the correct warehouse.</li></ul><p>Treating all ordered quantities as immediately available can create production schedules that cannot be executed.</p><h3>5. Bills of Materials contain incorrect quantities</h3><p>The Bill of Materials (BOM) defines the materials required to manufacture a product.</p><p>If a BOM uses outdated quantities, incorrect units of measure, missing components or an old product revision, the material requirement calculation will be unreliable.</p><p>For example, if a product requires 2.5 kg of a material but the BOM records 2 kg, a production plan for 200 units will underestimate the requirement by 100 kg.</p><h3>6. Sub-assembly requirements are overlooked</h3><p>A finished product may depend on several sub-assemblies, each with its own raw material requirements.</p><p>If the planner checks only the finished product and does not consider the full BOM structure, a shortage may appear only after production begins.</p><p>This is particularly important when some sub-assemblies are manufactured internally while others are purchased or subcontracted.</p><h3>7. Quality-held or unsuitable stock is included</h3><p>Stock awaiting inspection should not automatically be treated as ready for production.</p><p>The same applies to damaged, expired, quarantined or specification-mismatched materials.</p><p>The planning process should distinguish between physical quantity and usable quantity, using the company&#39;s inspection and stock-status controls.</p><h3>8. Material wastage and yield are ignored</h3><p>The quantity specified in a BOM may not equal the total material input required when normal process loss is expected.</p><p>Cutting loss, trimming, evaporation, rejects and other production losses can increase material requirements. If these assumptions are missing or outdated, the plan may underestimate the quantity needed to complete the batch.</p><h3>9. Supplier lead times are not reflected in the schedule</h3><p>A material may be available in the market but not available when production needs it.</p><p>If the business uses an unrealistic procurement lead time, the planner may schedule production before the required materials can arrive.</p><p>Lead times should reflect supplier preparation, transit, customs where applicable, receiving, inspection and internal transfer.</p><h3>10. Stock movements are recorded too late</h3><p>When warehouse teams issue, receive or transfer materials without recording the transactions promptly, the system becomes increasingly disconnected from physical operations.</p><p>Production planners then make decisions using outdated information, even if the original stock records were accurate.</p><h2>3. Physical Stock vs Available Stock vs Projected Stock</h2><p>Understanding the difference between these quantities is essential for reliable production planning.</p><table class="has-labels"><thead><tr><th>Stock Measure</th><th>Meaning</th><th>Planning Consideration</th></tr></thead><tbody><tr><td data-label="Stock Measure">Actual quantity</td><td data-label="Meaning">Quantity currently recorded in a warehouse.</td><td data-label="Planning Consideration">Verify that the physical quantity and stock status are correct.</td></tr><tr><td data-label="Stock Measure">Reserved quantity</td><td data-label="Meaning">Stock committed to a specific requirement.</td><td data-label="Planning Consideration">Do not allocate it again without an authorised change.</td></tr><tr><td data-label="Stock Measure">Available quantity</td><td data-label="Meaning">Usable stock remaining for the requirement after relevant commitments and restrictions.</td><td data-label="Planning Consideration">Check the warehouse, reservation and quality status.</td></tr><tr><td data-label="Stock Measure">Ordered quantity</td><td data-label="Meaning">Quantity covered by purchase orders but not yet received.</td><td data-label="Planning Consideration">Check the supplier and expected receipt date.</td></tr><tr><td data-label="Stock Measure">Projected quantity</td><td data-label="Meaning">A calculated view of stock considering recorded supply and demand.</td><td data-label="Planning Consideration">Review the underlying transactions and timing before committing production.</td></tr></tbody></table><h3>Understanding projected quantity</h3><p>ERPNext calculates projected quantity using stock and planning transactions. The documented calculation includes:</p><p><strong>Projected Qty = Actual Qty + Planned Qty + Requested Qty + Ordered Qty − Reserved Qty − Other Applicable Reservations</strong></p><p>The applicable reservation categories include reservations for sales, production, subcontracting and production plans.</p><p>This is useful because it gives planners a broader view than physical stock alone. However, projected quantity is not a guarantee that every expected item will arrive before a specific production date.</p><p>A Purchase Order due next week should not be treated as equivalent to material physically available today. Review the underlying order, delivery date, supplier confirmation and warehouse destination.</p><p><strong>Important distinction:</strong> Projected stock helps identify expected supply and demand. Production readiness still requires checking quantity, location, timing, reservations and usability.</p><h2>4. A Practical Example of a Production Planning Failure</h2><p>Consider a manufacturer that receives a customer order for 500 industrial components. Each finished unit requires 2 kg of a particular raw material.</p><h3>Production requirement</h3><p class="run-in"><strong>500 units × 2 kg = 1,000 kg of raw material required</strong></p><p>The planner checks the inventory system and sees the following:</p><table class="has-labels"><thead><tr><th>Material Position</th><th>Quantity</th></tr></thead><tbody><tr><td data-label="Material Position">Actual warehouse stock</td><td data-label="Quantity">800 kg</td></tr><tr><td data-label="Material Position">Already reserved for another order</td><td data-label="Quantity">200 kg</td></tr><tr><td data-label="Material Position">Open Purchase Order, not yet received</td><td data-label="Quantity">300 kg</td></tr><tr><td data-label="Material Position">Projected quantity</td><td data-label="Quantity">900 kg</td></tr><tr><td data-label="Material Position">Required for new production</td><td data-label="Quantity">1,000 kg</td></tr></tbody></table><p>The projected quantity is calculated as:</p><p class="run-in"><strong>800 kg + 300 kg − 200 kg = 900 kg</strong></p><p>The plan therefore has a projected shortfall of 100 kg.</p><h3>What happens if the planner ignores reservations?</h3><p>If the planner looks only at the 800 kg physical balance, the shortage appears to be 200 kg. But 200 kg is already reserved for another order, so only 600 kg is currently unreserved in the warehouse.</p><p>The new production requirement is 1,000 kg. The business therefore needs to arrange the remaining 400 kg before it can start the full batch, unless it deliberately schedules a partial production run.</p><h3>What happens if the incoming Purchase Order is delayed?</h3><p>Even the 300 kg on order cannot be assumed to be available immediately. If the supplier delivery is delayed, the production start date may need to move.</p><p>If the material arrives on time, the business still needs to procure or transfer the remaining 100 kg to cover the full requirement.</p><h3>How should the planner respond?</h3><ol><li>Confirm the 800 kg physical stock against the warehouse balance.</li><li>Verify that the 200 kg reservation belongs to the earlier order.</li><li>Confirm the delivery date and quantity of the open Purchase Order.</li><li>Raise a purchase or transfer requirement for the remaining shortage.</li><li>Check whether partial production is practical.</li><li>Update the production schedule based on realistic material availability.</li></ol><p>This is a simplified example. It assumes no additional wastage, quality hold, batch restrictions or unit-of-measure differences. In a real production environment, these factors must also be considered.</p><h2>5. How Incorrect Material Availability Affects the Factory</h2><div class="def-rows"><div class="def-row"><div><h3>Production delays</h3></div><p>A missing component can stop an entire production order, even when most other materials are available.</p></div><div class="def-row"><div><h3>Idle machines and labour</h3></div><p>Employees and machines may be scheduled for work that cannot begin. This reduces productive capacity and creates avoidable operating costs.</p></div><div class="def-row"><div><h3>Emergency purchasing</h3></div><p>The purchasing team may have to source materials urgently, sometimes at higher prices or from less familiar suppliers.</p></div><div class="def-row"><div><h3>Excess inventory</h3></div><p>Incorrect planning can also create the opposite problem. If available stock is understated, the business may purchase materials it already has.</p></div><div class="def-row"><div><h3>Work-in-progress accumulation</h3></div><p>When some components are available but others are missing, production may begin and then stop. This can leave unfinished goods occupying space and tying up working capital.</p></div><div class="def-row"><div><h3>Missed customer delivery commitments</h3></div><p>A production schedule that does not reflect material readiness can create unrealistic delivery promises. Repeated delays can affect customer confidence and future orders.</p></div><div class="def-row"><div><h3>Unreliable production performance reporting</h3></div><p>Management may attribute delays to production efficiency when the real cause is purchasing, stock accuracy, supplier lead time or warehouse coordination.</p></div></div><h2>6. How to Improve Material Availability Accuracy</h2><div class="def-rows"><div class="def-row"><div><h3>1. Maintain accurate Bills of Materials</h3></div><p>Review material quantities, units of measure, alternative components, scrap assumptions and BOM revisions whenever the product or manufacturing method changes.</p></div><div class="def-row"><div><h3>2. Record stock transactions promptly</h3></div><p>Goods receipts, material issues, transfers, returns and adjustments should be recorded as part of the actual warehouse process rather than days later.</p></div><div class="def-row"><div><h3>3. Conduct regular cycle counts</h3></div><p>Use cycle counting to identify differences between physical inventory and system balances. High-value, critical or fast-moving materials may require more frequent checks.</p></div><div class="def-row"><div><h3>4. Separate available and restricted stock</h3></div><p>Use appropriate warehouse and quality-status controls to distinguish usable materials from goods awaiting inspection, damaged stock, expired materials or stock held for other purposes.</p></div><div class="def-row"><div><h3>5. Use stock reservations</h3></div><p>Reserve materials for confirmed production requirements where the process and system configuration support it. This reduces the risk of the same stock being allocated to multiple orders.</p></div><div class="def-row"><div><h3>6. Review projected quantity before scheduling</h3></div><p>Check actual stock, open requests, purchase orders, work orders and reservations. Investigate the source and timing of expected supply instead of relying only on the projected total.</p></div><div class="def-row"><div><h3>7. Maintain realistic procurement lead times</h3></div><p>Review supplier delivery performance and update lead-time assumptions when purchasing patterns change.</p></div><div class="def-row"><div><h3>8. Plan transfers between warehouses</h3></div><p>If stock exists in another location, include the transfer requirement and transit time in the production schedule.</p></div><div class="def-row"><div><h3>9. Monitor supplier delivery commitments</h3></div><p>Follow up on overdue Purchase Orders and confirm critical materials before releasing dependent production orders.</p></div><div class="def-row"><div><h3>10. Establish clear ownership</h3></div><p>Production, purchasing, stores, quality and finance teams should agree who is responsible for updating and validating each part of the material information.</p></div></div><h2>7. Managing Material Availability and Production Planning in ERPNext</h2><p>ERPNext connects production demand with BOM requirements, inventory balances, purchase requirements and Work Orders. It provides several tools that help manufacturers identify shortages before production begins.</p><h3>1. Production Plan: Connect demand with material requirements</h3><p>A Production Plan can be created against Sales Orders, Material Requests or manually entered production requirements.</p><p>It uses the relevant BOM information to calculate finished-goods and raw-material requirements. The planner can also review sub-assembly requirements and decide whether those items should be manufactured internally, purchased or subcontracted.</p><p>The Production Plan helps connect:</p><ul><li>Customer demand.</li><li>Finished-goods production requirements.</li><li>Sub-assembly requirements.</li><li>Raw material procurement.</li><li>Work Orders and Material Requests.</li></ul><h3>2. Projected Quantity: Review supply and demand together</h3><p>The Stock Projected Qty report provides an item-wise and warehouse-wise view of stock and planning transactions.</p><p>It helps planners review actual stock, planned production, purchase requests, ordered quantities and relevant reservations.</p><p>Use this information to identify potential shortages, but verify expected delivery dates and source documents before treating incoming quantities as production-ready.</p><h3>3. Production Planning Report: Identify unavailable materials</h3><p>The Production Planning Report helps review finished-goods and raw-material availability against Sales Orders, Work Orders and manufacturing Material Requests.</p><p>The report can highlight unavailable finished goods or raw materials. It also allocates available stock to orders based on the selected sorting criteria.</p><p>This is useful when multiple customer orders compete for the same limited raw materials.</p><h3>4. Material Requests: Convert shortages into procurement requirements</h3><p>When production planning identifies a raw material shortage, ERPNext can create Material Requests for purchasing.</p><p>A Material Request records the requirement and the date by which the material is needed. It does not increase stock or guarantee that a supplier has committed the quantity.</p><p>The purchasing team should continue the process through supplier selection, Purchase Order, receipt and inspection.</p><h3>5. Warehouse transfers: Make existing stock available at the right location</h3><p>A material may be available elsewhere in the business. ERPNext&#39;s Production Plan includes a purchase/transfer planning option that can help identify stock in other warehouses and create transfer requirements for the remaining shortage.</p><p>This can reduce unnecessary purchases when usable stock already exists elsewhere.</p><h3>6. Work Orders: Release production with material requirements in view</h3><p>A Work Order identifies the Item and quantity to manufacture and derives the raw material requirements from its BOM.</p><p>The Work Order supports the material transfer for manufacture process, which moves required materials from the source warehouse to the Work-in-Progress warehouse.</p><p>The business should establish a release policy so that production is not started on the assumption that all required materials are available when they are not.</p><h3>7. Stock Reservation: Protect materials for specific production orders</h3><p>ERPNext introduced stock reservation in Version 15. When enabled and configured, stock can be reserved for specific transactions so it is not used by unrelated transactions.</p><p>The current ERPNext documentation also describes production-plan and Work Order stock reservation workflows as Version 16 features. These can reserve available raw materials and sub-assemblies for the relevant production requirement.</p><p>The exact reservation behaviour depends on the installed version, Stock Settings and transaction workflow. Test it with representative orders before relying on it as a production control.</p><h3>8. Production Plan Visualizer: See what is holding up production</h3><p>The Production Plan Visualizer provides a consolidated view of a Production Plan&#39;s progress, related Work Orders, Purchase Orders, material availability and scheduled work.</p><p>It helps production planners identify which raw material is short, whether a Work Order has been created and what remains outstanding.</p><p>The documented Visualizer is a read-only view. It is intended to provide visibility rather than directly change production transactions.</p><p><strong>Implementation note:</strong> ERPNext can calculate material requirements and show stock and planning information, but reliable results depend on accurate BOMs, warehouse balances, reservations, transaction timing, lead times and quality controls. A company-specific material readiness dashboard or time-phased shortage report may require additional configuration or custom reporting.</p><p>For configuration details, refer to the official <a href="https://docs.frappe.io/erpnext/production-plan">Production Plan documentation</a>,<a href="https://docs.frappe.io/erpnext/projected-quantity"> Projected Quantity</a>,<a href="https://docs.frappe.io/erpnext/production-planning-report"> Production Planning Report</a> and <a href="https://docs.frappe.io/erpnext/stock-reservation">Stock Reservation</a> guides.</p><h2>8. Reports and Controls to Monitor</h2><p>A reliable material planning process needs regular review. The following reports and measures can help production managers identify problems before they affect the schedule.</p><table class="has-labels"><thead><tr><th>Report or Control</th><th>What It Helps Identify</th></tr></thead><tbody><tr><td data-label="Report or Control">Stock Projected Qty</td><td data-label="What It Helps Identify">Current stock, expected supply, demand and reservations by Item and warehouse.</td></tr><tr><td data-label="Report or Control">Production Planning Report</td><td data-label="What It Helps Identify">Raw materials and finished goods that are available or unavailable for production requirements.</td></tr><tr><td data-label="Report or Control">Production Plan Visualizer</td><td data-label="What It Helps Identify">Plan progress, linked orders, material availability and scheduled operations.</td></tr><tr><td data-label="Report or Control">Material Request Status</td><td data-label="What It Helps Identify">Materials requested for purchase or transfer and their purchasing progress.</td></tr><tr><td data-label="Report or Control">Purchase Order Outstanding Report</td><td data-label="What It Helps Identify">Ordered materials that have not yet been received.</td></tr><tr><td data-label="Report or Control">Stock Ledger</td><td data-label="What It Helps Identify">Recorded stock movements and transaction history.</td></tr><tr><td data-label="Report or Control">Stock Reconciliation</td><td data-label="What It Helps Identify">Differences between physical stock counts and system balances.</td></tr></tbody></table><h3>Key performance indicators</h3><ul><li><strong>Material availability rate:</strong> Percentage of required materials ready by the planned production start date.</li><li><strong>Material shortage frequency:</strong> How often production is delayed because a required material is unavailable.</li><li><strong>Inventory record accuracy:</strong> Agreement between physical quantities and system balances.</li><li><strong>Supplier on-time delivery:</strong> Percentage of critical materials received by the agreed date.</li><li><strong>Production schedule adherence:</strong> Percentage of planned production completed according to schedule.</li><li><strong>Emergency purchase frequency:</strong> Number of urgent purchases caused by planning or inventory issues.</li><li><strong>Material transfer lead time:</strong> Time taken to move stock from one warehouse to another.</li></ul><h2>9. A Practical Material Planning Checklist</h2><h3>Before creating the production plan</h3><ul><li>Confirm customer orders and required delivery dates.</li><li>Verify the active BOM and revision for each manufactured Item.</li><li>Check raw material quantities and units of measure.</li><li>Review sub-assembly requirements.</li><li>Confirm normal wastage and yield assumptions.</li></ul><h3>Before confirming material availability</h3><ul><li>Check actual stock by warehouse.</li><li>Verify physical stock accuracy for critical materials.</li><li>Review existing reservations and commitments.</li><li>Identify quality-held, damaged or expired stock.</li><li>Check batch and specification requirements.</li><li>Review material available in other warehouses.</li></ul><h3>Before releasing production</h3><ul><li>Check purchase order quantities and supplier delivery dates.</li><li>Confirm material transfer requirements.</li><li>Verify that critical components will arrive on time.</li><li>Reserve materials where appropriate.</li><li>Identify shortages and agree a recovery plan.</li><li>Communicate material readiness to production supervisors.</li></ul><h3>During production</h3><ul><li>Record material issues and transfers promptly.</li><li>Monitor actual material consumption.</li><li>Record scrap, rejects and process loss.</li><li>Report shortages or unexpected material requirements.</li><li>Update purchasing and production schedules when supply changes.</li></ul><h2>10. Common Material Planning Mistakes</h2><div class="def-rows"><div class="def-row"><div><h3>1. Planning from total stock instead of usable stock</h3></div><p>Total inventory may include reserved, damaged, quarantined or otherwise restricted materials. Check what is actually available for the production requirement.</p></div><div class="def-row"><div><h3>2. Ignoring warehouse locations</h3></div><p>Stock in another warehouse may require a transfer and additional time. Include the movement in the plan.</p></div><div class="def-row"><div><h3>3. Treating purchase orders as physical stock</h3></div><p>An open Purchase Order is expected supply, not received inventory. Confirm the delivery date and supplier commitment.</p></div><div class="def-row"><div><h3>4. Using outdated BOMs</h3></div><p>Incorrect material quantities create incorrect shortage calculations. Control BOM changes and revisions.</p></div><div class="def-row"><div><h3>5. Ignoring reservations</h3></div><p>The same quantity should not be committed to multiple orders. Use appropriate reservation controls and review outstanding commitments.</p></div><div class="def-row"><div><h3>6. Overlooking quality status</h3></div><p>Materials that have not passed required inspection should not automatically be considered ready for production.</p></div><div class="def-row"><div><h3>7. Delaying stock transactions</h3></div><p>Late receipts, issues and transfers make the system less useful as a planning tool. Record movements promptly.</p></div><div class="def-row"><div><h3>8. Failing to review supplier lead times</h3></div><p>A planning system cannot compensate for unrealistic delivery assumptions. Use supplier performance to update lead times.</p></div><div class="def-row"><div><h3>9. Not reviewing partial material availability</h3></div><p>Some orders may be suitable for partial production, while others should wait for the complete kit. Make this decision deliberately rather than allowing the factory to discover shortages during execution.</p></div><div class="def-row"><div><h3>10. Treating the planning report as a substitute for physical verification</h3></div><p>Reports depend on the accuracy of the transactions and master data behind them. Verify critical materials before releasing high-priority production orders.</p></div></div><h2>Make Production Plans That the Factory Can Actually Execute</h2><p>A reliable production schedule begins with reliable material information. Businesses need to know what is physically available, what is committed, what is expected from suppliers and what can reach the production floor before work begins.</p><p>ERPNext connects production planning with BOM requirements, stock balances, reservations, Material Requests, Work Orders and warehouse transactions. With accurate data and the right configuration, manufacturers can identify shortages earlier and coordinate purchasing, inventory and production more effectively.</p><p>Craft Interactive helps businesses assess their manufacturing workflows, implement ERPNext and configure inventory and production processes around their operational requirements.</p><p>Explore our <a href="../erpnext/implementation.html">ERPNext implementation services</a>, learn <a href="../erpnext/why-erpnext.html">why businesses choose ERPNext</a>, or <a href="../contact.html">contact Craft Interactive</a> to discuss your production planning requirements.</p><h2>Further Reading and Official References</h2><ul><li><a href="https://docs.frappe.io/erpnext/production-plan">ERPNext – Production Plan</a></li><li><a href="https://docs.frappe.io/erpnext/projected-quantity">ERPNext – Projected Quantity</a></li><li><a href="https://docs.frappe.io/erpnext/production-planning-report">ERPNext – Production Planning Report</a></li><li><a href="https://docs.frappe.io/erpnext/stock-reservation">ERPNext – Stock Reservation</a></li><li><a href="https://docs.frappe.io/erpnext/material-request">ERPNext – Material Request</a></li><li><a href="https://docs.frappe.io/erpnext/work-order">ERPNext – Work Order</a></li><li><a href="https://docs.frappe.io/erpnext/stock-level-report">ERPNext – Stock Level Reports</a></li><li><a href="https://docs.frappe.io/erpnext/production-plan-visualizer">ERPNext – Production Plan Visualizer</a></li></ul><p>ERPNext functionality can vary by version and configuration. Validate BOMs, warehouse settings, reservation behaviour, projected quantity, material transfer workflows and reporting against the installed version. Projected stock should not be treated as a guarantee of time-phased material availability.</p>
+      
+    </article>
+  </section>
+
+  <section phx-r class="container-x gap-section">
+    <div phx-r id="talk" class="form-panel grid gap-10 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] scroll-mt-28">
+  <div>
+    <p class="eyebrow">Free consultation</p>
+    <h2 class="t-3 mt-3 max-w-[18ch]">Talk to a consultant</h2>
+    <p class="t-body mt-4 max-w-[34ch]">
+      A certified consultant calls you back within one business day.
+    </p>
+  </div>
+  <form action="https://craftinteractive.ae/leads" method="post" class="grid gap-3.5 sm:grid-cols-2">
+    <input type="hidden" name="_csrf_token" value="ZCoPKVoTGzYeCSpXEz4CAQkAIjtedgcg7Hkb1ZhBqml9dvkkckGL2Ekj">
+    <input type="hidden" name="lead[kind]" value="consultant">
+    <input type="hidden" name="lead[source_path]" value="/blog/production-planning-material-availability-incorrect">
+    <input type="hidden" name="t" value="SFMyNTY.g2gDYmsW7nxuBgArlZNRogFiAAFRgA.QtVxHCUzSDpUGRNVmcI_IkJ21OYJBkw-cQCjNsCKpls">
+    <div class="hp-field" aria-hidden="true">
+      <label for="cp-website-url">Leave empty</label>
+      <input id="cp-website-url" type="text" name="website_url" tabindex="-1" autocomplete="off">
+    </div>
+    <div class="field">
+      <label for="cp-name">Full name</label>
+      <input id="cp-name" name="lead[name]" required autocomplete="name">
+    </div>
+    <div class="field">
+      <label for="cp-email">Work email</label>
+      <input id="cp-email" type="email" name="lead[email]" required autocomplete="email">
+    </div>
+    <div class="field">
+      <label for="cp-phone">Phone</label>
+      <input id="cp-phone" type="tel" name="lead[phone]" autocomplete="tel" placeholder="+971">
+    </div>
+    <div class="field">
+      <label for="cp-company">Company</label>
+      <input id="cp-company" name="lead[company]" autocomplete="organization">
+    </div>
+    <div class="sm:col-span-2 flex flex-wrap items-center gap-x-5 gap-y-3 mt-2">
+      <button type="submit" class="button-primary wpforms-submit">Request a call</button>
+      <p class="text-[13px] text-muted">
+        We only use your details to reply. <a href="../privacy.html" class="underline">Privacy</a>
+      </p>
+    </div>
+  </form>
+</div>
+  </section>
+
+  <section phx-r class="container-x gap-section">
+    
+<section phx-r class="faq-block">
+  <h2 class="t-2 text-center mx-auto max-w-[18ch]" data-rise>Frequently asked questions</h2>
+  <div class="faq mt-12" data-rise>
+    <details>
+      <summary>Why does production planning fail when material availability is incorrect?</summary>
+      <div class="answer">Production planning fails because the schedule is based on inaccurate assumptions about stock quantities, reservations, warehouse locations, supplier deliveries or material requirements. The factory may be scheduled to produce goods without having all the usable materials needed to complete the work.</div>
+    </details><details>
+      <summary>What is the difference between actual quantity and projected quantity?</summary>
+      <div class="answer">Actual quantity represents the stock recorded as currently available in a warehouse. Projected quantity considers additional supply and demand transactions, including planned, requested, ordered and reserved quantities. Projected quantity is a planning measure, not a guarantee of physical availability at a particular time.</div>
+    </details><details>
+      <summary>Does a Purchase Order increase available stock?</summary>
+      <div class="answer">A Purchase Order does not increase actual warehouse stock. It can contribute to projected quantity as expected incoming supply. Stock is updated through the relevant receipt transaction, subject to the configured workflow.</div>
+    </details><details>
+      <summary>Can production start when only some raw materials are available?</summary>
+      <div class="answer">It depends on the production process. Some products can be manufactured in stages or in partial batches. Others require all components before work can begin. The planner should assess the BOM, production sequence, quality requirements and customer delivery commitment before releasing partial production.</div>
+    </details><details>
+      <summary>How does ERPNext identify material shortages?</summary>
+      <div class="answer">ERPNext provides Production Plans, Projected Quantity, the Production Planning Report and Material Requests to help identify raw material requirements and shortages. The exact workflow depends on the installed version and configuration.</div>
+    </details><details>
+      <summary>Can ERPNext consider stock in multiple warehouses?</summary>
+      <div class="answer">Yes. ERPNext planning workflows can review stock by warehouse and provide options to identify material available in other warehouses for transfer. The planner should still consider transfer lead time and the correct source and destination locations.</div>
+    </details><details>
+      <summary>What is stock reservation in ERPNext?</summary>
+      <div class="answer">Stock reservation sets aside a quantity of inventory for a particular transaction or requirement. Reserved stock is protected from being used by unrelated transactions, subject to the configured workflow.</div>
+    </details><details>
+      <summary>Does ERPNext automatically reserve materials for every production plan?</summary>
+      <div class="answer">Reservation depends on the version and settings. General stock reservation is documented from Version 15, while the dedicated production-plan and Work Order reservation workflows are documented as Version 16 features. Confirm the behaviour in the installed version.</div>
+    </details><details>
+      <summary>How often should inventory accuracy be checked?</summary>
+      <div class="answer">The frequency should depend on material value, movement volume, criticality and operational risk. Critical production materials may need frequent cycle counts, while other stock can follow a periodic counting schedule.</div>
+    </details><details>
+      <summary>What is the most important report for production material planning?</summary>
+      <div class="answer">The Production Planning Report is useful for checking raw material and finished-goods availability against production requirements. The Stock Projected Qty report provides a broader view of stock, expected supply and demand. Using both gives planners a more complete picture.</div>
+    </details><details>
+      <summary>How can manufacturers reduce emergency purchases?</summary>
+      <div class="answer">Maintain accurate BOMs and stock records, review projected quantities, monitor supplier lead times, reserve materials for priority orders and raise purchase or transfer requirements early enough to meet production dates.</div>
+    </details>
+  </div>
+</section>
+  </section>
+
+  <section phx-r class="container-x gap-section">
+
+    <div phx-r class="section-head " data-rise>
+  <div>
+    
+    <h2 class="t-2">More articles</h2>
+    
+  </div>
+  <div class="shrink-0">
+        <a phx-r href="../blog.html" class="button-soft has-arrow">View all</a>
+      </div>
+</div>
+
+        <div class="mt-12 grid gap-x-5 gap-y-14 sm:grid-cols-2" data-rise-stagger>
+          <div data-rise>
+            <a phx-r href="tallyprime-vs-erpnext-when-to-upgrade-to-erp.html" class="post-card group">
+  <div class="frame">
+    <img phx-r src="../media/stock/finance-accounting-person-reviewing-charts-tablet-next-calculator-1000.webp" srcset="media/stock/finance-accounting-person-reviewing-charts-tablet-next-calculator-1000.webp 1000w, /media/stock/finance-accounting-person-reviewing-charts-tablet-next-calculator.webp 2000w" sizes="(min-width: 1024px) 520px, 90vw" alt="Person reviewing charts on a tablet next to a calculator" loading="lazy" decoding="async" class="is-stock ">
+
+  </div>
+  <span class="tag">Accounting</span>
+  <h3>TallyPrime vs ERPNext: When Should a Business Move Beyond Accounting Software?</h3>
+  <p class="ex line-clamp-2">Compare TallyPrime and ERPNext to understand when growing businesses should move beyond accounting software to a connected ERP for sales, inventory and operations.</p>
+  <span class="hover-more">Read article →</span>
+  <p class="meta">
+    November 20, 2026
+  </p>
+</a>
+          </div><div data-rise>
+            <a phx-r href="order-changes-after-production-starts.html" class="post-card group">
+  <div class="frame">
+    <img phx-r src="../media/stock/manufacturing-cnc-machine-cutting-aluminium-part-1000.webp" srcset="media/stock/manufacturing-cnc-machine-cutting-aluminium-part-1000.webp 1000w, /media/stock/manufacturing-cnc-machine-cutting-aluminium-part.webp 2000w" sizes="(min-width: 1024px) 520px, 90vw" alt="CNC machine cutting an aluminium part" loading="lazy" decoding="async" class="is-stock ">
+
+  </div>
+  <span class="tag">ERPNext</span>
+  <h3>Order Changes After Production Starts: Costs and ERPNext</h3>
+  <p class="ex line-clamp-2">How order changes after production starts affect materials, schedules, delivery &amp; margins &amp; how we plan a controlled response with ERPNext.</p>
+  <span class="hover-more">Read article →</span>
+  <p class="meta">
+    November 5, 2026
+  </p>
+</a>
+          </div><div data-rise>
+            <a phx-r href="enterprise-resource-planning-erp-a-technical-business-guide-for-uae-organizations.html" class="post-card group">
+  <div class="frame">
+    <img phx-r src="../media/stock/dubai-business-dubai-marina-towers-sunset-boat-1000.webp" srcset="media/stock/dubai-business-dubai-marina-towers-sunset-boat-1000.webp 1000w, /media/stock/dubai-business-dubai-marina-towers-sunset-boat.webp 2000w" sizes="(min-width: 1024px) 520px, 90vw" alt="Dubai Marina towers at sunset with a boat" loading="lazy" decoding="async" class="is-stock ">
+
+  </div>
+  <span class="tag">ERP guides</span>
+  <h3>Enterprise Resource Planning (ERP): A Technical &amp; Business Guide for UAE Organizations</h3>
+  
+  <span class="hover-more">Read article →</span>
+  <p class="meta">
+    January 14, 2026
+  </p>
+</a>
+          </div><div data-rise>
+            <a phx-r href="the-top-10-benefits-of-enterprise-resource-planning-erp-software.html" class="post-card group">
+  <div class="frame">
+    <img phx-r src="../media/stock/dubai-business-dubai-marina-towers-sunset-boat-1000.webp" srcset="media/stock/dubai-business-dubai-marina-towers-sunset-boat-1000.webp 1000w, /media/stock/dubai-business-dubai-marina-towers-sunset-boat.webp 2000w" sizes="(min-width: 1024px) 520px, 90vw" alt="Dubai Marina towers at sunset with a boat" loading="lazy" decoding="async" class="is-stock ">
+
+  </div>
+  <span class="tag">ERP guides</span>
+  <h3>The Top 10 Benefits of Enterprise Resource Planning (ERP) Software</h3>
+  <p class="ex line-clamp-2">ERP Software</p>
+  <span class="hover-more">Read article →</span>
+  <p class="meta">
+    September 3, 2022
+  </p>
+</a>
+          </div>
+        </div>
+
+  </section>
+
+  
+  <section phx-r class="cta-wrap cta-v-center">
+  
+      <div class="container-x cta-close" data-rise>
+        <h2 class="t-1">See what your business looks like when every team works from one system</h2>
+        <p class="t-lede mt-7">A 45-minute ERPNext demo built around your own processes, run by a certified consultant.</p>
+        <div class="mt-10 flex flex-wrap justify-center gap-2">
+          <a href="../erpnext/demo.html" class="button-primary">Book an ERPNext demo</a>
+          <a href="../contact.html" class="button-soft has-arrow">
+            Talk to a consultant
+          </a>
+        </div>
+      </div>
+  
+</section>
+
+  </main>
+</div>
+<footer phx-r class="site-footer is-reveal">
+  <div class="container-x pt-20 lg:pt-20">
+    <div class="grid gap-14 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,2.2fr)]">
+      <div>
+        <a href="../index.html" class="logo-plate" aria-label="Craft Interactive home"><img phx-r src="../images/craft-logo.png" alt="Craft Interactive" width="226" height="43" class="logo w-auto select-none h-[22px]"></a>
+        <p class="foot-meta mt-6 max-w-[26ch] !text-[15px] leading-snug">
+          ERPNext Gold Partner in the UAE. Implementation, customisation, migration and support since 2017.
+        </p>
+        <ul class="mt-8 grid gap-2.5">
+          <li><a href="tel:+97145801123">+971 4 580 1123</a></li>
+          <li><a href="mailto:hello@craftinteractive.ae">hello@craftinteractive.ae</a></li>
+          <li>
+            <a href="https://wa.me/971562598881" rel="noopener" target="_blank">WhatsApp</a>
+          </li>
+        </ul>
+      </div>
+      <div class="grid gap-10 grid-cols-2 sm:grid-cols-3 lg:grid-cols-5">
+        <div>
+          <h3>ERPNext</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../erpnext.html">Overview</a></li><li><a href="../erpnext/implementation.html">Implementation</a></li><li><a href="../erpnext/customization.html">Customization</a></li><li><a href="../erpnext/migration.html">Migration</a></li><li><a href="../erpnext/hosting.html">Hosting</a></li><li><a href="../erpnext/health-check.html">Health check</a></li><li><a href="../erpnext/ai.html">AI for ERPNext</a></li><li><a href="../erpnext/pricing.html">Pricing</a></li>
+          </ul>
+        </div><div>
+          <h3>Industries</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../industries/trading.html">Trading</a></li><li><a href="../industries/manufacturing.html">Manufacturing</a></li><li><a href="../industries/construction.html">Construction</a></li><li><a href="../industries/healthcare.html">Healthcare</a></li><li><a href="../industries.html">All industries</a></li>
+          </ul>
+        </div><div>
+          <h3>Products</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../products/nexgpos.html">NexGPOS</a></li><li><a href="../products/one-system.html">ONE SYSTEM</a></li><li><a href="../products/properle.html">ProperLE</a></li><li><a href="../products/complyle.html">ComplyLE</a></li>
+          </ul>
+        </div><div>
+          <h3>Learn</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../learn.html">ERP Compass</a></li><li><a href="../learn/start5c9a.html">ERP essentials</a></li><li><a href="../learn/start46a8.html">Module tour</a></li><li><a href="../learn/start54bf.html">Requirements builder</a></li><li><a href="../erp-readiness.html">Readiness check</a></li><li><a href="../tools.html">Free tax tools</a></li>
+          </ul>
+        </div><div>
+          <h3>Company</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../about.html">About us</a></li><li><a href="../case-studies.html">Case studies</a></li><li><a href="../customers.html">Customers</a></li><li><a href="../careers.html">Careers</a></li><li><a href="../blog.html">Blog</a></li><li><a href="../locations.html">Locations</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="mt-12 grid gap-6 md:grid-cols-3 foot-meta leading-relaxed">
+      <p>
+        <b class="font-semibold text-white">Dubai</b><br>Office 204, Bin Khedia Building, Sheikh Rashid Road, Al Garhoud, Dubai, UAE
+      </p><p>
+        <b class="font-semibold text-white">Abu Dhabi</b><br>Office A33, Khalidiya Tower A, Abu Dhabi, UAE
+      </p><p>
+        <b class="font-semibold text-white">Kozhikode, India</b><br>F5-6, FCC Building, Mavoor Road, Arayedathpalam, Kozhikode 673 016, Kerala · +91 98464 99464
+      </p>
+    </div>
+    <div class="mt-10 flex flex-col md:flex-row gap-4 justify-between foot-meta">
+      <p>© 2026 Craft Interactive Technology LLC.</p>
+      <div class="flex flex-wrap gap-6">
+        <a href="../privacy.html">Privacy</a>
+        <a href="../credits.html">Photo credits</a>
+        <a href="https://www.linkedin.com/company/craft-interactive-technology" rel="noopener" target="_blank">LinkedIn</a>
+        <a href="https://www.facebook.com/craftinteractivetechnology/" rel="noopener" target="_blank">Facebook</a>
+      </div>
+    </div>
+  </div>
+  <p id="footer-wordmark" class="wordmark" aria-hidden="true" data-wordmark phx-update="ignore">
+    Craft Interactive
+  </p>
+</footer>
+<details phx-r class="wa-float">
+  <summary aria-label="Chat with us on WhatsApp">
+    <span class="wa-icon"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.04 3C8.86 3 3.02 8.83 3.02 16c0 2.3.6 4.53 1.74 6.5L3 29l6.68-1.74A13 13 0 0 0 16.04 29C23.2 29 29.05 23.17 29.05 16S23.2 3 16.04 3Zm0 23.8c-2 0-3.94-.53-5.64-1.54l-.4-.24-3.96 1.03 1.06-3.86-.26-.4a10.75 10.75 0 0 1-1.65-5.78c0-5.96 4.86-10.8 10.85-10.8 5.98 0 10.84 4.84 10.84 10.8 0 5.95-4.86 10.8-10.84 10.8Zm5.95-8.09c-.33-.16-1.93-.95-2.23-1.06-.3-.11-.52-.16-.73.16-.22.33-.84 1.06-1.03 1.27-.19.22-.38.25-.71.08-.33-.16-1.38-.5-2.63-1.62a9.86 9.86 0 0 1-1.82-2.26c-.19-.33-.02-.5.14-.67.15-.15.33-.38.49-.57.17-.19.22-.33.33-.54.11-.22.05-.41-.03-.57-.08-.16-.73-1.76-1-2.41-.27-.64-.54-.55-.73-.56h-.63c-.22 0-.57.08-.87.41-.3.33-1.14 1.11-1.14 2.71s1.17 3.15 1.33 3.36c.16.22 2.3 3.5 5.56 4.91.78.33 1.39.53 1.86.68.78.25 1.49.21 2.05.13.63-.09 1.93-.79 2.2-1.55.27-.76.27-1.41.19-1.55-.08-.13-.3-.22-.63-.38Z"></path></svg></span>
+  </summary>
+  <div class="wa-card" role="dialog" aria-label="Start a conversation on WhatsApp">
+    <div class="wa-card-head">
+      <b>Start a conversation</b>
+      <span>Hi! Click below to chat with us on WhatsApp.</span>
+    </div>
+    <a href="https://wa.me/971562598881" target="_blank" rel="noopener" class="wa-account">
+      <span class="wa-avatar"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.04 3C8.86 3 3.02 8.83 3.02 16c0 2.3.6 4.53 1.74 6.5L3 29l6.68-1.74A13 13 0 0 0 16.04 29C23.2 29 29.05 23.17 29.05 16S23.2 3 16.04 3Zm0 23.8c-2 0-3.94-.53-5.64-1.54l-.4-.24-3.96 1.03 1.06-3.86-.26-.4a10.75 10.75 0 0 1-1.65-5.78c0-5.96 4.86-10.8 10.85-10.8 5.98 0 10.84 4.84 10.84 10.8 0 5.95-4.86 10.8-10.84 10.8Zm5.95-8.09c-.33-.16-1.93-.95-2.23-1.06-.3-.11-.52-.16-.73.16-.22.33-.84 1.06-1.03 1.27-.19.22-.38.25-.71.08-.33-.16-1.38-.5-2.63-1.62a9.86 9.86 0 0 1-1.82-2.26c-.19-.33-.02-.5.14-.67.15-.15.33-.38.49-.57.17-.19.22-.33.33-.54.11-.22.05-.41-.03-.57-.08-.16-.73-1.76-1-2.41-.27-.64-.54-.55-.73-.56h-.63c-.22 0-.57.08-.87.41-.3.33-1.14 1.11-1.14 2.71s1.17 3.15 1.33 3.36c.16.22 2.3 3.5 5.56 4.91.78.33 1.39.53 1.86.68.78.25 1.49.21 2.05.13.63-.09 1.93-.79 2.2-1.55.27-.76.27-1.41.19-1.55-.08-.13-.3-.22-.63-.38Z"></path></svg></span>
+      <span class="grid">
+        <b>Craft Interactive</b>
+        <span>Sales &amp; Support · +971 56 259 8881</span>
+      </span>
+    </a>
+  </div>
+</details>
+<div phx-r id="flash-group" aria-live="polite">
+  
+  
+
+  <div phx-r id="client-error" phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;key&quot;:&quot;error&quot;},&quot;event&quot;:&quot;lv:clear-flash&quot;}],[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}]]" role="alert" class="toast toast-top toast-end z-50" hidden phx-connected="[[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}],[&quot;set_attr&quot;,{&quot;attr&quot;:[&quot;hidden&quot;,&quot;&quot;]}]]" phx-disconnected="[[&quot;show&quot;,{&quot;time&quot;:300,&quot;to&quot;:&quot;.phx-client-error #client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-out&quot;,&quot;duration-300&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;]]}],[&quot;remove_attr&quot;,{&quot;attr&quot;:&quot;hidden&quot;,&quot;to&quot;:&quot;.phx-client-error #client-error&quot;}]]">
+  <div class="alert w-80 sm:w-96 max-w-80 sm:max-w-96 text-wrap alert-error">
+    
+    <span phx-r class="hero-exclamation-circle size-5 shrink-0"></span>
+    <div>
+      <p class="font-semibold">We can&#39;t find the internet</p>
+      <p>
+    Attempting to reconnect
+    <span phx-r class="hero-arrow-path ml-1 size-3 motion-safe:animate-spin"></span>
+  </p>
+    </div>
+    <div class="flex-1"></div>
+    <button type="button" class="group self-start cursor-pointer" aria-label="close">
+      <span phx-r class="hero-x-mark size-5 opacity-40 group-hover:opacity-70"></span>
+    </button>
+  </div>
+</div>
+
+  <div phx-r id="server-error" phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;key&quot;:&quot;error&quot;},&quot;event&quot;:&quot;lv:clear-flash&quot;}],[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}]]" role="alert" class="toast toast-top toast-end z-50" hidden phx-connected="[[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}],[&quot;set_attr&quot;,{&quot;attr&quot;:[&quot;hidden&quot;,&quot;&quot;]}]]" phx-disconnected="[[&quot;show&quot;,{&quot;time&quot;:300,&quot;to&quot;:&quot;.phx-server-error #server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-out&quot;,&quot;duration-300&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;]]}],[&quot;remove_attr&quot;,{&quot;attr&quot;:&quot;hidden&quot;,&quot;to&quot;:&quot;.phx-server-error #server-error&quot;}]]">
+  <div class="alert w-80 sm:w-96 max-w-80 sm:max-w-96 text-wrap alert-error">
+    
+    <span phx-r class="hero-exclamation-circle size-5 shrink-0"></span>
+    <div>
+      <p class="font-semibold">Something went wrong!</p>
+      <p>
+    Attempting to reconnect
+    <span phx-r class="hero-arrow-path ml-1 size-3 motion-safe:animate-spin"></span>
+  </p>
+    </div>
+    <div class="flex-1"></div>
+    <button type="button" class="group self-start cursor-pointer" aria-label="close">
+      <span phx-r class="hero-x-mark size-5 opacity-40 group-hover:opacity-70"></span>
+    </button>
+  </div>
+</div>
+</div>
+  </body>
+
+<!-- Mirrored from craftinteractive.ae/blog/production-planning-material-availability-incorrect by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 07 Dec 2026 17:42:34 GMT -->
+</html>

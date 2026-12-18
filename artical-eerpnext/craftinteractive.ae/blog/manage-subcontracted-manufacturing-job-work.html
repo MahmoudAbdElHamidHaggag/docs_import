@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html phx-r lang="en">
+  
+<!-- Mirrored from craftinteractive.ae/blog/manage-subcontracted-manufacturing-job-work by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 07 Dec 2026 17:44:33 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="csrf-token" content="ak8qBhsPASsVIjAZGyciOw9dNUEdUQkC9-NMpFr_zFvwloKQe6P6qbeH">
+    <script>
+      document.documentElement.classList.add("js")
+    </script>
+
+    <title>Manage Subcontracted Manufacturing &amp; Job Work | ERPNext</title>
+    <meta name="description" content="Learn how to manage subcontracted manufacturing: send materials to job workers, track stock at the subcontractor, receive and cost finished goods in ERPNext.">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="canonical" href="manage-subcontracted-manufacturing-job-work.html">
+    <meta property="og:locale" content="en_GB">
+    <meta property="og:site_name" content="Craft Interactive">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Manage Subcontracted Manufacturing &amp; Job Work | ERPNext">
+    <meta property="og:description" content="Learn how to manage subcontracted manufacturing: send materials to job workers, track stock at the subcontractor, receive and cost finished goods in ERPNext.">
+    <meta property="og:url" content="https://craftinteractive.ae/blog/manage-subcontracted-manufacturing-job-work">
+    <meta property="og:image" content="https://craftinteractive.ae/wp-content/uploads/craft/2026/12/subcontracted-manufacturing-job-work-d09eb7.webp">
+    <meta property="article:published_time" content="2026-12-01T07:13:20Z">
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@interactive_llc">
+    <meta name="ga4-id" content="G-YEJD1QXS1N">
+    <meta name="gtm-ids" content="GTM-WDVMHHL,GTM-KC745299">
+    <link rel="icon" href="../wp-content/uploads/2024/01/favicon.png" sizes="32x32">
+    <link rel="apple-touch-icon" href="../wp-content/uploads/2024/01/favicon.png">
+    <link rel="alternate" type="application/rss+xml" title="Craft Interactive blog" href="feed.xml">
+    <link rel="preload" href="../fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link phx-track-static rel="stylesheet" href="../assets/css/app-ed244cbe6f5b694e370d7f3688901a9024ad.css">
+    
+    <script defer phx-track-static type="text/javascript" src="../assets/js/app-3143a9c4241a40d0eb10b75fbce6d38624ad.js">
+    </script>
+    <script type="application/ld+json">
+{"@context":"https://schema.org","@id":"https://craftinteractive.ae/#organization","@type":"Organization","address":{"@type":"PostalAddress","addressCountry":"AE","addressLocality":"Dubai","streetAddress":"Office 204, Bin Khedia Building, Sheikh Rashid Road, Al Garhoud"},"email":"hello@craftinteractive.ae","legalName":"Craft Interactive Technology LLC","logo":"https://craftinteractive.ae/images/craft-logo.png","name":"Craft Interactive","sameAs":["https://www.linkedin.com/company/craft-interactive-technology","https://www.facebook.com/craftinteractivetechnology/"],"telephone":"+971 4 580 1123","url":"https://craftinteractive.ae/"}
+    </script>
+
+      <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://craftinteractive.ae/","name":"Home","position":1},{"@type":"ListItem","item":"https://craftinteractive.ae/blog","name":"Blog","position":2},{"@type":"ListItem","name":"How to Manage Subcontracted Manufacturing and Job Work","position":3}]}
+      </script>
+
+      <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Organization","name":"Craft Interactive","url":"https://craftinteractive.ae/"},"datePublished":"2026-12-01T07:13:20Z","description":"Learn how to manage subcontracted manufacturing: send materials to job workers, track stock at the subcontractor, receive and cost finished goods in ERPNext.","headline":"How to Manage Subcontracted Manufacturing and Job Work","image":"https://craftinteractive.ae/wp-content/uploads/craft/2026/12/subcontracted-manufacturing-job-work-d09eb7.webp","mainEntityOfPage":"https://craftinteractive.ae/blog/manage-subcontracted-manufacturing-job-work","publisher":{"@id":"https://craftinteractive.ae/#organization"}}
+      </script>
+
+      <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Subcontracted manufacturing, or job work, is when a business supplies its own materials to another business and pays it to carry out a production step, such as coating, machining, stitching or packing. The job worker charges for the service, and the materials and the finished product remain the property of the business that sent them."},"name":"What is subcontracted manufacturing?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Yes. Materials sent to a job worker remain your stock until they are consumed in the finished product or returned. They should be tracked in a separate location for each job worker and included in stock valuation and the stock count."},"name":"Are materials sent to a job worker still part of our inventory?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Add the cost of the materials consumed, the job worker's service charge and other direct costs of the job, such as transport. Divide the total by the number of accepted finished units received to get the cost per unit."},"name":"How do you calculate the cost of a subcontracted product?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Normal process loss that is expected and agreed should be reflected in the BOM and included in the cost of good units. Consumption above the agreed tolerance should be investigated and charged back or written off according to company policy. Under IAS 2, abnormal amounts of wasted materials are excluded from inventory cost and recognised as an expense."},"name":"How should wastage at the job worker be treated?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Rejected units should be recorded separately at the time of receipt and kept in a separate location. They can then be returned to the job worker for rework, charged back, accepted at a lower value or written off, depending on the agreed terms."},"name":"What happens to rejected goods from a job worker?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"At the end of each job and at least monthly. Compare materials sent with materials consumed, returned and still held, and ask the job worker to confirm the balance. Long-term job workers should also confirm their balance in writing at year end."},"name":"How often should we reconcile materials with job workers?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Yes. ERPNext has a subcontracting process built on a purchase order marked Is Subcontracted, a Subcontracting Order, a Stock Entry of type Send to Subcontractor for materials, and a Subcontracting Receipt for the finished goods. Materials sent are held in a warehouse for the job worker until they are consumed or returned."},"name":"Does ERPNext support subcontracting?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"It is the document that controls a subcontracting job. It is created from the subcontracting purchase order, lists the materials to be supplied from the BOM and shows how much of each has been supplied, consumed and returned."},"name":"What is a Subcontracting Order in ERPNext?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"On the Subcontracting Receipt, ERPNext adds the cost of the raw materials consumed, the service cost from the order and any additional costs such as transport. Each received item shows these as Raw Material Cost Per Qty, Service Cost Per Qty and Additional Cost Per Qty."},"name":"How does ERPNext value finished goods from a job worker?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"It depends on the Buying Settings option Backflush Raw Materials of Subcontract Based On. With BOM, consumption follows the BOM for the quantity received. With Material Transferred for Subcontract, consumption follows the materials actually transferred for the order. The consumed quantities can be checked on the receipt before it is submitted."},"name":"How does ERPNext decide how much material the job worker consumed?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Use Return of Components on the Subcontracting Order. It creates a stock entry that moves the unused materials from the job worker's warehouse back to your warehouse and updates the returned quantity on the order."},"name":"How do we bring unused materials back from a job worker in ERPNext?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Yes. Craft Interactive implements ERPNext for manufacturers in the UAE and the GCC, including BOMs, job worker warehouses, the subcontracting flow, costing and reports, and tests the full cycle with your own sample jobs before go-live."},"name":"Can Craft Interactive help set up subcontracting in ERPNext?"}]}
+      </script>
+
+  </head>
+  <body class="site">
+    <a phx-r href="#main" class="skip-link">Skip to content</a>
+<div phx-r class="page-sheet">
+  <header phx-r class="site-header" id="site-header">
+  <div class="container-x bar">
+    <div class="left">
+      <a href="../index.html" class="shrink-0" aria-label="Craft Interactive home">
+        <img phx-r src="../images/craft-logo.png" alt="Craft Interactive" width="226" height="43" class="logo w-auto select-none h-[24px] lg:h-[27px]">
+      </a>
+      <nav class="main-nav hidden lg:flex " aria-label="Main">
+        <div class="nav-item">
+          <a href="../erpnext.html" class="nav-trigger ">
+            ERPNext
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">ERPNext</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-2">
+                  <a href="../erpnext.html" class="mega-link">
+                    <b>ERPNext overview</b>
+                    <span class="d">The open-source ERP we implement</span>
+                  </a><a href="../how-erpnext-works.html" class="mega-link">
+                    <b>How it works</b>
+                    <span class="d">Watch a company run itself, in 3D</span>
+                  </a><a href="../erpnext/implementation.html" class="mega-link">
+                    <b>Implementation</b>
+                    <span class="d">Discovery to go-live, run by certified consultants</span>
+                  </a><a href="../erpnext/customization.html" class="mega-link">
+                    <b>Customization</b>
+                    <span class="d">Workflows, reports and apps around your process</span>
+                  </a><a href="../erpnext/migration.html" class="mega-link">
+                    <b>Migration</b>
+                    <span class="d">Move from Tally, QuickBooks, SAP or spreadsheets</span>
+                  </a><a href="../erpnext/hosting.html" class="mega-link">
+                    <b>Hosting</b>
+                    <span class="d">Managed cloud with backups and monitoring</span>
+                  </a><a href="../erpnext/health-check.html" class="mega-link">
+                    <b>Health check</b>
+                    <span class="d">A written review of the ERPNext you already have</span>
+                  </a><a href="../erpnext/ai.html" class="mega-link">
+                    <b>AI for ERPNext</b>
+                    <span class="d">Documents read into entries, questions in plain words</span>
+                  </a><a href="../erpnext/pricing.html" class="mega-link">
+                    <b>Pricing</b>
+                    <span class="d">What an ERPNext project really costs</span>
+                  </a><a href="../erpnext/why-erpnext.html" class="mega-link">
+                    <b>Why ERPNext</b>
+                    <span class="d">How it compares with other ERP systems</span>
+                  </a>
+                </div>
+                <a phx-r href="../erpnext/demo.html" class="mega-feature">
+  <span>
+    <b>Book an ERPNext demo</b>
+    <span>A live walkthrough built around your business</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../industries.html" class="nav-trigger ">
+            Industries
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Industries</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-3">
+                  <a href="../industries/trading.html" class="mega-link">
+                    <b>Trading</b>
+                    
+                  </a><a href="../industries/distribution.html" class="mega-link">
+                    <b>Distribution</b>
+                    
+                  </a><a href="../industries/wholesale-retail.html" class="mega-link">
+                    <b>Wholesale &amp; retail</b>
+                    
+                  </a><a href="../industries/manufacturing.html" class="mega-link">
+                    <b>Manufacturing</b>
+                    
+                  </a><a href="../industries/construction.html" class="mega-link">
+                    <b>Construction</b>
+                    
+                  </a><a href="../industries/engineering.html" class="mega-link">
+                    <b>Engineering</b>
+                    
+                  </a><a href="../industries/oil-gas.html" class="mega-link">
+                    <b>Oil &amp; gas</b>
+                    
+                  </a><a href="../industries/energy-electrical.html" class="mega-link">
+                    <b>Energy &amp; electrical</b>
+                    
+                  </a><a href="../industries/healthcare.html" class="mega-link">
+                    <b>Healthcare</b>
+                    
+                  </a><a href="../industries/food.html" class="mega-link">
+                    <b>Food</b>
+                    
+                  </a><a href="../industries/bakery.html" class="mega-link">
+                    <b>Bakery</b>
+                    
+                  </a><a href="../industries/fmcg.html" class="mega-link">
+                    <b>FMCG</b>
+                    
+                  </a><a href="../industries/facilities-management.html" class="mega-link">
+                    <b>Facilities management</b>
+                    
+                  </a><a href="../industries/education.html" class="mega-link">
+                    <b>Education</b>
+                    
+                  </a><a href="../industries/financial-services.html" class="mega-link">
+                    <b>Financial services</b>
+                    
+                  </a><a href="../industries/fintech.html" class="mega-link">
+                    <b>Fintech</b>
+                    
+                  </a><a href="../industries/accounting-firms.html" class="mega-link">
+                    <b>Accounting firms</b>
+                    
+                  </a><a href="../industries.html" class="mega-link">
+                    <b>All industries</b>
+                    
+                  </a>
+                </div>
+                <a phx-r href="../industries.html" class="mega-feature">
+  <span>
+    <b>17 industries</b>
+    <span>ERP shaped around how your sector works</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../products.html" class="nav-trigger ">
+            Products
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Products</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-1">
+                  <a href="../products/nexgpos.html" class="mega-link">
+                    <b>NexGPOS</b>
+                    <span class="d">Point of sale for UAE retail</span>
+                  </a><a href="../products/one-system.html" class="mega-link">
+                    <b>ONE SYSTEM</b>
+                    <span class="d">ERP for startups and SMEs</span>
+                  </a><a href="../products/properle.html" class="mega-link">
+                    <b>ProperLE</b>
+                    <span class="d">Property and lease management</span>
+                  </a><a href="../products/complyle.html" class="mega-link">
+                    <b>ComplyLE</b>
+                    <span class="d">UAE VAT, corporate tax, e-invoicing and WPS</span>
+                  </a>
+                </div>
+                <a phx-r href="../products.html" class="mega-feature">
+  <span>
+    <b>Our own products</b>
+    <span>POS, property and SME software on ERPNext</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../learn.html" class="nav-trigger ">
+            Learn
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Learn</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-2">
+                  <a href="../learn.html" class="mega-link">
+                    <b>ERP Compass</b>
+                    <span class="d">Free interactive guides for planning your ERP</span>
+                  </a><a href="../learn/start5c9a.html" class="mega-link">
+                    <b>ERP essentials</b>
+                    <span class="d">Why one system changes how a business runs</span>
+                  </a><a href="../learn/start858d.html" class="mega-link">
+                    <b>Why open-source ERPNext</b>
+                    <span class="d">No licence fees, no lock-in</span>
+                  </a><a href="../processes.html" class="mega-link">
+                    <b>Process maps</b>
+                    <span class="d">Every business process, step by step, by industry</span>
+                  </a><a href="../learn/start46a8.html" class="mega-link">
+                    <b>ERPNext module tour</b>
+                    <span class="d">Every module, with a scenario quiz</span>
+                  </a><a href="../learn/start54bf.html" class="mega-link">
+                    <b>Requirements builder</b>
+                    <span class="d">A phased ERP plan for your business</span>
+                  </a><a href="../erp-readiness.html" class="mega-link">
+                    <b>Readiness check</b>
+                    <span class="d">Eight questions, a score and advice</span>
+                  </a><a href="../tools.html" class="mega-link">
+                    <b>Free tax tools</b>
+                    <span class="d">VAT, corporate tax and e-invoicing, checked for the UAE</span>
+                  </a><a href="../erp-guides.html" class="mega-link">
+                    <b>ERP software guides</b>
+                    <span class="d">Choosing ERP and accounting software in the UAE</span>
+                  </a><a href="../blog.html" class="mega-link">
+                    <b>Blog</b>
+                    <span class="d">Guides and ERP insights</span>
+                  </a>
+                </div>
+                <a phx-r href="../learn.html" class="mega-feature">
+  <span>
+    <b>ERP Compass</b>
+    <span>Free guides, quizzes and certificates</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../about.html" class="nav-trigger ">
+            Company
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Company</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-2">
+                  <a href="../about.html" class="mega-link">
+                    <b>About us</b>
+                    <span class="d">Who we are and how we work</span>
+                  </a><a href="../partners/erpnext-gold-partner.html" class="mega-link">
+                    <b>Gold partner</b>
+                    <span class="d">Our ERPNext partnership</span>
+                  </a><a href="../case-studies.html" class="mega-link">
+                    <b>Case studies</b>
+                    <span class="d">Projects we have delivered</span>
+                  </a><a href="../customers.html" class="mega-link">
+                    <b>Customers</b>
+                    <span class="d">Companies running on our ERP</span>
+                  </a><a href="../locations.html" class="mega-link">
+                    <b>Locations</b>
+                    <span class="d">Dubai, Abu Dhabi, Oman, KSA and more</span>
+                  </a><a href="../careers.html" class="mega-link">
+                    <b>Careers</b>
+                    <span class="d">Join the team</span>
+                  </a><a href="../resources.html" class="mega-link">
+                    <b>Resources</b>
+                    <span class="d">Learn ERPNext</span>
+                  </a>
+                </div>
+                <a phx-r href="../about.html" class="mega-feature">
+  <span>
+    <b>About Craft</b>
+    <span>ERPNext Gold Partner since 2017</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </div>
+    <div class="hidden lg:flex items-center gap-2">
+      <a href="../search.html" class="nav-search" id="nav-search-button" data-search-open aria-label="Search the site" title="Search the site" aria-controls="site-search" aria-expanded="false">
+        <span phx-r class="hero-magnifying-glass size-[21px]"></span>
+      </a>
+      <a href="../contact.html" class="nav-trigger ">
+        Contact
+      </a>
+      <a href="../erpnext/demo.html" class="button-primary button-sm">Book a demo</a>
+    </div>
+    <a href="../search.html" class="nav-search lg:hidden ml-auto" id="nav-search-button-mobile" data-search-open aria-label="Search the site" aria-controls="site-search" aria-expanded="false">
+      <span phx-r class="hero-magnifying-glass size-6"></span>
+    </a>
+    <details class="mobile-nav lg:hidden">
+      <summary class="p-2 -mr-2 cursor-pointer" aria-label="Menu">
+        <span phx-r class="hero-bars-2 ic-open size-6 text-ink"></span>
+        <span phx-r class="hero-x-mark ic-close size-6 text-ink"></span>
+      </summary>
+      <div class="mobile-panel fixed inset-x-0 top-[72px] bottom-0 bg-white overflow-y-auto">
+        <div class="container-x pb-10">
+          <div class="mobile-search" id="mobile-search" data-site-search phx-update="ignore" data-text-empty="Nothing found for" data-text-hint="Try another word, or" data-text-ask="ask us" data-text-all="See all results">
+            <form phx-r action="https://craftinteractive.ae/search" method="get" role="search" class="search-box">
+  <span phx-r class="hero-magnifying-glass size-5 shrink-0 text-muted"></span>
+  <label for="mobile-search-input" class="sr-only">Search the site</label>
+  <input id="mobile-search-input" type="search" name="q" data-search-input placeholder="Search the site" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="mobile-search-results">
+  
+</form>
+<div phx-r class="search-results" id="mobile-search-results" role="listbox" data-search-results></div>
+          </div>
+          <details class="mobile-group">
+            <summary>ERPNext</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../erpnext.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERPNext overview
+              </a><a href="../how-erpnext-works.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                How it works
+              </a><a href="../erpnext/implementation.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Implementation
+              </a><a href="../erpnext/customization.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Customization
+              </a><a href="../erpnext/migration.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Migration
+              </a><a href="../erpnext/hosting.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Hosting
+              </a><a href="../erpnext/health-check.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Health check
+              </a><a href="../erpnext/ai.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                AI for ERPNext
+              </a><a href="../erpnext/pricing.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Pricing
+              </a><a href="../erpnext/why-erpnext.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Why ERPNext
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Industries</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../industries/trading.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Trading
+              </a><a href="../industries/distribution.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Distribution
+              </a><a href="../industries/wholesale-retail.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Wholesale &amp; retail
+              </a><a href="../industries/manufacturing.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Manufacturing
+              </a><a href="../industries/construction.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Construction
+              </a><a href="../industries/engineering.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Engineering
+              </a><a href="../industries/oil-gas.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Oil &amp; gas
+              </a><a href="../industries/energy-electrical.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Energy &amp; electrical
+              </a><a href="../industries/healthcare.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Healthcare
+              </a><a href="../industries/food.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Food
+              </a><a href="../industries/bakery.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Bakery
+              </a><a href="../industries/fmcg.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                FMCG
+              </a><a href="../industries/facilities-management.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Facilities management
+              </a><a href="../industries/education.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Education
+              </a><a href="../industries/financial-services.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Financial services
+              </a><a href="../industries/fintech.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Fintech
+              </a><a href="../industries/accounting-firms.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Accounting firms
+              </a><a href="../industries.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                All industries
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Products</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../products/nexgpos.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                NexGPOS
+              </a><a href="../products/one-system.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ONE SYSTEM
+              </a><a href="../products/properle.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ProperLE
+              </a><a href="../products/complyle.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ComplyLE
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Learn</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../learn.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERP Compass
+              </a><a href="../learn/start5c9a.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERP essentials
+              </a><a href="../learn/start858d.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Why open-source ERPNext
+              </a><a href="../processes.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Process maps
+              </a><a href="../learn/start46a8.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERPNext module tour
+              </a><a href="../learn/start54bf.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Requirements builder
+              </a><a href="../erp-readiness.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Readiness check
+              </a><a href="../tools.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Free tax tools
+              </a><a href="../erp-guides.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERP software guides
+              </a><a href="../blog.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Blog
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Company</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../about.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                About us
+              </a><a href="../partners/erpnext-gold-partner.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Gold partner
+              </a><a href="../case-studies.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Case studies
+              </a><a href="../customers.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Customers
+              </a><a href="../locations.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Locations
+              </a><a href="../careers.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Careers
+              </a><a href="../resources.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Resources
+              </a>
+            </div>
+          </details>
+          <div class="grid gap-3 pt-8">
+            <a href="../erpnext/demo.html" class="button-primary">Book a demo</a>
+            <a href="../contact.html" class="button-soft">Contact us</a>
+            <p class="flex justify-center gap-6 pt-3 text-[15px] font-semibold">
+              <a href="tel:+97145801123">Call us</a>
+              <a href="https://wa.me/971562598881" rel="noopener" target="_blank">WhatsApp</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </details>
+  </div>
+  <div class="search-panel" id="site-search" data-site-search data-search-panel phx-update="ignore" data-text-empty="Nothing found for" data-text-hint="Try another word, or" data-text-ask="ask us" data-text-all="See all results" role="dialog" aria-label="Search the site">
+    <div class="container-mid">
+      <form phx-r action="https://craftinteractive.ae/search" method="get" role="search" class="search-box">
+  <span phx-r class="hero-magnifying-glass size-5 shrink-0 text-muted"></span>
+  <label for="site-search-input" class="sr-only">Search the site</label>
+  <input id="site-search-input" type="search" name="q" data-search-input placeholder="Search ERPNext features, industries, guides…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="site-search-results">
+  <button type="button" class="search-close" data-search-close>
+    <kbd>Esc</kbd><span class="sr-only">Close search</span>
+  </button>
+</form>
+<div phx-r class="search-results" id="site-search-results" role="listbox" data-search-results></div>
+      <div class="search-popular" data-search-popular>
+        <span>Popular:</span>
+        <a href="../search81eb.html?q=VAT" data-search-term="VAT">
+          VAT
+        </a><a href="../search7f4f.html?q=Payroll" data-search-term="Payroll">
+          Payroll
+        </a><a href="../search7156.html?q=Manufacturing" data-search-term="Manufacturing">
+          Manufacturing
+        </a><a href="../search7da5.html?q=Inventory" data-search-term="Inventory">
+          Inventory
+        </a><a href="../search1893.html?q=CRM" data-search-term="CRM">
+          CRM
+        </a><a href="../search5258.html?q=E-invoicing" data-search-term="E-invoicing">
+          E-invoicing
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+  <main id="main">
+    
+
+  <section phx-r class="site-hero !pb-14 lg:!pb-20 art-v-center">
+    <div class="container-x text-center grid justify-items-center">
+      <nav aria-label="Breadcrumb" class="crumbs">
+        <a href="../blog.html">Blog</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page" class="truncate max-w-[52vw] sm:max-w-[32ch]">How to Manage Subcontracted Manufacturing and Job Work</span>
+      </nav>
+      <h1 data-title-reveal class="mt-8 lg:mt-10 t-hero max-w-[18ch] mx-auto">
+        How to Manage Subcontracted Manufacturing and Job Work
+      </h1>
+      <p class="mt-8 t-small flex flex-wrap gap-x-2 gap-y-1 justify-center">
+        <span class="tabular-nums">1 December 2026</span>
+        <span aria-hidden="true">·</span>
+        <span>20 min read</span>
+      </p>
+      
+    </div>
+  </section>
+
+  <section phx-r class="container-x">
+    <div class="grid justify-items-center" data-after-title>
+      <div phx-r class="frame w-full max-w-[1045px] aspect-[21/9] max-md:aspect-[4/3]">
+  <img phx-r src="../media/stock/manufacturing-two-workers-hard-hats-safety-vests-1000.webp" srcset="media/stock/manufacturing-two-workers-hard-hats-safety-vests-1000.webp 1000w, /media/stock/manufacturing-two-workers-hard-hats-safety-vests.webp 2000w" sizes="(min-width: 1100px) 1045px, 100vw" alt="Two workers in hard hats and safety vests reviewing a tablet in a factory" loading="eager" decoding="async" class="is-stock ">
+
+</div>
+    </div>
+    <article class="prose-craft min-w-0 mt-16 lg:mt-24">
+      <p>Many manufacturers do not carry out every production step in their own factory. Steel parts go out for galvanising or powder coating, wooden panels go to a CNC workshop for cutting, fabric goes to a stitching unit, and finished products go to a packing partner for filling and labelling. This is subcontracted manufacturing, often called job work: you send your materials to another business, they perform a service on them, and they send back a finished or semi-finished product.</p><p>Subcontracting lets a business grow output without buying every machine or hiring for every skill. It also creates a control problem. Once your materials leave the factory, they are still your stock and still your money, but they are sitting in someone else&#39;s premises. Unless every transfer, receipt, return and loss is recorded, the business soon loses track of what the job worker is holding and what the finished goods really cost.</p><p>This guide explains how to manage subcontracted manufacturing step by step: planning the job, sending materials, tracking stock held by the subcontractor, receiving finished goods, costing the service and the materials together, handling wastage and rejections, and reconciling balances. It also shows how ERPNext handles each step with its Subcontracting Order and Subcontracting Receipt.</p><p><strong>The basic principle:</strong> Materials sent to a job worker remain your inventory until they are consumed. Track them in a separate location, receive the finished goods against the same order, and cost each finished unit with both the materials consumed and the service charged.</p><h2>1. What Is Subcontracted Manufacturing?</h2><p>Subcontracted manufacturing is an arrangement where a business supplies some or all of the raw materials and pays another business (the subcontractor or job worker) to carry out one or more production operations.</p><p>The job worker is paid for the service, not for the materials. The materials belong to the business that sent them, and the finished product that comes back belongs to that business too.</p><p>Common examples in manufacturing include:</p><ul><li>Metal parts sent for galvanising, plating, powder coating or heat treatment.</li><li>Sheet metal or boards sent for laser cutting, CNC machining or bending.</li><li>Fabric sent to a stitching or embroidery unit.</li><li>Printed sheets sent for lamination, die-cutting or binding.</li><li>Bulk products sent to a packing partner for filling, labelling and cartoning.</li><li>Sub-assemblies sent to a specialist workshop for welding or assembly.</li></ul><h3>Subcontracting is not the same as buying finished goods</h3><p>When you buy a finished product from a supplier, the supplier provides everything and you pay one price for the product. In subcontracting, you provide the materials and pay only for the work. That difference changes how stock moves and how the finished product is costed.</p><table class="has-labels"><thead><tr><th>Point</th><th>Buying a finished product</th><th>Subcontracting (job work)</th></tr></thead><tbody><tr><td data-label="Point">Who provides the materials</td><td data-label="Buying a finished product">The supplier</td><td data-label="Subcontracting (job work)">Your business, fully or partly</td></tr><tr><td data-label="Point">What the supplier charges for</td><td data-label="Buying a finished product">The complete product</td><td data-label="Subcontracting (job work)">The service or processing work</td></tr><tr><td data-label="Point">Stock held outside your premises</td><td data-label="Buying a finished product">None before delivery</td><td data-label="Subcontracting (job work)">Your materials at the job worker</td></tr><tr><td data-label="Point">Cost of the finished product</td><td data-label="Buying a finished product">The purchase price plus landed costs</td><td data-label="Subcontracting (job work)">Materials consumed + service charge + other direct costs</td></tr><tr><td data-label="Point">What must be reconciled</td><td data-label="Buying a finished product">Quantity ordered against quantity received</td><td data-label="Subcontracting (job work)">Materials sent, consumed, returned and still held, as well as finished goods received</td></tr></tbody></table><h2>2. Why Subcontracting Needs Careful Control</h2><p>A subcontracting job looks simple on paper: send materials, receive finished goods, pay the bill. In practice, several things can go wrong between those steps.</p><div class="def-rows"><div class="def-row"><div><h3>Stock disappears from view</h3></div><p>If materials are simply issued out of the warehouse when they are sent, the stock report no longer shows them. The business may still own them, but nobody can see how much is at each job worker.</p></div><div class="def-row"><div><h3>The cost of the finished product is understated</h3></div><p>If the job worker&#39;s invoice is booked as a plain expense and the materials are recorded separately, the finished product may be valued at the service charge only, or at the material cost only. Either way, margins and quotations are based on the wrong number.</p></div><div class="def-row"><div><h3>Wastage is not measured</h3></div><p>Every process has some normal loss: offcuts, spillage, coating overspray, test pieces. Without comparing what was sent with what came back, the business cannot tell normal process loss from excessive wastage or missing material.</p></div><div class="def-row"><div><h3>Rejected and short deliveries are not followed up</h3></div><p>Some units come back damaged or out of specification. If rejections are not recorded against the job, they are rarely charged back, reworked or written off properly.</p></div><div class="def-row"><div><h3>Balances with the job worker are disputed</h3></div><p>At the end of a month or a job, the business and the job worker may disagree on how much material is still at the job worker&#39;s premises. Without a transaction history, the discussion depends on memory and spreadsheets.</p></div></div><h2>3. The Subcontracting Process, Step by Step</h2><p>A controlled subcontracting process usually follows the same sequence, whatever the product.</p><table class="has-labels"><thead><tr><th>Step</th><th>What happens</th><th>Record to keep</th></tr></thead><tbody><tr><td data-label="Step">1. Define the product and its materials</td><td data-label="What happens">Decide which materials the job worker needs for each finished unit, including normal loss</td><td data-label="Record to keep">Bill of Materials (BOM)</td></tr><tr><td data-label="Step">2. Agree the job</td><td data-label="What happens">Confirm the service, quantity, rate and delivery date with the job worker</td><td data-label="Record to keep">Purchase order for the service</td></tr><tr><td data-label="Step">3. Send materials</td><td data-label="What happens">Move materials from your warehouse to the job worker</td><td data-label="Record to keep">Transfer document and delivery note</td></tr><tr><td data-label="Step">4. Track material at the job worker</td><td data-label="What happens">Know at any time what the job worker is holding for each order</td><td data-label="Record to keep">Stock balance in a job worker location</td></tr><tr><td data-label="Step">5. Receive finished goods</td><td data-label="What happens">Inspect and receive the finished product, and record the materials consumed</td><td data-label="Record to keep">Receipt with accepted and rejected quantities</td></tr><tr><td data-label="Step">6. Return unused materials</td><td data-label="What happens">Bring back leftover materials or record them as held for the next job</td><td data-label="Record to keep">Return transfer</td></tr><tr><td data-label="Step">7. Bill the service</td><td data-label="What happens">Check the job worker&#39;s invoice against the order and the receipt</td><td data-label="Record to keep">Purchase invoice</td></tr><tr><td data-label="Step">8. Reconcile</td><td data-label="What happens">Compare sent, consumed, returned and still held quantities</td><td data-label="Record to keep">Reconciliation report, agreed with the job worker</td></tr></tbody></table><h2>4. Setting Up the Product Before the First Job</h2><p>Good subcontracting control starts before any material leaves the factory. The business needs a clear definition of what goes in and what comes out.</p><div class="def-rows"><div class="def-row"><div><h3>Separate items for the input, the output and the service</h3></div><p>Create separate item codes for the material before processing (for example, an uncoated bracket), the product after processing (a powder-coated bracket) and the service itself (powder coating). This makes it possible to see stock of each stage and to price the service on its own.</p></div><div class="def-row"><div><h3>A Bill of Materials for the finished product</h3></div><p>The BOM lists the materials needed to produce one finished unit. For a powder-coated bracket, it might list one uncoated bracket and 0.2 kg of powder. Where some loss is normal in the process, the BOM quantities should allow for it, so that expected consumption is realistic.</p></div><div class="def-row"><div><h3>A location for each job worker</h3></div><p>Set up a separate stock location (warehouse) for each job worker. Materials sent to the job worker move into that location. They stay on your books and in your stock reports until they are consumed or returned.</p></div><div class="def-row"><div><h3>Agreed rates and tolerances</h3></div><p>Agree in writing the service rate, the acceptable process loss, what happens to offcuts and scrap, and who bears the cost of rejected or damaged units. These terms become the basis for checking every receipt and invoice.</p></div></div><h2>5. Sending Materials to the Job Worker</h2><p>Every movement of material to a job worker should be recorded as a transfer, not as a sale and not as a consumption.</p><p>A good transfer record shows:</p><ul><li>The subcontracting order it belongs to.</li><li>Each material, its quantity and unit of measure.</li><li>Batch or serial numbers where the materials are tracked that way.</li><li>The source warehouse and the job worker&#39;s location.</li><li>The vehicle, driver or delivery reference, and the date.</li></ul><p>Send the job worker a delivery note listing the materials and ask for a signed copy. If several orders are running with the same job worker, label each delivery clearly so that materials are not mixed between jobs.</p><p>Avoid sending more than the order needs unless it has been agreed. Excess material at a job worker is the hardest to account for later.</p><h2>6. Tracking Material Held by the Subcontractor</h2><p>While a job is in progress, management should be able to answer three questions at any time:</p><ol><li>How much of our material is each job worker holding?</li><li>Which order does that material belong to?</li><li>How long has it been there?</li></ol><p>When transfers go into a separate job worker location, the stock balance of that location answers the first question. Linking every transfer to a subcontracting order answers the second. An ageing view of the balances answers the third and highlights jobs that have stalled.</p><p>Material held by a job worker is still part of your inventory value. It should appear in stock valuation and in the year-end stock count, usually confirmed in writing by the job worker.</p><h2>7. Receiving Finished Goods</h2><p>When the job worker sends back the processed product, the receipt is the most important control point. It is where finished stock increases, material consumption is recorded and the cost of the finished product is set.</p><div class="def-rows"><div class="def-row"><div><h3>Inspect before accepting</h3></div><p>Count the units and check them against the agreed specification. Where quality matters, record a quality inspection before the goods are accepted into stock.</p></div><div class="def-row"><div><h3>Record accepted and rejected quantities separately</h3></div><p>Units that pass go into the finished goods warehouse. Units that fail should be recorded as rejected and kept in a separate location until a decision is made: rework by the job worker, a charge to the job worker, or a write-off.</p></div><div class="def-row"><div><h3>Record the materials consumed</h3></div><p>The receipt should reduce the materials held by the job worker by the quantity actually used for the finished goods received. If the job worker used more than the BOM allows, the difference should be visible, not hidden.</p></div><div class="def-row"><div><h3>Record scrap and by-products</h3></div><p>Where offcuts or scrap have value and come back to you, record them as they are received. Where the job worker keeps the scrap, that should be part of the agreed terms.</p></div></div><h2>8. Costing Subcontracted Products</h2><p>The cost of a subcontracted product is made up of three parts: the materials you supplied, the job worker&#39;s service charge, and any other direct costs of the job, such as transport to and from the job worker.</p><p><strong>Cost of finished goods received = Materials consumed + Service charge + Additional direct costs</strong></p><p><strong>Cost per finished unit = Cost of finished goods received ÷ Accepted units received</strong></p><p>Normal process loss is part of the cost of the good units. Abnormal loss, such as material damaged through the job worker&#39;s negligence or a batch spoiled by a wrong setting, should be identified separately and charged back or written off according to the company&#39;s policy. Under <a href="https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/">IAS 2 Inventories</a>, abnormal amounts of wasted materials, labour and other production costs are excluded from the cost of inventory and recognised as an expense.</p><h3>A worked example</h3><p>A UAE manufacturer of steel cabinets sends 200 fabricated cabinet bodies to a powder-coating job worker. Each body is valued at AED 120 in stock. The BOM allows 0.2 kg of coating powder per cabinet, and the powder is valued at AED 25 per kg. The manufacturer sends 45 kg of powder. The job worker charges AED 18 per cabinet, and transport to and from the job worker costs AED 400 in total.</p><p>The job worker returns 200 coated cabinets, all accepted after inspection, reports that 42 kg of powder was used, and returns 3 kg of unused powder.</p><table class="has-labels"><thead><tr><th>Cost element</th><th>Calculation</th><th>Amount (AED)</th></tr></thead><tbody><tr><td data-label="Cost element">Cabinet bodies consumed</td><td data-label="Calculation">200 × AED 120</td><td data-label="Amount (AED)">24,000</td></tr><tr><td data-label="Cost element">Coating powder consumed</td><td data-label="Calculation">42 kg × AED 25</td><td data-label="Amount (AED)">1,050</td></tr><tr><td data-label="Cost element">Service charge</td><td data-label="Calculation">200 × AED 18</td><td data-label="Amount (AED)">3,600</td></tr><tr><td data-label="Cost element">Transport</td><td data-label="Calculation">Both trips</td><td data-label="Amount (AED)">400</td></tr><tr><td data-label="Cost element"><strong>Total cost of finished goods</strong></td><td data-label="Calculation"></td><td data-label="Amount (AED)"><strong>29,050</strong></td></tr><tr><td data-label="Cost element"><strong>Cost per coated cabinet</strong></td><td data-label="Calculation">29,050 ÷ 200</td><td data-label="Amount (AED)"><strong>145.25</strong></td></tr></tbody></table><p>If the cost had been based on the service invoice alone, each cabinet would have been valued at AED 18. If transport had been left out, the cost per cabinet would have been AED 2 lower. Small differences like these add up across hundreds of jobs.</p><p>The example also shows that 2 kg more powder was used than the BOM allows (42 kg used against 40 kg expected). Whether that is acceptable depends on the agreed tolerance. If it is above the tolerance, it should be discussed with the job worker before the next job.</p><h2>9. Handling Returns, Rejections and Wastage</h2><div class="def-rows"><div class="def-row"><div><h3>Unused materials</h3></div><p>When a job is complete, any material the job worker did not use should either come back to your warehouse or be confirmed as held for the next order. Record the return as a transfer from the job worker&#39;s location back to your own warehouse, linked to the same order.</p></div><div class="def-row"><div><h3>Rejected finished goods</h3></div><p>Rejected units should stay visible in a separate location. Decide quickly whether they will be returned to the job worker for rework, accepted at a reduced value, charged back or written off, and record that decision.</p></div><div class="def-row"><div><h3>Goods sent back to the job worker</h3></div><p>If accepted goods later turn out to be defective and are sent back to the job worker, record the return against the original receipt so that the stock, the cost and the job worker&#39;s balance all stay correct.</p></div><div class="def-row"><div><h3>Process loss and scrap</h3></div><p>Compare actual consumption with the BOM on every receipt. Small, consistent differences may mean the BOM needs updating. Large or irregular differences need investigation.</p></div></div><table class="has-labels"><thead><tr><th>Situation</th><th>Typical treatment</th><th>Who should approve</th></tr></thead><tbody><tr><td data-label="Situation">Normal process loss within tolerance</td><td data-label="Typical treatment">Included in the cost of good units</td><td data-label="Who should approve">Production, as part of the BOM</td></tr><tr><td data-label="Situation">Excess consumption above tolerance</td><td data-label="Typical treatment">Investigated; charged back or written off by policy</td><td data-label="Who should approve">Production manager and finance</td></tr><tr><td data-label="Situation">Units rejected for quality</td><td data-label="Typical treatment">Kept separate; reworked, charged back or written off</td><td data-label="Who should approve">Quality and purchasing</td></tr><tr><td data-label="Situation">Unused material at the end of a job</td><td data-label="Typical treatment">Returned or confirmed as held for the next order</td><td data-label="Who should approve">Stores</td></tr><tr><td data-label="Situation">Scrap with resale value</td><td data-label="Typical treatment">Recorded when received, or kept by the job worker if agreed</td><td data-label="Who should approve">Finance, under the agreed terms</td></tr></tbody></table><h2>10. Reconciling Material with Each Job Worker</h2><p>Reconciliation is where subcontracting control is proved. For each job worker, at the end of each job and at least every month, compare the materials sent with what has been consumed, returned and is still held.</p><p><strong>Material still at the job worker = Material sent − Material consumed − Material returned</strong></p><p>For the powder in the worked example, the reconciliation would look like this:</p><table class="has-labels"><thead><tr><th>Material</th><th>Sent</th><th>Consumed</th><th>Returned</th><th>Should be at job worker</th><th>Job worker confirms</th><th>Difference</th></tr></thead><tbody><tr><td data-label="Material">Coating powder (kg)</td><td data-label="Sent">45</td><td data-label="Consumed">42</td><td data-label="Returned">3</td><td data-label="Should be at job worker">0</td><td data-label="Job worker confirms">0</td><td data-label="Difference">0</td></tr><tr><td data-label="Material">Cabinet bodies (units)</td><td data-label="Sent">200</td><td data-label="Consumed">200</td><td data-label="Returned">0</td><td data-label="Should be at job worker">0</td><td data-label="Job worker confirms">0</td><td data-label="Difference">0</td></tr></tbody></table><p>Any difference should be explained before the job worker&#39;s invoice is paid. Common causes are unrecorded transfers, unrecorded returns, consumption above the BOM and goods mixed between orders.</p><p>Ask long-term job workers to confirm their balance of your materials in writing at least at year end, so that the stock count includes material held outside your premises.</p><h2>11. How ERPNext Handles Subcontracting</h2><p>ERPNext has a dedicated subcontracting process built around the purchase order, the Subcontracting Order and the Subcontracting Receipt. The description below follows ERPNext version 15; the exact screens may differ slightly by version and configuration.</p><h3>Setting up items and the BOM</h3><ul><li>Create the service as a non-stock item (for example, &quot;Powder Coating Service&quot;).</li><li>Create the finished product as a stock item and tick <strong>Supply Raw Materials for Purchase</strong>, which marks it as a product made by a job worker from your materials.</li><li>Create a <a href="https://docs.frappe.io/erpnext/bill-of-materials">Bill of Materials</a> for the finished product listing the materials you will supply.</li><li>Create a warehouse for each job worker to hold the materials sent to them.</li><li>Optionally, create a Subcontracting BOM that links the service item to the finished product and its default BOM, so the right finished product is picked automatically when you order the service.</li></ul><h3>Purchase order and Subcontracting Order</h3><p>The job is ordered with a purchase order to the job worker with <strong>Is Subcontracted</strong> ticked. Each row carries the service item and its agreed rate, together with the <strong>Finished Good</strong> and <strong>Finished Good Qty</strong>. From the submitted purchase order, a Subcontracting Order is created; this can also be created automatically through Buying Settings.</p><p>The Subcontracting Order fills its supplied materials table from the BOM. For each material it shows the required quantity and, as the job progresses, the <strong>Supplied Qty</strong>, <strong>Consumed Qty</strong> and <strong>Returned Qty</strong>, so the order itself shows what has been sent, used and brought back. The order&#39;s status moves through stages such as Material Transferred, Partially Received and Completed.</p><h3>Sending materials</h3><p>From the Subcontracting Order, <strong>Transfer → Material to Supplier</strong> creates a <a href="https://docs.frappe.io/erpnext/stock-entry">Stock Entry</a> of type <strong>Send to Subcontractor</strong>. It moves the materials from your warehouse into the job worker&#39;s warehouse. The materials stay in your stock ledger and stock value, now shown against the job worker&#39;s location.</p><h3>Receiving finished goods</h3><p>When the finished goods arrive, a Subcontracting Receipt is created from the Subcontracting Order. It records:</p><ul><li>The <strong>Accepted Quantity</strong>, which goes into the accepted warehouse.</li><li>The <strong>Rejected Quantity</strong>, which goes into a separate <strong>Rejected Warehouse</strong>.</li><li>The materials consumed from the <strong>Job Worker Warehouse</strong>, in a consumed items table that can be checked and adjusted before submission.</li><li>Any scrap items defined in the BOM, using <strong>Get Scrap Items</strong>.</li><li>Any <strong>Additional Costs</strong>, such as transport, spread across the received items by quantity or amount.</li><li>The job worker&#39;s delivery note reference.</li></ul><p>When it is submitted, ERPNext books the finished goods into stock and reduces the materials at the job worker. Each received row shows the <strong>Raw Material Cost Per Qty</strong>, <strong>Service Cost Per Qty</strong> and <strong>Additional Cost Per Qty</strong>, which together make up the valuation rate of the finished product. This is the costing formula from section 8, calculated automatically.</p><h3>How consumption is calculated</h3><p>In <a href="https://docs.frappe.io/erpnext/buying-settings">Buying Settings</a>, the setting <strong>Backflush Raw Materials of Subcontract Based On</strong> decides how consumption is worked out on the receipt:</p><table class="has-labels"><thead><tr><th>Setting</th><th>How consumption is calculated</th><th>Suits</th></tr></thead><tbody><tr><td data-label="Setting">BOM</td><td data-label="How consumption is calculated">Materials are consumed according to the BOM for the quantity received</td><td data-label="Suits">Stable processes where actual use matches the BOM closely</td></tr><tr><td data-label="Setting">Material Transferred for Subcontract</td><td data-label="How consumption is calculated">Consumption is based on the materials actually transferred for the order</td><td data-label="Suits">Processes where actual use varies, or where you want consumption to follow what was really sent</td></tr></tbody></table><p>Related settings include an over-transfer allowance (how much more than the order needs may be sent) and an option to validate consumed quantities against the BOM.</p><h3>Returns</h3><ul><li>Unused materials are brought back from the Subcontracting Order with <strong>Return of Components</strong>, which creates a stock entry moving them from the job worker&#39;s warehouse back to your own and updates the order&#39;s returned quantity.</li><li>Finished goods sent back to the job worker are recorded as a return against the original Subcontracting Receipt.</li></ul><h3>Billing the service</h3><p>The job worker&#39;s invoice is recorded as a purchase invoice for the service against the subcontracting purchase order. A purchase receipt for the service can be made from the purchase order, or created automatically when the Subcontracting Receipt is submitted. The stock and its value are booked by the Subcontracting Receipt, not by the purchase receipt for the service.</p><h3>Reports to monitor</h3><ul><li><strong>Subcontracted Raw Materials To Be Transferred</strong>: materials still to be sent for open orders.</li><li><strong>Subcontracted Item To Be Received</strong>: finished goods still expected from job workers.</li><li><strong>Subcontract Order Summary</strong>: the progress of each order, including materials supplied and consumed.</li><li><strong><a href="https://docs.frappe.io/erpnext/stock-ledger">Stock Ledger</a></strong> and stock balance filtered by the job worker&#39;s warehouse: every movement in and out, and what is held today.</li></ul><p>The full process is described in the official <a href="https://docs.frappe.io/erpnext/subcontracting">ERPNext subcontracting documentation</a>.</p><h3>When you are the job worker</h3><p>The process above is for a business that sends its own materials out. If your business does job work for customers using materials they supply, those materials belong to the customer and need to be tracked differently. We cover that in <a href="track-consignment-stock-customer-owned-inventory.html">how to track consignment stock and customer-owned inventory</a>.</p><h2>12. Common Mistakes in Subcontracting</h2><div class="def-rows"><div class="def-row"><div><h3>1. Issuing materials as consumed when they are sent</h3></div><p>This removes them from stock before they are used and hides what the job worker holds.</p></div><div class="def-row"><div><h3>2. Booking the job worker&#39;s invoice as a general expense</h3></div><p>The service charge belongs in the cost of the finished product. Booked as an overhead, it makes the product look cheaper than it is.</p></div><div class="def-row"><div><h3>3. One shared location for all job workers</h3></div><p>When materials for several job workers sit in one location, no balance can be agreed with any of them.</p></div><div class="def-row"><div><h3>4. No BOM, or an outdated one</h3></div><p>Without a realistic BOM, there is no expected consumption to compare against, and excess wastage cannot be detected.</p></div><div class="def-row"><div><h3>5. Accepting deliveries without inspection</h3></div><p>Defects found weeks later are hard to charge back. Inspect and record rejections at the time of receipt.</p></div><div class="def-row"><div><h3>6. Leaving transport and handling costs out of the product cost</h3></div><p>Freight to and from the job worker is a direct cost of the job and should be included in the cost of the finished goods.</p></div><div class="def-row"><div><h3>7. Reconciling only at year end</h3></div><p>Differences found once a year are old, large and difficult to explain. Reconcile at the end of each job and at least monthly.</p></div></div><h2>13. Best Practices for Subcontracting Control</h2><div class="def-rows"><div class="def-row"><div><h3>1. Put the terms in writing</h3></div><p>Agree the rate, process loss tolerance, scrap ownership, rejection handling and delivery times before the first job.</p></div><div class="def-row"><div><h3>2. Use one order per job</h3></div><p>Link every transfer, receipt, return and invoice to the same subcontracting order, so the whole job can be reviewed in one place.</p></div><div class="def-row"><div><h3>3. Keep a separate location for each job worker</h3></div><p>This gives a live balance of your materials at each subcontractor.</p></div><div class="def-row"><div><h3>4. Keep the BOM realistic</h3></div><p>Review it when actual consumption is consistently different, and include normal process loss.</p></div><div class="def-row"><div><h3>5. Match the invoice to the receipt</h3></div><p>Pay the job worker for accepted quantities at the agreed rate, after rejections and any agreed charge-backs.</p></div><div class="def-row"><div><h3>6. Review open jobs every week</h3></div><p>Look at materials still to be sent, finished goods still to be received and materials that have been at a job worker for too long.</p></div><div class="def-row"><div><h3>7. Test the full cycle before go-live</h3></div><p>Run sample jobs through sending, partial receipt, rejection, return of unused material and invoicing, and check the stock balances and the cost of the finished product at each step.</p></div></div><h2>Bring Your Subcontracted Production Under Control</h2><p>Subcontracting helps manufacturers add capacity and skills without new machines. It works best when every material sent out is tracked, every finished unit received is costed with both its materials and its service charge, and every job is reconciled with the job worker.</p><p>ERPNext brings these steps together in one flow, from the purchase order to the Subcontracting Order, the transfer of materials, the Subcontracting Receipt and the invoice, so that stock at job workers and the true cost of subcontracted products are visible at any time.</p><p>Craft Interactive helps manufacturers in the UAE and the GCC map their production and subcontracting processes, implement ERPNext and configure it around the way their factories and job workers actually work.</p><p>Explore <a href="../industries/manufacturing.html">ERPNext for manufacturing</a>, see our guide to <a href="calculate-manufacturing-cost-per-unit-wastage-labour.html">calculating manufacturing cost per unit</a>, learn about our <a href="../erpnext/implementation.html">ERPNext implementation services</a>, or <a href="../contact.html">contact Craft Interactive</a> to discuss your subcontracting process.</p><h2>Further Reading and Official References</h2><ul><li><a href="https://docs.frappe.io/erpnext/subcontracting">ERPNext – Subcontracting</a></li><li><a href="https://docs.frappe.io/erpnext/buying-settings">ERPNext – Buying Settings</a></li><li><a href="https://docs.frappe.io/erpnext/bill-of-materials">ERPNext – Bill of Materials</a></li><li><a href="https://docs.frappe.io/erpnext/stock-entry">ERPNext – Stock Entry</a></li><li><a href="https://docs.frappe.io/erpnext/quality-inspection">ERPNext – Quality Inspection</a></li><li><a href="https://docs.frappe.io/erpnext/stock-ledger">ERPNext – Stock Ledger</a></li><li><a href="https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/">IFRS Foundation – IAS 2 Inventories</a></li></ul><p>ERPNext functionality may vary by version, installed applications and configuration. Validate the subcontracting workflow, valuation of finished goods and rejected items, accounting entries and reports with the implementation team and the organisation&#39;s accountant before go-live.</p>
+      
+    </article>
+  </section>
+
+  <section phx-r class="container-x gap-section">
+    <div phx-r id="talk" class="form-panel grid gap-10 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] scroll-mt-28">
+  <div>
+    <p class="eyebrow">Free consultation</p>
+    <h2 class="t-3 mt-3 max-w-[18ch]">Talk to a consultant</h2>
+    <p class="t-body mt-4 max-w-[34ch]">
+      A certified consultant calls you back within one business day.
+    </p>
+  </div>
+  <form action="https://craftinteractive.ae/leads" method="post" class="grid gap-3.5 sm:grid-cols-2">
+    <input type="hidden" name="_csrf_token" value="ak8qBhsPASsVIjAZGyciOw9dNUEdUQkC9-NMpFr_zFvwloKQe6P6qbeH">
+    <input type="hidden" name="lead[kind]" value="consultant">
+    <input type="hidden" name="lead[source_path]" value="/blog/manage-subcontracted-manufacturing-job-work">
+    <input type="hidden" name="t" value="SFMyNTY.g2gDYmsW72xuBgCyPpdRogFiAAFRgA.N36zqHfC3JuzHiU7VaxJtGv7xX22oNf3qJdFxzOHDkw">
+    <div class="hp-field" aria-hidden="true">
+      <label for="cp-website-url">Leave empty</label>
+      <input id="cp-website-url" type="text" name="website_url" tabindex="-1" autocomplete="off">
+    </div>
+    <div class="field">
+      <label for="cp-name">Full name</label>
+      <input id="cp-name" name="lead[name]" required autocomplete="name">
+    </div>
+    <div class="field">
+      <label for="cp-email">Work email</label>
+      <input id="cp-email" type="email" name="lead[email]" required autocomplete="email">
+    </div>
+    <div class="field">
+      <label for="cp-phone">Phone</label>
+      <input id="cp-phone" type="tel" name="lead[phone]" autocomplete="tel" placeholder="+971">
+    </div>
+    <div class="field">
+      <label for="cp-company">Company</label>
+      <input id="cp-company" name="lead[company]" autocomplete="organization">
+    </div>
+    <div class="sm:col-span-2 flex flex-wrap items-center gap-x-5 gap-y-3 mt-2">
+      <button type="submit" class="button-primary wpforms-submit">Request a call</button>
+      <p class="text-[13px] text-muted">
+        We only use your details to reply. <a href="../privacy.html" class="underline">Privacy</a>
+      </p>
+    </div>
+  </form>
+</div>
+  </section>
+
+  <section phx-r class="container-x gap-section">
+    
+<section phx-r class="faq-block">
+  <h2 class="t-2 text-center mx-auto max-w-[18ch]" data-rise>Frequently asked questions</h2>
+  <div class="faq mt-12" data-rise>
+    <details>
+      <summary>What is subcontracted manufacturing?</summary>
+      <div class="answer">Subcontracted manufacturing, or job work, is when a business supplies its own materials to another business and pays it to carry out a production step, such as coating, machining, stitching or packing. The job worker charges for the service, and the materials and the finished product remain the property of the business that sent them.</div>
+    </details><details>
+      <summary>Are materials sent to a job worker still part of our inventory?</summary>
+      <div class="answer">Yes. Materials sent to a job worker remain your stock until they are consumed in the finished product or returned. They should be tracked in a separate location for each job worker and included in stock valuation and the stock count.</div>
+    </details><details>
+      <summary>How do you calculate the cost of a subcontracted product?</summary>
+      <div class="answer">Add the cost of the materials consumed, the job worker's service charge and other direct costs of the job, such as transport. Divide the total by the number of accepted finished units received to get the cost per unit.</div>
+    </details><details>
+      <summary>How should wastage at the job worker be treated?</summary>
+      <div class="answer">Normal process loss that is expected and agreed should be reflected in the BOM and included in the cost of good units. Consumption above the agreed tolerance should be investigated and charged back or written off according to company policy. Under IAS 2, abnormal amounts of wasted materials are excluded from inventory cost and recognised as an expense.</div>
+    </details><details>
+      <summary>What happens to rejected goods from a job worker?</summary>
+      <div class="answer">Rejected units should be recorded separately at the time of receipt and kept in a separate location. They can then be returned to the job worker for rework, charged back, accepted at a lower value or written off, depending on the agreed terms.</div>
+    </details><details>
+      <summary>How often should we reconcile materials with job workers?</summary>
+      <div class="answer">At the end of each job and at least monthly. Compare materials sent with materials consumed, returned and still held, and ask the job worker to confirm the balance. Long-term job workers should also confirm their balance in writing at year end.</div>
+    </details><details>
+      <summary>Does ERPNext support subcontracting?</summary>
+      <div class="answer">Yes. ERPNext has a subcontracting process built on a purchase order marked Is Subcontracted, a Subcontracting Order, a Stock Entry of type Send to Subcontractor for materials, and a Subcontracting Receipt for the finished goods. Materials sent are held in a warehouse for the job worker until they are consumed or returned.</div>
+    </details><details>
+      <summary>What is a Subcontracting Order in ERPNext?</summary>
+      <div class="answer">It is the document that controls a subcontracting job. It is created from the subcontracting purchase order, lists the materials to be supplied from the BOM and shows how much of each has been supplied, consumed and returned.</div>
+    </details><details>
+      <summary>How does ERPNext value finished goods from a job worker?</summary>
+      <div class="answer">On the Subcontracting Receipt, ERPNext adds the cost of the raw materials consumed, the service cost from the order and any additional costs such as transport. Each received item shows these as Raw Material Cost Per Qty, Service Cost Per Qty and Additional Cost Per Qty.</div>
+    </details><details>
+      <summary>How does ERPNext decide how much material the job worker consumed?</summary>
+      <div class="answer">It depends on the Buying Settings option Backflush Raw Materials of Subcontract Based On. With BOM, consumption follows the BOM for the quantity received. With Material Transferred for Subcontract, consumption follows the materials actually transferred for the order. The consumed quantities can be checked on the receipt before it is submitted.</div>
+    </details><details>
+      <summary>How do we bring unused materials back from a job worker in ERPNext?</summary>
+      <div class="answer">Use Return of Components on the Subcontracting Order. It creates a stock entry that moves the unused materials from the job worker's warehouse back to your warehouse and updates the returned quantity on the order.</div>
+    </details><details>
+      <summary>Can Craft Interactive help set up subcontracting in ERPNext?</summary>
+      <div class="answer">Yes. Craft Interactive implements ERPNext for manufacturers in the UAE and the GCC, including BOMs, job worker warehouses, the subcontracting flow, costing and reports, and tests the full cycle with your own sample jobs before go-live.</div>
+    </details>
+  </div>
+</section>
+  </section>
+
+  <section phx-r class="container-x gap-section">
+
+    <div phx-r class="section-head " data-rise>
+  <div>
+    
+    <h2 class="t-2">More articles</h2>
+    
+  </div>
+  <div class="shrink-0">
+        <a phx-r href="../blog.html" class="button-soft has-arrow">View all</a>
+      </div>
+</div>
+
+        <div class="mt-12">
+          <div phx-r class="rows-hover">
+  <a href="manage-back-to-back-sales-purchase-orders-trading-company.html" class="link-row group !py-5">
+    <span class="flex items-center gap-5 min-w-0">
+      <span class="frame w-28 sm:w-40 aspect-[16/10] shrink-0 !rounded-[12px]">
+        <img phx-r src="../media/stock/warehouse-logistics-two-workers-hard-hats-tablet-container-1000.webp" srcset="media/stock/warehouse-logistics-two-workers-hard-hats-tablet-container-1000.webp 1000w, /media/stock/warehouse-logistics-two-workers-hard-hats-tablet-container.webp 2000w" sizes="160px" alt="Two workers in hard hats with a tablet at a container terminal" loading="lazy" decoding="async" class="is-stock ">
+
+      </span>
+      <span class="grid gap-1.5 min-w-0">
+        <span class="row-title line-clamp-2">How to Manage Back-to-Back Sales and Purchase Orders in a Trading Company</span>
+        <span class="row-text">
+          <span>
+            Industries · 
+          </span>
+          <span>
+            December 4, 2026
+          </span>
+        </span>
+      </span>
+    </span>
+    <span phx-r class="hero-arrow-right arrow size-5 shrink-0 hidden sm:block"></span>
+  </a><a href="manage-customer-credit-limits-multiple-branches.html" class="link-row group !py-5">
+    <span class="flex items-center gap-5 min-w-0">
+      <span class="frame w-28 sm:w-40 aspect-[16/10] shrink-0 !rounded-[12px]">
+        <img phx-r src="../media/stock/retail-pos-bright-modern-retail-store-display-tables-1000.webp" srcset="media/stock/retail-pos-bright-modern-retail-store-display-tables-1000.webp 1000w, /media/stock/retail-pos-bright-modern-retail-store-display-tables.webp 2000w" sizes="160px" alt="Bright modern retail store with display tables" loading="lazy" decoding="async" class="is-stock ">
+
+      </span>
+      <span class="grid gap-1.5 min-w-0">
+        <span class="row-title line-clamp-2">How to Manage Customer Credit Limits Across Multiple Branches</span>
+        <span class="row-text">
+          <span>
+            ERP guides · 
+          </span>
+          <span>
+            December 4, 2026
+          </span>
+        </span>
+      </span>
+    </span>
+    <span phx-r class="hero-arrow-right arrow size-5 shrink-0 hidden sm:block"></span>
+  </a><a href="calculate-manufacturing-cost-per-unit-wastage-labour.html" class="link-row group !py-5">
+    <span class="flex items-center gap-5 min-w-0">
+      <span class="frame w-28 sm:w-40 aspect-[16/10] shrink-0 !rounded-[12px]">
+        <img phx-r src="../media/stock/manufacturing-operator-cnc-machine-control-panel-1000.webp" srcset="media/stock/manufacturing-operator-cnc-machine-control-panel-1000.webp 1000w, /media/stock/manufacturing-operator-cnc-machine-control-panel.webp 2000w" sizes="160px" alt="Operator at a CNC machine control panel" loading="lazy" decoding="async" class="is-stock ">
+
+      </span>
+      <span class="grid gap-1.5 min-w-0">
+        <span class="row-title line-clamp-2">How to Calculate Manufacturing Cost Per Unit, Including Wastage and Labour</span>
+        <span class="row-text">
+          <span>
+            Industries · 
+          </span>
+          <span>
+            November 27, 2026
+          </span>
+        </span>
+      </span>
+    </span>
+    <span phx-r class="hero-arrow-right arrow size-5 shrink-0 hidden sm:block"></span>
+  </a><a href="manage-partial-deliveries-backorders-wholesale-distribution.html" class="link-row group !py-5">
+    <span class="flex items-center gap-5 min-w-0">
+      <span class="frame w-28 sm:w-40 aspect-[16/10] shrink-0 !rounded-[12px]">
+        <img phx-r src="../media/stock/warehouse-logistics-warehouse-interior-shelves-packaged-goods-1000.webp" srcset="media/stock/warehouse-logistics-warehouse-interior-shelves-packaged-goods-1000.webp 1000w, /media/stock/warehouse-logistics-warehouse-interior-shelves-packaged-goods.webp 2000w" sizes="160px" alt="Warehouse interior with shelves of packaged goods" loading="lazy" decoding="async" class="is-stock ">
+
+      </span>
+      <span class="grid gap-1.5 min-w-0">
+        <span class="row-title line-clamp-2">How to Manage Partial Deliveries and Backorders in Wholesale Distribution</span>
+        <span class="row-text">
+          <span>
+            Industries · 
+          </span>
+          <span>
+            November 25, 2026
+          </span>
+        </span>
+      </span>
+    </span>
+    <span phx-r class="hero-arrow-right arrow size-5 shrink-0 hidden sm:block"></span>
+  </a>
+</div>
+        </div>
+
+  </section>
+
+  
+  <section phx-r class="cta-wrap cta-v-center">
+  
+      <div class="container-x cta-close" data-rise>
+        <h2 class="t-1">See what your business looks like when every team works from one system</h2>
+        <p class="t-lede mt-7">A 45-minute ERPNext demo built around your own processes, run by a certified consultant.</p>
+        <div class="mt-10 flex flex-wrap justify-center gap-2">
+          <a href="../erpnext/demo.html" class="button-primary">Book an ERPNext demo</a>
+          <a href="../contact.html" class="button-soft has-arrow">
+            Talk to a consultant
+          </a>
+        </div>
+      </div>
+  
+</section>
+
+  </main>
+</div>
+<footer phx-r class="site-footer is-reveal">
+  <div class="container-x pt-20 lg:pt-20">
+    <div class="grid gap-14 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,2.2fr)]">
+      <div>
+        <a href="../index.html" class="logo-plate" aria-label="Craft Interactive home"><img phx-r src="../images/craft-logo.png" alt="Craft Interactive" width="226" height="43" class="logo w-auto select-none h-[22px]"></a>
+        <p class="foot-meta mt-6 max-w-[26ch] !text-[15px] leading-snug">
+          ERPNext Gold Partner in the UAE. Implementation, customisation, migration and support since 2017.
+        </p>
+        <ul class="mt-8 grid gap-2.5">
+          <li><a href="tel:+97145801123">+971 4 580 1123</a></li>
+          <li><a href="mailto:hello@craftinteractive.ae">hello@craftinteractive.ae</a></li>
+          <li>
+            <a href="https://wa.me/971562598881" rel="noopener" target="_blank">WhatsApp</a>
+          </li>
+        </ul>
+      </div>
+      <div class="grid gap-10 grid-cols-2 sm:grid-cols-3 lg:grid-cols-5">
+        <div>
+          <h3>ERPNext</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../erpnext.html">Overview</a></li><li><a href="../erpnext/implementation.html">Implementation</a></li><li><a href="../erpnext/customization.html">Customization</a></li><li><a href="../erpnext/migration.html">Migration</a></li><li><a href="../erpnext/hosting.html">Hosting</a></li><li><a href="../erpnext/health-check.html">Health check</a></li><li><a href="../erpnext/ai.html">AI for ERPNext</a></li><li><a href="../erpnext/pricing.html">Pricing</a></li>
+          </ul>
+        </div><div>
+          <h3>Industries</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../industries/trading.html">Trading</a></li><li><a href="../industries/manufacturing.html">Manufacturing</a></li><li><a href="../industries/construction.html">Construction</a></li><li><a href="../industries/healthcare.html">Healthcare</a></li><li><a href="../industries.html">All industries</a></li>
+          </ul>
+        </div><div>
+          <h3>Products</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../products/nexgpos.html">NexGPOS</a></li><li><a href="../products/one-system.html">ONE SYSTEM</a></li><li><a href="../products/properle.html">ProperLE</a></li><li><a href="../products/complyle.html">ComplyLE</a></li>
+          </ul>
+        </div><div>
+          <h3>Learn</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../learn.html">ERP Compass</a></li><li><a href="../learn/start5c9a.html">ERP essentials</a></li><li><a href="../learn/start46a8.html">Module tour</a></li><li><a href="../learn/start54bf.html">Requirements builder</a></li><li><a href="../erp-readiness.html">Readiness check</a></li><li><a href="../tools.html">Free tax tools</a></li>
+          </ul>
+        </div><div>
+          <h3>Company</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../about.html">About us</a></li><li><a href="../case-studies.html">Case studies</a></li><li><a href="../customers.html">Customers</a></li><li><a href="../careers.html">Careers</a></li><li><a href="../blog.html">Blog</a></li><li><a href="../locations.html">Locations</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="mt-12 grid gap-6 md:grid-cols-3 foot-meta leading-relaxed">
+      <p>
+        <b class="font-semibold text-white">Dubai</b><br>Office 204, Bin Khedia Building, Sheikh Rashid Road, Al Garhoud, Dubai, UAE
+      </p><p>
+        <b class="font-semibold text-white">Abu Dhabi</b><br>Office A33, Khalidiya Tower A, Abu Dhabi, UAE
+      </p><p>
+        <b class="font-semibold text-white">Kozhikode, India</b><br>F5-6, FCC Building, Mavoor Road, Arayedathpalam, Kozhikode 673 016, Kerala · +91 98464 99464
+      </p>
+    </div>
+    <div class="mt-10 flex flex-col md:flex-row gap-4 justify-between foot-meta">
+      <p>© 2026 Craft Interactive Technology LLC.</p>
+      <div class="flex flex-wrap gap-6">
+        <a href="../privacy.html">Privacy</a>
+        <a href="../credits.html">Photo credits</a>
+        <a href="https://www.linkedin.com/company/craft-interactive-technology" rel="noopener" target="_blank">LinkedIn</a>
+        <a href="https://www.facebook.com/craftinteractivetechnology/" rel="noopener" target="_blank">Facebook</a>
+      </div>
+    </div>
+  </div>
+  <p id="footer-wordmark" class="wordmark" aria-hidden="true" data-wordmark phx-update="ignore">
+    Craft Interactive
+  </p>
+</footer>
+<details phx-r class="wa-float">
+  <summary aria-label="Chat with us on WhatsApp">
+    <span class="wa-icon"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.04 3C8.86 3 3.02 8.83 3.02 16c0 2.3.6 4.53 1.74 6.5L3 29l6.68-1.74A13 13 0 0 0 16.04 29C23.2 29 29.05 23.17 29.05 16S23.2 3 16.04 3Zm0 23.8c-2 0-3.94-.53-5.64-1.54l-.4-.24-3.96 1.03 1.06-3.86-.26-.4a10.75 10.75 0 0 1-1.65-5.78c0-5.96 4.86-10.8 10.85-10.8 5.98 0 10.84 4.84 10.84 10.8 0 5.95-4.86 10.8-10.84 10.8Zm5.95-8.09c-.33-.16-1.93-.95-2.23-1.06-.3-.11-.52-.16-.73.16-.22.33-.84 1.06-1.03 1.27-.19.22-.38.25-.71.08-.33-.16-1.38-.5-2.63-1.62a9.86 9.86 0 0 1-1.82-2.26c-.19-.33-.02-.5.14-.67.15-.15.33-.38.49-.57.17-.19.22-.33.33-.54.11-.22.05-.41-.03-.57-.08-.16-.73-1.76-1-2.41-.27-.64-.54-.55-.73-.56h-.63c-.22 0-.57.08-.87.41-.3.33-1.14 1.11-1.14 2.71s1.17 3.15 1.33 3.36c.16.22 2.3 3.5 5.56 4.91.78.33 1.39.53 1.86.68.78.25 1.49.21 2.05.13.63-.09 1.93-.79 2.2-1.55.27-.76.27-1.41.19-1.55-.08-.13-.3-.22-.63-.38Z"></path></svg></span>
+  </summary>
+  <div class="wa-card" role="dialog" aria-label="Start a conversation on WhatsApp">
+    <div class="wa-card-head">
+      <b>Start a conversation</b>
+      <span>Hi! Click below to chat with us on WhatsApp.</span>
+    </div>
+    <a href="https://wa.me/971562598881" target="_blank" rel="noopener" class="wa-account">
+      <span class="wa-avatar"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.04 3C8.86 3 3.02 8.83 3.02 16c0 2.3.6 4.53 1.74 6.5L3 29l6.68-1.74A13 13 0 0 0 16.04 29C23.2 29 29.05 23.17 29.05 16S23.2 3 16.04 3Zm0 23.8c-2 0-3.94-.53-5.64-1.54l-.4-.24-3.96 1.03 1.06-3.86-.26-.4a10.75 10.75 0 0 1-1.65-5.78c0-5.96 4.86-10.8 10.85-10.8 5.98 0 10.84 4.84 10.84 10.8 0 5.95-4.86 10.8-10.84 10.8Zm5.95-8.09c-.33-.16-1.93-.95-2.23-1.06-.3-.11-.52-.16-.73.16-.22.33-.84 1.06-1.03 1.27-.19.22-.38.25-.71.08-.33-.16-1.38-.5-2.63-1.62a9.86 9.86 0 0 1-1.82-2.26c-.19-.33-.02-.5.14-.67.15-.15.33-.38.49-.57.17-.19.22-.33.33-.54.11-.22.05-.41-.03-.57-.08-.16-.73-1.76-1-2.41-.27-.64-.54-.55-.73-.56h-.63c-.22 0-.57.08-.87.41-.3.33-1.14 1.11-1.14 2.71s1.17 3.15 1.33 3.36c.16.22 2.3 3.5 5.56 4.91.78.33 1.39.53 1.86.68.78.25 1.49.21 2.05.13.63-.09 1.93-.79 2.2-1.55.27-.76.27-1.41.19-1.55-.08-.13-.3-.22-.63-.38Z"></path></svg></span>
+      <span class="grid">
+        <b>Craft Interactive</b>
+        <span>Sales &amp; Support · +971 56 259 8881</span>
+      </span>
+    </a>
+  </div>
+</details>
+<div phx-r id="flash-group" aria-live="polite">
+  
+  
+
+  <div phx-r id="client-error" phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;key&quot;:&quot;error&quot;},&quot;event&quot;:&quot;lv:clear-flash&quot;}],[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}]]" role="alert" class="toast toast-top toast-end z-50" hidden phx-connected="[[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}],[&quot;set_attr&quot;,{&quot;attr&quot;:[&quot;hidden&quot;,&quot;&quot;]}]]" phx-disconnected="[[&quot;show&quot;,{&quot;time&quot;:300,&quot;to&quot;:&quot;.phx-client-error #client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-out&quot;,&quot;duration-300&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;]]}],[&quot;remove_attr&quot;,{&quot;attr&quot;:&quot;hidden&quot;,&quot;to&quot;:&quot;.phx-client-error #client-error&quot;}]]">
+  <div class="alert w-80 sm:w-96 max-w-80 sm:max-w-96 text-wrap alert-error">
+    
+    <span phx-r class="hero-exclamation-circle size-5 shrink-0"></span>
+    <div>
+      <p class="font-semibold">We can&#39;t find the internet</p>
+      <p>
+    Attempting to reconnect
+    <span phx-r class="hero-arrow-path ml-1 size-3 motion-safe:animate-spin"></span>
+  </p>
+    </div>
+    <div class="flex-1"></div>
+    <button type="button" class="group self-start cursor-pointer" aria-label="close">
+      <span phx-r class="hero-x-mark size-5 opacity-40 group-hover:opacity-70"></span>
+    </button>
+  </div>
+</div>
+
+  <div phx-r id="server-error" phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;key&quot;:&quot;error&quot;},&quot;event&quot;:&quot;lv:clear-flash&quot;}],[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}]]" role="alert" class="toast toast-top toast-end z-50" hidden phx-connected="[[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}],[&quot;set_attr&quot;,{&quot;attr&quot;:[&quot;hidden&quot;,&quot;&quot;]}]]" phx-disconnected="[[&quot;show&quot;,{&quot;time&quot;:300,&quot;to&quot;:&quot;.phx-server-error #server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-out&quot;,&quot;duration-300&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;]]}],[&quot;remove_attr&quot;,{&quot;attr&quot;:&quot;hidden&quot;,&quot;to&quot;:&quot;.phx-server-error #server-error&quot;}]]">
+  <div class="alert w-80 sm:w-96 max-w-80 sm:max-w-96 text-wrap alert-error">
+    
+    <span phx-r class="hero-exclamation-circle size-5 shrink-0"></span>
+    <div>
+      <p class="font-semibold">Something went wrong!</p>
+      <p>
+    Attempting to reconnect
+    <span phx-r class="hero-arrow-path ml-1 size-3 motion-safe:animate-spin"></span>
+  </p>
+    </div>
+    <div class="flex-1"></div>
+    <button type="button" class="group self-start cursor-pointer" aria-label="close">
+      <span phx-r class="hero-x-mark size-5 opacity-40 group-hover:opacity-70"></span>
+    </button>
+  </div>
+</div>
+</div>
+  </body>
+
+<!-- Mirrored from craftinteractive.ae/blog/manage-subcontracted-manufacturing-job-work by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 07 Dec 2026 17:44:33 GMT -->
+</html>

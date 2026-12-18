@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html phx-r lang="en">
+  
+<!-- Mirrored from craftinteractive.ae/blog/dubai-e-invoicing by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 07 Dec 2026 17:45:16 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="csrf-token" content="Bwhccgo9ER0cHhUgGyc_HT5TXDYDVRUVTj89atbiszSNloVwT89Aofy_">
+    <script>
+      document.documentElement.classList.add("js")
+    </script>
+
+    <title>ERPNext Dubai E-Invoicing | ERPNext UAE &amp; GCC | ERP Software</title>
+    <meta name="description" content="ERPNext for Dubai e-invoicing with a practical checklist covering invoice data, VAT logic, ASP integration, testing, controls &amp; ownership. UAE">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="canonical" href="dubai-e-invoicing.html">
+    <meta property="og:locale" content="en_GB">
+    <meta property="og:site_name" content="Craft Interactive">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="ERPNext Dubai E-Invoicing | ERPNext UAE &amp; GCC | ERP Software">
+    <meta property="og:description" content="ERPNext for Dubai e-invoicing with a practical checklist covering invoice data, VAT logic, ASP integration, testing, controls &amp; ownership. UAE">
+    <meta property="og:url" content="https://craftinteractive.ae/blog/dubai-e-invoicing">
+    <meta property="og:image" content="https://craftinteractive.ae/wp-content/uploads/2026/09/01-erpnext-uae-e-invoicing-readiness-checklist.webp">
+    <meta property="article:published_time" content="2026-09-04T05:48:14Z">
+    <meta property="article:modified_time" content="2026-09-17T13:24:59Z">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@interactive_llc">
+    <meta name="ga4-id" content="G-YEJD1QXS1N">
+    <meta name="gtm-ids" content="GTM-WDVMHHL,GTM-KC745299">
+    <link rel="icon" href="../wp-content/uploads/2024/01/favicon.png" sizes="32x32">
+    <link rel="apple-touch-icon" href="../wp-content/uploads/2024/01/favicon.png">
+    <link rel="alternate" type="application/rss+xml" title="Craft Interactive blog" href="feed.xml">
+    <link rel="preload" href="../fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link phx-track-static rel="stylesheet" href="../assets/css/app-ed244cbe6f5b694e370d7f3688901a9024ad.css">
+    
+    <script defer phx-track-static type="text/javascript" src="../assets/js/app-3143a9c4241a40d0eb10b75fbce6d38624ad.js">
+    </script>
+    <script type="application/ld+json">
+{"@context":"https://schema.org","@id":"https://craftinteractive.ae/#organization","@type":"Organization","address":{"@type":"PostalAddress","addressCountry":"AE","addressLocality":"Dubai","streetAddress":"Office 204, Bin Khedia Building, Sheikh Rashid Road, Al Garhoud"},"email":"hello@craftinteractive.ae","legalName":"Craft Interactive Technology LLC","logo":"https://craftinteractive.ae/images/craft-logo.png","name":"Craft Interactive","sameAs":["https://www.linkedin.com/company/craft-interactive-technology","https://www.facebook.com/craftinteractivetechnology/"],"telephone":"+971 4 580 1123","url":"https://craftinteractive.ae/"}
+    </script>
+
+      <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://craftinteractive.ae/","name":"Home","position":1},{"@type":"ListItem","item":"https://craftinteractive.ae/blog","name":"Blog","position":2},{"@type":"ListItem","name":"E-Invoicing","position":3}]}
+      </script>
+
+      <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Organization","name":"Craft Interactive","url":"https://craftinteractive.ae/"},"dateModified":"2026-09-17T13:24:59Z","datePublished":"2026-09-04T05:48:14Z","description":"ERPNext for Dubai e-invoicing with a practical checklist covering invoice data, VAT logic, ASP integration, testing, controls & ownership. UAE","headline":"E-Invoicing","image":"https://craftinteractive.ae/wp-content/uploads/2026/09/01-erpnext-uae-e-invoicing-readiness-checklist.webp","mainEntityOfPage":"https://craftinteractive.ae/blog/dubai-e-invoicing","publisher":{"@id":"https://craftinteractive.ae/#organization"}}
+      </script>
+
+  </head>
+  <body class="site">
+    <a phx-r href="#main" class="skip-link">Skip to content</a>
+<div phx-r class="page-sheet">
+  <header phx-r class="site-header" id="site-header">
+  <div class="container-x bar">
+    <div class="left">
+      <a href="../index.html" class="shrink-0" aria-label="Craft Interactive home">
+        <img phx-r src="../images/craft-logo.png" alt="Craft Interactive" width="226" height="43" class="logo w-auto select-none h-[24px] lg:h-[27px]">
+      </a>
+      <nav class="main-nav hidden lg:flex " aria-label="Main">
+        <div class="nav-item">
+          <a href="../erpnext.html" class="nav-trigger ">
+            ERPNext
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">ERPNext</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-2">
+                  <a href="../erpnext.html" class="mega-link">
+                    <b>ERPNext overview</b>
+                    <span class="d">The open-source ERP we implement</span>
+                  </a><a href="../how-erpnext-works.html" class="mega-link">
+                    <b>How it works</b>
+                    <span class="d">Watch a company run itself, in 3D</span>
+                  </a><a href="../erpnext/implementation.html" class="mega-link">
+                    <b>Implementation</b>
+                    <span class="d">Discovery to go-live, run by certified consultants</span>
+                  </a><a href="../erpnext/customization.html" class="mega-link">
+                    <b>Customization</b>
+                    <span class="d">Workflows, reports and apps around your process</span>
+                  </a><a href="../erpnext/migration.html" class="mega-link">
+                    <b>Migration</b>
+                    <span class="d">Move from Tally, QuickBooks, SAP or spreadsheets</span>
+                  </a><a href="../erpnext/hosting.html" class="mega-link">
+                    <b>Hosting</b>
+                    <span class="d">Managed cloud with backups and monitoring</span>
+                  </a><a href="../erpnext/health-check.html" class="mega-link">
+                    <b>Health check</b>
+                    <span class="d">A written review of the ERPNext you already have</span>
+                  </a><a href="../erpnext/ai.html" class="mega-link">
+                    <b>AI for ERPNext</b>
+                    <span class="d">Documents read into entries, questions in plain words</span>
+                  </a><a href="../erpnext/pricing.html" class="mega-link">
+                    <b>Pricing</b>
+                    <span class="d">What an ERPNext project really costs</span>
+                  </a><a href="../erpnext/why-erpnext.html" class="mega-link">
+                    <b>Why ERPNext</b>
+                    <span class="d">How it compares with other ERP systems</span>
+                  </a>
+                </div>
+                <a phx-r href="../erpnext/demo.html" class="mega-feature">
+  <span>
+    <b>Book an ERPNext demo</b>
+    <span>A live walkthrough built around your business</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../industries.html" class="nav-trigger ">
+            Industries
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Industries</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-3">
+                  <a href="../industries/trading.html" class="mega-link">
+                    <b>Trading</b>
+                    
+                  </a><a href="../industries/distribution.html" class="mega-link">
+                    <b>Distribution</b>
+                    
+                  </a><a href="../industries/wholesale-retail.html" class="mega-link">
+                    <b>Wholesale &amp; retail</b>
+                    
+                  </a><a href="../industries/manufacturing.html" class="mega-link">
+                    <b>Manufacturing</b>
+                    
+                  </a><a href="../industries/construction.html" class="mega-link">
+                    <b>Construction</b>
+                    
+                  </a><a href="../industries/engineering.html" class="mega-link">
+                    <b>Engineering</b>
+                    
+                  </a><a href="../industries/oil-gas.html" class="mega-link">
+                    <b>Oil &amp; gas</b>
+                    
+                  </a><a href="../industries/energy-electrical.html" class="mega-link">
+                    <b>Energy &amp; electrical</b>
+                    
+                  </a><a href="../industries/healthcare.html" class="mega-link">
+                    <b>Healthcare</b>
+                    
+                  </a><a href="../industries/food.html" class="mega-link">
+                    <b>Food</b>
+                    
+                  </a><a href="../industries/bakery.html" class="mega-link">
+                    <b>Bakery</b>
+                    
+                  </a><a href="../industries/fmcg.html" class="mega-link">
+                    <b>FMCG</b>
+                    
+                  </a><a href="../industries/facilities-management.html" class="mega-link">
+                    <b>Facilities management</b>
+                    
+                  </a><a href="../industries/education.html" class="mega-link">
+                    <b>Education</b>
+                    
+                  </a><a href="../industries/financial-services.html" class="mega-link">
+                    <b>Financial services</b>
+                    
+                  </a><a href="../industries/fintech.html" class="mega-link">
+                    <b>Fintech</b>
+                    
+                  </a><a href="../industries/accounting-firms.html" class="mega-link">
+                    <b>Accounting firms</b>
+                    
+                  </a><a href="../industries.html" class="mega-link">
+                    <b>All industries</b>
+                    
+                  </a>
+                </div>
+                <a phx-r href="../industries.html" class="mega-feature">
+  <span>
+    <b>17 industries</b>
+    <span>ERP shaped around how your sector works</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../products.html" class="nav-trigger ">
+            Products
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Products</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-1">
+                  <a href="../products/nexgpos.html" class="mega-link">
+                    <b>NexGPOS</b>
+                    <span class="d">Point of sale for UAE retail</span>
+                  </a><a href="../products/one-system.html" class="mega-link">
+                    <b>ONE SYSTEM</b>
+                    <span class="d">ERP for startups and SMEs</span>
+                  </a><a href="../products/properle.html" class="mega-link">
+                    <b>ProperLE</b>
+                    <span class="d">Property and lease management</span>
+                  </a><a href="../products/complyle.html" class="mega-link">
+                    <b>ComplyLE</b>
+                    <span class="d">UAE VAT, corporate tax, e-invoicing and WPS</span>
+                  </a>
+                </div>
+                <a phx-r href="../products.html" class="mega-feature">
+  <span>
+    <b>Our own products</b>
+    <span>POS, property and SME software on ERPNext</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../learn.html" class="nav-trigger ">
+            Learn
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Learn</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-2">
+                  <a href="../learn.html" class="mega-link">
+                    <b>ERP Compass</b>
+                    <span class="d">Free interactive guides for planning your ERP</span>
+                  </a><a href="../learn/start5c9a.html" class="mega-link">
+                    <b>ERP essentials</b>
+                    <span class="d">Why one system changes how a business runs</span>
+                  </a><a href="../learn/start858d.html" class="mega-link">
+                    <b>Why open-source ERPNext</b>
+                    <span class="d">No licence fees, no lock-in</span>
+                  </a><a href="../processes.html" class="mega-link">
+                    <b>Process maps</b>
+                    <span class="d">Every business process, step by step, by industry</span>
+                  </a><a href="../learn/start46a8.html" class="mega-link">
+                    <b>ERPNext module tour</b>
+                    <span class="d">Every module, with a scenario quiz</span>
+                  </a><a href="../learn/start54bf.html" class="mega-link">
+                    <b>Requirements builder</b>
+                    <span class="d">A phased ERP plan for your business</span>
+                  </a><a href="../erp-readiness.html" class="mega-link">
+                    <b>Readiness check</b>
+                    <span class="d">Eight questions, a score and advice</span>
+                  </a><a href="../tools.html" class="mega-link">
+                    <b>Free tax tools</b>
+                    <span class="d">VAT, corporate tax and e-invoicing, checked for the UAE</span>
+                  </a><a href="../erp-guides.html" class="mega-link">
+                    <b>ERP software guides</b>
+                    <span class="d">Choosing ERP and accounting software in the UAE</span>
+                  </a><a href="../blog.html" class="mega-link">
+                    <b>Blog</b>
+                    <span class="d">Guides and ERP insights</span>
+                  </a>
+                </div>
+                <a phx-r href="../learn.html" class="mega-feature">
+  <span>
+    <b>ERP Compass</b>
+    <span>Free guides, quizzes and certificates</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../about.html" class="nav-trigger ">
+            Company
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Company</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-2">
+                  <a href="../about.html" class="mega-link">
+                    <b>About us</b>
+                    <span class="d">Who we are and how we work</span>
+                  </a><a href="../partners/erpnext-gold-partner.html" class="mega-link">
+                    <b>Gold partner</b>
+                    <span class="d">Our ERPNext partnership</span>
+                  </a><a href="../case-studies.html" class="mega-link">
+                    <b>Case studies</b>
+                    <span class="d">Projects we have delivered</span>
+                  </a><a href="../customers.html" class="mega-link">
+                    <b>Customers</b>
+                    <span class="d">Companies running on our ERP</span>
+                  </a><a href="../locations.html" class="mega-link">
+                    <b>Locations</b>
+                    <span class="d">Dubai, Abu Dhabi, Oman, KSA and more</span>
+                  </a><a href="../careers.html" class="mega-link">
+                    <b>Careers</b>
+                    <span class="d">Join the team</span>
+                  </a><a href="../resources.html" class="mega-link">
+                    <b>Resources</b>
+                    <span class="d">Learn ERPNext</span>
+                  </a>
+                </div>
+                <a phx-r href="../about.html" class="mega-feature">
+  <span>
+    <b>About Craft</b>
+    <span>ERPNext Gold Partner since 2017</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </div>
+    <div class="hidden lg:flex items-center gap-2">
+      <a href="../search.html" class="nav-search" id="nav-search-button" data-search-open aria-label="Search the site" title="Search the site" aria-controls="site-search" aria-expanded="false">
+        <span phx-r class="hero-magnifying-glass size-[21px]"></span>
+      </a>
+      <a href="../contact.html" class="nav-trigger ">
+        Contact
+      </a>
+      <a href="../erpnext/demo.html" class="button-primary button-sm">Book a demo</a>
+    </div>
+    <a href="../search.html" class="nav-search lg:hidden ml-auto" id="nav-search-button-mobile" data-search-open aria-label="Search the site" aria-controls="site-search" aria-expanded="false">
+      <span phx-r class="hero-magnifying-glass size-6"></span>
+    </a>
+    <details class="mobile-nav lg:hidden">
+      <summary class="p-2 -mr-2 cursor-pointer" aria-label="Menu">
+        <span phx-r class="hero-bars-2 ic-open size-6 text-ink"></span>
+        <span phx-r class="hero-x-mark ic-close size-6 text-ink"></span>
+      </summary>
+      <div class="mobile-panel fixed inset-x-0 top-[72px] bottom-0 bg-white overflow-y-auto">
+        <div class="container-x pb-10">
+          <div class="mobile-search" id="mobile-search" data-site-search phx-update="ignore" data-text-empty="Nothing found for" data-text-hint="Try another word, or" data-text-ask="ask us" data-text-all="See all results">
+            <form phx-r action="https://craftinteractive.ae/search" method="get" role="search" class="search-box">
+  <span phx-r class="hero-magnifying-glass size-5 shrink-0 text-muted"></span>
+  <label for="mobile-search-input" class="sr-only">Search the site</label>
+  <input id="mobile-search-input" type="search" name="q" data-search-input placeholder="Search the site" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="mobile-search-results">
+  
+</form>
+<div phx-r class="search-results" id="mobile-search-results" role="listbox" data-search-results></div>
+          </div>
+          <details class="mobile-group">
+            <summary>ERPNext</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../erpnext.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERPNext overview
+              </a><a href="../how-erpnext-works.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                How it works
+              </a><a href="../erpnext/implementation.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Implementation
+              </a><a href="../erpnext/customization.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Customization
+              </a><a href="../erpnext/migration.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Migration
+              </a><a href="../erpnext/hosting.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Hosting
+              </a><a href="../erpnext/health-check.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Health check
+              </a><a href="../erpnext/ai.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                AI for ERPNext
+              </a><a href="../erpnext/pricing.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Pricing
+              </a><a href="../erpnext/why-erpnext.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Why ERPNext
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Industries</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../industries/trading.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Trading
+              </a><a href="../industries/distribution.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Distribution
+              </a><a href="../industries/wholesale-retail.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Wholesale &amp; retail
+              </a><a href="../industries/manufacturing.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Manufacturing
+              </a><a href="../industries/construction.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Construction
+              </a><a href="../industries/engineering.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Engineering
+              </a><a href="../industries/oil-gas.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Oil &amp; gas
+              </a><a href="../industries/energy-electrical.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Energy &amp; electrical
+              </a><a href="../industries/healthcare.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Healthcare
+              </a><a href="../industries/food.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Food
+              </a><a href="../industries/bakery.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Bakery
+              </a><a href="../industries/fmcg.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                FMCG
+              </a><a href="../industries/facilities-management.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Facilities management
+              </a><a href="../industries/education.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Education
+              </a><a href="../industries/financial-services.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Financial services
+              </a><a href="../industries/fintech.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Fintech
+              </a><a href="../industries/accounting-firms.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Accounting firms
+              </a><a href="../industries.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                All industries
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Products</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../products/nexgpos.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                NexGPOS
+              </a><a href="../products/one-system.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ONE SYSTEM
+              </a><a href="../products/properle.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ProperLE
+              </a><a href="../products/complyle.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ComplyLE
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Learn</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../learn.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERP Compass
+              </a><a href="../learn/start5c9a.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERP essentials
+              </a><a href="../learn/start858d.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Why open-source ERPNext
+              </a><a href="../processes.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Process maps
+              </a><a href="../learn/start46a8.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERPNext module tour
+              </a><a href="../learn/start54bf.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Requirements builder
+              </a><a href="../erp-readiness.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Readiness check
+              </a><a href="../tools.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Free tax tools
+              </a><a href="../erp-guides.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERP software guides
+              </a><a href="../blog.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Blog
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Company</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../about.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                About us
+              </a><a href="../partners/erpnext-gold-partner.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Gold partner
+              </a><a href="../case-studies.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Case studies
+              </a><a href="../customers.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Customers
+              </a><a href="../locations.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Locations
+              </a><a href="../careers.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Careers
+              </a><a href="../resources.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Resources
+              </a>
+            </div>
+          </details>
+          <div class="grid gap-3 pt-8">
+            <a href="../erpnext/demo.html" class="button-primary">Book a demo</a>
+            <a href="../contact.html" class="button-soft">Contact us</a>
+            <p class="flex justify-center gap-6 pt-3 text-[15px] font-semibold">
+              <a href="tel:+97145801123">Call us</a>
+              <a href="https://wa.me/971562598881" rel="noopener" target="_blank">WhatsApp</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </details>
+  </div>
+  <div class="search-panel" id="site-search" data-site-search data-search-panel phx-update="ignore" data-text-empty="Nothing found for" data-text-hint="Try another word, or" data-text-ask="ask us" data-text-all="See all results" role="dialog" aria-label="Search the site">
+    <div class="container-mid">
+      <form phx-r action="https://craftinteractive.ae/search" method="get" role="search" class="search-box">
+  <span phx-r class="hero-magnifying-glass size-5 shrink-0 text-muted"></span>
+  <label for="site-search-input" class="sr-only">Search the site</label>
+  <input id="site-search-input" type="search" name="q" data-search-input placeholder="Search ERPNext features, industries, guides…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="site-search-results">
+  <button type="button" class="search-close" data-search-close>
+    <kbd>Esc</kbd><span class="sr-only">Close search</span>
+  </button>
+</form>
+<div phx-r class="search-results" id="site-search-results" role="listbox" data-search-results></div>
+      <div class="search-popular" data-search-popular>
+        <span>Popular:</span>
+        <a href="../search81eb.html?q=VAT" data-search-term="VAT">
+          VAT
+        </a><a href="../search7f4f.html?q=Payroll" data-search-term="Payroll">
+          Payroll
+        </a><a href="../search7156.html?q=Manufacturing" data-search-term="Manufacturing">
+          Manufacturing
+        </a><a href="../search7da5.html?q=Inventory" data-search-term="Inventory">
+          Inventory
+        </a><a href="../search1893.html?q=CRM" data-search-term="CRM">
+          CRM
+        </a><a href="../search5258.html?q=E-invoicing" data-search-term="E-invoicing">
+          E-invoicing
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+  <main id="main">
+    
+
+  <section phx-r class="site-hero !pb-14 lg:!pb-20 art-v-center">
+    <div class="container-x text-center grid justify-items-center">
+      <nav aria-label="Breadcrumb" class="crumbs">
+        <a href="../blog.html">Blog</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page" class="truncate max-w-[52vw] sm:max-w-[32ch]">E-Invoicing</span>
+      </nav>
+      <h1 data-title-reveal class="mt-8 lg:mt-10 t-hero max-w-[18ch] mx-auto">
+        E-Invoicing
+      </h1>
+      <p class="mt-8 t-small flex flex-wrap gap-x-2 gap-y-1 justify-center">
+        <span class="tabular-nums">4 September 2026</span>
+        <span aria-hidden="true">·</span>
+        <span>9 min read</span>
+      </p>
+      
+    </div>
+  </section>
+
+  <section phx-r class="container-x">
+    <div class="grid justify-items-center" data-after-title>
+      <div phx-r class="frame w-full max-w-[1045px] aspect-[21/9] max-md:aspect-[4/3]">
+  <img phx-r src="../media/stock/tax-einvoicing-printed-receipt-desk-warm-light-1000.webp" srcset="media/stock/tax-einvoicing-printed-receipt-desk-warm-light-1000.webp 1000w, /media/stock/tax-einvoicing-printed-receipt-desk-warm-light.webp 2000w" sizes="(min-width: 1100px) 1045px, 100vw" alt="Printed receipt on a desk in warm light" loading="eager" decoding="async" class="is-stock ">
+
+</div>
+    </div>
+    <article class="prose-craft min-w-0 mt-16 lg:mt-24">
+      <p class="kicker">UAE E-Invoicing · ERPNext Readiness</p><p>The invoice is changing. <em>Is your ERPNext ready?</em></p><p>A compliant eInvoice is not a polished PDF. It is structured, validated data that must move reliably from ERPNext to an Accredited Service Provider and through the UAE reporting framework. The businesses that prepare early will make that change calmly; the rest may discover their data gaps during go-live.</p><p class="btn-row"><a class="btn" href="../contact.html">Request a Readiness Review</a><a class="btn" href="#craft-support">See How We Support</a></p><p class="run-in"><strong>Dates to Keep Visible</strong></p><p><strong>30</strong> October 2026ASP appointment deadline for persons with annual revenue of at least AED 50 million  </p><p><strong>01</strong> January 2027Mandatory implementation date for this group  </p><p><strong>31</strong> March 2027ASP appointment deadline for persons below AED 50 million  </p><p><strong>01</strong> July 2027Mandatory implementation date for this group  </p><p class="kv"><strong>Craft Interactive</strong>Official Frappe Gold Partner · Maturity Level 5 </p><p class="kv"><strong><strong>400+</strong></strong>ERPNext implementations </p><p class="kv"><strong><strong>Since 2017</strong></strong>Delivering ERP solutions </p><p class="kv"><strong><strong>100+</strong></strong>ERP and technology professionals </p><p class="kv"><strong><strong>GCC + Global</strong></strong>Regional understanding, worldwide delivery </p><p class="kicker">Why Craft Interactive</p><h2 id="craft-support">Compliance technology needs more than developers.</h2><p>It needs people who understand the transaction, the accounting consequence, the operational pressure and the system carrying the data. Craft Interactive brings those perspectives together under one accountable delivery team.</p><p class="kv"><strong>Official Frappe Gold Partner</strong>Maturity Level 5 · Verifiable through Frappe’s partner ecosystem </p><p class="kv"><strong>400+</strong>Proven Delivery </p><p class="run-in"><strong>ERPNext implementation experience</strong></p><p>Experience across different industries, operating models and levels of complexity helps the team recognize risks early and design around real business use.</p><p class="kv"><strong>100+</strong>One Team </p><p class="run-in"><strong>Business and technology professionals</strong></p><p>Business analysts, solution architects, developers, consultants and support professionals work together instead of handing the project across disconnected vendors.</p><p class="kv"><strong>2017</strong>Continuity </p><p class="run-in"><strong>Long-term ERP focus</strong></p><p>Years of implementation and support experience provide continuity beyond configuration and go-live.</p><p class="kv"><strong>CA</strong>Finance Aware </p><p class="run-in"><strong>Practical financial understanding</strong></p><p>Chartered Accountants and experienced managers contribute accounting, control and reconciliation knowledge to solution decisions.</p><p class="kv"><strong>360°</strong>Full Lifecycle </p><p class="run-in"><strong>One partner from discovery to support</strong></p><p>Assessment, implementation, customization, integration, migration, testing, training and long-term improvement stay connected.</p><p class="kv"><strong>GCC</strong>Local + Global </p><p class="run-in"><strong>Regional context with wider delivery reach</strong></p><p>UAE and GCC operating knowledge is backed by the capacity to support organizations and teams across international locations.</p><p class="kicker">Our E-Invoicing Support</p><h2>From “Are we ready?” to a controlled go-live.</h2><p class="lede">We work alongside finance, tax, technology and ASP teams. The goal is not merely to make invoices move—it is to make the process understandable, supportable and auditable.</p><div class="def-rows"><div class="def-row"><div><h3>Readiness &amp; Gap Assessment</h3></div><p>Review entities, transactions, ERPNext versions, custom apps, data, tax logic, controls and current invoice workflows.</p></div><div class="def-row"><div><h3>ASP Evaluation &amp; EmaraTax Onboarding Support</h3></div><p>Translate business and technical needs into selection criteria and coordinate the business-led onboarding process.</p></div><div class="def-row"><div><h3>ERPNext–ASP Integration</h3></div><p>Configure secure data exchange, status handling, identifiers, controlled retries, error visibility and reconciliation.</p></div><div class="def-row"><div><h3>Custom Solution Development</h3></div><p>Build approved fields, mappings, validation rules, workflows, dashboards, alerts and exception queues where standard configuration is not enough.</p></div><div class="def-row"><div><h3>Data Cleanup &amp; Compliance Configuration</h3></div><p>Standardize masters and tax-sensitive data, then introduce controls that stop incomplete or inconsistent records from returning.</p></div><div class="def-row"><div><h3>Testing, Training &amp; Ongoing Support</h3></div><p>Run end-to-end scenarios, support acceptance and reconciliation, train users and provide post-go-live monitoring and issue resolution.</p></div></div><p>ERPNext<br/>Business Data </p><p>Selected ASP<br/>Exchange &amp; Reporting </p><p>UAE Framework<br/>FTA Tax Data Status </p><div class="answer"><p><strong>Important responsibility point</strong>Craft Interactive prepares and integrates ERPNext and supports the related onboarding process. The Accredited Service Provider exchanges the eInvoice and reports the required tax data under the UAE model. Craft Interactive does not replace the ASP or professional tax advice.</p></div><p class="kicker">What Really Changes</p><h2>Your invoice will be read by systems before it is read by people.</h2><p>Most businesses already create invoices in ERPNext, email a PDF and keep the accounting entry. That process may look digital, but it is not the same as electronic invoicing under the UAE framework.</p><p>An eInvoice carries structured information: the legal identities of seller and buyer, document references, item details, units, amounts, VAT categories, adjustments and totals. Each value needs a dependable source inside ERPNext. If a tax number exists only in a note, a unit of measure varies between branches or a credit note cannot be linked to its original invoice, the weakness becomes visible as soon as systems begin validating the data.</p><p>This is why e-invoicing should be treated as a finance and operations project supported by technology—not simply as an API task.</p><p>A successful connection proves that data can travel. A successful implementation proves that the data is complete, tax-correct, traceable and recoverable when something fails.</p><p>Our practical test for ERPNext e-invoicing readiness </p><ol class="flow"><li><p><strong>01</strong><strong>ERPNext Creates</strong>Validated invoice data originates from the approved transaction. </p></li><li><p><strong>02</strong><strong>ASP Validates</strong>The selected provider receives and validates the structured data. </p></li><li><p><strong>03</strong><strong>Invoice Travels</strong>The eInvoice moves through the accredited exchange network. </p></li><li><p><strong>04</strong><strong>Tax Data Reports</strong>The ASP reports the required tax data under the UAE model. </p></li><li><p><strong>05</strong><strong>Status Returns</strong>ERPNext records responses, exceptions and the audit trail. </p></li></ol><p class="kicker">The Readiness Work</p><h2>Seven decisions to make before integration testing.</h2><p class="lede">The technical connection is only one workstream. The stronger plan starts with scope, data and ownership, then builds the integration around an agreed business process.</p><div class="answer"><p><strong>Quick answer</strong>Prepare the ERP and the organisation together. Clean records without changing the process and the problems return. Build an API without finance ownership and exceptions remain unresolved.</p></div><div class="def-rows"><div class="def-row"><div><h3>Confirm scope and ownership</h3></div><p>Map legal entities, branches, document types, invoice sources and deadlines. Name the finance owner, tax reviewer, ERP owner, integration contact and ASP contact.</p></div><div class="def-row"><div><h3>Clean the records behind the invoice</h3></div><p>Review company, customer, supplier, address, item, UOM, currency and tax records. Resolve duplicates and prevent incomplete data from returning.</p></div><div class="def-row"><div><h3>Agree VAT and document logic</h3></div><p>Document standard-rated, zero-rated, exempt, reverse-charge and out-of-scope treatment, including discounts, advances, returns and credit notes.</p></div><div class="def-row"><div><h3>Map every required value</h3></div><p>Identify the ERPNext source field, transformation, validation, owner and fallback for each mandatory data point. Do not depend on print-format text.</p></div><div class="def-row"><div><h3>Design the ASP connection</h3></div><p>Agree authentication, submission, identifiers, responses, retries, timeouts and reconciliation. Decide exactly where external statuses appear in ERPNext.</p></div><div class="def-row"><div><h3>Test the awkward cases</h3></div><p>Include cancellations, rejected documents, duplicate submissions, foreign currency, connection failures and corrections—not only a perfect sales invoice.</p></div><div class="def-row"><div><h3>Prepare the operating routine</h3></div><p>Define dashboards, daily checks, exception SLAs, change control and support ownership so finance can explain what happened to every invoice.</p></div></div><p class="kicker">Inside ERPNext</p><h2>Six places where invoice quality is won—or lost.</h2><p class="lede">The visible invoice is the last step. Compliance depends on the quality of the connected records and rules beneath it.</p><ul class="chips"><li>Identity </li><li><strong>Company &amp; Branches</strong></li><li>Legal name, TIN or TRN details, registered address, branch identity and approved document numbering. </li></ul><ul class="chips"><li>Customer </li><li><strong>Buyer Master Data</strong></li><li>Legal name, tax status, identifiers, billing address, country and duplicate prevention. </li></ul><ul class="chips"><li>Supply </li><li><strong>Items, Services &amp; UOM</strong></li><li>Consistent codes, descriptions, units, quantities, classifications and item-level tax treatment. </li></ul><ul class="chips"><li>Tax </li><li><strong>Templates &amp; Rules</strong></li><li>Approved VAT category, rate, taxable basis, exemption reason, rounding and line-to-total reconciliation. </li></ul><ul class="chips"><li>Lifecycle </li><li><strong>Invoices &amp; Credit Notes</strong></li><li>Document references, returns, advances, allowances, charges and a dependable link to the original transaction. </li></ul><ul class="chips"><li>Control </li><li><strong>Integration &amp; Exceptions</strong></li><li>Submission IDs, response status, timestamps, rejection reasons, retry history, permissions and audit logs. </li></ul><p class="kicker">Prove the Whole Lifecycle</p><h2>One accepted invoice is not enough.</h2><p class="lede">Acceptance testing should reflect the transactions your people actually handle. Every scenario needs an expected result, retained evidence and a named business owner.</p><p class="kv"><strong>Domestic Sale</strong>Identity, lines, VAT, totals, submission and receipt agree. </p><p class="kv"><strong>Zero-Rated / Exempt</strong>Category, reason and supporting treatment are carried correctly. </p><p class="kv"><strong>Foreign Currency</strong>Currency, rates, taxable values and ledger entries reconcile. </p><p class="kv"><strong>Discount / Charge</strong>Adjustments produce the approved taxable basis and totals. </p><p class="kv"><strong>Return / Credit Note</strong>The adjustment links reliably to the original invoice. </p><p class="kv"><strong>ASP Rejection</strong>The reason is visible, owned, corrected and resubmitted once. </p><p class="kv"><strong>Network Failure</strong>Retries are controlled and duplicate submission is prevented. </p><p class="kv"><strong>Month-End</strong>ERP, ASP, tax status and ledger totals can be explained. </p><h3>Management Readiness Score</h3><p>Score each area from 0 to 3: not started, understood, configured, or tested and signed off.</p><div class="card"><p><strong>01</strong>Scope &amp; Ownership </p><p><strong>02</strong>Master Data </p><p><strong>03</strong>Tax Rules </p><p><strong>04</strong>Field Mapping </p><p><strong>05</strong>ASP Integration </p><p><strong>06</strong>Testing </p><p><strong>07</strong>Exceptions </p><p><strong>08</strong>Support </p></div><p><strong>Ask one more question:</strong> can the team show a failed transaction that was corrected, resubmitted and reconciled successfully?</p><p class="kicker">Prepare Before the Deadline Becomes the Project Plan</p><h2>Make ERPNext ready for structured e-invoicing.</h2><p>Begin with the transactions your business actually uses. We can help assess the gaps, prepare the data, define the ASP integration, build necessary custom solutions and guide testing through to a controlled go-live.</p><p class="btn-row"><a class="btn" href="../contact.html">Request a Readiness Review</a><a class="btn" href="../erpnext/demo.html">Book an ERPNext Demo</a></p><p class="kicker">Clear Answers</p><h2 id="faq">Frequently asked questions</h2><details><summary>Is a PDF invoice considered an eInvoice in the UAE?</summary><p>No. The UAE Ministry of Finance defines an eInvoice as structured invoice data and states that PDFs, Word documents, images, scans and emails are not eInvoices.</p></details><details><summary>Can ERPNext be prepared for UAE e-invoicing?</summary><p>Yes. ERPNext provides the accounting, invoice, master-data and API foundation. Readiness still depends on correct configuration, structured data mapping, ASP integration, end-to-end testing and operational controls.</p></details><details><summary>Does ERPNext connect directly to the FTA?</summary><p>Under the UAE model, the business connects its ERP or accounting system to its selected Accredited Service Provider. The ASP handles invoice exchange and reports the required tax data under the UAE framework.</p></details><details><summary>How can Craft Interactive support the project?</summary><p>Craft Interactive can assess ERPNext readiness, support ASP evaluation and EmaraTax onboarding, integrate ERPNext with the selected ASP, configure data and tax controls, develop custom workflows and dashboards, conduct testing, train users and provide ongoing technical support.</p></details><details><summary>Should we select an ASP before cleaning ERPNext data?</summary><p>ASP evaluation and ERPNext data preparation can run in parallel. Data cleanup and tax-rule review should not wait because integration testing depends on complete and consistently structured records.</p></details><details><summary>Does this article replace tax or legal advice?</summary><p>No. This is an operational ERP readiness guide. Applicability, tax treatment, deadlines and legal obligations should be confirmed through current official guidance and qualified professional advice.</p></details><h3>Primary References</h3><ul><li><a href="https://mof.gov.ae/en/about-us/initiatives/einvoicing/" target="_blank" rel="noopener">UAE Ministry of Finance: eInvoicing initiative, guidance and legislation</a></li><li><a href="https://mof.gov.ae/en/news/ministry-of-finance-announces-targeted-amendments-to-einvoicing-system-decisions/" target="_blank" rel="noopener">UAE Ministry of Finance: 2026 amendment and deadline update</a></li><li><a href="../index.html">Craft Interactive: ERPNext delivery credentials and service capabilities</a></li></ul><p>Reviewed in September 2026. Regulations, specifications and implementation dates can change. This article provides general operational information and is not tax, legal or regulatory advice.</p>
+      
+    </article>
+  </section>
+
+  <section phx-r class="container-x gap-section">
+    <div phx-r id="talk" class="form-panel grid gap-10 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] scroll-mt-28">
+  <div>
+    <p class="eyebrow">Free consultation</p>
+    <h2 class="t-3 mt-3 max-w-[18ch]">Talk to a consultant</h2>
+    <p class="t-body mt-4 max-w-[34ch]">
+      A certified consultant calls you back within one business day.
+    </p>
+  </div>
+  <form action="https://craftinteractive.ae/leads" method="post" class="grid gap-3.5 sm:grid-cols-2">
+    <input type="hidden" name="_csrf_token" value="Bwhccgo9ER0cHhUgGyc_HT5TXDYDVRUVTj89atbiszSNloVwT89Aofy_">
+    <input type="hidden" name="lead[kind]" value="consultant">
+    <input type="hidden" name="lead[source_path]" value="/blog/dubai-e-invoicing">
+    <input type="hidden" name="t" value="SFMyNTY.g2gDYmsW77tuBgAlc5hRogFiAAFRgA.jNcSLnS_uBS1Njvitm2zqAZKs1Xm1ene37TY8PwJi9c">
+    <div class="hp-field" aria-hidden="true">
+      <label for="cp-website-url">Leave empty</label>
+      <input id="cp-website-url" type="text" name="website_url" tabindex="-1" autocomplete="off">
+    </div>
+    <div class="field">
+      <label for="cp-name">Full name</label>
+      <input id="cp-name" name="lead[name]" required autocomplete="name">
+    </div>
+    <div class="field">
+      <label for="cp-email">Work email</label>
+      <input id="cp-email" type="email" name="lead[email]" required autocomplete="email">
+    </div>
+    <div class="field">
+      <label for="cp-phone">Phone</label>
+      <input id="cp-phone" type="tel" name="lead[phone]" autocomplete="tel" placeholder="+971">
+    </div>
+    <div class="field">
+      <label for="cp-company">Company</label>
+      <input id="cp-company" name="lead[company]" autocomplete="organization">
+    </div>
+    <div class="sm:col-span-2 flex flex-wrap items-center gap-x-5 gap-y-3 mt-2">
+      <button type="submit" class="button-primary wpforms-submit">Request a call</button>
+      <p class="text-[13px] text-muted">
+        We only use your details to reply. <a href="../privacy.html" class="underline">Privacy</a>
+      </p>
+    </div>
+  </form>
+</div>
+  </section>
+
+  
+
+  <section phx-r class="container-x gap-section">
+
+    <div phx-r class="section-head " data-rise>
+  <div>
+    
+    <h2 class="t-2">More articles</h2>
+    
+  </div>
+  <div class="shrink-0">
+        <a phx-r href="../blog.html" class="button-soft has-arrow">View all</a>
+      </div>
+</div>
+
+        <div class="mt-12 grid gap-x-5 gap-y-14 sm:grid-cols-2" data-rise-stagger>
+          <div data-rise>
+            <a phx-r href="uae-tax-group-transactions-e-invoicing-2027.html" class="post-card group">
+  <div class="frame">
+    <img phx-r src="../media/stock/tax-einvoicing-hands-typing-laptop-desk-documents-1000.webp" srcset="media/stock/tax-einvoicing-hands-typing-laptop-desk-documents-1000.webp 1000w, /media/stock/tax-einvoicing-hands-typing-laptop-desk-documents.webp 2000w" sizes="(min-width: 1024px) 520px, 90vw" alt="Hands typing on a laptop on a desk with documents" loading="lazy" decoding="async" class="is-stock ">
+
+  </div>
+  <span class="tag">E-invoicing</span>
+  <h3>Tax Group Transactions and UAE E-Invoicing: Understanding the 2027 Changes</h3>
+  <p class="ex line-clamp-2">Understand the UAE&#39;s 2027 e-invoicing changes for VAT Tax Groups, including the 24-month intra-group exclusion, compliance timelines and ERP preparation.</p>
+  <span class="hover-more">Read article →</span>
+  <p class="meta">
+    November 19, 2026
+  </p>
+</a>
+          </div><div data-rise>
+            <a phx-r href="e-invoicing-uae.html" class="post-card group">
+  <div class="frame">
+    <img phx-r src="../media/stock/tax-einvoicing-calculator-printed-charts-desk-next-laptop-1000.webp" srcset="media/stock/tax-einvoicing-calculator-printed-charts-desk-next-laptop-1000.webp 1000w, /media/stock/tax-einvoicing-calculator-printed-charts-desk-next-laptop.webp 2000w" sizes="(min-width: 1024px) 520px, 90vw" alt="Calculator and printed charts on a desk next to a laptop" loading="lazy" decoding="async" class="is-stock ">
+
+  </div>
+  <span class="tag">E-invoicing</span>
+  <h3>E-Invoicing in the UAE: A Company Guide to Getting Ready and Connecting ERPNext</h3>
+  <p class="ex line-clamp-2">تعرّف على متطلبات الفوترة الإلكترونية في الإمارات ومواعيد التطبيق، ودور أنظمة ERP وERPNext في تجهيز البيانات وربط أعمالك بمزوّد خدمة معتمد.</p>
+  <span class="hover-more">Read article →</span>
+  <p class="meta">
+    October 23, 2026
+  </p>
+</a>
+          </div><div data-rise>
+            <a phx-r href="uae-e-invoicing.html" class="post-card group">
+  <div class="frame">
+    <img phx-r src="../media/stock/tax-einvoicing-person-writing-notes-beside-laptop-1000.webp" srcset="media/stock/tax-einvoicing-person-writing-notes-beside-laptop-1000.webp 1000w, /media/stock/tax-einvoicing-person-writing-notes-beside-laptop.webp 2000w" sizes="(min-width: 1024px) 520px, 90vw" alt="Person writing notes beside a laptop" loading="lazy" decoding="async" class="is-stock ">
+
+  </div>
+  <span class="tag">E-invoicing</span>
+  <h3>UAE e-invoicing</h3>
+  
+  <span class="hover-more">Read article →</span>
+  <p class="meta">
+    October 9, 2026
+  </p>
+</a>
+          </div><div data-rise>
+            <a phx-r href="erpnext-e-invoicing-integration.html" class="post-card group">
+  <div class="frame">
+    <img phx-r src="../media/stock/tax-einvoicing-man-writing-paper-desk-1000.webp" srcset="media/stock/tax-einvoicing-man-writing-paper-desk-1000.webp 1000w, /media/stock/tax-einvoicing-man-writing-paper-desk.webp 2000w" sizes="(min-width: 1024px) 520px, 90vw" alt="Man writing on paper at a desk" loading="lazy" decoding="async" class="is-stock ">
+
+  </div>
+  <span class="tag">E-invoicing</span>
+  <h3>ERPNext E-Invoicing Integration</h3>
+  
+  <span class="hover-more">Read article →</span>
+  <p class="meta">
+    September 24, 2026
+  </p>
+</a>
+          </div>
+        </div>
+
+  </section>
+
+  
+  <section phx-r class="cta-wrap cta-v-center">
+  
+      <div class="container-x cta-close" data-rise>
+        <h2 class="t-1">See what your business looks like when every team works from one system</h2>
+        <p class="t-lede mt-7">A 45-minute ERPNext demo built around your own processes, run by a certified consultant.</p>
+        <div class="mt-10 flex flex-wrap justify-center gap-2">
+          <a href="../erpnext/demo.html" class="button-primary">Book an ERPNext demo</a>
+          <a href="../contact.html" class="button-soft has-arrow">
+            Talk to a consultant
+          </a>
+        </div>
+      </div>
+  
+</section>
+
+  </main>
+</div>
+<footer phx-r class="site-footer is-reveal">
+  <div class="container-x pt-20 lg:pt-20">
+    <div class="grid gap-14 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,2.2fr)]">
+      <div>
+        <a href="../index.html" class="logo-plate" aria-label="Craft Interactive home"><img phx-r src="../images/craft-logo.png" alt="Craft Interactive" width="226" height="43" class="logo w-auto select-none h-[22px]"></a>
+        <p class="foot-meta mt-6 max-w-[26ch] !text-[15px] leading-snug">
+          ERPNext Gold Partner in the UAE. Implementation, customisation, migration and support since 2017.
+        </p>
+        <ul class="mt-8 grid gap-2.5">
+          <li><a href="tel:+97145801123">+971 4 580 1123</a></li>
+          <li><a href="mailto:hello@craftinteractive.ae">hello@craftinteractive.ae</a></li>
+          <li>
+            <a href="https://wa.me/971562598881" rel="noopener" target="_blank">WhatsApp</a>
+          </li>
+        </ul>
+      </div>
+      <div class="grid gap-10 grid-cols-2 sm:grid-cols-3 lg:grid-cols-5">
+        <div>
+          <h3>ERPNext</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../erpnext.html">Overview</a></li><li><a href="../erpnext/implementation.html">Implementation</a></li><li><a href="../erpnext/customization.html">Customization</a></li><li><a href="../erpnext/migration.html">Migration</a></li><li><a href="../erpnext/hosting.html">Hosting</a></li><li><a href="../erpnext/health-check.html">Health check</a></li><li><a href="../erpnext/ai.html">AI for ERPNext</a></li><li><a href="../erpnext/pricing.html">Pricing</a></li>
+          </ul>
+        </div><div>
+          <h3>Industries</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../industries/trading.html">Trading</a></li><li><a href="../industries/manufacturing.html">Manufacturing</a></li><li><a href="../industries/construction.html">Construction</a></li><li><a href="../industries/healthcare.html">Healthcare</a></li><li><a href="../industries.html">All industries</a></li>
+          </ul>
+        </div><div>
+          <h3>Products</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../products/nexgpos.html">NexGPOS</a></li><li><a href="../products/one-system.html">ONE SYSTEM</a></li><li><a href="../products/properle.html">ProperLE</a></li><li><a href="../products/complyle.html">ComplyLE</a></li>
+          </ul>
+        </div><div>
+          <h3>Learn</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../learn.html">ERP Compass</a></li><li><a href="../learn/start5c9a.html">ERP essentials</a></li><li><a href="../learn/start46a8.html">Module tour</a></li><li><a href="../learn/start54bf.html">Requirements builder</a></li><li><a href="../erp-readiness.html">Readiness check</a></li><li><a href="../tools.html">Free tax tools</a></li>
+          </ul>
+        </div><div>
+          <h3>Company</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../about.html">About us</a></li><li><a href="../case-studies.html">Case studies</a></li><li><a href="../customers.html">Customers</a></li><li><a href="../careers.html">Careers</a></li><li><a href="../blog.html">Blog</a></li><li><a href="../locations.html">Locations</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="mt-12 grid gap-6 md:grid-cols-3 foot-meta leading-relaxed">
+      <p>
+        <b class="font-semibold text-white">Dubai</b><br>Office 204, Bin Khedia Building, Sheikh Rashid Road, Al Garhoud, Dubai, UAE
+      </p><p>
+        <b class="font-semibold text-white">Abu Dhabi</b><br>Office A33, Khalidiya Tower A, Abu Dhabi, UAE
+      </p><p>
+        <b class="font-semibold text-white">Kozhikode, India</b><br>F5-6, FCC Building, Mavoor Road, Arayedathpalam, Kozhikode 673 016, Kerala · +91 98464 99464
+      </p>
+    </div>
+    <div class="mt-10 flex flex-col md:flex-row gap-4 justify-between foot-meta">
+      <p>© 2026 Craft Interactive Technology LLC.</p>
+      <div class="flex flex-wrap gap-6">
+        <a href="../privacy.html">Privacy</a>
+        <a href="../credits.html">Photo credits</a>
+        <a href="https://www.linkedin.com/company/craft-interactive-technology" rel="noopener" target="_blank">LinkedIn</a>
+        <a href="https://www.facebook.com/craftinteractivetechnology/" rel="noopener" target="_blank">Facebook</a>
+      </div>
+    </div>
+  </div>
+  <p id="footer-wordmark" class="wordmark" aria-hidden="true" data-wordmark phx-update="ignore">
+    Craft Interactive
+  </p>
+</footer>
+<details phx-r class="wa-float">
+  <summary aria-label="Chat with us on WhatsApp">
+    <span class="wa-icon"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.04 3C8.86 3 3.02 8.83 3.02 16c0 2.3.6 4.53 1.74 6.5L3 29l6.68-1.74A13 13 0 0 0 16.04 29C23.2 29 29.05 23.17 29.05 16S23.2 3 16.04 3Zm0 23.8c-2 0-3.94-.53-5.64-1.54l-.4-.24-3.96 1.03 1.06-3.86-.26-.4a10.75 10.75 0 0 1-1.65-5.78c0-5.96 4.86-10.8 10.85-10.8 5.98 0 10.84 4.84 10.84 10.8 0 5.95-4.86 10.8-10.84 10.8Zm5.95-8.09c-.33-.16-1.93-.95-2.23-1.06-.3-.11-.52-.16-.73.16-.22.33-.84 1.06-1.03 1.27-.19.22-.38.25-.71.08-.33-.16-1.38-.5-2.63-1.62a9.86 9.86 0 0 1-1.82-2.26c-.19-.33-.02-.5.14-.67.15-.15.33-.38.49-.57.17-.19.22-.33.33-.54.11-.22.05-.41-.03-.57-.08-.16-.73-1.76-1-2.41-.27-.64-.54-.55-.73-.56h-.63c-.22 0-.57.08-.87.41-.3.33-1.14 1.11-1.14 2.71s1.17 3.15 1.33 3.36c.16.22 2.3 3.5 5.56 4.91.78.33 1.39.53 1.86.68.78.25 1.49.21 2.05.13.63-.09 1.93-.79 2.2-1.55.27-.76.27-1.41.19-1.55-.08-.13-.3-.22-.63-.38Z"></path></svg></span>
+  </summary>
+  <div class="wa-card" role="dialog" aria-label="Start a conversation on WhatsApp">
+    <div class="wa-card-head">
+      <b>Start a conversation</b>
+      <span>Hi! Click below to chat with us on WhatsApp.</span>
+    </div>
+    <a href="https://wa.me/971562598881" target="_blank" rel="noopener" class="wa-account">
+      <span class="wa-avatar"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.04 3C8.86 3 3.02 8.83 3.02 16c0 2.3.6 4.53 1.74 6.5L3 29l6.68-1.74A13 13 0 0 0 16.04 29C23.2 29 29.05 23.17 29.05 16S23.2 3 16.04 3Zm0 23.8c-2 0-3.94-.53-5.64-1.54l-.4-.24-3.96 1.03 1.06-3.86-.26-.4a10.75 10.75 0 0 1-1.65-5.78c0-5.96 4.86-10.8 10.85-10.8 5.98 0 10.84 4.84 10.84 10.8 0 5.95-4.86 10.8-10.84 10.8Zm5.95-8.09c-.33-.16-1.93-.95-2.23-1.06-.3-.11-.52-.16-.73.16-.22.33-.84 1.06-1.03 1.27-.19.22-.38.25-.71.08-.33-.16-1.38-.5-2.63-1.62a9.86 9.86 0 0 1-1.82-2.26c-.19-.33-.02-.5.14-.67.15-.15.33-.38.49-.57.17-.19.22-.33.33-.54.11-.22.05-.41-.03-.57-.08-.16-.73-1.76-1-2.41-.27-.64-.54-.55-.73-.56h-.63c-.22 0-.57.08-.87.41-.3.33-1.14 1.11-1.14 2.71s1.17 3.15 1.33 3.36c.16.22 2.3 3.5 5.56 4.91.78.33 1.39.53 1.86.68.78.25 1.49.21 2.05.13.63-.09 1.93-.79 2.2-1.55.27-.76.27-1.41.19-1.55-.08-.13-.3-.22-.63-.38Z"></path></svg></span>
+      <span class="grid">
+        <b>Craft Interactive</b>
+        <span>Sales &amp; Support · +971 56 259 8881</span>
+      </span>
+    </a>
+  </div>
+</details>
+<div phx-r id="flash-group" aria-live="polite">
+  
+  
+
+  <div phx-r id="client-error" phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;key&quot;:&quot;error&quot;},&quot;event&quot;:&quot;lv:clear-flash&quot;}],[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}]]" role="alert" class="toast toast-top toast-end z-50" hidden phx-connected="[[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}],[&quot;set_attr&quot;,{&quot;attr&quot;:[&quot;hidden&quot;,&quot;&quot;]}]]" phx-disconnected="[[&quot;show&quot;,{&quot;time&quot;:300,&quot;to&quot;:&quot;.phx-client-error #client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-out&quot;,&quot;duration-300&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;]]}],[&quot;remove_attr&quot;,{&quot;attr&quot;:&quot;hidden&quot;,&quot;to&quot;:&quot;.phx-client-error #client-error&quot;}]]">
+  <div class="alert w-80 sm:w-96 max-w-80 sm:max-w-96 text-wrap alert-error">
+    
+    <span phx-r class="hero-exclamation-circle size-5 shrink-0"></span>
+    <div>
+      <p class="font-semibold">We can&#39;t find the internet</p>
+      <p>
+    Attempting to reconnect
+    <span phx-r class="hero-arrow-path ml-1 size-3 motion-safe:animate-spin"></span>
+  </p>
+    </div>
+    <div class="flex-1"></div>
+    <button type="button" class="group self-start cursor-pointer" aria-label="close">
+      <span phx-r class="hero-x-mark size-5 opacity-40 group-hover:opacity-70"></span>
+    </button>
+  </div>
+</div>
+
+  <div phx-r id="server-error" phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;key&quot;:&quot;error&quot;},&quot;event&quot;:&quot;lv:clear-flash&quot;}],[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}]]" role="alert" class="toast toast-top toast-end z-50" hidden phx-connected="[[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}],[&quot;set_attr&quot;,{&quot;attr&quot;:[&quot;hidden&quot;,&quot;&quot;]}]]" phx-disconnected="[[&quot;show&quot;,{&quot;time&quot;:300,&quot;to&quot;:&quot;.phx-server-error #server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-out&quot;,&quot;duration-300&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;]]}],[&quot;remove_attr&quot;,{&quot;attr&quot;:&quot;hidden&quot;,&quot;to&quot;:&quot;.phx-server-error #server-error&quot;}]]">
+  <div class="alert w-80 sm:w-96 max-w-80 sm:max-w-96 text-wrap alert-error">
+    
+    <span phx-r class="hero-exclamation-circle size-5 shrink-0"></span>
+    <div>
+      <p class="font-semibold">Something went wrong!</p>
+      <p>
+    Attempting to reconnect
+    <span phx-r class="hero-arrow-path ml-1 size-3 motion-safe:animate-spin"></span>
+  </p>
+    </div>
+    <div class="flex-1"></div>
+    <button type="button" class="group self-start cursor-pointer" aria-label="close">
+      <span phx-r class="hero-x-mark size-5 opacity-40 group-hover:opacity-70"></span>
+    </button>
+  </div>
+</div>
+</div>
+  </body>
+
+<!-- Mirrored from craftinteractive.ae/blog/dubai-e-invoicing by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 07 Dec 2026 17:45:16 GMT -->
+</html>

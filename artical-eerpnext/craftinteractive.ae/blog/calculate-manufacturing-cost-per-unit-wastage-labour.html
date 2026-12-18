@@ -1,0 +1,864 @@
+<!DOCTYPE html>
+<html phx-r lang="en">
+  
+<!-- Mirrored from craftinteractive.ae/blog/calculate-manufacturing-cost-per-unit-wastage-labour by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 07 Dec 2026 17:44:34 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="csrf-token" content="ZlUKGVgdJk0ACCQJEHEnXhoxF0EKSwYL57nR3TU9olbgg9N4pZr6fxjA">
+    <script>
+      document.documentElement.classList.add("js")
+    </script>
+
+    <title>How to Calculate Manufacturing Cost Per Unit: Labour &amp; Wastage</title>
+    <meta name="description" content="Learn how to calculate manufacturing cost per unit, including raw materials, wastage, direct labour and overheads, with a practical example and ERPNext guidance.">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="canonical" href="calculate-manufacturing-cost-per-unit-wastage-labour.html">
+    <meta property="og:locale" content="en_GB">
+    <meta property="og:site_name" content="Craft Interactive">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="How to Calculate Manufacturing Cost Per Unit: Labour &amp; Wastage">
+    <meta property="og:description" content="Learn how to calculate manufacturing cost per unit, including raw materials, wastage, direct labour and overheads, with a practical example and ERPNext guidance.">
+    <meta property="og:url" content="https://craftinteractive.ae/blog/calculate-manufacturing-cost-per-unit-wastage-labour">
+    <meta property="og:image" content="https://craftinteractive.ae/wp-content/uploads/craft/2026/11/manufacturing-cost-per-unit-wastage-labour-a3aa13.webp">
+    <meta property="article:published_time" content="2026-11-27T12:27:30Z">
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@interactive_llc">
+    <meta name="ga4-id" content="G-YEJD1QXS1N">
+    <meta name="gtm-ids" content="GTM-WDVMHHL,GTM-KC745299">
+    <link rel="icon" href="../wp-content/uploads/2024/01/favicon.png" sizes="32x32">
+    <link rel="apple-touch-icon" href="../wp-content/uploads/2024/01/favicon.png">
+    <link rel="alternate" type="application/rss+xml" title="Craft Interactive blog" href="feed.xml">
+    <link rel="preload" href="../fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link phx-track-static rel="stylesheet" href="../assets/css/app-ed244cbe6f5b694e370d7f3688901a9024ad.css">
+    
+    <script defer phx-track-static type="text/javascript" src="../assets/js/app-3143a9c4241a40d0eb10b75fbce6d38624ad.js">
+    </script>
+    <script type="application/ld+json">
+{"@context":"https://schema.org","@id":"https://craftinteractive.ae/#organization","@type":"Organization","address":{"@type":"PostalAddress","addressCountry":"AE","addressLocality":"Dubai","streetAddress":"Office 204, Bin Khedia Building, Sheikh Rashid Road, Al Garhoud"},"email":"hello@craftinteractive.ae","legalName":"Craft Interactive Technology LLC","logo":"https://craftinteractive.ae/images/craft-logo.png","name":"Craft Interactive","sameAs":["https://www.linkedin.com/company/craft-interactive-technology","https://www.facebook.com/craftinteractivetechnology/"],"telephone":"+971 4 580 1123","url":"https://craftinteractive.ae/"}
+    </script>
+
+      <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://craftinteractive.ae/","name":"Home","position":1},{"@type":"ListItem","item":"https://craftinteractive.ae/blog","name":"Blog","position":2},{"@type":"ListItem","name":"How to Calculate Manufacturing Cost Per Unit, Including Wastage and Labour","position":3}]}
+      </script>
+
+      <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Organization","name":"Craft Interactive","url":"https://craftinteractive.ae/"},"datePublished":"2026-11-27T12:27:30Z","description":"Learn how to calculate manufacturing cost per unit, including raw materials, wastage, direct labour and overheads, with a practical example and ERPNext guidance.","headline":"How to Calculate Manufacturing Cost Per Unit, Including Wastage and Labour","image":"https://craftinteractive.ae/wp-content/uploads/craft/2026/11/manufacturing-cost-per-unit-wastage-labour-a3aa13.webp","mainEntityOfPage":"https://craftinteractive.ae/blog/calculate-manufacturing-cost-per-unit-wastage-labour","publisher":{"@id":"https://craftinteractive.ae/#organization"}}
+      </script>
+
+      <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"The basic formula is total manufacturing cost divided by the number of good units produced. Total manufacturing cost generally includes direct materials, direct labour and allocated manufacturing overheads."},"name":"What is the formula for manufacturing cost per unit?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Normal expected production wastage should be reflected in material requirements and the cost of good output. Abnormal waste should be identified separately and treated according to the applicable accounting framework. Under IAS 2, abnormal amounts of wasted materials, labour and other production costs are excluded from inventory cost."},"name":"Does manufacturing cost include wastage?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Calculate the applicable hourly labour rate and multiply it by the production hours required for the batch. Divide the resulting labour cost by the number of good units produced to calculate labour cost per unit."},"name":"How do you calculate labour cost per unit?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Manufacturing overhead can include production-related factory utilities, equipment depreciation, maintenance, indirect labour, factory facilities and other costs that support production. The allocation method should reflect how production resources are consumed."},"name":"What is included in manufacturing overhead?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Production-related machine depreciation is generally part of fixed manufacturing overhead and is allocated systematically to production, subject to the applicable accounting framework and normal-capacity requirements."},"name":"Should machine depreciation be included in manufacturing cost?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Identify the total production costs, good output, rejected quantity and the reason for rejection. The cost per good unit should reflect the appropriate costs of producing saleable output. Normal and abnormal production losses should be distinguished rather than treating all rejected units identically."},"name":"How do you calculate cost per unit when some products are rejected?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Standard cost is a predetermined expected cost based on defined material, labour and overhead assumptions. Actual manufacturing cost reflects the costs recorded for the production activity. Comparing the two helps identify cost variances."},"name":"What is the difference between standard cost and actual manufacturing cost?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"ERPNext supports BOM costing, planned operation costs, actual operating costs from Job Cards and material consumption through stock transactions. A complete cost-per-saleable-unit report that combines all actual costs, overhead allocation and production losses may require additional configuration or reporting."},"name":"Can ERPNext calculate manufacturing cost?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Wastage increases the material required to produce each good unit. If it is not included in the cost calculation, the business may quote a selling price that does not recover the actual production cost."},"name":"How does wastage affect product pricing?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Review frequency depends on production volume, material price volatility, process changes and business requirements. Costs should be reviewed when BOMs, supplier prices, labour rates, production methods or overhead allocation assumptions change. Actual batch results should also be monitored."},"name":"How often should manufacturing costs be reviewed?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Not necessarily. Manufacturing cost per unit covers production-related costs. A broader product profitability calculation may also include distribution, selling, administration, warranty and other costs that are not part of manufacturing inventory cost."},"name":"Is manufacturing cost per unit the same as total product cost?"}]}
+      </script>
+
+  </head>
+  <body class="site">
+    <a phx-r href="#main" class="skip-link">Skip to content</a>
+<div phx-r class="page-sheet">
+  <header phx-r class="site-header" id="site-header">
+  <div class="container-x bar">
+    <div class="left">
+      <a href="../index.html" class="shrink-0" aria-label="Craft Interactive home">
+        <img phx-r src="../images/craft-logo.png" alt="Craft Interactive" width="226" height="43" class="logo w-auto select-none h-[24px] lg:h-[27px]">
+      </a>
+      <nav class="main-nav hidden lg:flex " aria-label="Main">
+        <div class="nav-item">
+          <a href="../erpnext.html" class="nav-trigger ">
+            ERPNext
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">ERPNext</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-2">
+                  <a href="../erpnext.html" class="mega-link">
+                    <b>ERPNext overview</b>
+                    <span class="d">The open-source ERP we implement</span>
+                  </a><a href="../how-erpnext-works.html" class="mega-link">
+                    <b>How it works</b>
+                    <span class="d">Watch a company run itself, in 3D</span>
+                  </a><a href="../erpnext/implementation.html" class="mega-link">
+                    <b>Implementation</b>
+                    <span class="d">Discovery to go-live, run by certified consultants</span>
+                  </a><a href="../erpnext/customization.html" class="mega-link">
+                    <b>Customization</b>
+                    <span class="d">Workflows, reports and apps around your process</span>
+                  </a><a href="../erpnext/migration.html" class="mega-link">
+                    <b>Migration</b>
+                    <span class="d">Move from Tally, QuickBooks, SAP or spreadsheets</span>
+                  </a><a href="../erpnext/hosting.html" class="mega-link">
+                    <b>Hosting</b>
+                    <span class="d">Managed cloud with backups and monitoring</span>
+                  </a><a href="../erpnext/health-check.html" class="mega-link">
+                    <b>Health check</b>
+                    <span class="d">A written review of the ERPNext you already have</span>
+                  </a><a href="../erpnext/ai.html" class="mega-link">
+                    <b>AI for ERPNext</b>
+                    <span class="d">Documents read into entries, questions in plain words</span>
+                  </a><a href="../erpnext/pricing.html" class="mega-link">
+                    <b>Pricing</b>
+                    <span class="d">What an ERPNext project really costs</span>
+                  </a><a href="../erpnext/why-erpnext.html" class="mega-link">
+                    <b>Why ERPNext</b>
+                    <span class="d">How it compares with other ERP systems</span>
+                  </a>
+                </div>
+                <a phx-r href="../erpnext/demo.html" class="mega-feature">
+  <span>
+    <b>Book an ERPNext demo</b>
+    <span>A live walkthrough built around your business</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../industries.html" class="nav-trigger ">
+            Industries
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Industries</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-3">
+                  <a href="../industries/trading.html" class="mega-link">
+                    <b>Trading</b>
+                    
+                  </a><a href="../industries/distribution.html" class="mega-link">
+                    <b>Distribution</b>
+                    
+                  </a><a href="../industries/wholesale-retail.html" class="mega-link">
+                    <b>Wholesale &amp; retail</b>
+                    
+                  </a><a href="../industries/manufacturing.html" class="mega-link">
+                    <b>Manufacturing</b>
+                    
+                  </a><a href="../industries/construction.html" class="mega-link">
+                    <b>Construction</b>
+                    
+                  </a><a href="../industries/engineering.html" class="mega-link">
+                    <b>Engineering</b>
+                    
+                  </a><a href="../industries/oil-gas.html" class="mega-link">
+                    <b>Oil &amp; gas</b>
+                    
+                  </a><a href="../industries/energy-electrical.html" class="mega-link">
+                    <b>Energy &amp; electrical</b>
+                    
+                  </a><a href="../industries/healthcare.html" class="mega-link">
+                    <b>Healthcare</b>
+                    
+                  </a><a href="../industries/food.html" class="mega-link">
+                    <b>Food</b>
+                    
+                  </a><a href="../industries/bakery.html" class="mega-link">
+                    <b>Bakery</b>
+                    
+                  </a><a href="../industries/fmcg.html" class="mega-link">
+                    <b>FMCG</b>
+                    
+                  </a><a href="../industries/facilities-management.html" class="mega-link">
+                    <b>Facilities management</b>
+                    
+                  </a><a href="../industries/education.html" class="mega-link">
+                    <b>Education</b>
+                    
+                  </a><a href="../industries/financial-services.html" class="mega-link">
+                    <b>Financial services</b>
+                    
+                  </a><a href="../industries/fintech.html" class="mega-link">
+                    <b>Fintech</b>
+                    
+                  </a><a href="../industries/accounting-firms.html" class="mega-link">
+                    <b>Accounting firms</b>
+                    
+                  </a><a href="../industries.html" class="mega-link">
+                    <b>All industries</b>
+                    
+                  </a>
+                </div>
+                <a phx-r href="../industries.html" class="mega-feature">
+  <span>
+    <b>17 industries</b>
+    <span>ERP shaped around how your sector works</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../products.html" class="nav-trigger ">
+            Products
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Products</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-1">
+                  <a href="../products/nexgpos.html" class="mega-link">
+                    <b>NexGPOS</b>
+                    <span class="d">Point of sale for UAE retail</span>
+                  </a><a href="../products/one-system.html" class="mega-link">
+                    <b>ONE SYSTEM</b>
+                    <span class="d">ERP for startups and SMEs</span>
+                  </a><a href="../products/properle.html" class="mega-link">
+                    <b>ProperLE</b>
+                    <span class="d">Property and lease management</span>
+                  </a><a href="../products/complyle.html" class="mega-link">
+                    <b>ComplyLE</b>
+                    <span class="d">UAE VAT, corporate tax, e-invoicing and WPS</span>
+                  </a>
+                </div>
+                <a phx-r href="../products.html" class="mega-feature">
+  <span>
+    <b>Our own products</b>
+    <span>POS, property and SME software on ERPNext</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../learn.html" class="nav-trigger ">
+            Learn
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Learn</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-2">
+                  <a href="../learn.html" class="mega-link">
+                    <b>ERP Compass</b>
+                    <span class="d">Free interactive guides for planning your ERP</span>
+                  </a><a href="../learn/start5c9a.html" class="mega-link">
+                    <b>ERP essentials</b>
+                    <span class="d">Why one system changes how a business runs</span>
+                  </a><a href="../learn/start858d.html" class="mega-link">
+                    <b>Why open-source ERPNext</b>
+                    <span class="d">No licence fees, no lock-in</span>
+                  </a><a href="../processes.html" class="mega-link">
+                    <b>Process maps</b>
+                    <span class="d">Every business process, step by step, by industry</span>
+                  </a><a href="../learn/start46a8.html" class="mega-link">
+                    <b>ERPNext module tour</b>
+                    <span class="d">Every module, with a scenario quiz</span>
+                  </a><a href="../learn/start54bf.html" class="mega-link">
+                    <b>Requirements builder</b>
+                    <span class="d">A phased ERP plan for your business</span>
+                  </a><a href="../erp-readiness.html" class="mega-link">
+                    <b>Readiness check</b>
+                    <span class="d">Eight questions, a score and advice</span>
+                  </a><a href="../tools.html" class="mega-link">
+                    <b>Free tax tools</b>
+                    <span class="d">VAT, corporate tax and e-invoicing, checked for the UAE</span>
+                  </a><a href="../erp-guides.html" class="mega-link">
+                    <b>ERP software guides</b>
+                    <span class="d">Choosing ERP and accounting software in the UAE</span>
+                  </a><a href="../blog.html" class="mega-link">
+                    <b>Blog</b>
+                    <span class="d">Guides and ERP insights</span>
+                  </a>
+                </div>
+                <a phx-r href="../learn.html" class="mega-feature">
+  <span>
+    <b>ERP Compass</b>
+    <span>Free guides, quizzes and certificates</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../about.html" class="nav-trigger ">
+            Company
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Company</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-2">
+                  <a href="../about.html" class="mega-link">
+                    <b>About us</b>
+                    <span class="d">Who we are and how we work</span>
+                  </a><a href="../partners/erpnext-gold-partner.html" class="mega-link">
+                    <b>Gold partner</b>
+                    <span class="d">Our ERPNext partnership</span>
+                  </a><a href="../case-studies.html" class="mega-link">
+                    <b>Case studies</b>
+                    <span class="d">Projects we have delivered</span>
+                  </a><a href="../customers.html" class="mega-link">
+                    <b>Customers</b>
+                    <span class="d">Companies running on our ERP</span>
+                  </a><a href="../locations.html" class="mega-link">
+                    <b>Locations</b>
+                    <span class="d">Dubai, Abu Dhabi, Oman, KSA and more</span>
+                  </a><a href="../careers.html" class="mega-link">
+                    <b>Careers</b>
+                    <span class="d">Join the team</span>
+                  </a><a href="../resources.html" class="mega-link">
+                    <b>Resources</b>
+                    <span class="d">Learn ERPNext</span>
+                  </a>
+                </div>
+                <a phx-r href="../about.html" class="mega-feature">
+  <span>
+    <b>About Craft</b>
+    <span>ERPNext Gold Partner since 2017</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </div>
+    <div class="hidden lg:flex items-center gap-2">
+      <a href="../search.html" class="nav-search" id="nav-search-button" data-search-open aria-label="Search the site" title="Search the site" aria-controls="site-search" aria-expanded="false">
+        <span phx-r class="hero-magnifying-glass size-[21px]"></span>
+      </a>
+      <a href="../contact.html" class="nav-trigger ">
+        Contact
+      </a>
+      <a href="../erpnext/demo.html" class="button-primary button-sm">Book a demo</a>
+    </div>
+    <a href="../search.html" class="nav-search lg:hidden ml-auto" id="nav-search-button-mobile" data-search-open aria-label="Search the site" aria-controls="site-search" aria-expanded="false">
+      <span phx-r class="hero-magnifying-glass size-6"></span>
+    </a>
+    <details class="mobile-nav lg:hidden">
+      <summary class="p-2 -mr-2 cursor-pointer" aria-label="Menu">
+        <span phx-r class="hero-bars-2 ic-open size-6 text-ink"></span>
+        <span phx-r class="hero-x-mark ic-close size-6 text-ink"></span>
+      </summary>
+      <div class="mobile-panel fixed inset-x-0 top-[72px] bottom-0 bg-white overflow-y-auto">
+        <div class="container-x pb-10">
+          <div class="mobile-search" id="mobile-search" data-site-search phx-update="ignore" data-text-empty="Nothing found for" data-text-hint="Try another word, or" data-text-ask="ask us" data-text-all="See all results">
+            <form phx-r action="https://craftinteractive.ae/search" method="get" role="search" class="search-box">
+  <span phx-r class="hero-magnifying-glass size-5 shrink-0 text-muted"></span>
+  <label for="mobile-search-input" class="sr-only">Search the site</label>
+  <input id="mobile-search-input" type="search" name="q" data-search-input placeholder="Search the site" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="mobile-search-results">
+  
+</form>
+<div phx-r class="search-results" id="mobile-search-results" role="listbox" data-search-results></div>
+          </div>
+          <details class="mobile-group">
+            <summary>ERPNext</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../erpnext.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERPNext overview
+              </a><a href="../how-erpnext-works.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                How it works
+              </a><a href="../erpnext/implementation.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Implementation
+              </a><a href="../erpnext/customization.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Customization
+              </a><a href="../erpnext/migration.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Migration
+              </a><a href="../erpnext/hosting.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Hosting
+              </a><a href="../erpnext/health-check.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Health check
+              </a><a href="../erpnext/ai.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                AI for ERPNext
+              </a><a href="../erpnext/pricing.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Pricing
+              </a><a href="../erpnext/why-erpnext.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Why ERPNext
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Industries</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../industries/trading.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Trading
+              </a><a href="../industries/distribution.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Distribution
+              </a><a href="../industries/wholesale-retail.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Wholesale &amp; retail
+              </a><a href="../industries/manufacturing.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Manufacturing
+              </a><a href="../industries/construction.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Construction
+              </a><a href="../industries/engineering.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Engineering
+              </a><a href="../industries/oil-gas.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Oil &amp; gas
+              </a><a href="../industries/energy-electrical.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Energy &amp; electrical
+              </a><a href="../industries/healthcare.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Healthcare
+              </a><a href="../industries/food.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Food
+              </a><a href="../industries/bakery.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Bakery
+              </a><a href="../industries/fmcg.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                FMCG
+              </a><a href="../industries/facilities-management.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Facilities management
+              </a><a href="../industries/education.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Education
+              </a><a href="../industries/financial-services.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Financial services
+              </a><a href="../industries/fintech.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Fintech
+              </a><a href="../industries/accounting-firms.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Accounting firms
+              </a><a href="../industries.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                All industries
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Products</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../products/nexgpos.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                NexGPOS
+              </a><a href="../products/one-system.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ONE SYSTEM
+              </a><a href="../products/properle.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ProperLE
+              </a><a href="../products/complyle.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ComplyLE
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Learn</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../learn.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERP Compass
+              </a><a href="../learn/start5c9a.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERP essentials
+              </a><a href="../learn/start858d.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Why open-source ERPNext
+              </a><a href="../processes.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Process maps
+              </a><a href="../learn/start46a8.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERPNext module tour
+              </a><a href="../learn/start54bf.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Requirements builder
+              </a><a href="../erp-readiness.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Readiness check
+              </a><a href="../tools.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Free tax tools
+              </a><a href="../erp-guides.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERP software guides
+              </a><a href="../blog.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Blog
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Company</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../about.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                About us
+              </a><a href="../partners/erpnext-gold-partner.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Gold partner
+              </a><a href="../case-studies.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Case studies
+              </a><a href="../customers.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Customers
+              </a><a href="../locations.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Locations
+              </a><a href="../careers.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Careers
+              </a><a href="../resources.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Resources
+              </a>
+            </div>
+          </details>
+          <div class="grid gap-3 pt-8">
+            <a href="../erpnext/demo.html" class="button-primary">Book a demo</a>
+            <a href="../contact.html" class="button-soft">Contact us</a>
+            <p class="flex justify-center gap-6 pt-3 text-[15px] font-semibold">
+              <a href="tel:+97145801123">Call us</a>
+              <a href="https://wa.me/971562598881" rel="noopener" target="_blank">WhatsApp</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </details>
+  </div>
+  <div class="search-panel" id="site-search" data-site-search data-search-panel phx-update="ignore" data-text-empty="Nothing found for" data-text-hint="Try another word, or" data-text-ask="ask us" data-text-all="See all results" role="dialog" aria-label="Search the site">
+    <div class="container-mid">
+      <form phx-r action="https://craftinteractive.ae/search" method="get" role="search" class="search-box">
+  <span phx-r class="hero-magnifying-glass size-5 shrink-0 text-muted"></span>
+  <label for="site-search-input" class="sr-only">Search the site</label>
+  <input id="site-search-input" type="search" name="q" data-search-input placeholder="Search ERPNext features, industries, guides…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="site-search-results">
+  <button type="button" class="search-close" data-search-close>
+    <kbd>Esc</kbd><span class="sr-only">Close search</span>
+  </button>
+</form>
+<div phx-r class="search-results" id="site-search-results" role="listbox" data-search-results></div>
+      <div class="search-popular" data-search-popular>
+        <span>Popular:</span>
+        <a href="../search81eb.html?q=VAT" data-search-term="VAT">
+          VAT
+        </a><a href="../search7f4f.html?q=Payroll" data-search-term="Payroll">
+          Payroll
+        </a><a href="../search7156.html?q=Manufacturing" data-search-term="Manufacturing">
+          Manufacturing
+        </a><a href="../search7da5.html?q=Inventory" data-search-term="Inventory">
+          Inventory
+        </a><a href="../search1893.html?q=CRM" data-search-term="CRM">
+          CRM
+        </a><a href="../search5258.html?q=E-invoicing" data-search-term="E-invoicing">
+          E-invoicing
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+  <main id="main">
+    
+
+  <section phx-r class="site-hero !pb-14 lg:!pb-20 art-v-center">
+    <div class="container-x text-center grid justify-items-center">
+      <nav aria-label="Breadcrumb" class="crumbs">
+        <a href="../blog.html">Blog</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page" class="truncate max-w-[52vw] sm:max-w-[32ch]">How to Calculate Manufacturing Cost Per Unit, Including Wastage and Labour</span>
+      </nav>
+      <h1 data-title-reveal class="mt-8 lg:mt-10 t-1 max-w-[18ch] mx-auto">
+        How to Calculate Manufacturing Cost Per Unit, Including Wastage and Labour
+      </h1>
+      <p class="mt-8 t-small flex flex-wrap gap-x-2 gap-y-1 justify-center">
+        <span class="tabular-nums">27 November 2026</span>
+        <span aria-hidden="true">·</span>
+        <span>21 min read</span>
+      </p>
+      
+    </div>
+  </section>
+
+  <section phx-r class="container-x">
+    <div class="grid justify-items-center" data-after-title>
+      <div phx-r class="frame w-full max-w-[1045px] aspect-[21/9] max-md:aspect-[4/3]">
+  <img phx-r src="../media/stock/manufacturing-operator-cnc-machine-control-panel-1000.webp" srcset="media/stock/manufacturing-operator-cnc-machine-control-panel-1000.webp 1000w, /media/stock/manufacturing-operator-cnc-machine-control-panel.webp 2000w" sizes="(min-width: 1100px) 1045px, 100vw" alt="Operator at a CNC machine control panel" loading="eager" decoding="async" class="is-stock ">
+
+</div>
+    </div>
+    <article class="prose-craft min-w-0 mt-16 lg:mt-24">
+      <p class="lede">Manufacturing cost per unit tells you how much it really costs to produce a saleable product. To calculate it accurately, you need to consider raw materials, normal wastage, direct labour and production overheads—not just the purchase price of the materials.</p><p>For a manufacturer, knowing the actual cost of production is essential for setting selling prices, preparing quotations, evaluating product profitability and controlling expenses.</p><p>A product that appears profitable based on raw material cost alone may generate a much smaller margin after labour, machine time, electricity, factory overheads and production losses are included.</p><p>The challenge is that these costs may be recorded in different places. Material consumption is recorded by the warehouse, labour hours by production supervisors, machine usage by operations teams and indirect expenses by finance. Unless these figures are brought together, the business may not know the true cost of a finished unit.</p><p>This guide explains how to calculate manufacturing cost per unit, account for wastage and labour, allocate production overheads and use ERPNext to improve production cost visibility.</p><p><strong>The basic principle:</strong> Calculate the cost of the materials and resources consumed in production, then divide the appropriate production cost by the number of good units completed—not simply by the quantity originally planned.</p><h2>1. What Is Manufacturing Cost Per Unit?</h2><p>Manufacturing cost per unit is the cost of converting raw materials and other production resources into one finished unit.</p><p>It includes the costs that are directly related to production and an appropriate allocation of manufacturing overheads.</p><p>The main components are:</p><h3>1. Direct materials</h3><p>These are the raw materials and components that become part of the finished product or are directly consumed during manufacturing.</p><p>Examples include:</p><ul><li>Steel, aluminium and sheet metal.</li><li>Plastic granules and resins.</li><li>Wood, boards and fittings.</li><li>Electronic components.</li><li>Packaging materials used as part of the finished product.</li><li>Other components listed in the Bill of Materials.</li></ul><h3>2. Direct labour</h3><p>Direct labour is the cost of employees who work directly on manufacturing the product or performing identifiable production operations.</p><p>Examples include:</p><ul><li>Machine operators.</li><li>Assembly workers.</li><li>Fabricators and welders.</li><li>Production technicians.</li><li>Employees performing product-specific finishing or processing.</li></ul><h3>3. Manufacturing overheads</h3><p>These are indirect production costs that support the manufacturing process but cannot always be traced economically to an individual unit.</p><p>Examples include:</p><ul><li>Factory electricity and utilities.</li><li>Machine depreciation.</li><li>Equipment maintenance.</li><li>Factory rent where attributable to production.</li><li>Production supervision.</li><li>Indirect production labour.</li><li>Factory consumables and supporting materials.</li></ul><h3>4. Normal production wastage</h3><p>Materials may be lost during cutting, machining, mixing, finishing, assembly or other production operations. Where a normal level of wastage is expected in the production process, the material requirement and cost per good unit should reflect that expected yield.</p><p>However, abnormal waste, avoidable damage and unusual production losses should be identified separately. They should not automatically be absorbed into the cost of every good unit.</p><h2>2. The Manufacturing Cost Per Unit Formula</h2><p>The basic formula is:</p><p><strong>Total Manufacturing Cost = Direct Material Cost + Direct Labour Cost + Allocated Manufacturing Overheads</strong></p><p>The cost per saleable unit is then:</p><p><strong>Manufacturing Cost Per Unit = Total Manufacturing Cost ÷ Good Units Produced</strong></p><p>Where recoverable scrap or by-products have a measurable value, their treatment should follow the company&#39;s costing policy and applicable accounting requirements. Do not deduct scrap value automatically without considering how it is recorded.</p><h3>What should be included?</h3><table class="has-labels"><thead><tr><th>Cost Component</th><th>Examples</th><th>Calculation Basis</th></tr></thead><tbody><tr><td data-label="Cost Component">Direct materials</td><td data-label="Examples">Raw materials and components</td><td data-label="Calculation Basis">Quantity consumed × applicable material rate</td></tr><tr><td data-label="Cost Component">Direct labour</td><td data-label="Examples">Production workers and operators</td><td data-label="Calculation Basis">Production hours × loaded hourly labour rate</td></tr><tr><td data-label="Cost Component">Variable overhead</td><td data-label="Examples">Production utilities and consumables</td><td data-label="Calculation Basis">Actual usage or an appropriate activity rate</td></tr><tr><td data-label="Cost Component">Fixed production overhead</td><td data-label="Examples">Factory depreciation, production rent and supervision</td><td data-label="Calculation Basis">Systematic allocation based on normal production capacity</td></tr><tr><td data-label="Cost Component">Normal process wastage</td><td data-label="Examples">Expected material loss during production</td><td data-label="Calculation Basis">Reflected in material requirements and good-unit yield</td></tr></tbody></table><p>Under IAS 2, inventory cost includes purchase costs, conversion costs such as direct labour and production overhead, and other qualifying costs incurred to bring inventory to its present location and condition. The standard also distinguishes abnormal waste and certain other costs that should be recognised as expenses rather than included in inventory cost.</p><h2>3. How to Calculate Direct Material Cost</h2><p>Direct material cost is usually the starting point for manufacturing costing. The business needs to know how much material is required for the finished product and what that material actually costs.</p><h3>Step 1: Identify the materials required</h3><p>Prepare a Bill of Materials (BOM) for the finished product. It should identify each raw material or component, its required quantity and the relevant unit of measure.</p><p>For example, manufacturing one metal enclosure may require:</p><table class="has-labels"><thead><tr><th>Material</th><th>Quantity Per Unit</th><th>Rate (AED)</th><th>Cost Per Unit (AED)</th></tr></thead><tbody><tr><td data-label="Material">Steel sheet</td><td data-label="Quantity Per Unit">2 kg</td><td data-label="Rate (AED)">12.00 per kg</td><td data-label="Cost Per Unit (AED)">24.00</td></tr><tr><td data-label="Material">Fasteners</td><td data-label="Quantity Per Unit">8 pieces</td><td data-label="Rate (AED)">0.50 per piece</td><td data-label="Cost Per Unit (AED)">4.00</td></tr><tr><td data-label="Material">Protective coating</td><td data-label="Quantity Per Unit">0.2 litre</td><td data-label="Rate (AED)">15.00 per litre</td><td data-label="Cost Per Unit (AED)">3.00</td></tr><tr><td data-label="Material">Total</td><td data-label="Quantity Per Unit"></td><td data-label="Rate (AED)"></td><td data-label="Cost Per Unit (AED)">31.00</td></tr></tbody></table><p>The material cost for one unit is AED 31 before considering additional process loss or wastage.</p><h3>Step 2: Use the appropriate material rate</h3><p>The rate should reflect the company&#39;s chosen costing method and the cost of the material available for production.</p><p>Depending on the business and inventory valuation policy, the rate may be based on:</p><ul><li>FIFO valuation.</li><li>Moving Average valuation.</li><li>Standard cost.</li><li>Another permitted costing technique that appropriately approximates cost.</li></ul><p>The business should use a consistent approach and ensure that material rates reflect relevant purchase costs, non-recoverable duties and directly attributable costs where applicable.</p><h3>Step 3: Calculate the actual material consumed</h3><p>Do not rely only on the quantity specified in the BOM. Compare the planned material requirement with the quantity actually issued or consumed.</p><p>For example:</p><ul><li>Planned material requirement: 100 kg.</li><li>Actual material issued: 110 kg.</li><li>Good production output: 100 units.</li></ul><p>The difference should be investigated and classified. It may represent expected process loss, additional usage, rework, damage or an operational error.</p><h2>4. How to Include Material Wastage and Rejects</h2><p>Wastage is one of the most frequently overlooked parts of manufacturing cost calculation.</p><p>A BOM may show that one unit requires a specific quantity of material, but actual production may consume more because of cutting loss, trimming, evaporation, rejected components or other process-related losses.</p><h3>Understand the different types of production loss</h3><table class="has-labels"><thead><tr><th>Type</th><th>Meaning</th><th>Cost Treatment Consideration</th></tr></thead><tbody><tr><td data-label="Type">Normal wastage</td><td data-label="Meaning">Expected material loss under normal operating conditions.</td><td data-label="Cost Treatment Consideration">Normally reflected in the planned material consumption and cost of good output.</td></tr><tr><td data-label="Type">Abnormal wastage</td><td data-label="Meaning">Unusual or avoidable loss beyond normal production expectations.</td><td data-label="Cost Treatment Consideration">Identify separately; under IAS 2, abnormal wasted materials, labour and other production costs are excluded from inventory cost.</td></tr><tr><td data-label="Type">Rework</td><td data-label="Meaning">Additional work required to bring a product within specification.</td><td data-label="Cost Treatment Consideration">Record the additional material and labour; assess whether it is normal or abnormal.</td></tr><tr><td data-label="Type">Rejected production</td><td data-label="Meaning">Units that fail inspection and cannot be sold as intended.</td><td data-label="Cost Treatment Consideration">Record rejected quantity and investigate whether the loss is normal or abnormal.</td></tr><tr><td data-label="Type">Recoverable scrap</td><td data-label="Meaning">Residual material that can be sold or reused.</td><td data-label="Cost Treatment Consideration">Record its quantity and value using the company&#39;s approved costing policy.</td></tr></tbody></table><h3>How to calculate the wastage rate</h3><p>A simple material wastage calculation is:</p><p><strong>Wastage Rate (%) = Wasted Material Quantity ÷ Total Material Input × 100</strong></p><p>For example, if a production batch uses 110 kg of material and 10 kg is recorded as normal process loss:</p><p>Wastage rate = 10 ÷ 110 × 100 = 9.09%</p><p>The remaining 100 kg is represented in the finished output in this simplified example.</p><h3>How to calculate material cost including wastage</h3><p>Suppose the material rate is AED 20 per kg and the production batch consumes 110 kg.</p><table class="has-labels"><thead><tr><th>Description</th><th>Quantity</th><th>Rate</th><th>Cost</th></tr></thead><tbody><tr><td data-label="Description">Total material input</td><td data-label="Quantity">110 kg</td><td data-label="Rate">AED 20/kg</td><td data-label="Cost">AED 2,200</td></tr><tr><td data-label="Description">Normal process loss</td><td data-label="Quantity">10 kg</td><td data-label="Rate">AED 20/kg</td><td data-label="Cost">AED 200</td></tr><tr><td data-label="Description">Material represented in good output</td><td data-label="Quantity">100 kg</td><td data-label="Rate">AED 20/kg</td><td data-label="Cost">AED 2,000</td></tr></tbody></table><p>If the batch produces 100 good units, the material cost allocated to each good unit is:</p><p class="run-in"><strong>AED 2,200 ÷ 100 good units = AED 22 per unit</strong></p><p>Without accounting for wastage, the business might calculate the material cost as AED 20 per unit. That would understate the material cost by AED 2 per good unit in this example.</p><h3>How to calculate material required when wastage is a percentage</h3><p>If the normal wastage rate is expressed as a percentage of total input, the required input can be estimated using:</p><p><strong>Required Material Input = Required Good Output ÷ (1 − Wastage Rate)</strong></p><p>For example, if the target is 100 kg of usable output and the normal wastage rate is 5% of total input:</p><p>Required input = 100 ÷ 0.95 = 105.26 kg.</p><p>This calculation is useful for estimating procurement and BOM quantities. Actual production results should still be recorded and compared with the planned yield.</p><h3>Do not hide abnormal wastage in unit cost</h3><p>Suppose a machine breakdown damages an unusually large quantity of material. If the additional loss is simply included in the cost of all good units, the reported product cost may become misleading.</p><p>Under IAS 2, abnormal amounts of wasted materials, labour and other production costs are excluded from inventory cost and recognised as an expense in the period incurred. Businesses should document their normal yield assumptions and investigate significant deviations.</p><h2>5. How to Calculate Direct Labour Cost</h2><p>Labour is another important part of manufacturing cost. A product may use relatively inexpensive materials but require considerable skilled labour, assembly time or machine operation.</p><h3>Step 1: Identify the production activities</h3><p>List the operations required to manufacture the product.</p><p>For example:</p><ul><li>Cutting.</li><li>Drilling.</li><li>Welding.</li><li>Assembly.</li><li>Finishing.</li><li>Quality inspection.</li></ul><h3>Step 2: Calculate the labour hours</h3><p>Record the time employees spend performing the relevant production operations.</p><p>The time may be captured using Job Cards, timesheets, production logs or another approved method.</p><h3>Step 3: Calculate the loaded hourly labour rate</h3><p>The hourly labour rate should reflect the labour costs attributable to the employee or production activity, not necessarily just the basic salary.</p><p>Depending on the company&#39;s costing policy, it may include:</p><ul><li>Basic wages or salary.</li><li>Applicable allowances.</li><li>Employer-paid benefits and employment costs.</li><li>Other directly attributable labour costs.</li></ul><p>The business should define which costs are included and use a consistent calculation.</p><p><strong>Hourly Labour Cost = Relevant Labour Cost for the Period ÷ Productive Labour Hours</strong></p><h3>Worked labour example</h3><p>A production worker has an attributable monthly labour cost of AED 6,000 and 200 productive hours in the month.</p><p>Hourly labour rate = AED 6,000 ÷ 200 = AED 30 per hour.</p><p>If a batch requires 40 direct labour hours:</p><p class="run-in"><strong>Direct Labour Cost = 40 hours × AED 30 = AED 1,200</strong></p><p>If the batch produces 100 good units:</p><p class="run-in"><strong>Labour Cost Per Unit = AED 1,200 ÷ 100 = AED 12</strong></p><h3>Why actual labour time matters</h3><p>A standard BOM may estimate that a product takes 20 minutes to assemble. Actual production may take 30 minutes because of rework, machine waiting time, material handling or operator inefficiency.</p><p>Comparing planned and actual labour hours helps identify:</p><ul><li>Operations taking longer than expected.</li><li>Training or skill gaps.</li><li>Production bottlenecks.</li><li>Excessive rework.</li><li>Incorrect standard operation times.</li><li>Opportunities to improve production methods.</li></ul><h2>6. How to Calculate Manufacturing Overheads</h2><p>Manufacturing overheads are the indirect costs required to operate the factory. They need to be allocated to production using a rational and consistent method.</p><h3>Common manufacturing overheads</h3><table class="has-labels"><thead><tr><th>Overhead Category</th><th>Examples</th></tr></thead><tbody><tr><td data-label="Overhead Category">Factory facilities</td><td data-label="Examples">Production-related rent and facility expenses.</td></tr><tr><td data-label="Overhead Category">Machine costs</td><td data-label="Examples">Depreciation, maintenance and servicing.</td></tr><tr><td data-label="Overhead Category">Utilities</td><td data-label="Examples">Electricity, water and production-related utilities.</td></tr><tr><td data-label="Overhead Category">Indirect labour</td><td data-label="Examples">Production supervisors and support staff.</td></tr><tr><td data-label="Overhead Category">Factory consumables</td><td data-label="Examples">Lubricants, cleaning supplies and indirect materials.</td></tr><tr><td data-label="Overhead Category">Quality control</td><td data-label="Examples">Production inspection and testing resources.</td></tr></tbody></table><h3>Method 1: Machine-hour rate</h3><p>For machine-intensive production, overhead can be allocated based on machine hours.</p><p><strong>Machine-Hour Rate = Allocatable Machine Overhead ÷ Normal or Planned Machine Hours</strong></p><p>If the monthly allocatable machine overhead is AED 10,000 and the relevant normal production capacity is 400 machine hours:</p><p>Machine-hour rate = AED 10,000 ÷ 400 = AED 25 per machine hour.</p><p>A product requiring 20 machine hours would receive an overhead allocation of AED 500 using this rate.</p><h3>Method 2: Direct labour-hour rate</h3><p>For labour-intensive production, overhead can be allocated based on direct labour hours.</p><p><strong>Labour-Hour Overhead Rate = Allocatable Production Overhead ÷ Normal Direct Labour Hours</strong></p><p>If allocatable production overhead is AED 12,000 and normal direct labour capacity is 600 hours:</p><p>Overhead rate = AED 12,000 ÷ 600 = AED 20 per labour hour.</p><h3>Method 3: Production unit or batch rate</h3><p>For highly standardised production, a business may use an appropriate rate per unit or per batch, provided it reasonably reflects how production resources are consumed.</p><p>The chosen allocation basis should reflect the actual production environment. A single rate for all products may be unsuitable when products use very different machines, labour hours or production processes.</p><h3>Fixed overhead and normal capacity</h3><p>Fixed production overhead should be allocated systematically based on the normal capacity of the production facilities. A period of unusually low production should not automatically increase the overhead absorbed into each unit. Unallocated fixed overhead arising from low production is generally recognised as an expense for the period under IAS 2.</p><p>This distinction is important when comparing product costs across months with different production volumes.</p><h2>7. Worked Example: Calculating Manufacturing Cost Per Unit</h2><p>Consider a manufacturer producing 100 metal components in one production batch.</p><p>The following figures are illustrative and assume that the recorded material loss is normal process wastage.</p><h3>Production details</h3><ul><li>Good finished units: 100.</li><li>Raw material consumed: 110 kg.</li><li>Material rate: AED 20 per kg.</li><li>Normal process loss: 10 kg.</li><li>Direct labour hours: 40.</li><li>Loaded labour rate: AED 30 per hour.</li><li>Machine hours: 20.</li><li>Machine overhead rate: AED 25 per hour.</li><li>Other allocated production overhead: AED 300.</li></ul><div class="def-rows"><div class="def-row"><div><h3>Step 1: Calculate material cost</h3></div><p>110 kg × AED 20 = AED 2,200.</p></div><div class="def-row"><div><h3>Step 2: Calculate labour cost</h3></div><p>40 hours × AED 30 = AED 1,200.</p></div><div class="def-row"><div><h3>Step 3: Calculate machine overhead</h3></div><p>20 machine hours × AED 25 = AED 500.</p></div><div class="def-row"><div><h3>Step 4: Add other production overhead</h3></div><p>Other allocated production overhead = AED 300.</p></div></div><h3>Step 5: Calculate total manufacturing cost</h3><table class="has-labels"><thead><tr><th>Cost Component</th><th>Total Cost (AED)</th><th>Cost Per Good Unit (AED)</th></tr></thead><tbody><tr><td data-label="Cost Component">Direct materials, including normal wastage</td><td data-label="Total Cost (AED)">2,200</td><td data-label="Cost Per Good Unit (AED)">22.00</td></tr><tr><td data-label="Cost Component">Direct labour</td><td data-label="Total Cost (AED)">1,200</td><td data-label="Cost Per Good Unit (AED)">12.00</td></tr><tr><td data-label="Cost Component">Machine overhead</td><td data-label="Total Cost (AED)">500</td><td data-label="Cost Per Good Unit (AED)">5.00</td></tr><tr><td data-label="Cost Component">Other production overhead</td><td data-label="Total Cost (AED)">300</td><td data-label="Cost Per Good Unit (AED)">3.00</td></tr><tr><td data-label="Cost Component">Total</td><td data-label="Total Cost (AED)">4,200</td><td data-label="Cost Per Good Unit (AED)">42.00</td></tr></tbody></table><p class="run-in"><strong>Result: Manufacturing cost per good unit = AED 42.00.</strong></p><p>The total batch cost is AED 4,200 and the batch produces 100 good units.</p><p class="run-in"><strong>AED 4,200 ÷ 100 good units = AED 42 per unit</strong></p><h3>What if wastage is ignored?</h3><p>If the manufacturer assumes that only 100 kg of material was required, the material cost would be AED 2,000 rather than AED 2,200.</p><p>The total calculated production cost would then be AED 4,000, giving a unit cost of AED 40.</p><p>The difference is AED 2 per unit. Across repeated production batches, this difference can materially affect quotation accuracy and product profitability.</p><h2>8. How Manufacturing Cost Affects Selling Price and Margin</h2><p>Once the cost per unit is calculated, the business can use it as an input when setting selling prices.</p><p>However, manufacturing cost is not automatically the same as the final selling price. The company may also need to consider distribution, sales, administration, financing, warranty, risk and its target profit margin.</p><h3>Example: Adding a target gross margin</h3><p>Suppose the manufacturing cost per unit is AED 42 and the business wants a 30% gross margin on the selling price.</p><p class="run-in"><strong>Selling Price = Cost Per Unit ÷ (1 − Target Gross Margin)</strong></p><p>Selling price = AED 42 ÷ 0.70 = AED 60.</p><p>At a selling price of AED 60:</p><ul><li>Manufacturing cost: AED 42.</li><li>Gross profit before other expenses: AED 18.</li><li>Gross margin: 30%.</li></ul><p>A 30% markup is not the same as a 30% gross margin. A 30% markup on AED 42 would produce a selling price of AED 54.60, which gives a gross margin of approximately 23.1%.</p><p>The business should decide whether its pricing target is based on markup, gross margin or a broader contribution and profitability calculation.</p><h3>Review profitability by product</h3><p>Two products may have similar selling prices but very different manufacturing costs.</p><p>A product requiring more machine time, skilled labour, material processing or quality inspection may have a lower margin than expected.</p><p>Reviewing cost by Item, production batch and product family helps management identify:</p><ul><li>Products with consistently low margins.</li><li>Materials contributing most to production cost.</li><li>Operations consuming more labour than planned.</li><li>Products with high wastage or rejection rates.</li><li>Manufacturing processes that need redesign or improvement.</li></ul><h2>9. Calculating and Tracking Manufacturing Costs in ERPNext</h2><p>ERPNext provides manufacturing records that can help businesses calculate planned production costs and capture actual material and operation costs.</p><p>The key records include Bills of Materials, Operations, Workstations, Routing, Work Orders, Job Cards and Stock Entries. Together, they help connect product structure, production activity, material consumption and manufacturing output.</p><h3>1. Bill of Materials: Define the expected product cost</h3><p>The Bill of Materials (BOM) lists the raw materials, components and operations required to manufacture an Item.</p><p>ERPNext BOM costing can use material valuation rates and operation costs to calculate an estimated manufacturing cost. The BOM can also include expected scrap or process loss information, depending on the version and configured workflow.</p><p>A correct BOM is essential for reliable material planning and planned product costing.</p><h3>2. Operations and Workstations: Define production activities</h3><p>Operations describe the steps involved in manufacturing. Workstations represent the locations or equipment where those operations are performed.</p><p>The operation and routing setup can include:</p><ul><li>Operation name.</li><li>Default workstation.</li><li>Operation time.</li><li>Hourly operating rate.</li><li>Batch size.</li></ul><p>These details help calculate planned operating costs and provide a basis for comparing planned and actual production performance.</p><h3>3. Work Order: Plan and control the production batch</h3><p>A Work Order records the Item to be manufactured, quantity, BOM and production requirements.</p><p>ERPNext can show planned operating costs based on BOM operations and actual operating costs based on Job Card activity. Additional operating costs can also be recorded where applicable.</p><h3>4. Job Cards: Capture actual operation time and cost</h3><p>Job Cards can be used to track production operations and their execution.</p><p>The actual operation time and actual operating cost can be updated through Job Card activity. This allows the business to compare the planned time and cost with what happened on the production floor.</p><h3>5. Stock Entries: Record material consumption and finished output</h3><p>Stock Entries record the movement of raw materials into Work-in-Progress and the completion of finished goods.</p><p>The business should ensure that material consumption reflects actual production activity. If actual material usage differs from the BOM, the reason should be recorded and reviewed.</p><h3>6. Scrap and process loss: Record production yield</h3><p>ERPNext supports scrap and process-loss recording in relevant manufacturing workflows. Scrap Items can be recorded as output, while process loss can reduce the finished quantity produced.</p><p>For ERPNext Version 16, the BOM Scrap Items table has been replaced by Secondary Items, which supports additional output types such as co-products, by-products and additional finished goods. The available behaviour depends on the installed version.</p><h3>7. Compare planned cost with actual cost</h3><p>A useful manufacturing costing process should compare:</p><ul><li>Planned material quantity versus actual material consumption.</li><li>Planned material cost versus actual material cost.</li><li>Planned operation time versus actual operation time.</li><li>Planned operating cost versus actual operating cost.</li><li>Planned production quantity versus good finished quantity.</li><li>Expected process loss versus actual process loss.</li></ul><p>This comparison helps identify where cost differences arise and whether they are caused by purchasing prices, material usage, labour time, machine utilisation or production yield.</p><p><strong>Implementation note:</strong> ERPNext provides the underlying BOM, Work Order, Job Card, Stock Entry and scrap/process-loss records. A complete cost-per-saleable-unit report that combines actual material cost, labour, overhead allocation, good output and abnormal loss may require additional configuration, reporting or accounting design.</p><p>For more information, see the official <a href="https://docs.frappe.io/erpnext/manufacturing">ERPNext Manufacturing documentation</a>, <a href="https://docs.frappe.io/erpnext/bill-of-materials">Bill of Materials</a>, <a href="https://docs.frappe.io/erpnext/work-order">Work Order</a> and <a href="https://docs.frappe.io/erpnext/job-card">Job Card</a> guides.</p><h2>10. Reports and Cost Controls to Monitor</h2><p>Calculating manufacturing cost once is not enough. Businesses should monitor the factors that cause the cost to change from one batch or production period to another.</p><div class="def-rows"><div class="def-row"><div><h3>1. Planned vs Actual Material Consumption</h3></div><p>Shows whether production consumes more or less material than the BOM requires.</p></div><div class="def-row"><div><h3>2. Material Price Variance</h3></div><p>Highlights differences between expected material rates and actual purchase or valuation rates.</p></div><div class="def-row"><div><h3>3. Labour Time and Cost Variance</h3></div><p>Compares standard operation time with actual Job Card time and identifies activities taking longer than planned.</p></div><div class="def-row"><div><h3>4. Machine and Production Overhead Report</h3></div><p>Shows the overhead assigned to production using the selected allocation basis.</p></div><div class="def-row"><div><h3>5. Wastage and Rejection Report</h3></div><p>Tracks material loss, defective output, scrap and process yield by Item, batch or production operation.</p></div><div class="def-row"><div><h3>6. Production Cost Per Good Unit</h3></div><p>Combines the appropriate production costs and divides them by good finished output.</p></div><div class="def-row"><div><h3>7. Product Profitability Report</h3></div><p>Compares manufacturing cost with selling price and helps management review product margins.</p></div></div><table class="has-labels"><thead><tr><th>Management Question</th><th>Useful Metric</th></tr></thead><tbody><tr><td data-label="Management Question">Are we consuming more materials than planned?</td><td data-label="Useful Metric">Material usage variance</td></tr><tr><td data-label="Management Question">Are production employees taking longer than expected?</td><td data-label="Useful Metric">Actual vs planned labour hours</td></tr><tr><td data-label="Management Question">Are machines operating efficiently?</td><td data-label="Useful Metric">Machine hours and overhead per unit</td></tr><tr><td data-label="Management Question">How much material is lost during production?</td><td data-label="Useful Metric">Wastage rate and process yield</td></tr><tr><td data-label="Management Question">How much does one saleable unit cost?</td><td data-label="Useful Metric">Actual manufacturing cost per good unit</td></tr><tr><td data-label="Management Question">Are products meeting margin targets?</td><td data-label="Useful Metric">Gross margin by Item or product family</td></tr><tr><td data-label="Management Question">Are costs increasing over time?</td><td data-label="Useful Metric">Cost trend by batch and production period</td></tr></tbody></table><h2>11. Common Manufacturing Costing Mistakes</h2><div class="def-rows"><div class="def-row"><div><h3>1. Calculating cost using raw materials alone</h3></div><p>Ignoring labour, machine time and production overheads understates the actual cost of manufacturing.</p></div><div class="def-row"><div><h3>2. Dividing by planned output instead of good output</h3></div><p>If a batch is planned for 100 units but only 90 good units are completed, using 100 as the denominator may understate the cost per saleable unit. The business should also investigate whether the shortfall represents normal or abnormal production loss.</p></div><div class="def-row"><div><h3>3. Ignoring material wastage</h3></div><p>Cutting loss, process loss and other expected wastage can increase the material required for each good unit. These losses should be measured and reflected appropriately in production costing.</p></div><div class="def-row"><div><h3>4. Treating abnormal waste as normal production cost</h3></div><p>Unusual material loss, avoidable damage and abnormal production inefficiencies should be identified separately. Under IAS 2, abnormal wasted materials, labour and other production costs are excluded from inventory cost.</p></div><div class="def-row"><div><h3>5. Using outdated Bills of Materials</h3></div><p>An outdated BOM can cause incorrect material requirements, purchasing quantities and planned production costs. BOM revisions should be controlled and approved.</p></div><div class="def-row"><div><h3>6. Using salary instead of an appropriate hourly labour rate</h3></div><p>A monthly salary divided by calendar hours may not represent the cost of productive labour. The calculation should use a consistent and supportable productive-hour basis.</p></div><div class="def-row"><div><h3>7. Allocating all overhead equally</h3></div><p>Different products may use different machines, production hours and labour resources. A single overhead rate may distort the cost of products that consume resources differently.</p></div><div class="def-row"><div><h3>8. Ignoring low production capacity</h3></div><p>Fixed overhead allocation should consider normal capacity. Allocating all fixed overhead across an unusually small production quantity may overstate inventory cost.</p></div><div class="def-row"><div><h3>9. Not recording actual production time</h3></div><p>If actual labour and machine hours are not recorded, the business may rely on estimates indefinitely and miss opportunities to improve production efficiency.</p></div><div class="def-row"><div><h3>10. Confusing manufacturing cost with selling price</h3></div><p>Manufacturing cost is only one input into pricing. Distribution, sales, administration, financing, warranty and profit requirements may also need to be considered.</p></div></div><h2>12. A Practical Manufacturing Costing Checklist</h2><h3>Product and material data</h3><ul><li>Maintain an approved Bill of Materials for each manufactured Item.</li><li>Keep material quantities and units of measure accurate.</li><li>Review material valuation rates regularly.</li><li>Document normal wastage assumptions.</li><li>Record actual material consumption.</li></ul><h3>Labour and operations</h3><ul><li>Define the operations required for each product.</li><li>Set realistic standard operation times.</li><li>Calculate loaded hourly labour rates consistently.</li><li>Capture actual labour time through an approved process.</li><li>Review rework and production delays.</li></ul><h3>Overheads and production capacity</h3><ul><li>Identify relevant fixed and variable production overheads.</li><li>Select an appropriate overhead allocation basis.</li><li>Establish normal production capacity.</li><li>Review machine utilisation and maintenance costs.</li><li>Keep production and non-production expenses separate.</li></ul><h3>Cost review and ERP controls</h3><ul><li>Compare planned and actual production costs.</li><li>Review material, labour and overhead variances.</li><li>Track good output, scrap and process loss.</li><li>Calculate cost per saleable unit.</li><li>Review selling price and margin by product.</li><li>Validate ERP reports against actual production records.</li></ul><h2>Get Better Visibility into What Each Product Really Costs</h2><p>Accurate manufacturing costing requires more than a material price list. It requires reliable Bills of Materials, actual material consumption, labour time, machine and production overheads, and a clear record of good output and wastage.</p><p>ERPNext connects manufacturing operations, inventory movements, Work Orders, Job Cards and production costing records. With the right implementation and reporting design, manufacturers can compare planned costs with actual results and make better decisions about pricing, production efficiency and product profitability.</p><p>Craft Interactive helps businesses assess their manufacturing processes, implement ERPNext and configure workflows around their production and costing requirements.</p><p>Explore our <a href="../erpnext/implementation.html">ERPNext implementation services</a>, learn <a href="../erpnext/why-erpnext.html">why businesses choose ERPNext</a>, or <a href="../contact.html">contact Craft Interactive</a> to discuss your manufacturing requirements.</p><h2>Further Reading and Official References</h2><ul><li><a href="https://docs.frappe.io/erpnext/manufacturing">ERPNext – Manufacturing</a></li><li><a href="https://docs.frappe.io/erpnext/bill-of-materials">ERPNext – Bill of Materials</a></li><li><a href="https://docs.frappe.io/erpnext/work-order">ERPNext – Work Order</a></li><li><a href="https://docs.frappe.io/erpnext/job-card">ERPNext – Job Card</a></li><li><a href="https://docs.frappe.io/erpnext/routing">ERPNext – Routing</a></li><li><a href="https://docs.frappe.io/erpnext/stock-entry">ERPNext – Stock Entry</a></li><li><a href="https://docs.frappe.io/erpnext/scrap-management">ERPNext – Production Scrap Management</a></li><li><a href="https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/">IFRS – IAS 2 Inventories</a></li></ul><p>This article provides general management and costing guidance, not a substitute for an entity-specific accounting policy. The treatment of normal and abnormal wastage, scrap, overhead allocation, inventory valuation and production variances should be reviewed with the company&#39;s accountant or qualified adviser. ERPNext functionality can vary by version and configuration; validate the costing workflow against the installed version before go-live.</p>
+      
+    </article>
+  </section>
+
+  <section phx-r class="container-x gap-section">
+    <div phx-r id="talk" class="form-panel grid gap-10 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] scroll-mt-28">
+  <div>
+    <p class="eyebrow">Free consultation</p>
+    <h2 class="t-3 mt-3 max-w-[18ch]">Talk to a consultant</h2>
+    <p class="t-body mt-4 max-w-[34ch]">
+      A certified consultant calls you back within one business day.
+    </p>
+  </div>
+  <form action="https://craftinteractive.ae/leads" method="post" class="grid gap-3.5 sm:grid-cols-2">
+    <input type="hidden" name="_csrf_token" value="ZlUKGVgdJk0ACCQJEHEnXhoxF0EKSwYL57nR3TU9olbgg9N4pZr6fxjA">
+    <input type="hidden" name="lead[kind]" value="consultant">
+    <input type="hidden" name="lead[source_path]" value="/blog/calculate-manufacturing-cost-per-unit-wastage-labour">
+    <input type="hidden" name="t" value="SFMyNTY.g2gDYmsW729uBgBhSpdRogFiAAFRgA.LOmiQ4oiCCanwtTPlC1yx1QvoEVyesnzx49IIVVx478">
+    <div class="hp-field" aria-hidden="true">
+      <label for="cp-website-url">Leave empty</label>
+      <input id="cp-website-url" type="text" name="website_url" tabindex="-1" autocomplete="off">
+    </div>
+    <div class="field">
+      <label for="cp-name">Full name</label>
+      <input id="cp-name" name="lead[name]" required autocomplete="name">
+    </div>
+    <div class="field">
+      <label for="cp-email">Work email</label>
+      <input id="cp-email" type="email" name="lead[email]" required autocomplete="email">
+    </div>
+    <div class="field">
+      <label for="cp-phone">Phone</label>
+      <input id="cp-phone" type="tel" name="lead[phone]" autocomplete="tel" placeholder="+971">
+    </div>
+    <div class="field">
+      <label for="cp-company">Company</label>
+      <input id="cp-company" name="lead[company]" autocomplete="organization">
+    </div>
+    <div class="sm:col-span-2 flex flex-wrap items-center gap-x-5 gap-y-3 mt-2">
+      <button type="submit" class="button-primary wpforms-submit">Request a call</button>
+      <p class="text-[13px] text-muted">
+        We only use your details to reply. <a href="../privacy.html" class="underline">Privacy</a>
+      </p>
+    </div>
+  </form>
+</div>
+  </section>
+
+  <section phx-r class="container-x gap-section">
+    
+<section phx-r class="faq-block">
+  <h2 class="t-2 text-center mx-auto max-w-[18ch]" data-rise>Frequently asked questions</h2>
+  <div class="faq mt-12" data-rise>
+    <details>
+      <summary>What is the formula for manufacturing cost per unit?</summary>
+      <div class="answer">The basic formula is total manufacturing cost divided by the number of good units produced. Total manufacturing cost generally includes direct materials, direct labour and allocated manufacturing overheads.</div>
+    </details><details>
+      <summary>Does manufacturing cost include wastage?</summary>
+      <div class="answer">Normal expected production wastage should be reflected in material requirements and the cost of good output. Abnormal waste should be identified separately and treated according to the applicable accounting framework. Under IAS 2, abnormal amounts of wasted materials, labour and other production costs are excluded from inventory cost.</div>
+    </details><details>
+      <summary>How do you calculate labour cost per unit?</summary>
+      <div class="answer">Calculate the applicable hourly labour rate and multiply it by the production hours required for the batch. Divide the resulting labour cost by the number of good units produced to calculate labour cost per unit.</div>
+    </details><details>
+      <summary>What is included in manufacturing overhead?</summary>
+      <div class="answer">Manufacturing overhead can include production-related factory utilities, equipment depreciation, maintenance, indirect labour, factory facilities and other costs that support production. The allocation method should reflect how production resources are consumed.</div>
+    </details><details>
+      <summary>Should machine depreciation be included in manufacturing cost?</summary>
+      <div class="answer">Production-related machine depreciation is generally part of fixed manufacturing overhead and is allocated systematically to production, subject to the applicable accounting framework and normal-capacity requirements.</div>
+    </details><details>
+      <summary>How do you calculate cost per unit when some products are rejected?</summary>
+      <div class="answer">Identify the total production costs, good output, rejected quantity and the reason for rejection. The cost per good unit should reflect the appropriate costs of producing saleable output. Normal and abnormal production losses should be distinguished rather than treating all rejected units identically.</div>
+    </details><details>
+      <summary>What is the difference between standard cost and actual manufacturing cost?</summary>
+      <div class="answer">Standard cost is a predetermined expected cost based on defined material, labour and overhead assumptions. Actual manufacturing cost reflects the costs recorded for the production activity. Comparing the two helps identify cost variances.</div>
+    </details><details>
+      <summary>Can ERPNext calculate manufacturing cost?</summary>
+      <div class="answer">ERPNext supports BOM costing, planned operation costs, actual operating costs from Job Cards and material consumption through stock transactions. A complete cost-per-saleable-unit report that combines all actual costs, overhead allocation and production losses may require additional configuration or reporting.</div>
+    </details><details>
+      <summary>How does wastage affect product pricing?</summary>
+      <div class="answer">Wastage increases the material required to produce each good unit. If it is not included in the cost calculation, the business may quote a selling price that does not recover the actual production cost.</div>
+    </details><details>
+      <summary>How often should manufacturing costs be reviewed?</summary>
+      <div class="answer">Review frequency depends on production volume, material price volatility, process changes and business requirements. Costs should be reviewed when BOMs, supplier prices, labour rates, production methods or overhead allocation assumptions change. Actual batch results should also be monitored.</div>
+    </details><details>
+      <summary>Is manufacturing cost per unit the same as total product cost?</summary>
+      <div class="answer">Not necessarily. Manufacturing cost per unit covers production-related costs. A broader product profitability calculation may also include distribution, selling, administration, warranty and other costs that are not part of manufacturing inventory cost.</div>
+    </details>
+  </div>
+</section>
+  </section>
+
+  <section phx-r class="container-x gap-section">
+
+    <div phx-r class="section-head " data-rise>
+  <div>
+    
+    <h2 class="t-2">More articles</h2>
+    
+  </div>
+  <div class="shrink-0">
+        <a phx-r href="../blog.html" class="button-soft has-arrow">View all</a>
+      </div>
+</div>
+
+        <div class="mt-12 grid gap-x-5 gap-y-14 sm:grid-cols-2" data-rise-stagger>
+          <div data-rise>
+            <a phx-r href="manage-subcontracted-manufacturing-job-work.html" class="post-card group">
+  <div class="frame">
+    <img phx-r src="../media/stock/manufacturing-two-workers-hard-hats-safety-vests-1000.webp" srcset="media/stock/manufacturing-two-workers-hard-hats-safety-vests-1000.webp 1000w, /media/stock/manufacturing-two-workers-hard-hats-safety-vests.webp 2000w" sizes="(min-width: 1024px) 520px, 90vw" alt="Two workers in hard hats and safety vests reviewing a tablet in a factory" loading="lazy" decoding="async" class="is-stock ">
+
+  </div>
+  <span class="tag">Industries</span>
+  <h3>How to Manage Subcontracted Manufacturing and Job Work</h3>
+  <p class="ex line-clamp-2">Learn how to manage subcontracted manufacturing: send materials to job workers, track stock at the subcontractor, receive and cost finished goods in ERPNext.</p>
+  <span class="hover-more">Read article →</span>
+  <p class="meta">
+    December 1, 2026
+  </p>
+</a>
+          </div><div data-rise>
+            <a phx-r href="landed-cost-uae-importers-erpnext.html" class="post-card group">
+  <div class="frame">
+    <img phx-r src="../media/stock/tax-einvoicing-desk-open-ledger-glasses-calculator-1000.webp" srcset="media/stock/tax-einvoicing-desk-open-ledger-glasses-calculator-1000.webp 1000w, /media/stock/tax-einvoicing-desk-open-ledger-glasses-calculator.webp 2000w" sizes="(min-width: 1024px) 520px, 90vw" alt="Desk with an open ledger, glasses and a calculator" loading="lazy" decoding="async" class="is-stock ">
+
+  </div>
+  <span class="tag">ERP guides</span>
+  <h3>Landed Cost for UAE Importers: What Each Item Really Costs</h3>
+  <p class="ex line-clamp-2">Understand landed cost for UAE importers with a practical example covering freight, duty, VAT treatment and item valuation in ERPNext.</p>
+  <span class="hover-more">Read article →</span>
+  <p class="meta">
+    November 6, 2026
+  </p>
+</a>
+          </div><div data-rise>
+            <a phx-r href="delayed-erp-entries-hidden-cost.html" class="post-card group">
+  <div class="frame">
+    <img phx-r src="../media/stock/warehouse-logistics-aerial-view-large-distribution-warehouse-1000.webp" srcset="media/stock/warehouse-logistics-aerial-view-large-distribution-warehouse-1000.webp 1000w, /media/stock/warehouse-logistics-aerial-view-large-distribution-warehouse.webp 2000w" sizes="(min-width: 1024px) 520px, 90vw" alt="Aerial view of a large distribution warehouse" loading="lazy" decoding="async" class="is-stock ">
+
+  </div>
+  <span class="tag">ERP guides</span>
+  <h3>Delayed ERP Entries: The Hidden Cost of Updating Later</h3>
+  <p class="ex line-clamp-2">Delayed ERP entries can distort stock, trigger unnecessary purchases &amp; slow billing. Follow one working day to see the impact &amp; how to prevent</p>
+  <span class="hover-more">Read article →</span>
+  <p class="meta">
+    November 6, 2026
+  </p>
+</a>
+          </div><div data-rise>
+            <a phx-r href="erp-manufacturing-uae-quality-traceability-dubai.html" class="post-card group">
+  <div class="frame">
+    <img phx-r src="../media/stock/manufacturing-cnc-machine-cutting-aluminium-part-1000.webp" srcset="media/stock/manufacturing-cnc-machine-cutting-aluminium-part-1000.webp 1000w, /media/stock/manufacturing-cnc-machine-cutting-aluminium-part.webp 2000w" sizes="(min-width: 1024px) 520px, 90vw" alt="CNC machine cutting an aluminium part" loading="lazy" decoding="async" class="is-stock ">
+
+  </div>
+  <span class="tag">Industries</span>
+  <h3>ERP for manufacturing </h3>
+  <p class="ex line-clamp-2">Manufacturing ERP Dubai, ERPNext manufacturing UAE, ERPNext quality control, ERPNext batch traceability</p>
+  <span class="hover-more">Read article →</span>
+  <p class="meta">
+    September 12, 2026
+  </p>
+</a>
+          </div>
+        </div>
+
+  </section>
+
+  
+  <section phx-r class="cta-wrap cta-v-center">
+  
+      <div class="container-x cta-close" data-rise>
+        <h2 class="t-1">See what your business looks like when every team works from one system</h2>
+        <p class="t-lede mt-7">A 45-minute ERPNext demo built around your own processes, run by a certified consultant.</p>
+        <div class="mt-10 flex flex-wrap justify-center gap-2">
+          <a href="../erpnext/demo.html" class="button-primary">Book an ERPNext demo</a>
+          <a href="../contact.html" class="button-soft has-arrow">
+            Talk to a consultant
+          </a>
+        </div>
+      </div>
+  
+</section>
+
+  </main>
+</div>
+<footer phx-r class="site-footer is-reveal">
+  <div class="container-x pt-20 lg:pt-20">
+    <div class="grid gap-14 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,2.2fr)]">
+      <div>
+        <a href="../index.html" class="logo-plate" aria-label="Craft Interactive home"><img phx-r src="../images/craft-logo.png" alt="Craft Interactive" width="226" height="43" class="logo w-auto select-none h-[22px]"></a>
+        <p class="foot-meta mt-6 max-w-[26ch] !text-[15px] leading-snug">
+          ERPNext Gold Partner in the UAE. Implementation, customisation, migration and support since 2017.
+        </p>
+        <ul class="mt-8 grid gap-2.5">
+          <li><a href="tel:+97145801123">+971 4 580 1123</a></li>
+          <li><a href="mailto:hello@craftinteractive.ae">hello@craftinteractive.ae</a></li>
+          <li>
+            <a href="https://wa.me/971562598881" rel="noopener" target="_blank">WhatsApp</a>
+          </li>
+        </ul>
+      </div>
+      <div class="grid gap-10 grid-cols-2 sm:grid-cols-3 lg:grid-cols-5">
+        <div>
+          <h3>ERPNext</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../erpnext.html">Overview</a></li><li><a href="../erpnext/implementation.html">Implementation</a></li><li><a href="../erpnext/customization.html">Customization</a></li><li><a href="../erpnext/migration.html">Migration</a></li><li><a href="../erpnext/hosting.html">Hosting</a></li><li><a href="../erpnext/health-check.html">Health check</a></li><li><a href="../erpnext/ai.html">AI for ERPNext</a></li><li><a href="../erpnext/pricing.html">Pricing</a></li>
+          </ul>
+        </div><div>
+          <h3>Industries</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../industries/trading.html">Trading</a></li><li><a href="../industries/manufacturing.html">Manufacturing</a></li><li><a href="../industries/construction.html">Construction</a></li><li><a href="../industries/healthcare.html">Healthcare</a></li><li><a href="../industries.html">All industries</a></li>
+          </ul>
+        </div><div>
+          <h3>Products</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../products/nexgpos.html">NexGPOS</a></li><li><a href="../products/one-system.html">ONE SYSTEM</a></li><li><a href="../products/properle.html">ProperLE</a></li><li><a href="../products/complyle.html">ComplyLE</a></li>
+          </ul>
+        </div><div>
+          <h3>Learn</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../learn.html">ERP Compass</a></li><li><a href="../learn/start5c9a.html">ERP essentials</a></li><li><a href="../learn/start46a8.html">Module tour</a></li><li><a href="../learn/start54bf.html">Requirements builder</a></li><li><a href="../erp-readiness.html">Readiness check</a></li><li><a href="../tools.html">Free tax tools</a></li>
+          </ul>
+        </div><div>
+          <h3>Company</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../about.html">About us</a></li><li><a href="../case-studies.html">Case studies</a></li><li><a href="../customers.html">Customers</a></li><li><a href="../careers.html">Careers</a></li><li><a href="../blog.html">Blog</a></li><li><a href="../locations.html">Locations</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="mt-12 grid gap-6 md:grid-cols-3 foot-meta leading-relaxed">
+      <p>
+        <b class="font-semibold text-white">Dubai</b><br>Office 204, Bin Khedia Building, Sheikh Rashid Road, Al Garhoud, Dubai, UAE
+      </p><p>
+        <b class="font-semibold text-white">Abu Dhabi</b><br>Office A33, Khalidiya Tower A, Abu Dhabi, UAE
+      </p><p>
+        <b class="font-semibold text-white">Kozhikode, India</b><br>F5-6, FCC Building, Mavoor Road, Arayedathpalam, Kozhikode 673 016, Kerala · +91 98464 99464
+      </p>
+    </div>
+    <div class="mt-10 flex flex-col md:flex-row gap-4 justify-between foot-meta">
+      <p>© 2026 Craft Interactive Technology LLC.</p>
+      <div class="flex flex-wrap gap-6">
+        <a href="../privacy.html">Privacy</a>
+        <a href="../credits.html">Photo credits</a>
+        <a href="https://www.linkedin.com/company/craft-interactive-technology" rel="noopener" target="_blank">LinkedIn</a>
+        <a href="https://www.facebook.com/craftinteractivetechnology/" rel="noopener" target="_blank">Facebook</a>
+      </div>
+    </div>
+  </div>
+  <p id="footer-wordmark" class="wordmark" aria-hidden="true" data-wordmark phx-update="ignore">
+    Craft Interactive
+  </p>
+</footer>
+<details phx-r class="wa-float">
+  <summary aria-label="Chat with us on WhatsApp">
+    <span class="wa-icon"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.04 3C8.86 3 3.02 8.83 3.02 16c0 2.3.6 4.53 1.74 6.5L3 29l6.68-1.74A13 13 0 0 0 16.04 29C23.2 29 29.05 23.17 29.05 16S23.2 3 16.04 3Zm0 23.8c-2 0-3.94-.53-5.64-1.54l-.4-.24-3.96 1.03 1.06-3.86-.26-.4a10.75 10.75 0 0 1-1.65-5.78c0-5.96 4.86-10.8 10.85-10.8 5.98 0 10.84 4.84 10.84 10.8 0 5.95-4.86 10.8-10.84 10.8Zm5.95-8.09c-.33-.16-1.93-.95-2.23-1.06-.3-.11-.52-.16-.73.16-.22.33-.84 1.06-1.03 1.27-.19.22-.38.25-.71.08-.33-.16-1.38-.5-2.63-1.62a9.86 9.86 0 0 1-1.82-2.26c-.19-.33-.02-.5.14-.67.15-.15.33-.38.49-.57.17-.19.22-.33.33-.54.11-.22.05-.41-.03-.57-.08-.16-.73-1.76-1-2.41-.27-.64-.54-.55-.73-.56h-.63c-.22 0-.57.08-.87.41-.3.33-1.14 1.11-1.14 2.71s1.17 3.15 1.33 3.36c.16.22 2.3 3.5 5.56 4.91.78.33 1.39.53 1.86.68.78.25 1.49.21 2.05.13.63-.09 1.93-.79 2.2-1.55.27-.76.27-1.41.19-1.55-.08-.13-.3-.22-.63-.38Z"></path></svg></span>
+  </summary>
+  <div class="wa-card" role="dialog" aria-label="Start a conversation on WhatsApp">
+    <div class="wa-card-head">
+      <b>Start a conversation</b>
+      <span>Hi! Click below to chat with us on WhatsApp.</span>
+    </div>
+    <a href="https://wa.me/971562598881" target="_blank" rel="noopener" class="wa-account">
+      <span class="wa-avatar"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.04 3C8.86 3 3.02 8.83 3.02 16c0 2.3.6 4.53 1.74 6.5L3 29l6.68-1.74A13 13 0 0 0 16.04 29C23.2 29 29.05 23.17 29.05 16S23.2 3 16.04 3Zm0 23.8c-2 0-3.94-.53-5.64-1.54l-.4-.24-3.96 1.03 1.06-3.86-.26-.4a10.75 10.75 0 0 1-1.65-5.78c0-5.96 4.86-10.8 10.85-10.8 5.98 0 10.84 4.84 10.84 10.8 0 5.95-4.86 10.8-10.84 10.8Zm5.95-8.09c-.33-.16-1.93-.95-2.23-1.06-.3-.11-.52-.16-.73.16-.22.33-.84 1.06-1.03 1.27-.19.22-.38.25-.71.08-.33-.16-1.38-.5-2.63-1.62a9.86 9.86 0 0 1-1.82-2.26c-.19-.33-.02-.5.14-.67.15-.15.33-.38.49-.57.17-.19.22-.33.33-.54.11-.22.05-.41-.03-.57-.08-.16-.73-1.76-1-2.41-.27-.64-.54-.55-.73-.56h-.63c-.22 0-.57.08-.87.41-.3.33-1.14 1.11-1.14 2.71s1.17 3.15 1.33 3.36c.16.22 2.3 3.5 5.56 4.91.78.33 1.39.53 1.86.68.78.25 1.49.21 2.05.13.63-.09 1.93-.79 2.2-1.55.27-.76.27-1.41.19-1.55-.08-.13-.3-.22-.63-.38Z"></path></svg></span>
+      <span class="grid">
+        <b>Craft Interactive</b>
+        <span>Sales &amp; Support · +971 56 259 8881</span>
+      </span>
+    </a>
+  </div>
+</details>
+<div phx-r id="flash-group" aria-live="polite">
+  
+  
+
+  <div phx-r id="client-error" phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;key&quot;:&quot;error&quot;},&quot;event&quot;:&quot;lv:clear-flash&quot;}],[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}]]" role="alert" class="toast toast-top toast-end z-50" hidden phx-connected="[[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}],[&quot;set_attr&quot;,{&quot;attr&quot;:[&quot;hidden&quot;,&quot;&quot;]}]]" phx-disconnected="[[&quot;show&quot;,{&quot;time&quot;:300,&quot;to&quot;:&quot;.phx-client-error #client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-out&quot;,&quot;duration-300&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;]]}],[&quot;remove_attr&quot;,{&quot;attr&quot;:&quot;hidden&quot;,&quot;to&quot;:&quot;.phx-client-error #client-error&quot;}]]">
+  <div class="alert w-80 sm:w-96 max-w-80 sm:max-w-96 text-wrap alert-error">
+    
+    <span phx-r class="hero-exclamation-circle size-5 shrink-0"></span>
+    <div>
+      <p class="font-semibold">We can&#39;t find the internet</p>
+      <p>
+    Attempting to reconnect
+    <span phx-r class="hero-arrow-path ml-1 size-3 motion-safe:animate-spin"></span>
+  </p>
+    </div>
+    <div class="flex-1"></div>
+    <button type="button" class="group self-start cursor-pointer" aria-label="close">
+      <span phx-r class="hero-x-mark size-5 opacity-40 group-hover:opacity-70"></span>
+    </button>
+  </div>
+</div>
+
+  <div phx-r id="server-error" phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;key&quot;:&quot;error&quot;},&quot;event&quot;:&quot;lv:clear-flash&quot;}],[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}]]" role="alert" class="toast toast-top toast-end z-50" hidden phx-connected="[[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}],[&quot;set_attr&quot;,{&quot;attr&quot;:[&quot;hidden&quot;,&quot;&quot;]}]]" phx-disconnected="[[&quot;show&quot;,{&quot;time&quot;:300,&quot;to&quot;:&quot;.phx-server-error #server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-out&quot;,&quot;duration-300&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;]]}],[&quot;remove_attr&quot;,{&quot;attr&quot;:&quot;hidden&quot;,&quot;to&quot;:&quot;.phx-server-error #server-error&quot;}]]">
+  <div class="alert w-80 sm:w-96 max-w-80 sm:max-w-96 text-wrap alert-error">
+    
+    <span phx-r class="hero-exclamation-circle size-5 shrink-0"></span>
+    <div>
+      <p class="font-semibold">Something went wrong!</p>
+      <p>
+    Attempting to reconnect
+    <span phx-r class="hero-arrow-path ml-1 size-3 motion-safe:animate-spin"></span>
+  </p>
+    </div>
+    <div class="flex-1"></div>
+    <button type="button" class="group self-start cursor-pointer" aria-label="close">
+      <span phx-r class="hero-x-mark size-5 opacity-40 group-hover:opacity-70"></span>
+    </button>
+  </div>
+</div>
+</div>
+  </body>
+
+<!-- Mirrored from craftinteractive.ae/blog/calculate-manufacturing-cost-per-unit-wastage-labour by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 07 Dec 2026 17:44:35 GMT -->
+</html>

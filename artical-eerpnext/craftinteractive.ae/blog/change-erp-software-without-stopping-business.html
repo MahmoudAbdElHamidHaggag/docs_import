@@ -1,0 +1,864 @@
+<!DOCTYPE html>
+<html phx-r lang="en">
+  
+<!-- Mirrored from craftinteractive.ae/blog/change-erp-software-without-stopping-business by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 07 Dec 2026 17:44:35 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="csrf-token" content="ZwA1fSYPHTJWHiMYRR87Dl8iXQ4-BAMC4bQ6MFnF9zev2WRd5I8yR7oH">
+    <script>
+      document.documentElement.classList.add("js")
+    </script>
+
+    <title>ERP Migration Without Downtime: Can Your Business Keep Running?</title>
+    <meta name="description" content="Can you change ERP software without stopping business? Learn about phased migration, parallel runs, data validation, cutover planning and business continuity.">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="canonical" href="change-erp-software-without-stopping-business.html">
+    <meta property="og:locale" content="en_GB">
+    <meta property="og:site_name" content="Craft Interactive">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="ERP Migration Without Downtime: Can Your Business Keep Running?">
+    <meta property="og:description" content="Can you change ERP software without stopping business? Learn about phased migration, parallel runs, data validation, cutover planning and business continuity.">
+    <meta property="og:url" content="https://craftinteractive.ae/blog/change-erp-software-without-stopping-business">
+    <meta property="og:image" content="https://craftinteractive.ae/wp-content/uploads/craft/2026/11/change-erp-without-stopping-business-b1118c.webp">
+    <meta property="article:published_time" content="2026-11-20T11:13:08Z">
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@interactive_llc">
+    <meta name="ga4-id" content="G-YEJD1QXS1N">
+    <meta name="gtm-ids" content="GTM-WDVMHHL,GTM-KC745299">
+    <link rel="icon" href="../wp-content/uploads/2024/01/favicon.png" sizes="32x32">
+    <link rel="apple-touch-icon" href="../wp-content/uploads/2024/01/favicon.png">
+    <link rel="alternate" type="application/rss+xml" title="Craft Interactive blog" href="feed.xml">
+    <link rel="preload" href="../fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link phx-track-static rel="stylesheet" href="../assets/css/app-ed244cbe6f5b694e370d7f3688901a9024ad.css">
+    
+    <script defer phx-track-static type="text/javascript" src="../assets/js/app-3143a9c4241a40d0eb10b75fbce6d38624ad.js">
+    </script>
+    <script type="application/ld+json">
+{"@context":"https://schema.org","@id":"https://craftinteractive.ae/#organization","@type":"Organization","address":{"@type":"PostalAddress","addressCountry":"AE","addressLocality":"Dubai","streetAddress":"Office 204, Bin Khedia Building, Sheikh Rashid Road, Al Garhoud"},"email":"hello@craftinteractive.ae","legalName":"Craft Interactive Technology LLC","logo":"https://craftinteractive.ae/images/craft-logo.png","name":"Craft Interactive","sameAs":["https://www.linkedin.com/company/craft-interactive-technology","https://www.facebook.com/craftinteractivetechnology/"],"telephone":"+971 4 580 1123","url":"https://craftinteractive.ae/"}
+    </script>
+
+      <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://craftinteractive.ae/","name":"Home","position":1},{"@type":"ListItem","item":"https://craftinteractive.ae/blog","name":"Blog","position":2},{"@type":"ListItem","name":"Can We Change Our ERP Software Without Stopping Our Business?","position":3}]}
+      </script>
+
+      <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Organization","name":"Craft Interactive","url":"https://craftinteractive.ae/"},"datePublished":"2026-11-20T11:13:08Z","description":"Can you change ERP software without stopping business? Learn about phased migration, parallel runs, data validation, cutover planning and business continuity.","headline":"Can We Change Our ERP Software Without Stopping Our Business?","image":"https://craftinteractive.ae/wp-content/uploads/craft/2026/11/change-erp-without-stopping-business-b1118c.webp","mainEntityOfPage":"https://craftinteractive.ae/blog/change-erp-software-without-stopping-business","publisher":{"@id":"https://craftinteractive.ae/#organization"}}
+      </script>
+
+      <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"In many cases, yes. The new ERP can be configured, tested, populated with trial data and validated while the existing system continues supporting daily operations. The final cutover may still require a planned transaction window or temporary restrictions, depending on the business and migration approach."},"name":"Can we migrate to a new ERP without shutting down our business?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Not necessarily during the entire project. Most preparation can take place while employees continue using the existing system. However, the final migration may require a defined cutover period during which transaction entry is restricted, controlled or handled through an agreed temporary procedure."},"name":"Will employees need to stop entering transactions during ERP migration?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Yes, a parallel run is possible. It should have a clear purpose, scope, duration, responsibilities and reconciliation process. Running two systems without defined transaction ownership can create duplicate records, inconsistencies and unnecessary work."},"name":"Can we run our old ERP and new ERP at the same time?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Not always. Businesses should determine which historical records are needed for operations, customer service, audit, reporting and regulatory requirements. Older records may remain accessible through a controlled archive rather than being migrated into the new ERP."},"name":"Should we migrate all historical data?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"The duration depends on the business's size, process complexity, number of users and locations, data quality, integrations, customisation, migration scope and testing requirements. The migration timeline should include preparation, configuration, data cleaning, trial migration, testing, training, cutover and post-go-live support."},"name":"How long does an ERP migration take?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"There is no universally safest approach. A big-bang transition may work for a well-prepared business with manageable complexity. Phased migration or parallel validation may be more appropriate where operations are complex, multiple locations are involved or additional validation is needed. The strategy should be selected based on the business's actual risk and operational requirements."},"name":"What is the safest ERP migration approach?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Yes. ERPNext can be configured and tested in a separate environment while the current ERP remains operational. Data preparation, workflow design, testing, training and trial imports can be completed before the final production transition."},"name":"Can ERPNext be implemented while we continue using our current ERP?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Use a controlled migration process with source backups, data mapping, trial imports, validation, reconciliations, clear cutover procedures and sign-off. Maintain the source data and migration records so that issues can be investigated if discrepancies arise."},"name":"How can we prevent data loss during ERP migration?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"The project should have defined go/no-go criteria. If critical workflows, balances, integrations or operational processes are not validated, management should have the option to postpone the transition and continue using the existing system according to the contingency plan."},"name":"What happens if the new ERP is not ready on go-live day?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"It can if the transition is not planned properly. Businesses should protect order processing, delivery commitments, invoicing, customer communication and payment handling. A migration plan should specifically identify customer-facing processes and ensure employees know how to manage them during cutover."},"name":"Will ERP migration affect customers?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Yes, a phased approach can be designed around branches, departments, business units or processes. However, transactions that cross these boundaries must be carefully managed during the transition to prevent inconsistent data and duplicated work."},"name":"Can we migrate one branch or department at a time?"}]}
+      </script>
+
+  </head>
+  <body class="site">
+    <a phx-r href="#main" class="skip-link">Skip to content</a>
+<div phx-r class="page-sheet">
+  <header phx-r class="site-header" id="site-header">
+  <div class="container-x bar">
+    <div class="left">
+      <a href="../index.html" class="shrink-0" aria-label="Craft Interactive home">
+        <img phx-r src="../images/craft-logo.png" alt="Craft Interactive" width="226" height="43" class="logo w-auto select-none h-[24px] lg:h-[27px]">
+      </a>
+      <nav class="main-nav hidden lg:flex " aria-label="Main">
+        <div class="nav-item">
+          <a href="../erpnext.html" class="nav-trigger ">
+            ERPNext
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">ERPNext</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-2">
+                  <a href="../erpnext.html" class="mega-link">
+                    <b>ERPNext overview</b>
+                    <span class="d">The open-source ERP we implement</span>
+                  </a><a href="../how-erpnext-works.html" class="mega-link">
+                    <b>How it works</b>
+                    <span class="d">Watch a company run itself, in 3D</span>
+                  </a><a href="../erpnext/implementation.html" class="mega-link">
+                    <b>Implementation</b>
+                    <span class="d">Discovery to go-live, run by certified consultants</span>
+                  </a><a href="../erpnext/customization.html" class="mega-link">
+                    <b>Customization</b>
+                    <span class="d">Workflows, reports and apps around your process</span>
+                  </a><a href="../erpnext/migration.html" class="mega-link">
+                    <b>Migration</b>
+                    <span class="d">Move from Tally, QuickBooks, SAP or spreadsheets</span>
+                  </a><a href="../erpnext/hosting.html" class="mega-link">
+                    <b>Hosting</b>
+                    <span class="d">Managed cloud with backups and monitoring</span>
+                  </a><a href="../erpnext/health-check.html" class="mega-link">
+                    <b>Health check</b>
+                    <span class="d">A written review of the ERPNext you already have</span>
+                  </a><a href="../erpnext/ai.html" class="mega-link">
+                    <b>AI for ERPNext</b>
+                    <span class="d">Documents read into entries, questions in plain words</span>
+                  </a><a href="../erpnext/pricing.html" class="mega-link">
+                    <b>Pricing</b>
+                    <span class="d">What an ERPNext project really costs</span>
+                  </a><a href="../erpnext/why-erpnext.html" class="mega-link">
+                    <b>Why ERPNext</b>
+                    <span class="d">How it compares with other ERP systems</span>
+                  </a>
+                </div>
+                <a phx-r href="../erpnext/demo.html" class="mega-feature">
+  <span>
+    <b>Book an ERPNext demo</b>
+    <span>A live walkthrough built around your business</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../industries.html" class="nav-trigger ">
+            Industries
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Industries</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-3">
+                  <a href="../industries/trading.html" class="mega-link">
+                    <b>Trading</b>
+                    
+                  </a><a href="../industries/distribution.html" class="mega-link">
+                    <b>Distribution</b>
+                    
+                  </a><a href="../industries/wholesale-retail.html" class="mega-link">
+                    <b>Wholesale &amp; retail</b>
+                    
+                  </a><a href="../industries/manufacturing.html" class="mega-link">
+                    <b>Manufacturing</b>
+                    
+                  </a><a href="../industries/construction.html" class="mega-link">
+                    <b>Construction</b>
+                    
+                  </a><a href="../industries/engineering.html" class="mega-link">
+                    <b>Engineering</b>
+                    
+                  </a><a href="../industries/oil-gas.html" class="mega-link">
+                    <b>Oil &amp; gas</b>
+                    
+                  </a><a href="../industries/energy-electrical.html" class="mega-link">
+                    <b>Energy &amp; electrical</b>
+                    
+                  </a><a href="../industries/healthcare.html" class="mega-link">
+                    <b>Healthcare</b>
+                    
+                  </a><a href="../industries/food.html" class="mega-link">
+                    <b>Food</b>
+                    
+                  </a><a href="../industries/bakery.html" class="mega-link">
+                    <b>Bakery</b>
+                    
+                  </a><a href="../industries/fmcg.html" class="mega-link">
+                    <b>FMCG</b>
+                    
+                  </a><a href="../industries/facilities-management.html" class="mega-link">
+                    <b>Facilities management</b>
+                    
+                  </a><a href="../industries/education.html" class="mega-link">
+                    <b>Education</b>
+                    
+                  </a><a href="../industries/financial-services.html" class="mega-link">
+                    <b>Financial services</b>
+                    
+                  </a><a href="../industries/fintech.html" class="mega-link">
+                    <b>Fintech</b>
+                    
+                  </a><a href="../industries/accounting-firms.html" class="mega-link">
+                    <b>Accounting firms</b>
+                    
+                  </a><a href="../industries.html" class="mega-link">
+                    <b>All industries</b>
+                    
+                  </a>
+                </div>
+                <a phx-r href="../industries.html" class="mega-feature">
+  <span>
+    <b>17 industries</b>
+    <span>ERP shaped around how your sector works</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../products.html" class="nav-trigger ">
+            Products
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Products</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-1">
+                  <a href="../products/nexgpos.html" class="mega-link">
+                    <b>NexGPOS</b>
+                    <span class="d">Point of sale for UAE retail</span>
+                  </a><a href="../products/one-system.html" class="mega-link">
+                    <b>ONE SYSTEM</b>
+                    <span class="d">ERP for startups and SMEs</span>
+                  </a><a href="../products/properle.html" class="mega-link">
+                    <b>ProperLE</b>
+                    <span class="d">Property and lease management</span>
+                  </a><a href="../products/complyle.html" class="mega-link">
+                    <b>ComplyLE</b>
+                    <span class="d">UAE VAT, corporate tax, e-invoicing and WPS</span>
+                  </a>
+                </div>
+                <a phx-r href="../products.html" class="mega-feature">
+  <span>
+    <b>Our own products</b>
+    <span>POS, property and SME software on ERPNext</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../learn.html" class="nav-trigger ">
+            Learn
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Learn</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-2">
+                  <a href="../learn.html" class="mega-link">
+                    <b>ERP Compass</b>
+                    <span class="d">Free interactive guides for planning your ERP</span>
+                  </a><a href="../learn/start5c9a.html" class="mega-link">
+                    <b>ERP essentials</b>
+                    <span class="d">Why one system changes how a business runs</span>
+                  </a><a href="../learn/start858d.html" class="mega-link">
+                    <b>Why open-source ERPNext</b>
+                    <span class="d">No licence fees, no lock-in</span>
+                  </a><a href="../processes.html" class="mega-link">
+                    <b>Process maps</b>
+                    <span class="d">Every business process, step by step, by industry</span>
+                  </a><a href="../learn/start46a8.html" class="mega-link">
+                    <b>ERPNext module tour</b>
+                    <span class="d">Every module, with a scenario quiz</span>
+                  </a><a href="../learn/start54bf.html" class="mega-link">
+                    <b>Requirements builder</b>
+                    <span class="d">A phased ERP plan for your business</span>
+                  </a><a href="../erp-readiness.html" class="mega-link">
+                    <b>Readiness check</b>
+                    <span class="d">Eight questions, a score and advice</span>
+                  </a><a href="../tools.html" class="mega-link">
+                    <b>Free tax tools</b>
+                    <span class="d">VAT, corporate tax and e-invoicing, checked for the UAE</span>
+                  </a><a href="../erp-guides.html" class="mega-link">
+                    <b>ERP software guides</b>
+                    <span class="d">Choosing ERP and accounting software in the UAE</span>
+                  </a><a href="../blog.html" class="mega-link">
+                    <b>Blog</b>
+                    <span class="d">Guides and ERP insights</span>
+                  </a>
+                </div>
+                <a phx-r href="../learn.html" class="mega-feature">
+  <span>
+    <b>ERP Compass</b>
+    <span>Free guides, quizzes and certificates</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../about.html" class="nav-trigger ">
+            Company
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Company</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-2">
+                  <a href="../about.html" class="mega-link">
+                    <b>About us</b>
+                    <span class="d">Who we are and how we work</span>
+                  </a><a href="../partners/erpnext-gold-partner.html" class="mega-link">
+                    <b>Gold partner</b>
+                    <span class="d">Our ERPNext partnership</span>
+                  </a><a href="../case-studies.html" class="mega-link">
+                    <b>Case studies</b>
+                    <span class="d">Projects we have delivered</span>
+                  </a><a href="../customers.html" class="mega-link">
+                    <b>Customers</b>
+                    <span class="d">Companies running on our ERP</span>
+                  </a><a href="../locations.html" class="mega-link">
+                    <b>Locations</b>
+                    <span class="d">Dubai, Abu Dhabi, Oman, KSA and more</span>
+                  </a><a href="../careers.html" class="mega-link">
+                    <b>Careers</b>
+                    <span class="d">Join the team</span>
+                  </a><a href="../resources.html" class="mega-link">
+                    <b>Resources</b>
+                    <span class="d">Learn ERPNext</span>
+                  </a>
+                </div>
+                <a phx-r href="../about.html" class="mega-feature">
+  <span>
+    <b>About Craft</b>
+    <span>ERPNext Gold Partner since 2017</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </div>
+    <div class="hidden lg:flex items-center gap-2">
+      <a href="../search.html" class="nav-search" id="nav-search-button" data-search-open aria-label="Search the site" title="Search the site" aria-controls="site-search" aria-expanded="false">
+        <span phx-r class="hero-magnifying-glass size-[21px]"></span>
+      </a>
+      <a href="../contact.html" class="nav-trigger ">
+        Contact
+      </a>
+      <a href="../erpnext/demo.html" class="button-primary button-sm">Book a demo</a>
+    </div>
+    <a href="../search.html" class="nav-search lg:hidden ml-auto" id="nav-search-button-mobile" data-search-open aria-label="Search the site" aria-controls="site-search" aria-expanded="false">
+      <span phx-r class="hero-magnifying-glass size-6"></span>
+    </a>
+    <details class="mobile-nav lg:hidden">
+      <summary class="p-2 -mr-2 cursor-pointer" aria-label="Menu">
+        <span phx-r class="hero-bars-2 ic-open size-6 text-ink"></span>
+        <span phx-r class="hero-x-mark ic-close size-6 text-ink"></span>
+      </summary>
+      <div class="mobile-panel fixed inset-x-0 top-[72px] bottom-0 bg-white overflow-y-auto">
+        <div class="container-x pb-10">
+          <div class="mobile-search" id="mobile-search" data-site-search phx-update="ignore" data-text-empty="Nothing found for" data-text-hint="Try another word, or" data-text-ask="ask us" data-text-all="See all results">
+            <form phx-r action="https://craftinteractive.ae/search" method="get" role="search" class="search-box">
+  <span phx-r class="hero-magnifying-glass size-5 shrink-0 text-muted"></span>
+  <label for="mobile-search-input" class="sr-only">Search the site</label>
+  <input id="mobile-search-input" type="search" name="q" data-search-input placeholder="Search the site" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="mobile-search-results">
+  
+</form>
+<div phx-r class="search-results" id="mobile-search-results" role="listbox" data-search-results></div>
+          </div>
+          <details class="mobile-group">
+            <summary>ERPNext</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../erpnext.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERPNext overview
+              </a><a href="../how-erpnext-works.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                How it works
+              </a><a href="../erpnext/implementation.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Implementation
+              </a><a href="../erpnext/customization.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Customization
+              </a><a href="../erpnext/migration.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Migration
+              </a><a href="../erpnext/hosting.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Hosting
+              </a><a href="../erpnext/health-check.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Health check
+              </a><a href="../erpnext/ai.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                AI for ERPNext
+              </a><a href="../erpnext/pricing.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Pricing
+              </a><a href="../erpnext/why-erpnext.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Why ERPNext
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Industries</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../industries/trading.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Trading
+              </a><a href="../industries/distribution.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Distribution
+              </a><a href="../industries/wholesale-retail.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Wholesale &amp; retail
+              </a><a href="../industries/manufacturing.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Manufacturing
+              </a><a href="../industries/construction.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Construction
+              </a><a href="../industries/engineering.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Engineering
+              </a><a href="../industries/oil-gas.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Oil &amp; gas
+              </a><a href="../industries/energy-electrical.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Energy &amp; electrical
+              </a><a href="../industries/healthcare.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Healthcare
+              </a><a href="../industries/food.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Food
+              </a><a href="../industries/bakery.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Bakery
+              </a><a href="../industries/fmcg.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                FMCG
+              </a><a href="../industries/facilities-management.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Facilities management
+              </a><a href="../industries/education.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Education
+              </a><a href="../industries/financial-services.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Financial services
+              </a><a href="../industries/fintech.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Fintech
+              </a><a href="../industries/accounting-firms.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Accounting firms
+              </a><a href="../industries.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                All industries
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Products</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../products/nexgpos.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                NexGPOS
+              </a><a href="../products/one-system.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ONE SYSTEM
+              </a><a href="../products/properle.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ProperLE
+              </a><a href="../products/complyle.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ComplyLE
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Learn</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../learn.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERP Compass
+              </a><a href="../learn/start5c9a.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERP essentials
+              </a><a href="../learn/start858d.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Why open-source ERPNext
+              </a><a href="../processes.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Process maps
+              </a><a href="../learn/start46a8.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERPNext module tour
+              </a><a href="../learn/start54bf.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Requirements builder
+              </a><a href="../erp-readiness.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Readiness check
+              </a><a href="../tools.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Free tax tools
+              </a><a href="../erp-guides.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERP software guides
+              </a><a href="../blog.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Blog
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Company</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../about.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                About us
+              </a><a href="../partners/erpnext-gold-partner.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Gold partner
+              </a><a href="../case-studies.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Case studies
+              </a><a href="../customers.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Customers
+              </a><a href="../locations.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Locations
+              </a><a href="../careers.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Careers
+              </a><a href="../resources.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Resources
+              </a>
+            </div>
+          </details>
+          <div class="grid gap-3 pt-8">
+            <a href="../erpnext/demo.html" class="button-primary">Book a demo</a>
+            <a href="../contact.html" class="button-soft">Contact us</a>
+            <p class="flex justify-center gap-6 pt-3 text-[15px] font-semibold">
+              <a href="tel:+97145801123">Call us</a>
+              <a href="https://wa.me/971562598881" rel="noopener" target="_blank">WhatsApp</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </details>
+  </div>
+  <div class="search-panel" id="site-search" data-site-search data-search-panel phx-update="ignore" data-text-empty="Nothing found for" data-text-hint="Try another word, or" data-text-ask="ask us" data-text-all="See all results" role="dialog" aria-label="Search the site">
+    <div class="container-mid">
+      <form phx-r action="https://craftinteractive.ae/search" method="get" role="search" class="search-box">
+  <span phx-r class="hero-magnifying-glass size-5 shrink-0 text-muted"></span>
+  <label for="site-search-input" class="sr-only">Search the site</label>
+  <input id="site-search-input" type="search" name="q" data-search-input placeholder="Search ERPNext features, industries, guides…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="site-search-results">
+  <button type="button" class="search-close" data-search-close>
+    <kbd>Esc</kbd><span class="sr-only">Close search</span>
+  </button>
+</form>
+<div phx-r class="search-results" id="site-search-results" role="listbox" data-search-results></div>
+      <div class="search-popular" data-search-popular>
+        <span>Popular:</span>
+        <a href="../search81eb.html?q=VAT" data-search-term="VAT">
+          VAT
+        </a><a href="../search7f4f.html?q=Payroll" data-search-term="Payroll">
+          Payroll
+        </a><a href="../search7156.html?q=Manufacturing" data-search-term="Manufacturing">
+          Manufacturing
+        </a><a href="../search7da5.html?q=Inventory" data-search-term="Inventory">
+          Inventory
+        </a><a href="../search1893.html?q=CRM" data-search-term="CRM">
+          CRM
+        </a><a href="../search5258.html?q=E-invoicing" data-search-term="E-invoicing">
+          E-invoicing
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+  <main id="main">
+    
+
+  <section phx-r class="site-hero !pb-14 lg:!pb-20 art-v-center">
+    <div class="container-x text-center grid justify-items-center">
+      <nav aria-label="Breadcrumb" class="crumbs">
+        <a href="../blog.html">Blog</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page" class="truncate max-w-[52vw] sm:max-w-[32ch]">Can We Change Our ERP Software Without Stopping Our Business?</span>
+      </nav>
+      <h1 data-title-reveal class="mt-8 lg:mt-10 t-hero max-w-[18ch] mx-auto">
+        Can We Change Our ERP Software Without Stopping Our Business?
+      </h1>
+      <p class="mt-8 t-small flex flex-wrap gap-x-2 gap-y-1 justify-center">
+        <span class="tabular-nums">20 November 2026</span>
+        <span aria-hidden="true">·</span>
+        <span>20 min read</span>
+      </p>
+      
+    </div>
+  </section>
+
+  <section phx-r class="container-x">
+    <div class="grid justify-items-center" data-after-title>
+      <div phx-r class="frame w-full max-w-[1045px] aspect-[21/9] max-md:aspect-[4/3]">
+  <img phx-r src="../media/stock/meetings-consulting-team-meeting-around-long-conference-table-1000.webp" srcset="media/stock/meetings-consulting-team-meeting-around-long-conference-table-1000.webp 1000w, /media/stock/meetings-consulting-team-meeting-around-long-conference-table.webp 2000w" sizes="(min-width: 1100px) 1045px, 100vw" alt="Team meeting around a long conference table" loading="eager" decoding="async" class="is-stock ">
+
+</div>
+    </div>
+    <article class="prose-craft min-w-0 mt-16 lg:mt-24">
+      <p>Changing ERP software can feel like changing the engine of a moving vehicle. Your business is still receiving orders, purchasing materials, managing inventory, delivering products, issuing invoices and collecting payments. These activities cannot simply be put on hold because a new software system is being implemented.</p><p>This is why many businesses delay ERP migration. They are concerned about downtime, data loss, disruption to employees, delayed deliveries, incorrect stock balances and financial inconsistencies. The existing system may not be ideal, but everyone knows how to work around its limitations.</p><p>The good news is that an ERP migration does not have to mean stopping all business operations. The new system can be prepared, configured, tested and validated before the business transitions to it. The final switch can be planned around operational priorities, with the right migration strategy, responsibilities and contingency measures in place.</p><p><strong>The short answer:</strong> Yes, businesses can change ERP software while continuing many of their normal operations. However, a completely interruption-free transition cannot be guaranteed. Depending on the migration approach, there may be a controlled cutover window, temporary transaction restrictions, additional reconciliation work or a limited period of parallel operations. The goal is to minimise business disruption—not to promise that every activity will continue without any change.</p><p>In this article, we explain how businesses can move from their current ERP to a new system such as ERPNext while planning for business continuity.</p><h2>1. Why Businesses Worry About Changing ERP Software</h2><p>An ERP system is not isolated from business operations. It is often the place where employees record and retrieve information needed to complete daily work.</p><p>Depending on the business, the current ERP may support:</p><ul><li>Customer quotations and sales orders</li><li>Purchase orders and supplier commitments</li><li>Inventory balances and warehouse movements</li><li>Goods receipt and delivery documentation</li><li>Customer invoices and credit notes</li><li>Supplier bills and payments</li><li>Financial statements and management reports</li><li>Manufacturing, projects or service operations</li><li>Branch, department or warehouse coordination</li><li>Business approvals and transaction controls</li></ul><p>If the system is unavailable, employees may not know what stock is available, whether an order has been processed, which supplier has been selected, what has been delivered, or whether an invoice has already been recorded.</p><p>The concern is not only technical downtime. It is the risk of losing visibility and coordination across the business.</p><h3>What business owners are really worried about</h3><table class="has-labels"><thead><tr><th>Concern</th><th>What could happen</th></tr></thead><tbody><tr><td data-label="Concern">Orders</td><td data-label="What could happen">New customer orders may be delayed or recorded inconsistently.</td></tr><tr><td data-label="Concern">Inventory</td><td data-label="What could happen">Employees may not trust stock quantities or warehouse balances.</td></tr><tr><td data-label="Concern">Purchasing</td><td data-label="What could happen">Supplier orders and pending receipts may be difficult to track.</td></tr><tr><td data-label="Concern">Delivery</td><td data-label="What could happen">Dispatch teams may lack confirmed order and picking information.</td></tr><tr><td data-label="Concern">Finance</td><td data-label="What could happen">Invoices, receivables, payables and opening balances may not reconcile.</td></tr><tr><td data-label="Concern">Employees</td><td data-label="What could happen">Users may be unfamiliar with the new system and make avoidable mistakes.</td></tr><tr><td data-label="Concern">Management</td><td data-label="What could happen">Reports may be incomplete during the transition.</td></tr><tr><td data-label="Concern">Customers</td><td data-label="What could happen">Delayed communication, dispatch or invoicing may affect customer experience.</td></tr></tbody></table><p>A successful ERP transition begins by recognising these risks and planning around them. Migration should be designed around how the business operates—not only around how quickly the technical team can transfer data.</p><h2>2. Can an ERP Migration Happen While Business Continues?</h2><p>Yes. In many cases, the existing ERP can continue supporting daily operations while the new ERP is being prepared in a separate environment.</p><p>The business does not need to wait until the new software is ready to begin migration activities. Several important tasks can happen before the final transition:</p><ul><li>Process discovery and workflow mapping</li><li>New ERP configuration</li><li>Master data cleaning and preparation</li><li>Data mapping between old and new systems</li><li>Trial data migration</li><li>Report validation</li><li>Integration testing</li><li>User training</li><li>Business scenario testing</li><li>Cutover planning</li></ul><p>During this preparation, employees can continue working in the existing ERP according to the agreed operational process. The new system can be tested using migrated sample data, copies of records, test transactions or controlled datasets.</p><p><strong>The important principle:</strong> Do not wait until migration weekend to discover whether the new ERP can handle your actual business processes. Test the critical activities long before the final transition.</p><h3>What can continue during the preparation period?</h3><table class="has-labels"><thead><tr><th>Activity</th><th>Can it happen before go-live?</th></tr></thead><tbody><tr><td data-label="Activity">ERP configuration</td><td data-label="Can it happen before go-live?">Yes. The new system can be configured separately.</td></tr><tr><td data-label="Activity">Workflow design</td><td data-label="Can it happen before go-live?">Yes. Processes can be reviewed and tested before employees move.</td></tr><tr><td data-label="Activity">Data cleaning</td><td data-label="Can it happen before go-live?">Yes. Customer, supplier, item and other master data can be prepared in advance.</td></tr><tr><td data-label="Activity">Trial migration</td><td data-label="Can it happen before go-live?">Yes. Multiple trial imports can be performed before the final migration.</td></tr><tr><td data-label="Activity">User training</td><td data-label="Can it happen before go-live?">Yes. Training can take place before the new system becomes operational.</td></tr><tr><td data-label="Activity">Report testing</td><td data-label="Can it happen before go-live?">Yes. Reports can be compared against known data and current system outputs.</td></tr><tr><td data-label="Activity">Final transaction transfer</td><td data-label="Can it happen before go-live?">Usually requires a planned cutover process and clear controls for transactions created during the final period.</td></tr></tbody></table><p>The key is separating the preparation work from the final production transition. Most migration activities should not require the entire business to stop operating.</p><h2>3. What Happens Before the Actual ERP Migration?</h2><p>An ERP migration should not begin with the assumption that every record in the old system needs to be transferred immediately. The first step is understanding the business, its processes and the information that the new system must contain.</p><h3>Step 1: Understand the existing business process</h3><p>The implementation team should document how the company currently operates. This includes how sales orders are created, stock is checked, purchases are approved, goods are received, deliveries are completed, invoices are raised and payments are recorded.</p><p>The team should also identify processes that depend on spreadsheets, external applications, email approvals, custom reports or manual calculations.</p><p>The objective is to understand what the existing system does well, where workarounds have developed and what should change in the new ERP.</p><h3>Step 2: Define what will move to the new system</h3><p>Not every historical record needs to be migrated into the new ERP. The business should determine which information is required for operational continuity, financial reporting, audit, customer service and management analysis.</p><p>A migration scope may include:</p><ul><li>Customer and supplier records</li><li>Item masters and product details</li><li>Chart of Accounts</li><li>Warehouses and stock information</li><li>Opening stock quantities and valuation</li><li>Opening account balances</li><li>Outstanding customer invoices</li><li>Outstanding supplier invoices</li><li>Open sales orders</li><li>Open purchase orders</li><li>Active projects or production orders, where applicable</li><li>Selected historical transaction data</li></ul><p>Some older transactions may be retained in a controlled archive rather than migrated into the new system. This can reduce migration complexity while still preserving access to historical information.</p><h3>Step 3: Prepare the new ERP environment</h3><p>The new system is configured according to the agreed business processes. This includes setting up relevant companies, accounts, warehouses, items, taxes, permissions, workflows, document numbering, reports and integrations.</p><p>For an ERPNext implementation, this preparation may involve configuring the relevant modules, reviewing document workflows, defining roles and permissions, preparing custom reports and testing how business transactions affect stock and accounts.</p><p>Learn more about the <a href="../erpnext/implementation.html">ERPNext implementation process</a> and how business requirements can be translated into a configured ERP environment.</p><h3>Step 4: Test the actual working day</h3><p>The system should be tested using realistic transactions rather than isolated demonstrations of individual screens.</p><p>For example, the test should follow a customer order through:</p><ul><li>Sales order creation</li><li>Stock availability check</li><li>Purchase requirement, if stock is insufficient</li><li>Purchase order</li><li>Goods receipt</li><li>Customer delivery</li><li>Sales invoice</li><li>Payment receipt</li><li>Financial and inventory reporting</li></ul><p>Testing should also include exceptions such as partial deliveries, returns, damaged goods, cancelled orders, customer credit limits, price changes and approval requirements.</p><p>A system that works for a simple transaction should also be tested for the exceptions that occur in a real business.</p><h2>4. Preparing the New ERP While the Old System Is Running</h2><p>One of the most practical approaches is to build and test the new ERP environment while the current system remains the operational system of record.</p><p>This allows the business to prepare without immediately changing how employees complete their daily tasks.</p><h3>What this preparation can look like</h3><table class="has-labels"><thead><tr><th>Current system</th><th>New ERP environment</th></tr></thead><tbody><tr><td data-label="Current system">Employees continue recording approved business transactions.</td><td data-label="New ERP environment">The implementation team configures and tests workflows.</td></tr><tr><td data-label="Current system">Daily sales and purchases continue.</td><td data-label="New ERP environment">Sample transactions are used to validate new workflows.</td></tr><tr><td data-label="Current system">Warehouse continues receiving and dispatching stock.</td><td data-label="New ERP environment">Warehouse scenarios and stock processes are tested.</td></tr><tr><td data-label="Current system">Finance continues closing transactions.</td><td data-label="New ERP environment">Opening balances, reports and accounting mappings are validated.</td></tr><tr><td data-label="Current system">Management continues reviewing current reports.</td><td data-label="New ERP environment">New dashboards and reports are tested against known business data.</td></tr><tr><td data-label="Current system">Employees continue using the current process.</td><td data-label="New ERP environment">Users receive training and practice in the new environment.</td></tr></tbody></table><h3>Why this approach matters</h3><ul><li>It gives the implementation team time to identify configuration issues.</li><li>It allows data migration errors to be detected before production.</li><li>Employees can learn the new system before they depend on it.</li><li>Business owners can validate reports and workflows.</li><li>Critical processes can be tested repeatedly.</li><li>Go-live decisions can be based on evidence rather than assumptions.</li></ul><p>The preparation phase should have clear milestones and acceptance criteria. The new ERP should not be declared ready simply because configuration is complete or data has been imported.</p><h2>5. Migrating Data Without Losing Control</h2><p>Data migration is one of the most critical parts of an ERP transition. Incorrect customer balances, incomplete item masters, duplicate suppliers, inaccurate warehouse quantities or missing open transactions can create problems immediately after go-live.</p><p>A controlled migration should include preparation, mapping, trial imports, validation and reconciliation.</p><h3>Data migration should happen in stages</h3><table class="has-labels"><thead><tr><th>Stage</th><th>What happens</th></tr></thead><tbody><tr><td data-label="Stage">Data inventory</td><td data-label="What happens">Identify the records, files, tables, reports and information sources that need to be considered.</td></tr><tr><td data-label="Stage">Data cleaning</td><td data-label="What happens">Review duplicates, missing fields, inconsistent naming, inactive records and incorrect values.</td></tr><tr><td data-label="Stage">Data mapping</td><td data-label="What happens">Map existing fields and structures to the corresponding records and fields in the new ERP.</td></tr><tr><td data-label="Stage">Trial migration</td><td data-label="What happens">Import representative data into the new system to test the mapping and process.</td></tr><tr><td data-label="Stage">Validation</td><td data-label="What happens">Verify record counts, balances, quantities, relationships and critical information.</td></tr><tr><td data-label="Stage">Reconciliation</td><td data-label="What happens">Compare the migrated information against the source system and agreed control totals.</td></tr><tr><td data-label="Stage">Final migration</td><td data-label="What happens">Move the agreed final dataset using the rehearsed cutover procedure.</td></tr><tr><td data-label="Stage">Sign-off</td><td data-label="What happens">Business owners confirm the migrated information is suitable for operational use.</td></tr></tbody></table><h3>What data should be validated?</h3><ul><li>Customer and supplier record counts</li><li>Customer and supplier balances</li><li>Opening General Ledger balances</li><li>Stock quantities by item and warehouse</li><li>Stock valuation</li><li>Open sales orders and pending deliveries</li><li>Open purchase orders and pending receipts</li><li>Outstanding invoices and payment allocations</li><li>Tax balances and relevant VAT records</li><li>Serial numbers, batch numbers and expiry dates where applicable</li></ul><p>ERPNext provides a <a href="https://docs.frappe.io/erpnext/data-import">Data Import tool</a> for importing and updating records using CSV or Excel templates. The import process should still be supported by data preparation, trial imports, validation and reconciliation.</p><p><strong>Do not treat a successful import as a successful migration.</strong> Data may have imported without technical errors but still be incorrect from a business perspective. Finance, inventory and operational owners must validate the information they will rely on.</p><h2>6. Different ERP Migration Approaches</h2><p>There is no single migration strategy that is appropriate for every business. The approach depends on transaction volume, operational complexity, the number of locations, integrations, user readiness, business risk and the amount of change required.</p><h3>Approach 1: Big-Bang Migration</h3><p>In a big-bang approach, the business transitions from the old ERP to the new ERP at a planned point in time. All relevant departments or major processes switch according to a coordinated cutover plan.</p><p>The old system may be frozen for transaction entry, the final data is migrated, validation is completed and employees begin working in the new ERP.</p><p class="run-in"><strong>Advantages</strong></p><ul><li>One clearly defined transition date.</li><li>Less prolonged operation of two systems.</li><li>Fewer long-term duplicate processes.</li><li>Employees move to a common platform at the same time.</li></ul><p class="run-in"><strong>Challenges</strong></p><ul><li>More risk concentrated around the cutover window.</li><li>Several departments must be ready simultaneously.</li><li>Issues discovered after go-live may affect multiple functions.</li><li>Requires extensive preparation and rehearsal.</li></ul><p>This approach may work for businesses with manageable complexity, clear processes, a well-tested system and a carefully prepared transition plan.</p><h3>Approach 2: Phased Migration</h3><p>In a phased migration, the business moves selected departments, locations, functions or processes to the new ERP in stages.</p><p>For example, a business may transition one branch first, followed by other branches after the initial rollout is validated. Alternatively, a specific business function may be moved before additional operations.</p><p class="run-in"><strong>Advantages</strong></p><ul><li>Limits the scope of each transition stage.</li><li>Allows lessons from early phases to improve later phases.</li><li>Reduces the number of employees affected at one time.</li><li>Allows controlled testing in a live business environment.</li></ul><p class="run-in"><strong>Challenges</strong></p><ul><li>Some teams may temporarily operate in different systems.</li><li>Cross-branch or cross-department transactions need clear handling.</li><li>Integration and reporting may be more complicated during the transition.</li><li>Project timelines can extend across several stages.</li></ul><p>A phased approach should be carefully designed so that the business does not create confusing system boundaries or duplicate transaction ownership.</p><h3>Approach 3: Parallel Run</h3><p>A parallel run involves operating the old and new systems side by side for a defined period or for selected business processes.</p><p>The purpose is to validate the new ERP&#39;s results against the existing system before the old system is fully retired.</p><p>For example, finance may compare trial reports, stock balances, transaction totals or selected operational outputs between the two systems.</p><p class="run-in"><strong>Advantages</strong></p><ul><li>Provides an opportunity to compare results before full cutover.</li><li>Can help detect migration and process issues.</li><li>Allows additional user validation.</li><li>Provides a temporary reference against the existing system.</li></ul><p class="run-in"><strong>Challenges</strong></p><ul><li>Requires additional time and employee effort.</li><li>Duplicate data entry can introduce errors.</li><li>Two systems need clear ownership and reconciliation.</li><li>The parallel period must have defined start, end and acceptance criteria.</li></ul><p>Parallel operation should not automatically mean every transaction is entered twice by every employee. The business should define which transactions, users, reports or processes are being compared and how the results will be reconciled.</p><h3>Approach 4: Hybrid Migration</h3><p>A hybrid approach combines elements of a coordinated cutover, phased rollout and parallel validation.</p><p>For example, the business may prepare all core functions together, move a specific location or business unit first, and retain controlled validation activities for finance or inventory before retiring the legacy system.</p><p>This can be useful where some processes need a coordinated transition while others can be moved in stages.</p><table class="has-labels"><thead><tr><th>Migration approach</th><th>Best suited to</th><th>Main consideration</th></tr></thead><tbody><tr><td data-label="Migration approach">Big-Bang</td><td data-label="Best suited to">Businesses with well-defined processes and manageable transition complexity.</td><td data-label="Main consideration">Requires strong readiness across the entire scope.</td></tr><tr><td data-label="Migration approach">Phased</td><td data-label="Best suited to">Businesses with multiple branches, functions, teams or locations.</td><td data-label="Main consideration">Temporary system boundaries and coordination.</td></tr><tr><td data-label="Migration approach">Parallel Run</td><td data-label="Best suited to">Businesses needing additional validation before full cutover.</td><td data-label="Main consideration">Reconciliation and additional workload.</td></tr><tr><td data-label="Migration approach">Hybrid</td><td data-label="Best suited to">Businesses requiring a tailored combination of rollout and validation strategies.</td><td data-label="Main consideration">Requires a clearly designed transition architecture and governance.</td></tr></tbody></table><p>The safest approach is not necessarily the one with the longest migration timeline. It is the approach that matches the business&#39;s complexity, risk tolerance, available resources and readiness.</p><h2>7. What Happens During the Final Cutover?</h2><p>The final cutover is the controlled transition from the old system to the new ERP as the primary system used for business transactions.</p><p>This should be planned in advance and rehearsed. The business should know who is responsible for each step, which transactions are permitted, when the final data is extracted, how it is loaded, what checks are required and when users can begin operating in the new system.</p><h3>A typical ERP cutover sequence</h3><table class="has-labels"><thead><tr><th>Step</th><th>Activity</th></tr></thead><tbody><tr><td data-label="Step">1. Cutover announcement</td><td data-label="Activity">Communicate the schedule, responsibilities and transaction restrictions to employees.</td></tr><tr><td data-label="Step">2. Transaction control</td><td data-label="Activity">Agree the final time for recording transactions in the old ERP and define how transactions during the transition window will be handled.</td></tr><tr><td data-label="Step">3. Final extraction</td><td data-label="Activity">Extract final balances, stock information, open transactions and other agreed data.</td></tr><tr><td data-label="Step">4. Final import</td><td data-label="Activity">Load the prepared dataset into the new ERP using the rehearsed process.</td></tr><tr><td data-label="Step">5. Validation</td><td data-label="Activity">Check control totals, opening balances, stock quantities, outstanding invoices and key records.</td></tr><tr><td data-label="Step">6. Business sign-off</td><td data-label="Activity">Finance, warehouse, sales and operational owners confirm that critical information is ready.</td></tr><tr><td data-label="Step">7. User transition</td><td data-label="Activity">Employees begin using the new system according to their roles and training.</td></tr><tr><td data-label="Step">8. Go-live monitoring</td><td data-label="Activity">Monitor transactions, issues, performance and user feedback.</td></tr><tr><td data-label="Step">9. Stabilisation</td><td data-label="Activity">Resolve issues, support users and validate the new process before normal project support is reduced.</td></tr></tbody></table><h3>Why cutover rehearsal matters</h3><p>The migration team should perform at least one realistic rehearsal using the actual sequence planned for go-live.</p><p>A rehearsal helps answer practical questions:</p><ul><li>How long does the final export take?</li><li>How long will the import and processing take?</li><li>Are there records that repeatedly fail validation?</li><li>Can balances and quantities be reconciled within the planned window?</li><li>Are users clear about which system they should use?</li><li>What happens to orders created during the cutover window?</li><li>What if the final validation fails?</li><li>Can the business continue using the old system if the go-live decision is postponed?</li></ul><p>A cutover plan should include defined decision points and a contingency plan. If critical checks fail, the team should know whether to delay go-live, correct the issue, repeat validation or return to the previous operational process.</p><h2>8. How Departments Can Continue Operating During ERP Migration</h2><p>Business continuity is easier to plan when each department understands what will change, what will remain the same and what it needs to do during the transition.</p><h3>Sales</h3><p>Sales teams should know where new quotations and orders are recorded during each migration phase. Customer communication, pricing, order confirmation and delivery commitments should remain clear.</p><p>If there is a transaction freeze or temporary restriction, the team should have an approved method for recording critical information and transferring it into the new system once the transition is complete.</p><h3>Warehouse and Inventory</h3><p>Warehouse operations require particular attention because physical stock continues to move even when system records are being migrated.</p><p>The migration plan should identify:</p><ul><li>When stock counting or balance validation will take place.</li><li>How receipts and dispatches will be controlled during cutover.</li><li>How warehouse locations and item codes will be mapped.</li><li>How stock transfers will be handled.</li><li>How batch, serial number or expiry information will be validated where relevant.</li><li>How discrepancies will be investigated before go-live.</li></ul><p>The business should not rely on an opening stock upload without validating quantities and valuation against agreed control totals.</p><h3>Purchasing</h3><p>Purchasing should identify all open supplier commitments before migration. Purchase orders, expected receipts, pending quotations, supplier delivery schedules and approvals should be reviewed.</p><p>The team must know whether new purchase orders should be raised in the old system or the new ERP during each phase and how outstanding commitments will be transferred.</p><h3>Finance and Accounting</h3><p>Finance should be closely involved in migration validation. The team should confirm the Chart of Accounts, opening balances, receivables, payables, bank balances, tax balances, outstanding invoices and other financial records.</p><p>Financial sign-off should be based on reconciliation—not merely on whether the data import completed successfully.</p><h3>Management</h3><p>Management should receive a clear migration status report covering readiness, unresolved issues, critical risks, testing results, user preparedness and the go-live decision.</p><p>The migration should have a defined owner and decision-making process. Business continuity cannot depend only on the technical team.</p><h2>9. What Can Cause ERP Migration Disruption?</h2><p>Even a well-planned ERP migration can encounter issues. The goal is to identify risks early enough that they can be resolved before they affect the business.</p><table class="has-labels"><thead><tr><th>Risk</th><th>Potential impact</th><th>How to prepare</th></tr></thead><tbody><tr><td data-label="Risk">Incorrect data mapping</td><td data-label="Potential impact">Records may be imported into the wrong fields or categories.</td><td data-label="How to prepare">Review mappings, perform trial imports and validate sample records.</td></tr><tr><td data-label="Risk">Unclean master data</td><td data-label="Potential impact">Duplicates, missing information and inconsistent codes create confusion.</td><td data-label="How to prepare">Clean and standardise data before migration.</td></tr><tr><td data-label="Risk">Stock discrepancies</td><td data-label="Potential impact">Warehouse operations may rely on incorrect quantities.</td><td data-label="How to prepare">Perform stock reconciliation and validate warehouse balances.</td></tr><tr><td data-label="Risk">Incomplete open transactions</td><td data-label="Potential impact">Pending orders or invoices may not be carried forward correctly.</td><td data-label="How to prepare">Define migration scope and validate open transaction lists.</td></tr><tr><td data-label="Risk">Untested workflows</td><td data-label="Potential impact">Critical processes may fail during live operation.</td><td data-label="How to prepare">Perform end-to-end business scenario testing.</td></tr><tr><td data-label="Risk">Unclear user responsibilities</td><td data-label="Potential impact">Employees may enter data into the wrong system.</td><td data-label="How to prepare">Communicate transaction ownership and system-use rules.</td></tr><tr><td data-label="Risk">Insufficient training</td><td data-label="Potential impact">Users may make mistakes or delay processing.</td><td data-label="How to prepare">Train users by role and use realistic exercises.</td></tr><tr><td data-label="Risk">Integration problems</td><td data-label="Potential impact">Connected applications may not exchange data correctly.</td><td data-label="How to prepare">Test interfaces, error handling and reconciliation.</td></tr><tr><td data-label="Risk">Cutover takes longer than expected</td><td data-label="Potential impact">Business activities may be delayed.</td><td data-label="How to prepare">Rehearse migration and define a realistic transition window.</td></tr><tr><td data-label="Risk">Unclear fallback plan</td><td data-label="Potential impact">Critical issues may leave the team without a defined response.</td><td data-label="How to prepare">Document decision triggers and recovery procedures.</td></tr><tr><td data-label="Risk">Limited post-go-live support</td><td data-label="Potential impact">Users may struggle to resolve problems quickly.</td><td data-label="How to prepare">Plan a dedicated stabilisation period and support team.</td></tr></tbody></table><p>The best way to reduce migration risk is to address these issues during planning, testing and rehearsal rather than waiting until employees are already using the new ERP for live transactions.</p><h2>10. A Practical ERP Migration Checklist</h2><p>Before moving from the current ERP to the new system, business owners and project teams should review the following checklist.</p><h3>Business and process readiness</h3><ul><li>Current business processes are documented.</li><li>Critical operations and business priorities are identified.</li><li>Migration scope and objectives are agreed.</li><li>Process owners are assigned.</li><li>Departments understand what will change.</li></ul><h3>Data readiness</h3><ul><li>Master data has been reviewed and cleaned.</li><li>Data mapping has been approved.</li><li>Opening balances have been prepared.</li><li>Inventory quantities and valuation have been validated.</li><li>Outstanding customer and supplier invoices have been reviewed.</li><li>Open sales and purchase orders have been identified.</li><li>Historical data retention requirements are agreed.</li><li>Trial migrations have been completed.</li><li>Reconciliation results have been reviewed and signed off.</li></ul><h3>System readiness</h3><ul><li>The new ERP is configured and tested.</li><li>Critical workflows have been validated.</li><li>Reports have been reviewed.</li><li>Integrations have been tested.</li><li>Permissions and roles have been validated.</li><li>Backup and recovery processes are documented.</li><li>Cutover steps have been rehearsed.</li></ul><h3>User readiness</h3><ul><li>Training has been completed for critical users.</li><li>Users understand which system they should use during transition.</li><li>Department-specific operating instructions are available.</li><li>Support contacts are communicated.</li><li>Super users or departmental champions are identified.</li></ul><h3>Go-live readiness</h3><ul><li>The cutover schedule is approved.</li><li>The transaction freeze or control window is communicated.</li><li>Final data extraction and import responsibilities are assigned.</li><li>Validation criteria and sign-off requirements are defined.</li><li>A contingency or rollback plan is documented.</li><li>Go-live decision owners are identified.</li><li>Post-go-live support is available.</li></ul><p>If critical items remain unresolved, the project team should assess whether the go-live date should be adjusted. A deadline should not override the readiness of business-critical processes.</p><h2>Change Your ERP Without Losing Sight of Your Business</h2><p>Changing ERP software does not have to be an all-at-once leap into the unknown. With process mapping, data preparation, trial migration, business testing, employee training and a controlled cutover, the transition can be planned around your business priorities.</p><p>The objective is to move to a better system without compromising the activities that keep your business running—from customer orders and warehouse operations to purchasing, finance and management reporting.</p><p>Craft Interactive helps businesses plan ERPNext implementations, assess existing processes, prepare data, configure workflows, test business scenarios and support the transition to a new ERP environment.</p><p><strong>Planning to replace your existing ERP?</strong> Start with your current business processes, identify the areas that need improvement and build a migration plan around your operational requirements.</p><p>Explore <a href="../erpnext/implementation.html">ERPNext implementation services</a>, learn more about <a href="../erpnext/why-erpnext.html">ERPNext</a>, or <a href="../contact.html">contact Craft Interactive</a> to discuss your ERP migration.</p><h2>Further Reading and Official References</h2><ul><li><a href="https://docs.frappe.io/erpnext/data-import">ERPNext – Data Import</a></li><li><a href="https://docs.frappe.io/erpnext/setting-up">ERPNext – Setting Up</a></li><li><a href="https://docs.frappe.io/erpnext">ERPNext – Official Documentation</a></li><li><a href="https://www.wipro.com/content/dam/nexus/en/service-lines/analytics/latest-thinking/solving-the-erp-data-migration-puzzle.pdf">Wipro – Solving the ERP Data Migration Puzzle</a></li><li><a href="https://assets.kpmg.com/content/dam/kpmgsites/ng/pdf/2025/10/ERP Controls and Migrations.pdf">KPMG – ERP Controls and Migrations</a></li><li><a href="https://www.shopify.com/in/enterprise/blog/erp-cloud-migration">Shopify – ERP Cloud Migration Strategy</a></li></ul><p>ERP migration strategies and business continuity requirements vary according to system architecture, data volume, integrations, transaction activity, process complexity and business risk. A phased rollout or parallel run does not automatically eliminate downtime or migration risks. The migration strategy, validation process, contingency plan and cutover window should be designed specifically for the business.</p>
+      
+    </article>
+  </section>
+
+  <section phx-r class="container-x gap-section">
+    <div phx-r id="talk" class="form-panel grid gap-10 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] scroll-mt-28">
+  <div>
+    <p class="eyebrow">Free consultation</p>
+    <h2 class="t-3 mt-3 max-w-[18ch]">Talk to a consultant</h2>
+    <p class="t-body mt-4 max-w-[34ch]">
+      A certified consultant calls you back within one business day.
+    </p>
+  </div>
+  <form action="https://craftinteractive.ae/leads" method="post" class="grid gap-3.5 sm:grid-cols-2">
+    <input type="hidden" name="_csrf_token" value="ZwA1fSYPHTJWHiMYRR87Dl8iXQ4-BAMC4bQ6MFnF9zev2WRd5I8yR7oH">
+    <input type="hidden" name="lead[kind]" value="consultant">
+    <input type="hidden" name="lead[source_path]" value="/blog/change-erp-software-without-stopping-business">
+    <input type="hidden" name="t" value="SFMyNTY.g2gDYmsW73NuBgDjWZdRogFiAAFRgA.W3m8Q3B96x6KaQPhKS-QDE3SeQFEC3ZGg7wdF6_fTDY">
+    <div class="hp-field" aria-hidden="true">
+      <label for="cp-website-url">Leave empty</label>
+      <input id="cp-website-url" type="text" name="website_url" tabindex="-1" autocomplete="off">
+    </div>
+    <div class="field">
+      <label for="cp-name">Full name</label>
+      <input id="cp-name" name="lead[name]" required autocomplete="name">
+    </div>
+    <div class="field">
+      <label for="cp-email">Work email</label>
+      <input id="cp-email" type="email" name="lead[email]" required autocomplete="email">
+    </div>
+    <div class="field">
+      <label for="cp-phone">Phone</label>
+      <input id="cp-phone" type="tel" name="lead[phone]" autocomplete="tel" placeholder="+971">
+    </div>
+    <div class="field">
+      <label for="cp-company">Company</label>
+      <input id="cp-company" name="lead[company]" autocomplete="organization">
+    </div>
+    <div class="sm:col-span-2 flex flex-wrap items-center gap-x-5 gap-y-3 mt-2">
+      <button type="submit" class="button-primary wpforms-submit">Request a call</button>
+      <p class="text-[13px] text-muted">
+        We only use your details to reply. <a href="../privacy.html" class="underline">Privacy</a>
+      </p>
+    </div>
+  </form>
+</div>
+  </section>
+
+  <section phx-r class="container-x gap-section">
+    
+<section phx-r class="faq-block">
+  <h2 class="t-2 text-center mx-auto max-w-[18ch]" data-rise>Frequently asked questions</h2>
+  <div class="faq mt-12" data-rise>
+    <details>
+      <summary>Can we migrate to a new ERP without shutting down our business?</summary>
+      <div class="answer">In many cases, yes. The new ERP can be configured, tested, populated with trial data and validated while the existing system continues supporting daily operations. The final cutover may still require a planned transaction window or temporary restrictions, depending on the business and migration approach.</div>
+    </details><details>
+      <summary>Will employees need to stop entering transactions during ERP migration?</summary>
+      <div class="answer">Not necessarily during the entire project. Most preparation can take place while employees continue using the existing system. However, the final migration may require a defined cutover period during which transaction entry is restricted, controlled or handled through an agreed temporary procedure.</div>
+    </details><details>
+      <summary>Can we run our old ERP and new ERP at the same time?</summary>
+      <div class="answer">Yes, a parallel run is possible. It should have a clear purpose, scope, duration, responsibilities and reconciliation process. Running two systems without defined transaction ownership can create duplicate records, inconsistencies and unnecessary work.</div>
+    </details><details>
+      <summary>Should we migrate all historical data?</summary>
+      <div class="answer">Not always. Businesses should determine which historical records are needed for operations, customer service, audit, reporting and regulatory requirements. Older records may remain accessible through a controlled archive rather than being migrated into the new ERP.</div>
+    </details><details>
+      <summary>How long does an ERP migration take?</summary>
+      <div class="answer">The duration depends on the business's size, process complexity, number of users and locations, data quality, integrations, customisation, migration scope and testing requirements. The migration timeline should include preparation, configuration, data cleaning, trial migration, testing, training, cutover and post-go-live support.</div>
+    </details><details>
+      <summary>What is the safest ERP migration approach?</summary>
+      <div class="answer">There is no universally safest approach. A big-bang transition may work for a well-prepared business with manageable complexity. Phased migration or parallel validation may be more appropriate where operations are complex, multiple locations are involved or additional validation is needed. The strategy should be selected based on the business's actual risk and operational requirements.</div>
+    </details><details>
+      <summary>Can ERPNext be implemented while we continue using our current ERP?</summary>
+      <div class="answer">Yes. ERPNext can be configured and tested in a separate environment while the current ERP remains operational. Data preparation, workflow design, testing, training and trial imports can be completed before the final production transition.</div>
+    </details><details>
+      <summary>How can we prevent data loss during ERP migration?</summary>
+      <div class="answer">Use a controlled migration process with source backups, data mapping, trial imports, validation, reconciliations, clear cutover procedures and sign-off. Maintain the source data and migration records so that issues can be investigated if discrepancies arise.</div>
+    </details><details>
+      <summary>What happens if the new ERP is not ready on go-live day?</summary>
+      <div class="answer">The project should have defined go/no-go criteria. If critical workflows, balances, integrations or operational processes are not validated, management should have the option to postpone the transition and continue using the existing system according to the contingency plan.</div>
+    </details><details>
+      <summary>Will ERP migration affect customers?</summary>
+      <div class="answer">It can if the transition is not planned properly. Businesses should protect order processing, delivery commitments, invoicing, customer communication and payment handling. A migration plan should specifically identify customer-facing processes and ensure employees know how to manage them during cutover.</div>
+    </details><details>
+      <summary>Can we migrate one branch or department at a time?</summary>
+      <div class="answer">Yes, a phased approach can be designed around branches, departments, business units or processes. However, transactions that cross these boundaries must be carefully managed during the transition to prevent inconsistent data and duplicated work.</div>
+    </details>
+  </div>
+</section>
+  </section>
+
+  <section phx-r class="container-x gap-section">
+
+    <div phx-r class="section-head " data-rise>
+  <div>
+    
+    <h2 class="t-2">More articles</h2>
+    
+  </div>
+  <div class="shrink-0">
+        <a phx-r href="../blog.html" class="button-soft has-arrow">View all</a>
+      </div>
+</div>
+
+        <div class="mt-12 grid gap-x-5 gap-y-14 sm:grid-cols-2" data-rise-stagger>
+          <div data-rise>
+            <a phx-r href="tallyprime-vs-erpnext-when-to-upgrade-to-erp.html" class="post-card group">
+  <div class="frame">
+    <img phx-r src="../media/stock/finance-accounting-person-reviewing-charts-tablet-next-calculator-1000.webp" srcset="media/stock/finance-accounting-person-reviewing-charts-tablet-next-calculator-1000.webp 1000w, /media/stock/finance-accounting-person-reviewing-charts-tablet-next-calculator.webp 2000w" sizes="(min-width: 1024px) 520px, 90vw" alt="Person reviewing charts on a tablet next to a calculator" loading="lazy" decoding="async" class="is-stock ">
+
+  </div>
+  <span class="tag">Accounting</span>
+  <h3>TallyPrime vs ERPNext: When Should a Business Move Beyond Accounting Software?</h3>
+  <p class="ex line-clamp-2">Compare TallyPrime and ERPNext to understand when growing businesses should move beyond accounting software to a connected ERP for sales, inventory and operations.</p>
+  <span class="hover-more">Read article →</span>
+  <p class="meta">
+    November 20, 2026
+  </p>
+</a>
+          </div><div data-rise>
+            <a phx-r href="spreadsheet-dependency-could-your-business-run-without-one-expert.html" class="post-card group">
+  <div class="frame">
+    <img phx-r src="../media/stock/meetings-consulting-man-ghutra-using-phone-desk-laptop-1000.webp" srcset="media/stock/meetings-consulting-man-ghutra-using-phone-desk-laptop-1000.webp 1000w, /media/stock/meetings-consulting-man-ghutra-using-phone-desk-laptop.webp 2000w" sizes="(min-width: 1024px) 520px, 90vw" alt="Man in a ghutra using a phone at a desk with a laptop and clipboard" loading="lazy" decoding="async" class="is-stock ">
+
+  </div>
+  <span class="tag">ERP guides</span>
+  <h3>Spreadsheet Dependency: Could Your Business Run Without One Expert?</h3>
+  <p class="ex line-clamp-2">Spreadsheet Dependency, Business Continuity, ERPNext UAE, ERPNext Dubai, Excel Automation, Business Process Automation, Replace Spreadsheet.</p>
+  <span class="hover-more">Read article →</span>
+  <p class="meta">
+    November 11, 2026
+  </p>
+</a>
+          </div><div data-rise>
+            <a phx-r href="erp-software-by-industry-uae.html" class="post-card group">
+  <div class="frame">
+    <img phx-r src="../media/stock/manufacturing-two-workers-hard-hats-safety-vests-1000.webp" srcset="media/stock/manufacturing-two-workers-hard-hats-safety-vests-1000.webp 1000w, /media/stock/manufacturing-two-workers-hard-hats-safety-vests.webp 2000w" sizes="(min-width: 1024px) 520px, 90vw" alt="Two workers in hard hats and safety vests reviewing a tablet in a factory" loading="lazy" decoding="async" class="is-stock ">
+
+  </div>
+  <span class="tag">ERP guides</span>
+  <h3>Which Kind of Business Are You Looking for ERP Software For?</h3>
+  
+  <span class="hover-more">Read article →</span>
+  <p class="meta">
+    August 29, 2026
+  </p>
+</a>
+          </div><div data-rise>
+            <a phx-r href="how-can-erpnext-grow-your-business.html" class="post-card group">
+  <div class="frame">
+    <img phx-r src="../media/stock/meetings-consulting-hand-drawing-diagram-glass-whiteboard-1000.webp" srcset="media/stock/meetings-consulting-hand-drawing-diagram-glass-whiteboard-1000.webp 1000w, /media/stock/meetings-consulting-hand-drawing-diagram-glass-whiteboard.webp 2000w" sizes="(min-width: 1024px) 520px, 90vw" alt="Hand drawing a diagram on a glass whiteboard" loading="lazy" decoding="async" class="is-stock ">
+
+  </div>
+  <span class="tag">ERPNext</span>
+  <h3>How can ERPNext grow your Business?</h3>
+  <p class="ex line-clamp-2">ERPNext Dubai</p>
+  <span class="hover-more">Read article →</span>
+  <p class="meta">
+    July 16, 2021
+  </p>
+</a>
+          </div>
+        </div>
+
+  </section>
+
+  
+  <section phx-r class="cta-wrap cta-v-center">
+  
+      <div class="container-x cta-close" data-rise>
+        <h2 class="t-1">See what your business looks like when every team works from one system</h2>
+        <p class="t-lede mt-7">A 45-minute ERPNext demo built around your own processes, run by a certified consultant.</p>
+        <div class="mt-10 flex flex-wrap justify-center gap-2">
+          <a href="../erpnext/demo.html" class="button-primary">Book an ERPNext demo</a>
+          <a href="../contact.html" class="button-soft has-arrow">
+            Talk to a consultant
+          </a>
+        </div>
+      </div>
+  
+</section>
+
+  </main>
+</div>
+<footer phx-r class="site-footer is-reveal">
+  <div class="container-x pt-20 lg:pt-20">
+    <div class="grid gap-14 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,2.2fr)]">
+      <div>
+        <a href="../index.html" class="logo-plate" aria-label="Craft Interactive home"><img phx-r src="../images/craft-logo.png" alt="Craft Interactive" width="226" height="43" class="logo w-auto select-none h-[22px]"></a>
+        <p class="foot-meta mt-6 max-w-[26ch] !text-[15px] leading-snug">
+          ERPNext Gold Partner in the UAE. Implementation, customisation, migration and support since 2017.
+        </p>
+        <ul class="mt-8 grid gap-2.5">
+          <li><a href="tel:+97145801123">+971 4 580 1123</a></li>
+          <li><a href="mailto:hello@craftinteractive.ae">hello@craftinteractive.ae</a></li>
+          <li>
+            <a href="https://wa.me/971562598881" rel="noopener" target="_blank">WhatsApp</a>
+          </li>
+        </ul>
+      </div>
+      <div class="grid gap-10 grid-cols-2 sm:grid-cols-3 lg:grid-cols-5">
+        <div>
+          <h3>ERPNext</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../erpnext.html">Overview</a></li><li><a href="../erpnext/implementation.html">Implementation</a></li><li><a href="../erpnext/customization.html">Customization</a></li><li><a href="../erpnext/migration.html">Migration</a></li><li><a href="../erpnext/hosting.html">Hosting</a></li><li><a href="../erpnext/health-check.html">Health check</a></li><li><a href="../erpnext/ai.html">AI for ERPNext</a></li><li><a href="../erpnext/pricing.html">Pricing</a></li>
+          </ul>
+        </div><div>
+          <h3>Industries</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../industries/trading.html">Trading</a></li><li><a href="../industries/manufacturing.html">Manufacturing</a></li><li><a href="../industries/construction.html">Construction</a></li><li><a href="../industries/healthcare.html">Healthcare</a></li><li><a href="../industries.html">All industries</a></li>
+          </ul>
+        </div><div>
+          <h3>Products</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../products/nexgpos.html">NexGPOS</a></li><li><a href="../products/one-system.html">ONE SYSTEM</a></li><li><a href="../products/properle.html">ProperLE</a></li><li><a href="../products/complyle.html">ComplyLE</a></li>
+          </ul>
+        </div><div>
+          <h3>Learn</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../learn.html">ERP Compass</a></li><li><a href="../learn/start5c9a.html">ERP essentials</a></li><li><a href="../learn/start46a8.html">Module tour</a></li><li><a href="../learn/start54bf.html">Requirements builder</a></li><li><a href="../erp-readiness.html">Readiness check</a></li><li><a href="../tools.html">Free tax tools</a></li>
+          </ul>
+        </div><div>
+          <h3>Company</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../about.html">About us</a></li><li><a href="../case-studies.html">Case studies</a></li><li><a href="../customers.html">Customers</a></li><li><a href="../careers.html">Careers</a></li><li><a href="../blog.html">Blog</a></li><li><a href="../locations.html">Locations</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="mt-12 grid gap-6 md:grid-cols-3 foot-meta leading-relaxed">
+      <p>
+        <b class="font-semibold text-white">Dubai</b><br>Office 204, Bin Khedia Building, Sheikh Rashid Road, Al Garhoud, Dubai, UAE
+      </p><p>
+        <b class="font-semibold text-white">Abu Dhabi</b><br>Office A33, Khalidiya Tower A, Abu Dhabi, UAE
+      </p><p>
+        <b class="font-semibold text-white">Kozhikode, India</b><br>F5-6, FCC Building, Mavoor Road, Arayedathpalam, Kozhikode 673 016, Kerala · +91 98464 99464
+      </p>
+    </div>
+    <div class="mt-10 flex flex-col md:flex-row gap-4 justify-between foot-meta">
+      <p>© 2026 Craft Interactive Technology LLC.</p>
+      <div class="flex flex-wrap gap-6">
+        <a href="../privacy.html">Privacy</a>
+        <a href="../credits.html">Photo credits</a>
+        <a href="https://www.linkedin.com/company/craft-interactive-technology" rel="noopener" target="_blank">LinkedIn</a>
+        <a href="https://www.facebook.com/craftinteractivetechnology/" rel="noopener" target="_blank">Facebook</a>
+      </div>
+    </div>
+  </div>
+  <p id="footer-wordmark" class="wordmark" aria-hidden="true" data-wordmark phx-update="ignore">
+    Craft Interactive
+  </p>
+</footer>
+<details phx-r class="wa-float">
+  <summary aria-label="Chat with us on WhatsApp">
+    <span class="wa-icon"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.04 3C8.86 3 3.02 8.83 3.02 16c0 2.3.6 4.53 1.74 6.5L3 29l6.68-1.74A13 13 0 0 0 16.04 29C23.2 29 29.05 23.17 29.05 16S23.2 3 16.04 3Zm0 23.8c-2 0-3.94-.53-5.64-1.54l-.4-.24-3.96 1.03 1.06-3.86-.26-.4a10.75 10.75 0 0 1-1.65-5.78c0-5.96 4.86-10.8 10.85-10.8 5.98 0 10.84 4.84 10.84 10.8 0 5.95-4.86 10.8-10.84 10.8Zm5.95-8.09c-.33-.16-1.93-.95-2.23-1.06-.3-.11-.52-.16-.73.16-.22.33-.84 1.06-1.03 1.27-.19.22-.38.25-.71.08-.33-.16-1.38-.5-2.63-1.62a9.86 9.86 0 0 1-1.82-2.26c-.19-.33-.02-.5.14-.67.15-.15.33-.38.49-.57.17-.19.22-.33.33-.54.11-.22.05-.41-.03-.57-.08-.16-.73-1.76-1-2.41-.27-.64-.54-.55-.73-.56h-.63c-.22 0-.57.08-.87.41-.3.33-1.14 1.11-1.14 2.71s1.17 3.15 1.33 3.36c.16.22 2.3 3.5 5.56 4.91.78.33 1.39.53 1.86.68.78.25 1.49.21 2.05.13.63-.09 1.93-.79 2.2-1.55.27-.76.27-1.41.19-1.55-.08-.13-.3-.22-.63-.38Z"></path></svg></span>
+  </summary>
+  <div class="wa-card" role="dialog" aria-label="Start a conversation on WhatsApp">
+    <div class="wa-card-head">
+      <b>Start a conversation</b>
+      <span>Hi! Click below to chat with us on WhatsApp.</span>
+    </div>
+    <a href="https://wa.me/971562598881" target="_blank" rel="noopener" class="wa-account">
+      <span class="wa-avatar"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.04 3C8.86 3 3.02 8.83 3.02 16c0 2.3.6 4.53 1.74 6.5L3 29l6.68-1.74A13 13 0 0 0 16.04 29C23.2 29 29.05 23.17 29.05 16S23.2 3 16.04 3Zm0 23.8c-2 0-3.94-.53-5.64-1.54l-.4-.24-3.96 1.03 1.06-3.86-.26-.4a10.75 10.75 0 0 1-1.65-5.78c0-5.96 4.86-10.8 10.85-10.8 5.98 0 10.84 4.84 10.84 10.8 0 5.95-4.86 10.8-10.84 10.8Zm5.95-8.09c-.33-.16-1.93-.95-2.23-1.06-.3-.11-.52-.16-.73.16-.22.33-.84 1.06-1.03 1.27-.19.22-.38.25-.71.08-.33-.16-1.38-.5-2.63-1.62a9.86 9.86 0 0 1-1.82-2.26c-.19-.33-.02-.5.14-.67.15-.15.33-.38.49-.57.17-.19.22-.33.33-.54.11-.22.05-.41-.03-.57-.08-.16-.73-1.76-1-2.41-.27-.64-.54-.55-.73-.56h-.63c-.22 0-.57.08-.87.41-.3.33-1.14 1.11-1.14 2.71s1.17 3.15 1.33 3.36c.16.22 2.3 3.5 5.56 4.91.78.33 1.39.53 1.86.68.78.25 1.49.21 2.05.13.63-.09 1.93-.79 2.2-1.55.27-.76.27-1.41.19-1.55-.08-.13-.3-.22-.63-.38Z"></path></svg></span>
+      <span class="grid">
+        <b>Craft Interactive</b>
+        <span>Sales &amp; Support · +971 56 259 8881</span>
+      </span>
+    </a>
+  </div>
+</details>
+<div phx-r id="flash-group" aria-live="polite">
+  
+  
+
+  <div phx-r id="client-error" phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;key&quot;:&quot;error&quot;},&quot;event&quot;:&quot;lv:clear-flash&quot;}],[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}]]" role="alert" class="toast toast-top toast-end z-50" hidden phx-connected="[[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}],[&quot;set_attr&quot;,{&quot;attr&quot;:[&quot;hidden&quot;,&quot;&quot;]}]]" phx-disconnected="[[&quot;show&quot;,{&quot;time&quot;:300,&quot;to&quot;:&quot;.phx-client-error #client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-out&quot;,&quot;duration-300&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;]]}],[&quot;remove_attr&quot;,{&quot;attr&quot;:&quot;hidden&quot;,&quot;to&quot;:&quot;.phx-client-error #client-error&quot;}]]">
+  <div class="alert w-80 sm:w-96 max-w-80 sm:max-w-96 text-wrap alert-error">
+    
+    <span phx-r class="hero-exclamation-circle size-5 shrink-0"></span>
+    <div>
+      <p class="font-semibold">We can&#39;t find the internet</p>
+      <p>
+    Attempting to reconnect
+    <span phx-r class="hero-arrow-path ml-1 size-3 motion-safe:animate-spin"></span>
+  </p>
+    </div>
+    <div class="flex-1"></div>
+    <button type="button" class="group self-start cursor-pointer" aria-label="close">
+      <span phx-r class="hero-x-mark size-5 opacity-40 group-hover:opacity-70"></span>
+    </button>
+  </div>
+</div>
+
+  <div phx-r id="server-error" phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;key&quot;:&quot;error&quot;},&quot;event&quot;:&quot;lv:clear-flash&quot;}],[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}]]" role="alert" class="toast toast-top toast-end z-50" hidden phx-connected="[[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}],[&quot;set_attr&quot;,{&quot;attr&quot;:[&quot;hidden&quot;,&quot;&quot;]}]]" phx-disconnected="[[&quot;show&quot;,{&quot;time&quot;:300,&quot;to&quot;:&quot;.phx-server-error #server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-out&quot;,&quot;duration-300&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;]]}],[&quot;remove_attr&quot;,{&quot;attr&quot;:&quot;hidden&quot;,&quot;to&quot;:&quot;.phx-server-error #server-error&quot;}]]">
+  <div class="alert w-80 sm:w-96 max-w-80 sm:max-w-96 text-wrap alert-error">
+    
+    <span phx-r class="hero-exclamation-circle size-5 shrink-0"></span>
+    <div>
+      <p class="font-semibold">Something went wrong!</p>
+      <p>
+    Attempting to reconnect
+    <span phx-r class="hero-arrow-path ml-1 size-3 motion-safe:animate-spin"></span>
+  </p>
+    </div>
+    <div class="flex-1"></div>
+    <button type="button" class="group self-start cursor-pointer" aria-label="close">
+      <span phx-r class="hero-x-mark size-5 opacity-40 group-hover:opacity-70"></span>
+    </button>
+  </div>
+</div>
+</div>
+  </body>
+
+<!-- Mirrored from craftinteractive.ae/blog/change-erp-software-without-stopping-business by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 07 Dec 2026 17:44:36 GMT -->
+</html>

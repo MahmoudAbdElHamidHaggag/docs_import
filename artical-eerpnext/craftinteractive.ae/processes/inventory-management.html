@@ -1,0 +1,1467 @@
+<!DOCTYPE html>
+<html phx-r lang="en">
+  
+<!-- Mirrored from craftinteractive.ae/processes/inventory-management by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 07 Dec 2026 17:44:09 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="csrf-token" content="ZAMPOQAoNTAhMSQBRiwLBBMmEQ4GXQYD7akrkaFDNUbo1dbnyMtyjnjI">
+    <script>
+      document.documentElement.classList.add("js")
+    </script>
+
+    <title>Inventory management process in ERPNext, step by step | Craft Interactive</title>
+    <meta name="description" content="Inventory management in ERPNext, step by step: receiving, batches and serial numbers, transfers, reorder levels, stock counts and ageing, with who does each step.">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="canonical" href="inventory-management.html">
+    <meta property="og:locale" content="en_GB">
+    <meta property="og:site_name" content="Craft Interactive">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Inventory management process in ERPNext, step by step | Craft Interactive">
+    <meta property="og:description" content="Inventory management in ERPNext, step by step: receiving, batches and serial numbers, transfers, reorder levels, stock counts and ageing, with who does each step.">
+    <meta property="og:url" content="https://craftinteractive.ae/processes/inventory-management">
+    <meta property="og:image" content="https://craftinteractive.ae/company3d/stills/share.jpg">
+    
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@interactive_llc">
+    <meta name="ga4-id" content="G-YEJD1QXS1N">
+    <meta name="gtm-ids" content="GTM-WDVMHHL,GTM-KC745299">
+    <link rel="icon" href="../wp-content/uploads/2024/01/favicon.png" sizes="32x32">
+    <link rel="apple-touch-icon" href="../wp-content/uploads/2024/01/favicon.png">
+    <link rel="alternate" type="application/rss+xml" title="Craft Interactive blog" href="../blog/feed.xml">
+    <link rel="preload" href="../fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link phx-track-static rel="stylesheet" href="../assets/css/app-ed244cbe6f5b694e370d7f3688901a9024ad.css">
+    
+    <script defer phx-track-static type="text/javascript" src="../assets/js/app-3143a9c4241a40d0eb10b75fbce6d38624ad.js">
+    </script>
+    <script type="application/ld+json">
+{"@context":"https://schema.org","@id":"https://craftinteractive.ae/#organization","@type":"Organization","address":{"@type":"PostalAddress","addressCountry":"AE","addressLocality":"Dubai","streetAddress":"Office 204, Bin Khedia Building, Sheikh Rashid Road, Al Garhoud"},"email":"hello@craftinteractive.ae","legalName":"Craft Interactive Technology LLC","logo":"https://craftinteractive.ae/images/craft-logo.png","name":"Craft Interactive","sameAs":["https://www.linkedin.com/company/craft-interactive-technology","https://www.facebook.com/craftinteractivetechnology/"],"telephone":"+971 4 580 1123","url":"https://craftinteractive.ae/"}
+    </script>
+
+      <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://craftinteractive.ae/","name":"Home","position":1},{"@type":"ListItem","item":"https://craftinteractive.ae/processes","name":"Process maps","position":2},{"@type":"ListItem","name":"Inventory management","position":3}]}
+      </script>
+
+      <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HowTo","description":"Inventory management in ERPNext, step by step: receiving, batches and serial numbers, transfers, reorder levels, stock counts and ageing, with who does each step.","name":"Inventory management, step by step","step":[{"@type":"HowToStep","name":"Goods received","position":1,"text":"Goods arrive and are received against the Purchase Order, so the storekeeper sees what was ordered and enters what really came. Short, extra or damaged quantities are recorded at the door, and rejected goods go to a separate store.","url":"https://craftinteractive.ae/processes/inventory-management#step-receive"},{"@type":"HowToStep","name":"Transfer between warehouses","position":2,"text":"Stock moves between warehouses, branches or racks on a Stock Entry of type Material Transfer: from where, to where, which items and which batches. A store that needs goods can ask for them with a Material Request, and the transfer is made from that request.","url":"https://craftinteractive.ae/processes/inventory-management#step-transfer"},{"@type":"HowToStep","name":"Issue or delivery out","position":3,"text":"Goods leave the store in one of two ways. Goods sold go out on a Delivery Note made from the Sales Order. Goods used inside the company, such as consumables, samples or spares, go out on a Stock Entry of type Material Issue, charged to a cost centre.","url":"https://craftinteractive.ae/processes/inventory-management#step-issue"},{"@type":"HowToStep","name":"Stock count","position":4,"text":"On a schedule, part of the store is counted: fast or valuable items often, everything at least once a year. The counted quantities are entered or uploaded into a Stock Reconciliation, and ERPNext shows the difference from the system figure for each item, in quantity and in value.","url":"https://craftinteractive.ae/processes/inventory-management#step-count"},{"@type":"HowToStep","name":"Ageing and slow movers","position":5,"text":"Once a month the Stock Ageing report shows how long each item has been sitting, by age band and value. Slow movers are discounted, moved to a branch that sells them or returned to the supplier, and the reorder levels of items that no longer sell are lowered or removed.","url":"https://craftinteractive.ae/processes/inventory-management#step-ageing"}]}
+      </script>
+
+      <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"It is the recording of every movement of goods, in and out and between stores, in the same system that holds purchasing, sales and accounts. Stock quantity and stock value are then always up to date, because they are a result of the daily documents and not a separate sheet."},"name":"What is inventory management in an ERP system?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Almost always because movements are recorded late or not at all: goods received before the paperwork, internal use that nobody books, transfers done on a phone call. The cure is to make the document the only way stock can move, and to count a little every week so mistakes are caught while they can still be explained."},"name":"Why does our stock in the system never match the shelf?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Each item gets a reorder level and a reorder quantity per warehouse. When projected stock falls to that level, ERPNext raises a Material Request by itself, once a day, and can email the people responsible. The request can be for a purchase, a transfer from another warehouse or production."},"name":"How does automatic reordering work in ERPNext?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"A common approach is cycle counting: a few items every week, with fast and valuable items counted more often, in place of one big yearly count. A Stock Reconciliation works for a full count or for a handful of items. Your auditor may still ask for a full count at year end."},"name":"How often should we count stock?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"First in, first out and moving average are the two usual choices, set as a default and per item. ERPNext keeps the value of every movement in the Stock Ledger, and with perpetual inventory it posts the same value to the accounts at once."},"name":"Which stock valuation methods does ERPNext support?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Yes. An item can be kept by batch, with manufacturing and expiry dates, or by serial number, one per unit. The numbers are captured at receipt and recorded on every transfer and delivery, so you can see where a batch went or where a unit is now."},"name":"Can ERPNext track batches and serial numbers?"}]}
+      </script>
+
+  </head>
+  <body class="site">
+    <a phx-r href="#main" class="skip-link">Skip to content</a>
+<div phx-r class="page-sheet">
+  <header phx-r class="site-header" id="site-header">
+  <div class="container-x bar">
+    <div class="left">
+      <a href="../index.html" class="shrink-0" aria-label="Craft Interactive home">
+        <img phx-r src="../images/craft-logo.png" alt="Craft Interactive" width="226" height="43" class="logo w-auto select-none h-[24px] lg:h-[27px]">
+      </a>
+      <nav class="main-nav hidden lg:flex " aria-label="Main">
+        <div class="nav-item">
+          <a href="../erpnext.html" class="nav-trigger ">
+            ERPNext
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">ERPNext</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-2">
+                  <a href="../erpnext.html" class="mega-link">
+                    <b>ERPNext overview</b>
+                    <span class="d">The open-source ERP we implement</span>
+                  </a><a href="../how-erpnext-works.html" class="mega-link">
+                    <b>How it works</b>
+                    <span class="d">Watch a company run itself, in 3D</span>
+                  </a><a href="../erpnext/implementation.html" class="mega-link">
+                    <b>Implementation</b>
+                    <span class="d">Discovery to go-live, run by certified consultants</span>
+                  </a><a href="../erpnext/customization.html" class="mega-link">
+                    <b>Customization</b>
+                    <span class="d">Workflows, reports and apps around your process</span>
+                  </a><a href="../erpnext/migration.html" class="mega-link">
+                    <b>Migration</b>
+                    <span class="d">Move from Tally, QuickBooks, SAP or spreadsheets</span>
+                  </a><a href="../erpnext/hosting.html" class="mega-link">
+                    <b>Hosting</b>
+                    <span class="d">Managed cloud with backups and monitoring</span>
+                  </a><a href="../erpnext/health-check.html" class="mega-link">
+                    <b>Health check</b>
+                    <span class="d">A written review of the ERPNext you already have</span>
+                  </a><a href="../erpnext/ai.html" class="mega-link">
+                    <b>AI for ERPNext</b>
+                    <span class="d">Documents read into entries, questions in plain words</span>
+                  </a><a href="../erpnext/pricing.html" class="mega-link">
+                    <b>Pricing</b>
+                    <span class="d">What an ERPNext project really costs</span>
+                  </a><a href="../erpnext/why-erpnext.html" class="mega-link">
+                    <b>Why ERPNext</b>
+                    <span class="d">How it compares with other ERP systems</span>
+                  </a>
+                </div>
+                <a phx-r href="../erpnext/demo.html" class="mega-feature">
+  <span>
+    <b>Book an ERPNext demo</b>
+    <span>A live walkthrough built around your business</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../industries.html" class="nav-trigger ">
+            Industries
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Industries</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-3">
+                  <a href="../industries/trading.html" class="mega-link">
+                    <b>Trading</b>
+                    
+                  </a><a href="../industries/distribution.html" class="mega-link">
+                    <b>Distribution</b>
+                    
+                  </a><a href="../industries/wholesale-retail.html" class="mega-link">
+                    <b>Wholesale &amp; retail</b>
+                    
+                  </a><a href="../industries/manufacturing.html" class="mega-link">
+                    <b>Manufacturing</b>
+                    
+                  </a><a href="../industries/construction.html" class="mega-link">
+                    <b>Construction</b>
+                    
+                  </a><a href="../industries/engineering.html" class="mega-link">
+                    <b>Engineering</b>
+                    
+                  </a><a href="../industries/oil-gas.html" class="mega-link">
+                    <b>Oil &amp; gas</b>
+                    
+                  </a><a href="../industries/energy-electrical.html" class="mega-link">
+                    <b>Energy &amp; electrical</b>
+                    
+                  </a><a href="../industries/healthcare.html" class="mega-link">
+                    <b>Healthcare</b>
+                    
+                  </a><a href="../industries/food.html" class="mega-link">
+                    <b>Food</b>
+                    
+                  </a><a href="../industries/bakery.html" class="mega-link">
+                    <b>Bakery</b>
+                    
+                  </a><a href="../industries/fmcg.html" class="mega-link">
+                    <b>FMCG</b>
+                    
+                  </a><a href="../industries/facilities-management.html" class="mega-link">
+                    <b>Facilities management</b>
+                    
+                  </a><a href="../industries/education.html" class="mega-link">
+                    <b>Education</b>
+                    
+                  </a><a href="../industries/financial-services.html" class="mega-link">
+                    <b>Financial services</b>
+                    
+                  </a><a href="../industries/fintech.html" class="mega-link">
+                    <b>Fintech</b>
+                    
+                  </a><a href="../industries/accounting-firms.html" class="mega-link">
+                    <b>Accounting firms</b>
+                    
+                  </a><a href="../industries.html" class="mega-link">
+                    <b>All industries</b>
+                    
+                  </a>
+                </div>
+                <a phx-r href="../industries.html" class="mega-feature">
+  <span>
+    <b>17 industries</b>
+    <span>ERP shaped around how your sector works</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../products.html" class="nav-trigger ">
+            Products
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Products</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-1">
+                  <a href="../products/nexgpos.html" class="mega-link">
+                    <b>NexGPOS</b>
+                    <span class="d">Point of sale for UAE retail</span>
+                  </a><a href="../products/one-system.html" class="mega-link">
+                    <b>ONE SYSTEM</b>
+                    <span class="d">ERP for startups and SMEs</span>
+                  </a><a href="../products/properle.html" class="mega-link">
+                    <b>ProperLE</b>
+                    <span class="d">Property and lease management</span>
+                  </a><a href="../products/complyle.html" class="mega-link">
+                    <b>ComplyLE</b>
+                    <span class="d">UAE VAT, corporate tax, e-invoicing and WPS</span>
+                  </a>
+                </div>
+                <a phx-r href="../products.html" class="mega-feature">
+  <span>
+    <b>Our own products</b>
+    <span>POS, property and SME software on ERPNext</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../learn.html" class="nav-trigger ">
+            Learn
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Learn</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-2">
+                  <a href="../learn.html" class="mega-link">
+                    <b>ERP Compass</b>
+                    <span class="d">Free interactive guides for planning your ERP</span>
+                  </a><a href="../learn/start5c9a.html" class="mega-link">
+                    <b>ERP essentials</b>
+                    <span class="d">Why one system changes how a business runs</span>
+                  </a><a href="../learn/start858d.html" class="mega-link">
+                    <b>Why open-source ERPNext</b>
+                    <span class="d">No licence fees, no lock-in</span>
+                  </a><a href="../processes.html" class="mega-link">
+                    <b>Process maps</b>
+                    <span class="d">Every business process, step by step, by industry</span>
+                  </a><a href="../learn/start46a8.html" class="mega-link">
+                    <b>ERPNext module tour</b>
+                    <span class="d">Every module, with a scenario quiz</span>
+                  </a><a href="../learn/start54bf.html" class="mega-link">
+                    <b>Requirements builder</b>
+                    <span class="d">A phased ERP plan for your business</span>
+                  </a><a href="../erp-readiness.html" class="mega-link">
+                    <b>Readiness check</b>
+                    <span class="d">Eight questions, a score and advice</span>
+                  </a><a href="../tools.html" class="mega-link">
+                    <b>Free tax tools</b>
+                    <span class="d">VAT, corporate tax and e-invoicing, checked for the UAE</span>
+                  </a><a href="../erp-guides.html" class="mega-link">
+                    <b>ERP software guides</b>
+                    <span class="d">Choosing ERP and accounting software in the UAE</span>
+                  </a><a href="../blog.html" class="mega-link">
+                    <b>Blog</b>
+                    <span class="d">Guides and ERP insights</span>
+                  </a>
+                </div>
+                <a phx-r href="../learn.html" class="mega-feature">
+  <span>
+    <b>ERP Compass</b>
+    <span>Free guides, quizzes and certificates</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../about.html" class="nav-trigger ">
+            Company
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Company</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-2">
+                  <a href="../about.html" class="mega-link">
+                    <b>About us</b>
+                    <span class="d">Who we are and how we work</span>
+                  </a><a href="../partners/erpnext-gold-partner.html" class="mega-link">
+                    <b>Gold partner</b>
+                    <span class="d">Our ERPNext partnership</span>
+                  </a><a href="../case-studies.html" class="mega-link">
+                    <b>Case studies</b>
+                    <span class="d">Projects we have delivered</span>
+                  </a><a href="../customers.html" class="mega-link">
+                    <b>Customers</b>
+                    <span class="d">Companies running on our ERP</span>
+                  </a><a href="../locations.html" class="mega-link">
+                    <b>Locations</b>
+                    <span class="d">Dubai, Abu Dhabi, Oman, KSA and more</span>
+                  </a><a href="../careers.html" class="mega-link">
+                    <b>Careers</b>
+                    <span class="d">Join the team</span>
+                  </a><a href="../resources.html" class="mega-link">
+                    <b>Resources</b>
+                    <span class="d">Learn ERPNext</span>
+                  </a>
+                </div>
+                <a phx-r href="../about.html" class="mega-feature">
+  <span>
+    <b>About Craft</b>
+    <span>ERPNext Gold Partner since 2017</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </div>
+    <div class="hidden lg:flex items-center gap-2">
+      <a href="../search.html" class="nav-search" id="nav-search-button" data-search-open aria-label="Search the site" title="Search the site" aria-controls="site-search" aria-expanded="false">
+        <span phx-r class="hero-magnifying-glass size-[21px]"></span>
+      </a>
+      <a href="../contact.html" class="nav-trigger ">
+        Contact
+      </a>
+      <a href="../erpnext/demo.html" class="button-primary button-sm">Book a demo</a>
+    </div>
+    <a href="../search.html" class="nav-search lg:hidden ml-auto" id="nav-search-button-mobile" data-search-open aria-label="Search the site" aria-controls="site-search" aria-expanded="false">
+      <span phx-r class="hero-magnifying-glass size-6"></span>
+    </a>
+    <details class="mobile-nav lg:hidden">
+      <summary class="p-2 -mr-2 cursor-pointer" aria-label="Menu">
+        <span phx-r class="hero-bars-2 ic-open size-6 text-ink"></span>
+        <span phx-r class="hero-x-mark ic-close size-6 text-ink"></span>
+      </summary>
+      <div class="mobile-panel fixed inset-x-0 top-[72px] bottom-0 bg-white overflow-y-auto">
+        <div class="container-x pb-10">
+          <div class="mobile-search" id="mobile-search" data-site-search phx-update="ignore" data-text-empty="Nothing found for" data-text-hint="Try another word, or" data-text-ask="ask us" data-text-all="See all results">
+            <form phx-r action="https://craftinteractive.ae/search" method="get" role="search" class="search-box">
+  <span phx-r class="hero-magnifying-glass size-5 shrink-0 text-muted"></span>
+  <label for="mobile-search-input" class="sr-only">Search the site</label>
+  <input id="mobile-search-input" type="search" name="q" data-search-input placeholder="Search the site" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="mobile-search-results">
+  
+</form>
+<div phx-r class="search-results" id="mobile-search-results" role="listbox" data-search-results></div>
+          </div>
+          <details class="mobile-group">
+            <summary>ERPNext</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../erpnext.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERPNext overview
+              </a><a href="../how-erpnext-works.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                How it works
+              </a><a href="../erpnext/implementation.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Implementation
+              </a><a href="../erpnext/customization.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Customization
+              </a><a href="../erpnext/migration.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Migration
+              </a><a href="../erpnext/hosting.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Hosting
+              </a><a href="../erpnext/health-check.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Health check
+              </a><a href="../erpnext/ai.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                AI for ERPNext
+              </a><a href="../erpnext/pricing.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Pricing
+              </a><a href="../erpnext/why-erpnext.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Why ERPNext
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Industries</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../industries/trading.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Trading
+              </a><a href="../industries/distribution.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Distribution
+              </a><a href="../industries/wholesale-retail.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Wholesale &amp; retail
+              </a><a href="../industries/manufacturing.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Manufacturing
+              </a><a href="../industries/construction.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Construction
+              </a><a href="../industries/engineering.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Engineering
+              </a><a href="../industries/oil-gas.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Oil &amp; gas
+              </a><a href="../industries/energy-electrical.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Energy &amp; electrical
+              </a><a href="../industries/healthcare.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Healthcare
+              </a><a href="../industries/food.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Food
+              </a><a href="../industries/bakery.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Bakery
+              </a><a href="../industries/fmcg.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                FMCG
+              </a><a href="../industries/facilities-management.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Facilities management
+              </a><a href="../industries/education.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Education
+              </a><a href="../industries/financial-services.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Financial services
+              </a><a href="../industries/fintech.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Fintech
+              </a><a href="../industries/accounting-firms.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Accounting firms
+              </a><a href="../industries.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                All industries
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Products</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../products/nexgpos.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                NexGPOS
+              </a><a href="../products/one-system.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ONE SYSTEM
+              </a><a href="../products/properle.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ProperLE
+              </a><a href="../products/complyle.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ComplyLE
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Learn</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../learn.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERP Compass
+              </a><a href="../learn/start5c9a.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERP essentials
+              </a><a href="../learn/start858d.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Why open-source ERPNext
+              </a><a href="../processes.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Process maps
+              </a><a href="../learn/start46a8.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERPNext module tour
+              </a><a href="../learn/start54bf.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Requirements builder
+              </a><a href="../erp-readiness.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Readiness check
+              </a><a href="../tools.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Free tax tools
+              </a><a href="../erp-guides.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERP software guides
+              </a><a href="../blog.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Blog
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Company</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../about.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                About us
+              </a><a href="../partners/erpnext-gold-partner.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Gold partner
+              </a><a href="../case-studies.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Case studies
+              </a><a href="../customers.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Customers
+              </a><a href="../locations.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Locations
+              </a><a href="../careers.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Careers
+              </a><a href="../resources.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Resources
+              </a>
+            </div>
+          </details>
+          <div class="grid gap-3 pt-8">
+            <a href="../erpnext/demo.html" class="button-primary">Book a demo</a>
+            <a href="../contact.html" class="button-soft">Contact us</a>
+            <p class="flex justify-center gap-6 pt-3 text-[15px] font-semibold">
+              <a href="tel:+97145801123">Call us</a>
+              <a href="https://wa.me/971562598881" rel="noopener" target="_blank">WhatsApp</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </details>
+  </div>
+  <div class="search-panel" id="site-search" data-site-search data-search-panel phx-update="ignore" data-text-empty="Nothing found for" data-text-hint="Try another word, or" data-text-ask="ask us" data-text-all="See all results" role="dialog" aria-label="Search the site">
+    <div class="container-mid">
+      <form phx-r action="https://craftinteractive.ae/search" method="get" role="search" class="search-box">
+  <span phx-r class="hero-magnifying-glass size-5 shrink-0 text-muted"></span>
+  <label for="site-search-input" class="sr-only">Search the site</label>
+  <input id="site-search-input" type="search" name="q" data-search-input placeholder="Search ERPNext features, industries, guides…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="site-search-results">
+  <button type="button" class="search-close" data-search-close>
+    <kbd>Esc</kbd><span class="sr-only">Close search</span>
+  </button>
+</form>
+<div phx-r class="search-results" id="site-search-results" role="listbox" data-search-results></div>
+      <div class="search-popular" data-search-popular>
+        <span>Popular:</span>
+        <a href="../search81eb.html?q=VAT" data-search-term="VAT">
+          VAT
+        </a><a href="../search7f4f.html?q=Payroll" data-search-term="Payroll">
+          Payroll
+        </a><a href="../search7156.html?q=Manufacturing" data-search-term="Manufacturing">
+          Manufacturing
+        </a><a href="../search7da5.html?q=Inventory" data-search-term="Inventory">
+          Inventory
+        </a><a href="../search1893.html?q=CRM" data-search-term="CRM">
+          CRM
+        </a><a href="../search5258.html?q=E-invoicing" data-search-term="E-invoicing">
+          E-invoicing
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+  <main id="main">
+    
+  <section phx-r class="site-hero pm-hero">
+    <div class="container-x">
+      <nav phx-r aria-label="Breadcrumb" class="crumbs">
+  
+    
+    <a href="../index.html">Home</a>
+    
+  
+    <span aria-hidden="true">/</span>
+    <a href="../processes.html">Process maps</a>
+    
+  
+    <span aria-hidden="true">/</span>
+    
+    <span aria-current="page" class="truncate max-w-[60vw]">Inventory management</span>
+  
+</nav>
+      <p class="eyebrow mt-10">
+        Process map · Any company
+      </p>
+      <h1 class="t-1 mt-4 max-w-[17ch]" data-title-reveal>Inventory management, step by step</h1>
+      <p class="t-lede mt-6 max-w-[38em]" data-after-title>Inventory management is how goods are received, stored, moved, issued and counted, so that the stock figure on the screen matches the shelf. It usually hurts when stock is updated after the fact: sales promise goods that are not there, buyers reorder what is sitting in another store, and the count at year end is a shock. In ERPNext every movement is a document, and each one updates quantity and value the moment it is submitted.</p>
+      <nav class="pm-versions mt-9" aria-label="This process by industry" data-after-title>
+        <a href="inventory-management.html#map" class="pm-pill is-on" aria-current="page">
+          Any company
+        </a><a href="inventory-management/trading.html#map" class="pm-pill ">
+          Trading
+        </a><a href="inventory-management/manufacturing.html#map" class="pm-pill ">
+          Manufacturing
+        </a><a href="inventory-management/construction.html#map" class="pm-pill ">
+          Construction
+        </a><a href="inventory-management/healthcare.html#map" class="pm-pill ">
+          Healthcare
+        </a>
+      </nav>
+    </div>
+  </section>
+
+  <div phx-r id="map" class="pm" data-pm data-view="simple" data-locked data-path="/processes/inventory-management">
+    <section class="pm-wide" aria-label="Inventory management: the map">
+      <div class="pm-bar">
+        <div class="pm-toggle" role="group" aria-label="How much detail">
+          <button type="button" data-pm-view-btn="simple" aria-pressed="true">
+            Simple
+            <span>5 steps</span>
+          </button>
+          <button type="button" data-pm-view-btn="full" aria-pressed="false">
+            <span phx-r class="hero-lock-closed-mini size-4 -ml-0.5"></span>
+            Full
+            <span>13 steps</span>
+          </button>
+        </div>
+        <div class="pm-actions">
+          <button type="button" class="button-soft button-sm" data-pm-play>
+            <span phx-r class="hero-play-mini size-4 -ml-1"></span>
+            <span data-pm-play-label>Walk me through</span>
+          </button>
+          
+          <button type="button" class="button-soft button-sm max-md:hidden" data-signin-open data-next="/processes/inventory-management?sheet=1">
+            <span phx-r class="hero-lock-closed-mini size-4 -ml-1"></span> Print or save as PDF
+          </button>
+        </div>
+      </div>
+
+      <div class="pm-frame">
+        <div phx-r class="pm-stage " data-pm-stage="simple" data-w="1088" tabindex="0" role="group" aria-label="Inventory management: the simple map. Use the left and right arrow keys to move between steps.">
+  <div class="pm-canvas" style="width:1088px;height:280px">
+    <div class="pm-lane" style="top:24px;height:116px">
+      <span class="pm-lane__name">Store</span>
+    </div><div class="pm-lane" style="top:140px;height:116px">
+      <span class="pm-lane__name">Accounts</span>
+    </div>
+    <svg class="pm-edges" width="1088" height="280" viewBox="0 0 1088 280" aria-hidden="true" focusable="false">
+      <defs>
+        <marker id="pm-arrow-inventory-management-general-simple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <path d="M1 1.5 9 5 1 8.5z" fill="context-stroke"></path>
+        </marker>
+      </defs>
+      <path class="pm-edge" d="M248 82 L300 82" data-from="receive" data-to="transfer" marker-end="url(#pm-arrow-inventory-management-general-simple)"></path><path class="pm-edge" d="M452 82 L504 82" data-from="transfer" data-to="issue" marker-end="url(#pm-arrow-inventory-management-general-simple)"></path><path class="pm-edge" d="M656 82 L708 82" data-from="issue" data-to="count" marker-end="url(#pm-arrow-inventory-management-general-simple)"></path><path class="pm-edge" d="M860 82 L866 82 Q872 82 872 88 L872 188 Q872 198 882 198 L912 198" data-from="count" data-to="ageing" marker-end="url(#pm-arrow-inventory-management-general-simple)"></path>
+      <circle class="pm-dot" r="6" cx="-20" cy="-20"></circle>
+    </svg>
+    
+    
+      
+      <a class="pm-node is-step" href="#step-receive" data-node="receive" style="left:96px;top:46px;width:152px;height:72px">
+        <span phx-r class="pm-node__n">
+  
+      1
+  
+</span>
+<span phx-r class="pm-node__t">Goods received</span>
+
+      </a>
+    
+      
+      <a class="pm-node is-step" href="#step-transfer" data-node="transfer" style="left:300px;top:46px;width:152px;height:72px">
+        <span phx-r class="pm-node__n">
+  
+      2
+  
+</span>
+<span phx-r class="pm-node__t" data-long>Transfer between warehouses</span>
+
+      </a>
+    
+      
+      <a class="pm-node is-step" href="#step-issue" data-node="issue" style="left:504px;top:46px;width:152px;height:72px">
+        <span phx-r class="pm-node__n">
+  
+      3
+  
+</span>
+<span phx-r class="pm-node__t" data-long>Issue or delivery out</span>
+
+      </a>
+    
+      
+      <a class="pm-node is-step" href="#step-count" data-node="count" style="left:708px;top:46px;width:152px;height:72px">
+        <span phx-r class="pm-node__n">
+  
+      4
+  
+</span>
+<span phx-r class="pm-node__t">Stock count</span>
+
+      </a>
+    
+      
+      <a class="pm-node is-step" href="#step-ageing" data-node="ageing" style="left:912px;top:162px;width:152px;height:72px">
+        <span phx-r class="pm-node__n">
+  
+      5
+  
+</span>
+<span phx-r class="pm-node__t" data-long>Ageing and slow movers</span>
+
+      </a>
+    
+  </div>
+</div>
+        <div phx-r class="pm-stage is-ghost" data-pm-stage="full" data-w="2516" hidden aria-hidden="true">
+  <div class="pm-canvas" style="width:2516px;height:396px">
+    <div class="pm-lane" style="top:24px;height:116px">
+      <span class="pm-lane__name"></span>
+    </div><div class="pm-lane" style="top:140px;height:116px">
+      <span class="pm-lane__name"></span>
+    </div><div class="pm-lane" style="top:256px;height:116px">
+      <span class="pm-lane__name"></span>
+    </div>
+    <svg class="pm-edges" width="2516" height="396" viewBox="0 0 2516 396" aria-hidden="true" focusable="false">
+      <defs>
+        <marker id="pm-arrow-inventory-management-general-full" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <path d="M1 1.5 9 5 1 8.5z" fill="context-stroke"></path>
+        </marker>
+      </defs>
+      <path class="pm-edge" d="M248 82 L300 82" data-from="receive" data-to="put-away" marker-end="url(#pm-arrow-inventory-management-general-full)"></path><path class="pm-edge" d="M452 82 L458 82 Q464 82 464 88 L464 304 Q464 314 474 314 L504 314" data-from="put-away" data-to="ledger" marker-end="url(#pm-arrow-inventory-management-general-full)"></path><path class="pm-edge" d="M656 314 L674 314 Q684 314 684 304 L684 92 Q684 82 694 82 L708 82" data-from="ledger" data-to="reorder-check" marker-end="url(#pm-arrow-inventory-management-general-full)"></path><path class="pm-edge" d="M784 118 L784 188 Q784 198 794 198 L912 198" data-from="reorder-check" data-to="to-purchase" marker-end="url(#pm-arrow-inventory-management-general-full)"></path><path class="pm-edge" d="M860 82 L912 82" data-from="reorder-check" data-to="transfer" marker-end="url(#pm-arrow-inventory-management-general-full)"></path><path class="pm-edge" d="M1064 82 L1116 82" data-from="transfer" data-to="issue" marker-end="url(#pm-arrow-inventory-management-general-full)"></path><path class="pm-edge" d="M1268 82 L1320 82" data-from="issue" data-to="count" marker-end="url(#pm-arrow-inventory-management-general-full)"></path><path class="pm-edge" d="M1472 82 L1478 82 Q1484 82 1484 88 L1484 304 Q1484 314 1494 314 L1524 314" data-from="count" data-to="variance-check" marker-end="url(#pm-arrow-inventory-management-general-full)"></path><path class="pm-edge" d="M1676 314 L1694 314 Q1704 314 1704 324 L1704 362 Q1704 372 1714 372 L2114 372 Q2124 372 2124 362 L2124 320 Q2124 314 2130 314 L2136 314" data-from="variance-check" data-to="ageing" marker-end="url(#pm-arrow-inventory-management-general-full)"></path><path class="pm-edge" d="M1600 278 L1600 92 Q1600 82 1610 82 L1728 82" data-from="variance-check" data-to="investigate" marker-end="url(#pm-arrow-inventory-management-general-full)"></path><path class="pm-edge" d="M1880 82 L1886 82 Q1892 82 1892 88 L1892 304 Q1892 314 1902 314 L1932 314" data-from="investigate" data-to="adjust" marker-end="url(#pm-arrow-inventory-management-general-full)"></path><path class="pm-edge" d="M2084 314 L2136 314" data-from="adjust" data-to="ageing" marker-end="url(#pm-arrow-inventory-management-general-full)"></path><path class="pm-edge" d="M2288 314 L2340 314" data-from="ageing" data-to="to-close" marker-end="url(#pm-arrow-inventory-management-general-full)"></path>
+      
+    </svg>
+    
+    
+      <span class="pm-node is-step" style="left:96px;top:46px;width:152px;height:72px">
+        
+      </span>
+      
+    
+      <span class="pm-node is-step" style="left:300px;top:46px;width:152px;height:72px">
+        
+      </span>
+      
+    
+      <span class="pm-node is-step" style="left:504px;top:278px;width:152px;height:72px">
+        
+      </span>
+      
+    
+      <span class="pm-node is-decision" style="left:708px;top:46px;width:152px;height:72px">
+        
+      </span>
+      
+    
+      <span class="pm-node is-link" style="left:912px;top:162px;width:152px;height:72px">
+        
+      </span>
+      
+    
+      <span class="pm-node is-step" style="left:912px;top:46px;width:152px;height:72px">
+        
+      </span>
+      
+    
+      <span class="pm-node is-step" style="left:1116px;top:46px;width:152px;height:72px">
+        
+      </span>
+      
+    
+      <span class="pm-node is-step" style="left:1320px;top:46px;width:152px;height:72px">
+        
+      </span>
+      
+    
+      <span class="pm-node is-decision" style="left:1524px;top:278px;width:152px;height:72px">
+        
+      </span>
+      
+    
+      <span class="pm-node is-step" style="left:1728px;top:46px;width:152px;height:72px">
+        
+      </span>
+      
+    
+      <span class="pm-node is-step" style="left:1932px;top:278px;width:152px;height:72px">
+        
+      </span>
+      
+    
+      <span class="pm-node is-step" style="left:2136px;top:278px;width:152px;height:72px">
+        
+      </span>
+      
+    
+      <span class="pm-node is-link" style="left:2340px;top:278px;width:152px;height:72px">
+        
+      </span>
+      
+    
+  </div>
+</div>
+        <div class="pm-lock" data-pm-lock hidden>
+          <div class="pm-lock__card">
+            <span class="pm-lock__icon"><span phx-r class="hero-lock-closed-mini size-5"></span></span>
+            <h2 class="t-4">The full map is free</h2>
+            <p class="t-small mt-2">
+              13 steps<span>, 2 decisions</span><span>, 2 roads into other maps</span>. Sign in once to open every approval and branch, larger ERPNext screens and a printable sheet.
+            </p>
+            <div class="mt-5 flex flex-wrap justify-center gap-2">
+              <button type="button" class="button-primary" data-signin-open data-next="/processes/inventory-management?view=full#map">
+                Open the full map
+              </button>
+              <button type="button" class="button-soft" data-pm-view-btn="simple">
+                Back to Simple
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="pm-hint" data-pm-hint>
+        Select a step to see who does it, the document and the ERPNext screen.
+      </p>
+    </section>
+
+    <section class="container-x pm-panel" aria-labelledby="pm-steps-title">
+      
+
+      <div class="pm-panel__head">
+        <h2 id="pm-steps-title" class="t-3">Step by step</h2>
+        <div class="pm-nav" data-pm-nav hidden>
+          <span class="pm-nav__count" data-pm-count aria-live="polite"></span>
+          <button type="button" class="pm-nav__btn" data-pm-prev aria-label="Previous step">
+            <span phx-r class="hero-arrow-left-mini size-5"></span>
+          </button>
+          <button type="button" class="pm-nav__btn" data-pm-next aria-label="Next step">
+            <span phx-r class="hero-arrow-right-mini size-5"></span>
+          </button>
+          <button type="button" class="button-soft button-sm" data-pm-all aria-pressed="false">
+            Show all steps
+          </button>
+        </div>
+      </div>
+      <ol class="pm-steps" data-pm-steps>
+        <li phx-r id="step-receive" class="pm-step is-step has-shot" data-step="receive" data-kind="step" data-main>
+  <button type="button" class="pm-step__head" data-pm-open aria-expanded="true">
+    <span class="pm-step__n" aria-hidden="true"></span>
+    <span class="pm-step__title">
+      <span class="pm-step__lane">Store</span>
+      <h3 class="t-4">Goods received</h3>
+    </span>
+    <span phx-r class="hero-chevron-down-mini pm-step__chev size-5"></span>
+  </button>
+  <div class="pm-step__body">
+    <div class="pm-step__text">
+      <p class="pm-step__does">Goods arrive and are received against the Purchase Order, so the storekeeper sees what was ordered and enters what really came. Short, extra or damaged quantities are recorded at the door, and rejected goods go to a separate store.</p>
+
+      <dl class="pm-facts">
+        <div>
+          <dt>Who does it</dt>
+          <dd>Storekeeper</dd>
+        </div>
+        <div>
+          <dt>Document that comes out</dt>
+          <dd>Purchase Receipt</dd>
+        </div>
+      </dl>
+
+      <div class="pm-auto">
+        <h4>ERPNext then does this by itself</h4>
+        <ul>
+          <li>
+            <span class="tick is-on"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.6 14.2 3.4 10l1.2-1.2 3 3 7.8-7.8 1.2 1.2z"></path></svg></span>Stock goes up in the chosen warehouse on submit
+          </li><li>
+            <span class="tick is-on"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.6 14.2 3.4 10l1.2-1.2 3 3 7.8-7.8 1.2 1.2z"></path></svg></span>The Purchase Order shows how much is received and how much is still due
+          </li><li>
+            <span class="tick is-on"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.6 14.2 3.4 10l1.2-1.2 3 3 7.8-7.8 1.2 1.2z"></path></svg></span>The goods are valued at the purchase price
+          </li>
+        </ul>
+      </div>
+
+      <div class="pm-wrong">
+        <h4>Without an ERP</h4>
+        <p>Deliveries are signed for on the supplier&#39;s paper and entered at the end of the week. Shortages are noticed after the invoice is paid, and nobody can prove what arrived.</p>
+      </div>
+
+      
+
+      
+    </div>
+
+    <figure class="pm-shot">
+      <figure phx-r class="erp-shot ">
+  <img src="../media/erp/41-purchase-receipt-1100.webp" srcset="media/erp/41-purchase-receipt-1100.webp 1100w, /media/erp/41-purchase-receipt.webp 2000w" sizes="(min-width: 1024px) 520px, 92vw" alt="ERPNext 16: Completed purchase receipt from Lumina Electrical Supplies FZE with seven items, accepted quantities, rates and accepted warehouse" loading="lazy" decoding="async">
+</figure>
+      <figcaption>
+        <span>ERPNext 16 · Purchase Receipt</span>
+        
+        <button type="button" class="pm-zoom" data-signin-open>
+          <span phx-r class="hero-lock-closed-mini size-4"></span> Enlarge
+        </button>
+      </figcaption>
+    </figure>
+  </div>
+</li><li phx-r id="step-transfer" class="pm-step is-step has-shot" data-step="transfer" data-kind="step" data-main>
+  <button type="button" class="pm-step__head" data-pm-open aria-expanded="true">
+    <span class="pm-step__n" aria-hidden="true"></span>
+    <span class="pm-step__title">
+      <span class="pm-step__lane">Store</span>
+      <h3 class="t-4">Transfer between warehouses</h3>
+    </span>
+    <span phx-r class="hero-chevron-down-mini pm-step__chev size-5"></span>
+  </button>
+  <div class="pm-step__body">
+    <div class="pm-step__text">
+      <p class="pm-step__does">Stock moves between warehouses, branches or racks on a Stock Entry of type Material Transfer: from where, to where, which items and which batches. A store that needs goods can ask for them with a Material Request, and the transfer is made from that request.</p>
+
+      <dl class="pm-facts">
+        <div>
+          <dt>Who does it</dt>
+          <dd>Storekeeper</dd>
+        </div>
+        <div>
+          <dt>Document that comes out</dt>
+          <dd>Stock Entry (Material Transfer)</dd>
+        </div>
+      </dl>
+
+      <div class="pm-auto">
+        <h4>ERPNext then does this by itself</h4>
+        <ul>
+          <li>
+            <span class="tick is-on"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.6 14.2 3.4 10l1.2-1.2 3 3 7.8-7.8 1.2 1.2z"></path></svg></span>Stock leaves one warehouse and arrives in the other in the same entry
+          </li><li>
+            <span class="tick is-on"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.6 14.2 3.4 10l1.2-1.2 3 3 7.8-7.8 1.2 1.2z"></path></svg></span>The value moves with the goods at their cost
+          </li><li>
+            <span class="tick is-on"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.6 14.2 3.4 10l1.2-1.2 3 3 7.8-7.8 1.2 1.2z"></path></svg></span>The request shows how much of it has been transferred
+          </li>
+        </ul>
+      </div>
+
+      <div class="pm-wrong">
+        <h4>Without an ERP</h4>
+        <p>A van takes goods to the other branch on a phone call. Both stores&#39; figures are wrong, and when a carton goes missing on the way, neither side owns the loss.</p>
+      </div>
+
+      
+
+      
+    </div>
+
+    <figure class="pm-shot">
+      <figure phx-r class="erp-shot ">
+  <img src="../media/erp/53-stock-entry-transfer-1100.webp" srcset="media/erp/53-stock-entry-transfer-1100.webp 1100w, /media/erp/53-stock-entry-transfer.webp 2000w" sizes="(min-width: 1024px) 520px, 92vw" alt="ERPNext 16: Submitted material transfer from Jebel Ali DC to Sharjah WH listing items, quantities and basic rates" loading="lazy" decoding="async">
+</figure>
+      <figcaption>
+        <span>ERPNext 16 · Stock Entry (Material Transfer)</span>
+        
+        <button type="button" class="pm-zoom" data-signin-open>
+          <span phx-r class="hero-lock-closed-mini size-4"></span> Enlarge
+        </button>
+      </figcaption>
+    </figure>
+  </div>
+</li><li phx-r id="step-issue" class="pm-step is-step has-shot" data-step="issue" data-kind="step" data-main>
+  <button type="button" class="pm-step__head" data-pm-open aria-expanded="true">
+    <span class="pm-step__n" aria-hidden="true"></span>
+    <span class="pm-step__title">
+      <span class="pm-step__lane">Store</span>
+      <h3 class="t-4">Issue or delivery out</h3>
+    </span>
+    <span phx-r class="hero-chevron-down-mini pm-step__chev size-5"></span>
+  </button>
+  <div class="pm-step__body">
+    <div class="pm-step__text">
+      <p class="pm-step__does">Goods leave the store in one of two ways. Goods sold go out on a Delivery Note made from the Sales Order. Goods used inside the company, such as consumables, samples or spares, go out on a Stock Entry of type Material Issue, charged to a cost centre.</p>
+
+      <dl class="pm-facts">
+        <div>
+          <dt>Who does it</dt>
+          <dd>Storekeeper</dd>
+        </div>
+        <div>
+          <dt>Document that comes out</dt>
+          <dd>Delivery Note or Stock Entry (Material Issue)</dd>
+        </div>
+      </dl>
+
+      <div class="pm-auto">
+        <h4>ERPNext then does this by itself</h4>
+        <ul>
+          <li>
+            <span class="tick is-on"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.6 14.2 3.4 10l1.2-1.2 3 3 7.8-7.8 1.2 1.2z"></path></svg></span>Stock goes down the moment the document is submitted
+          </li><li>
+            <span class="tick is-on"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.6 14.2 3.4 10l1.2-1.2 3 3 7.8-7.8 1.2 1.2z"></path></svg></span>The cost of the goods is posted to cost of sales or to an expense account
+          </li><li>
+            <span class="tick is-on"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.6 14.2 3.4 10l1.2-1.2 3 3 7.8-7.8 1.2 1.2z"></path></svg></span>Batch and serial numbers are kept on the document
+          </li>
+        </ul>
+      </div>
+
+      <div class="pm-wrong">
+        <h4>Without an ERP</h4>
+        <p>Items leave on a signature in a register. Internal use is never booked, so the difference between the sheet and the shelf grows quietly until the count.</p>
+      </div>
+
+      
+
+      
+    </div>
+
+    <figure class="pm-shot">
+      <figure phx-r class="erp-shot ">
+  <img src="../media/erp/32-delivery-note-1100.webp" srcset="media/erp/32-delivery-note-1100.webp 1100w, /media/erp/32-delivery-note.webp 2000w" sizes="(min-width: 1024px) 520px, 92vw" alt="ERPNext 16: Submitted delivery note to Golden Dhow Restaurants Group, status To Bill, six items with quantities, AED rates and source warehouse" loading="lazy" decoding="async">
+</figure>
+      <figcaption>
+        <span>ERPNext 16 · Delivery Note</span>
+        
+        <button type="button" class="pm-zoom" data-signin-open>
+          <span phx-r class="hero-lock-closed-mini size-4"></span> Enlarge
+        </button>
+      </figcaption>
+    </figure>
+  </div>
+</li><li phx-r id="step-count" class="pm-step is-step has-shot" data-step="count" data-kind="step" data-main>
+  <button type="button" class="pm-step__head" data-pm-open aria-expanded="true">
+    <span class="pm-step__n" aria-hidden="true"></span>
+    <span class="pm-step__title">
+      <span class="pm-step__lane">Store</span>
+      <h3 class="t-4">Stock count</h3>
+    </span>
+    <span phx-r class="hero-chevron-down-mini pm-step__chev size-5"></span>
+  </button>
+  <div class="pm-step__body">
+    <div class="pm-step__text">
+      <p class="pm-step__does">On a schedule, part of the store is counted: fast or valuable items often, everything at least once a year. The counted quantities are entered or uploaded into a Stock Reconciliation, and ERPNext shows the difference from the system figure for each item, in quantity and in value.</p>
+
+      <dl class="pm-facts">
+        <div>
+          <dt>Who does it</dt>
+          <dd>Storekeeper and count team</dd>
+        </div>
+        <div>
+          <dt>Document that comes out</dt>
+          <dd>Stock Reconciliation</dd>
+        </div>
+      </dl>
+
+      <div class="pm-auto">
+        <h4>ERPNext then does this by itself</h4>
+        <ul>
+          <li>
+            <span class="tick is-on"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.6 14.2 3.4 10l1.2-1.2 3 3 7.8-7.8 1.2 1.2z"></path></svg></span>The current system quantity and value are fetched for each item
+          </li><li>
+            <span class="tick is-on"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.6 14.2 3.4 10l1.2-1.2 3 3 7.8-7.8 1.2 1.2z"></path></svg></span>The difference is worked out line by line
+          </li><li>
+            <span class="tick is-on"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.6 14.2 3.4 10l1.2-1.2 3 3 7.8-7.8 1.2 1.2z"></path></svg></span>Nothing changes in stock until the reconciliation is submitted
+          </li>
+        </ul>
+      </div>
+
+      <div class="pm-wrong">
+        <h4>Without an ERP</h4>
+        <p>The whole company stops for two days once a year to count. The sheets are typed up a week later, by when the stock has moved and the differences mean nothing.</p>
+      </div>
+
+      
+
+      
+    </div>
+
+    <figure class="pm-shot">
+      <figure phx-r class="erp-shot ">
+  <img src="../media/erp/54-stock-reconciliation-1100.webp" srcset="media/erp/54-stock-reconciliation-1100.webp 1100w, /media/erp/54-stock-reconciliation.webp 2000w" sizes="(min-width: 1024px) 520px, 92vw" alt="ERPNext 16: Submitted stock reconciliation for Sharjah WH with counted quantities, valuation rates and a difference amount of AED -50.20" loading="lazy" decoding="async">
+</figure>
+      <figcaption>
+        <span>ERPNext 16 · Stock Reconciliation</span>
+        
+        <button type="button" class="pm-zoom" data-signin-open>
+          <span phx-r class="hero-lock-closed-mini size-4"></span> Enlarge
+        </button>
+      </figcaption>
+    </figure>
+  </div>
+</li><li phx-r id="step-ageing" class="pm-step is-step has-shot" data-step="ageing" data-kind="step" data-main>
+  <button type="button" class="pm-step__head" data-pm-open aria-expanded="true">
+    <span class="pm-step__n" aria-hidden="true"></span>
+    <span class="pm-step__title">
+      <span class="pm-step__lane">Accounts</span>
+      <h3 class="t-4">Ageing and slow movers</h3>
+    </span>
+    <span phx-r class="hero-chevron-down-mini pm-step__chev size-5"></span>
+  </button>
+  <div class="pm-step__body">
+    <div class="pm-step__text">
+      <p class="pm-step__does">Once a month the Stock Ageing report shows how long each item has been sitting, by age band and value. Slow movers are discounted, moved to a branch that sells them or returned to the supplier, and the reorder levels of items that no longer sell are lowered or removed.</p>
+
+      <dl class="pm-facts">
+        <div>
+          <dt>Who does it</dt>
+          <dd>Store manager and accountant</dd>
+        </div>
+        <div>
+          <dt>Document that comes out</dt>
+          <dd>Stock Ageing report</dd>
+        </div>
+      </dl>
+
+      <div class="pm-auto">
+        <h4>ERPNext then does this by itself</h4>
+        <ul>
+          <li>
+            <span class="tick is-on"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.6 14.2 3.4 10l1.2-1.2 3 3 7.8-7.8 1.2 1.2z"></path></svg></span>Age is worked out from the date each quantity was received
+          </li><li>
+            <span class="tick is-on"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.6 14.2 3.4 10l1.2-1.2 3 3 7.8-7.8 1.2 1.2z"></path></svg></span>Quantity and value are shown for each age band
+          </li>
+        </ul>
+      </div>
+
+      <div class="pm-wrong">
+        <h4>Without an ERP</h4>
+        <p>Dead stock is found when the warehouse is full. Cash sat on the back racks for years, and the reorder sheet kept buying more of the same items.</p>
+      </div>
+
+      
+
+      
+    </div>
+
+    <figure class="pm-shot">
+      <figure phx-r class="erp-shot ">
+  <img src="../media/erp/07-stock-ageing-report-1100.webp" srcset="media/erp/07-stock-ageing-report-1100.webp 1100w, /media/erp/07-stock-ageing-report.webp 2000w" sizes="(min-width: 1024px) 520px, 92vw" alt="ERPNext 16: Oldest items chart and item-wise ageing table across warehouses" loading="lazy" decoding="async">
+</figure>
+      <figcaption>
+        <span>ERPNext 16 · Stock Ageing report</span>
+        
+        <button type="button" class="pm-zoom" data-signin-open>
+          <span phx-r class="hero-lock-closed-mini size-4"></span> Enlarge
+        </button>
+      </figcaption>
+    </figure>
+  </div>
+</li>
+      </ol>
+      <p class="pm-more">
+        <span phx-r class="hero-lock-closed-mini size-4"></span>
+        <span>
+          The Full map adds 8 more steps: the approvals, checks and branches between these.
+          <button type="button" class="pm-more__link" data-signin-open data-next="/processes/inventory-management?view=full#map">
+            Open it free
+          </button>
+        </span>
+      </p>
+    </section>
+  </div>
+
+  <section phx-r class="container-x gap-section">
+    <figure class="pm-example" data-rise>
+      <figcaption class="eyebrow">For example</figcaption>
+      <blockquote class="t-3 mt-4">A pallet of 40 cartons arrives. The storekeeper receives it against the purchase order, the batch is recorded, and sales can see the stock on screen before the pallet is on the rack.</blockquote>
+    </figure>
+  </section>
+
+  
+
+
+
+  <section phx-r class="container-x gap-section">
+    <div phx-r class="section-head " data-rise>
+  <div>
+    
+    <h2 class="t-2">Where this map leads</h2>
+    <p class="t-lede mt-5 max-w-[34em]">Processes feed each other. Follow the work into the next map.</p>
+  </div>
+  <div class="shrink-0">
+        <a phx-r href="../processes.html" class="button-soft has-arrow">All process maps</a>
+      </div>
+</div>
+    <div class="mt-12 rows-hover" data-rise>
+      <a href="purchase-to-pay.html" class="link-row group">
+        <span class="grid gap-1 min-w-0 sm:grid-cols-[minmax(0,280px)_minmax(0,1fr)] sm:gap-8 sm:items-center">
+          <span class="row-title">Purchase to pay</span>
+          <span class="row-text">From a request to buy to the supplier being paid</span>
+        </span>
+        <span class="row-go hidden sm:inline-flex">
+          Linked from this map
+          <span phx-r class="hero-arrow-right size-4"></span>
+        </span>
+      </a><a href="month-end-close.html" class="link-row group">
+        <span class="grid gap-1 min-w-0 sm:grid-cols-[minmax(0,280px)_minmax(0,1fr)] sm:gap-8 sm:items-center">
+          <span class="row-title">Month-end close</span>
+          <span class="row-text">From the last invoice of the month to reports you can trust</span>
+        </span>
+        <span class="row-go hidden sm:inline-flex">
+          Linked from this map
+          <span phx-r class="hero-arrow-right size-4"></span>
+        </span>
+      </a><a href="order-to-cash.html" class="link-row group">
+        <span class="grid gap-1 min-w-0 sm:grid-cols-[minmax(0,280px)_minmax(0,1fr)] sm:gap-8 sm:items-center">
+          <span class="row-title">Order to cash</span>
+          <span class="row-text">From a customer&#39;s enquiry to money in the bank</span>
+        </span>
+        <span class="row-go hidden sm:inline-flex">
+          Open
+          <span phx-r class="hero-arrow-right size-4"></span>
+        </span>
+      </a><a href="plan-to-produce.html" class="link-row group">
+        <span class="grid gap-1 min-w-0 sm:grid-cols-[minmax(0,280px)_minmax(0,1fr)] sm:gap-8 sm:items-center">
+          <span class="row-title">Plan to produce</span>
+          <span class="row-text">From a production plan to finished goods on the shelf</span>
+        </span>
+        <span class="row-go hidden sm:inline-flex">
+          Open
+          <span phx-r class="hero-arrow-right size-4"></span>
+        </span>
+      </a><a href="project-to-bill.html" class="link-row group">
+        <span class="grid gap-1 min-w-0 sm:grid-cols-[minmax(0,280px)_minmax(0,1fr)] sm:gap-8 sm:items-center">
+          <span class="row-title">Project to bill</span>
+          <span class="row-text">From a signed job to the final invoice</span>
+        </span>
+        <span class="row-go hidden sm:inline-flex">
+          Open
+          <span phx-r class="hero-arrow-right size-4"></span>
+        </span>
+      </a>
+    </div>
+  </section>
+
+  <section phx-r class="container-x gap-section">
+    <div class="pm-build panel-grey" data-rise>
+      <div>
+        <p class="eyebrow">Free tool</p>
+        <h2 class="t-2 mt-4 max-w-[14ch]">
+          Build your company&#39;s map
+        </h2>
+        <p class="t-lede mt-5 max-w-[30em]">
+          Pick your industry and the processes you run. Get one printable document with every map and step, ready to show your team or your ERP partner.
+        </p>
+        <div class="mt-8 flex flex-wrap gap-2">
+          
+          <button type="button" class="button-primary has-arrow" data-signin-open data-next="/processes/my-map">
+            Build my map
+          </button>
+          <a href="../erpnext/demo.html" class="button-light">See it live in a demo</a>
+        </div>
+      </div>
+      <ul class="pm-build__list">
+        <li>
+          <svg phx-r class="pm-thumb" viewBox="-2 -2 230 48" width="230" height="48" aria-hidden="true" focusable="false">
+  <path d="M34 8H48"></path><path d="M82 8H96"></path><path d="M130 8H144"></path><path d="M178 8H185V36H192"></path>
+  <rect x="0" y="0" width="34" height="16" rx="5"></rect><rect x="48" y="0" width="34" height="16" rx="5"></rect><rect x="96" y="0" width="34" height="16" rx="5"></rect><rect x="144" y="0" width="34" height="16" rx="5"></rect><rect x="192" y="28" width="34" height="16" rx="5"></rect>
+</svg><span>Inventory management</span>
+        </li><li>
+          <svg phx-r class="pm-thumb" viewBox="-2 -2 230 76" width="230" height="76" aria-hidden="true" focusable="false">
+  <path d="M34 8H48"></path><path d="M82 8H89V36H96"></path><path d="M130 36H137V64H144"></path><path d="M178 64H192"></path>
+  <rect x="0" y="0" width="34" height="16" rx="5"></rect><rect x="48" y="0" width="34" height="16" rx="5"></rect><rect x="96" y="28" width="34" height="16" rx="5"></rect><rect x="144" y="56" width="34" height="16" rx="5"></rect><rect x="192" y="56" width="34" height="16" rx="5"></rect>
+</svg><span>Order to cash</span>
+        </li><li>
+          <svg phx-r class="pm-thumb" viewBox="-2 -2 230 76" width="230" height="76" aria-hidden="true" focusable="false">
+  <path d="M34 8H41V36H48"></path><path d="M82 36H89V8H96"></path><path d="M130 8H137V64H144"></path><path d="M178 64H192"></path>
+  <rect x="0" y="0" width="34" height="16" rx="5"></rect><rect x="48" y="28" width="34" height="16" rx="5"></rect><rect x="96" y="0" width="34" height="16" rx="5"></rect><rect x="144" y="56" width="34" height="16" rx="5"></rect><rect x="192" y="56" width="34" height="16" rx="5"></rect>
+</svg><span>Purchase to pay</span>
+        </li><li>
+          <svg phx-r class="pm-thumb" viewBox="-2 -2 278 104" width="278" height="104" aria-hidden="true" focusable="false">
+  <path d="M34 8H48"></path><path d="M82 8H89V36H96"></path><path d="M130 36H137V64H144"></path><path d="M178 64H185V92H192"></path><path d="M226 92H233V36H240"></path>
+  <rect x="0" y="0" width="34" height="16" rx="5"></rect><rect x="48" y="0" width="34" height="16" rx="5"></rect><rect x="96" y="28" width="34" height="16" rx="5"></rect><rect x="144" y="56" width="34" height="16" rx="5"></rect><rect x="192" y="84" width="34" height="16" rx="5"></rect><rect x="240" y="28" width="34" height="16" rx="5"></rect>
+</svg><span>Plan to produce</span>
+        </li><li>
+          <svg phx-r class="pm-thumb" viewBox="-2 -2 278 76" width="278" height="76" aria-hidden="true" focusable="false">
+  <path d="M34 8H41V36H48"></path><path d="M82 36H96"></path><path d="M130 36H137V64H144"></path><path d="M178 64H192"></path><path d="M226 64H233V36H240"></path>
+  <rect x="0" y="0" width="34" height="16" rx="5"></rect><rect x="48" y="28" width="34" height="16" rx="5"></rect><rect x="96" y="28" width="34" height="16" rx="5"></rect><rect x="144" y="56" width="34" height="16" rx="5"></rect><rect x="192" y="56" width="34" height="16" rx="5"></rect><rect x="240" y="28" width="34" height="16" rx="5"></rect>
+</svg><span>Project to bill</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section phx-r class="container-x gap-section">
+    <section phx-r class="faq-block grid gap-10 lg:grid-cols-[minmax(0,0.75fr)_minmax(0,1.25fr)]">
+  <div class="lg:sticky lg:top-32 self-start" data-rise>
+    <h2 class="t-2 max-w-[14ch]">Questions about inventory management</h2>
+    <a href="../contact.html" class="button-soft mt-8">Ask us anything else</a>
+  </div>
+  <div class="faq !mx-0 !max-w-none" data-rise>
+    <details>
+      <summary>What is inventory management in an ERP system?</summary>
+      <div class="answer">It is the recording of every movement of goods, in and out and between stores, in the same system that holds purchasing, sales and accounts. Stock quantity and stock value are then always up to date, because they are a result of the daily documents and not a separate sheet.</div>
+    </details><details>
+      <summary>Why does our stock in the system never match the shelf?</summary>
+      <div class="answer">Almost always because movements are recorded late or not at all: goods received before the paperwork, internal use that nobody books, transfers done on a phone call. The cure is to make the document the only way stock can move, and to count a little every week so mistakes are caught while they can still be explained.</div>
+    </details><details>
+      <summary>How does automatic reordering work in ERPNext?</summary>
+      <div class="answer">Each item gets a reorder level and a reorder quantity per warehouse. When projected stock falls to that level, ERPNext raises a Material Request by itself, once a day, and can email the people responsible. The request can be for a purchase, a transfer from another warehouse or production.</div>
+    </details><details>
+      <summary>How often should we count stock?</summary>
+      <div class="answer">A common approach is cycle counting: a few items every week, with fast and valuable items counted more often, in place of one big yearly count. A Stock Reconciliation works for a full count or for a handful of items. Your auditor may still ask for a full count at year end.</div>
+    </details><details>
+      <summary>Which stock valuation methods does ERPNext support?</summary>
+      <div class="answer">First in, first out and moving average are the two usual choices, set as a default and per item. ERPNext keeps the value of every movement in the Stock Ledger, and with perpetual inventory it posts the same value to the accounts at once.</div>
+    </details><details>
+      <summary>Can ERPNext track batches and serial numbers?</summary>
+      <div class="answer">Yes. An item can be kept by batch, with manufacturing and expiry dates, or by serial number, one per unit. The numbers are captured at receipt and recorded on every transfer and delivery, so you can see where a batch went or where a unit is now.</div>
+    </details>
+  </div>
+</section>
+
+  </section>
+
+  <section phx-r class="cta-wrap cta-v-center">
+  
+      <div class="container-x cta-close" data-rise>
+        <h2 class="t-1">See this process run on your own data</h2>
+        <p class="t-lede mt-7">A 45-minute ERPNext demo that follows this map with an example from your business.</p>
+        <div class="mt-10 flex flex-wrap justify-center gap-2">
+          <a href="../erpnext/demo.html" class="button-primary">Book an ERPNext demo</a>
+          <a href="../contact.html" class="button-soft has-arrow">
+            Talk to a consultant
+          </a>
+        </div>
+      </div>
+  
+</section>
+
+  <dialog phx-r id="signin-dialog" class="signin-dialog" aria-labelledby="signin-dialog-title">
+    <form method="dialog">
+      <button class="signin-dialog__close" aria-label="Close"><span phx-r class="hero-x-mark-mini size-5"></span></button>
+    </form>
+    <h2 id="signin-dialog-title" class="t-3">
+      Free, with a quick sign-in
+    </h2>
+    <p class="t-small mt-3 mb-6">
+      Opens the Full map of every process, larger ERPNext screens, printable sheets and your company&#39;s own map.
+    </p>
+    <div phx-r class="signin-box" data-signin data-next="/processes/inventory-management?view=full#map">
+  
+  <form phx-r action="https://craftinteractive.ae/processes/start" method="post" novalidate class="grid gap-4" id="signin-dialog-form">
+  
+  <input name="_csrf_token" type="hidden" hidden value="ZAMPOQAoNTAhMSQBRiwLBBMmEQ4GXQYD7akrkaFDNUbo1dbnyMtyjnjI">
+  
+    <input phx-r type="hidden" name="next" value="/processes/inventory-management?view=full#map" data-signin-next>
+    <input phx-r type="hidden" name="t" value="SFMyNTY.g2gDYmsW71luBgBq9JZRogFiAAFRgA.78Rcx_SsQ7fLA0aKionB1mCRtkdw0u7PR8fORsp7eQM">
+    <div phx-r class="hp-field" aria-hidden="true">
+  <label for="hp-website-url">Leave empty</label>
+  <input id="hp-website-url" type="text" name="website_url" tabindex="-1" autocomplete="off">
+</div>
+    <div phx-r class="grid gap-4 sm:grid-cols-2">
+      <div phx-r class="field ">
+  <label for="lead_name">Full name</label>
+  
+      <input id="lead_name" type="text" name="lead[name]" required autocomplete="name">
+  
+  
+</div>
+      <div phx-r class="field ">
+  <label for="lead_email">Work email</label>
+  
+      <input id="lead_email" type="email" name="lead[email]" required autocomplete="email">
+  
+  
+</div>
+      <div phx-r class="field ">
+  <label for="lead_company">Company</label>
+  
+      <input id="lead_company" type="text" name="lead[company]" required autocomplete="organization">
+  
+  
+</div>
+      <div phx-r class="field ">
+  <label for="lead_phone">Phone or WhatsApp (optional)</label>
+  
+      <input id="lead_phone" type="tel" name="lead[phone]" placeholder="+971" autocomplete="tel">
+  
+  
+</div>
+    </div>
+    <button phx-r type="submit" class="button-primary w-full mt-1">
+      Open the full maps
+    </button>
+    <p phx-r class="text-[13px] text-muted">
+      Free. We use your details to remember you on this browser and to learn which processes matter to you. No sales calls unless you ask.
+      <a href="../privacy.html" class="underline">Privacy</a>
+    </p>
+  
+</form>
+</div>
+  </dialog>
+
+  
+
+  </main>
+</div>
+<footer phx-r class="site-footer is-reveal">
+  <div class="container-x pt-20 lg:pt-20">
+    <div class="grid gap-14 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,2.2fr)]">
+      <div>
+        <a href="../index.html" class="logo-plate" aria-label="Craft Interactive home"><img phx-r src="../images/craft-logo.png" alt="Craft Interactive" width="226" height="43" class="logo w-auto select-none h-[22px]"></a>
+        <p class="foot-meta mt-6 max-w-[26ch] !text-[15px] leading-snug">
+          ERPNext Gold Partner in the UAE. Implementation, customisation, migration and support since 2017.
+        </p>
+        <ul class="mt-8 grid gap-2.5">
+          <li><a href="tel:+97145801123">+971 4 580 1123</a></li>
+          <li><a href="mailto:hello@craftinteractive.ae">hello@craftinteractive.ae</a></li>
+          <li>
+            <a href="https://wa.me/971562598881" rel="noopener" target="_blank">WhatsApp</a>
+          </li>
+        </ul>
+      </div>
+      <div class="grid gap-10 grid-cols-2 sm:grid-cols-3 lg:grid-cols-5">
+        <div>
+          <h3>ERPNext</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../erpnext.html">Overview</a></li><li><a href="../erpnext/implementation.html">Implementation</a></li><li><a href="../erpnext/customization.html">Customization</a></li><li><a href="../erpnext/migration.html">Migration</a></li><li><a href="../erpnext/hosting.html">Hosting</a></li><li><a href="../erpnext/health-check.html">Health check</a></li><li><a href="../erpnext/ai.html">AI for ERPNext</a></li><li><a href="../erpnext/pricing.html">Pricing</a></li>
+          </ul>
+        </div><div>
+          <h3>Industries</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../industries/trading.html">Trading</a></li><li><a href="../industries/manufacturing.html">Manufacturing</a></li><li><a href="../industries/construction.html">Construction</a></li><li><a href="../industries/healthcare.html">Healthcare</a></li><li><a href="../industries.html">All industries</a></li>
+          </ul>
+        </div><div>
+          <h3>Products</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../products/nexgpos.html">NexGPOS</a></li><li><a href="../products/one-system.html">ONE SYSTEM</a></li><li><a href="../products/properle.html">ProperLE</a></li><li><a href="../products/complyle.html">ComplyLE</a></li>
+          </ul>
+        </div><div>
+          <h3>Learn</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../learn.html">ERP Compass</a></li><li><a href="../learn/start5c9a.html">ERP essentials</a></li><li><a href="../learn/start46a8.html">Module tour</a></li><li><a href="../learn/start54bf.html">Requirements builder</a></li><li><a href="../erp-readiness.html">Readiness check</a></li><li><a href="../tools.html">Free tax tools</a></li>
+          </ul>
+        </div><div>
+          <h3>Company</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../about.html">About us</a></li><li><a href="../case-studies.html">Case studies</a></li><li><a href="../customers.html">Customers</a></li><li><a href="../careers.html">Careers</a></li><li><a href="../blog.html">Blog</a></li><li><a href="../locations.html">Locations</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="mt-12 grid gap-6 md:grid-cols-3 foot-meta leading-relaxed">
+      <p>
+        <b class="font-semibold text-white">Dubai</b><br>Office 204, Bin Khedia Building, Sheikh Rashid Road, Al Garhoud, Dubai, UAE
+      </p><p>
+        <b class="font-semibold text-white">Abu Dhabi</b><br>Office A33, Khalidiya Tower A, Abu Dhabi, UAE
+      </p><p>
+        <b class="font-semibold text-white">Kozhikode, India</b><br>F5-6, FCC Building, Mavoor Road, Arayedathpalam, Kozhikode 673 016, Kerala · +91 98464 99464
+      </p>
+    </div>
+    <div class="mt-10 flex flex-col md:flex-row gap-4 justify-between foot-meta">
+      <p>© 2026 Craft Interactive Technology LLC.</p>
+      <div class="flex flex-wrap gap-6">
+        <a href="../privacy.html">Privacy</a>
+        <a href="../credits.html">Photo credits</a>
+        <a href="https://www.linkedin.com/company/craft-interactive-technology" rel="noopener" target="_blank">LinkedIn</a>
+        <a href="https://www.facebook.com/craftinteractivetechnology/" rel="noopener" target="_blank">Facebook</a>
+      </div>
+    </div>
+  </div>
+  <p id="footer-wordmark" class="wordmark" aria-hidden="true" data-wordmark phx-update="ignore">
+    Craft Interactive
+  </p>
+</footer>
+<details phx-r class="wa-float">
+  <summary aria-label="Chat with us on WhatsApp">
+    <span class="wa-icon"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.04 3C8.86 3 3.02 8.83 3.02 16c0 2.3.6 4.53 1.74 6.5L3 29l6.68-1.74A13 13 0 0 0 16.04 29C23.2 29 29.05 23.17 29.05 16S23.2 3 16.04 3Zm0 23.8c-2 0-3.94-.53-5.64-1.54l-.4-.24-3.96 1.03 1.06-3.86-.26-.4a10.75 10.75 0 0 1-1.65-5.78c0-5.96 4.86-10.8 10.85-10.8 5.98 0 10.84 4.84 10.84 10.8 0 5.95-4.86 10.8-10.84 10.8Zm5.95-8.09c-.33-.16-1.93-.95-2.23-1.06-.3-.11-.52-.16-.73.16-.22.33-.84 1.06-1.03 1.27-.19.22-.38.25-.71.08-.33-.16-1.38-.5-2.63-1.62a9.86 9.86 0 0 1-1.82-2.26c-.19-.33-.02-.5.14-.67.15-.15.33-.38.49-.57.17-.19.22-.33.33-.54.11-.22.05-.41-.03-.57-.08-.16-.73-1.76-1-2.41-.27-.64-.54-.55-.73-.56h-.63c-.22 0-.57.08-.87.41-.3.33-1.14 1.11-1.14 2.71s1.17 3.15 1.33 3.36c.16.22 2.3 3.5 5.56 4.91.78.33 1.39.53 1.86.68.78.25 1.49.21 2.05.13.63-.09 1.93-.79 2.2-1.55.27-.76.27-1.41.19-1.55-.08-.13-.3-.22-.63-.38Z"></path></svg></span>
+  </summary>
+  <div class="wa-card" role="dialog" aria-label="Start a conversation on WhatsApp">
+    <div class="wa-card-head">
+      <b>Start a conversation</b>
+      <span>Hi! Click below to chat with us on WhatsApp.</span>
+    </div>
+    <a href="https://wa.me/971562598881" target="_blank" rel="noopener" class="wa-account">
+      <span class="wa-avatar"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.04 3C8.86 3 3.02 8.83 3.02 16c0 2.3.6 4.53 1.74 6.5L3 29l6.68-1.74A13 13 0 0 0 16.04 29C23.2 29 29.05 23.17 29.05 16S23.2 3 16.04 3Zm0 23.8c-2 0-3.94-.53-5.64-1.54l-.4-.24-3.96 1.03 1.06-3.86-.26-.4a10.75 10.75 0 0 1-1.65-5.78c0-5.96 4.86-10.8 10.85-10.8 5.98 0 10.84 4.84 10.84 10.8 0 5.95-4.86 10.8-10.84 10.8Zm5.95-8.09c-.33-.16-1.93-.95-2.23-1.06-.3-.11-.52-.16-.73.16-.22.33-.84 1.06-1.03 1.27-.19.22-.38.25-.71.08-.33-.16-1.38-.5-2.63-1.62a9.86 9.86 0 0 1-1.82-2.26c-.19-.33-.02-.5.14-.67.15-.15.33-.38.49-.57.17-.19.22-.33.33-.54.11-.22.05-.41-.03-.57-.08-.16-.73-1.76-1-2.41-.27-.64-.54-.55-.73-.56h-.63c-.22 0-.57.08-.87.41-.3.33-1.14 1.11-1.14 2.71s1.17 3.15 1.33 3.36c.16.22 2.3 3.5 5.56 4.91.78.33 1.39.53 1.86.68.78.25 1.49.21 2.05.13.63-.09 1.93-.79 2.2-1.55.27-.76.27-1.41.19-1.55-.08-.13-.3-.22-.63-.38Z"></path></svg></span>
+      <span class="grid">
+        <b>Craft Interactive</b>
+        <span>Sales &amp; Support · +971 56 259 8881</span>
+      </span>
+    </a>
+  </div>
+</details>
+<div phx-r id="flash-group" aria-live="polite">
+  
+  
+
+  <div phx-r id="client-error" phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;key&quot;:&quot;error&quot;},&quot;event&quot;:&quot;lv:clear-flash&quot;}],[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}]]" role="alert" class="toast toast-top toast-end z-50" hidden phx-connected="[[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}],[&quot;set_attr&quot;,{&quot;attr&quot;:[&quot;hidden&quot;,&quot;&quot;]}]]" phx-disconnected="[[&quot;show&quot;,{&quot;time&quot;:300,&quot;to&quot;:&quot;.phx-client-error #client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-out&quot;,&quot;duration-300&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;]]}],[&quot;remove_attr&quot;,{&quot;attr&quot;:&quot;hidden&quot;,&quot;to&quot;:&quot;.phx-client-error #client-error&quot;}]]">
+  <div class="alert w-80 sm:w-96 max-w-80 sm:max-w-96 text-wrap alert-error">
+    
+    <span phx-r class="hero-exclamation-circle size-5 shrink-0"></span>
+    <div>
+      <p class="font-semibold">We can&#39;t find the internet</p>
+      <p>
+    Attempting to reconnect
+    <span phx-r class="hero-arrow-path ml-1 size-3 motion-safe:animate-spin"></span>
+  </p>
+    </div>
+    <div class="flex-1"></div>
+    <button type="button" class="group self-start cursor-pointer" aria-label="close">
+      <span phx-r class="hero-x-mark size-5 opacity-40 group-hover:opacity-70"></span>
+    </button>
+  </div>
+</div>
+
+  <div phx-r id="server-error" phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;key&quot;:&quot;error&quot;},&quot;event&quot;:&quot;lv:clear-flash&quot;}],[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}]]" role="alert" class="toast toast-top toast-end z-50" hidden phx-connected="[[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}],[&quot;set_attr&quot;,{&quot;attr&quot;:[&quot;hidden&quot;,&quot;&quot;]}]]" phx-disconnected="[[&quot;show&quot;,{&quot;time&quot;:300,&quot;to&quot;:&quot;.phx-server-error #server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-out&quot;,&quot;duration-300&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;]]}],[&quot;remove_attr&quot;,{&quot;attr&quot;:&quot;hidden&quot;,&quot;to&quot;:&quot;.phx-server-error #server-error&quot;}]]">
+  <div class="alert w-80 sm:w-96 max-w-80 sm:max-w-96 text-wrap alert-error">
+    
+    <span phx-r class="hero-exclamation-circle size-5 shrink-0"></span>
+    <div>
+      <p class="font-semibold">Something went wrong!</p>
+      <p>
+    Attempting to reconnect
+    <span phx-r class="hero-arrow-path ml-1 size-3 motion-safe:animate-spin"></span>
+  </p>
+    </div>
+    <div class="flex-1"></div>
+    <button type="button" class="group self-start cursor-pointer" aria-label="close">
+      <span phx-r class="hero-x-mark size-5 opacity-40 group-hover:opacity-70"></span>
+    </button>
+  </div>
+</div>
+</div>
+  </body>
+
+<!-- Mirrored from craftinteractive.ae/processes/inventory-management by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 07 Dec 2026 17:44:09 GMT -->
+</html>

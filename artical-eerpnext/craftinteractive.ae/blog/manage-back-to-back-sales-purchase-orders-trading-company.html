@@ -1,0 +1,861 @@
+<!DOCTYPE html>
+<html phx-r lang="en">
+  
+<!-- Mirrored from craftinteractive.ae/blog/manage-back-to-back-sales-purchase-orders-trading-company by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 07 Dec 2026 17:42:27 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="csrf-token" content="NCRWKVMmJUBYDGsXRCwmNVtcLQU9fQ8IgF2b8oV47h-y3dO_17HrQNcB">
+    <script>
+      document.documentElement.classList.add("js")
+    </script>
+
+    <title>Back-to-Back Sales &amp; Purchase Orders in Trading | ERPNext</title>
+    <meta name="description" content="Learn how trading companies manage back-to-back Sales and Purchase Orders, supplier procurement, stock, delivery, costs and margins using ERPNext.">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="canonical" href="manage-back-to-back-sales-purchase-orders-trading-company.html">
+    <meta property="og:locale" content="en_GB">
+    <meta property="og:site_name" content="Craft Interactive">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Back-to-Back Sales &amp; Purchase Orders in Trading | ERPNext">
+    <meta property="og:description" content="Learn how trading companies manage back-to-back Sales and Purchase Orders, supplier procurement, stock, delivery, costs and margins using ERPNext.">
+    <meta property="og:url" content="https://craftinteractive.ae/blog/manage-back-to-back-sales-purchase-orders-trading-company">
+    <meta property="og:image" content="https://craftinteractive.ae/wp-content/uploads/craft/2026/12/back-to-back-sales-purchase-orders-trading-company-d6f792.webp">
+    <meta property="article:published_time" content="2026-12-04T05:00:14Z">
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@interactive_llc">
+    <meta name="ga4-id" content="G-YEJD1QXS1N">
+    <meta name="gtm-ids" content="GTM-WDVMHHL,GTM-KC745299">
+    <link rel="icon" href="../wp-content/uploads/2024/01/favicon.png" sizes="32x32">
+    <link rel="apple-touch-icon" href="../wp-content/uploads/2024/01/favicon.png">
+    <link rel="alternate" type="application/rss+xml" title="Craft Interactive blog" href="feed.xml">
+    <link rel="preload" href="../fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link phx-track-static rel="stylesheet" href="../assets/css/app-ed244cbe6f5b694e370d7f3688901a9024ad.css">
+    
+    <script defer phx-track-static type="text/javascript" src="../assets/js/app-3143a9c4241a40d0eb10b75fbce6d38624ad.js">
+    </script>
+    <script type="application/ld+json">
+{"@context":"https://schema.org","@id":"https://craftinteractive.ae/#organization","@type":"Organization","address":{"@type":"PostalAddress","addressCountry":"AE","addressLocality":"Dubai","streetAddress":"Office 204, Bin Khedia Building, Sheikh Rashid Road, Al Garhoud"},"email":"hello@craftinteractive.ae","legalName":"Craft Interactive Technology LLC","logo":"https://craftinteractive.ae/images/craft-logo.png","name":"Craft Interactive","sameAs":["https://www.linkedin.com/company/craft-interactive-technology","https://www.facebook.com/craftinteractivetechnology/"],"telephone":"+971 4 580 1123","url":"https://craftinteractive.ae/"}
+    </script>
+
+      <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://craftinteractive.ae/","name":"Home","position":1},{"@type":"ListItem","item":"https://craftinteractive.ae/blog","name":"Blog","position":2},{"@type":"ListItem","name":"How to Manage Back-to-Back Sales and Purchase Orders in a Trading Company","position":3}]}
+      </script>
+
+      <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Organization","name":"Craft Interactive","url":"https://craftinteractive.ae/"},"datePublished":"2026-12-04T05:00:14Z","description":"Learn how trading companies manage back-to-back Sales and Purchase Orders, supplier procurement, stock, delivery, costs and margins using ERPNext.","headline":"How to Manage Back-to-Back Sales and Purchase Orders in a Trading Company","image":"https://craftinteractive.ae/wp-content/uploads/craft/2026/12/back-to-back-sales-purchase-orders-trading-company-d6f792.webp","mainEntityOfPage":"https://craftinteractive.ae/blog/manage-back-to-back-sales-purchase-orders-trading-company","publisher":{"@id":"https://craftinteractive.ae/#organization"}}
+      </script>
+
+      <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"It is a process in which the business's purchase commitment is connected to a specific customer sales requirement. The company receives a confirmed order, procures the required goods from a supplier and coordinates fulfilment of the customer order."},"name":"What is a back-to-back Sales Order and Purchase Order?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"No. Back-to-back purchasing means procuring goods against a specific customer requirement. Drop shipping is a fulfilment arrangement where the supplier delivers goods directly to the customer without the goods passing through the trading company's warehouse. Back-to-back orders can also be fulfilled through the company's own warehouse."},"name":"Is back-to-back purchasing the same as drop shipping?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"ERPNext provides procurement actions from a Sales Order, including creating purchasing documents where supported by the workflow. The user should review the resulting supplier, quantity, rates, dates, warehouse, taxes and terms before submitting the Purchase Order."},"name":"Can we create a Purchase Order directly from a Sales Order in ERPNext?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"The company should review available stock and other commitments before purchasing. It may procure only the shortage and fulfil the order using a combination of existing inventory and newly purchased goods, depending on the stock position and fulfilment requirements."},"name":"What happens if we already have some stock?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Yes. Supplier deliveries and customer deliveries may happen in stages. The company should record actual quantities received and delivered, track outstanding balances and coordinate the remaining fulfilment."},"name":"Can we manage partial purchase and delivery quantities?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Use a linked transaction flow wherever available. Maintain clear source references and review the customer, item, quantity, delivery date and procurement requirement before submitting the Purchase Order."},"name":"How do we ensure that the Purchase Order is related to the correct Sales Order?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"The business may need to pay its supplier before collecting from its customer. This creates a working capital requirement. Supplier payment terms, customer credit terms, advance payments, shipment timing and delivery conditions should therefore be reviewed when accepting the order."},"name":"How do back-to-back transactions affect cash flow?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Yes, where the supplier and customer delivery arrangement supports it. ERPNext offers a drop-shipping workflow for supplier-direct fulfilment. The transaction should be configured and documented appropriately so that the sales and procurement sides remain connected."},"name":"Can we deliver directly from the supplier to our customer?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Start with the customer selling price and subtract the purchase cost and other relevant direct costs, such as freight, handling, customs-related costs, delivery expenses and other order-specific costs. The business should distinguish estimated margin from actual margin after costs are recorded."},"name":"How can we calculate profitability for back-to-back orders?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"An ERP helps connect customer demand, purchasing, supplier delivery, inventory, sales fulfilment and finance. It can reduce manual coordination, improve transaction visibility and help management identify delayed orders, outstanding quantities, cost changes and margin risks."},"name":"Why is ERP important for back-to-back trading?"}]}
+      </script>
+
+  </head>
+  <body class="site">
+    <a phx-r href="#main" class="skip-link">Skip to content</a>
+<div phx-r class="page-sheet">
+  <header phx-r class="site-header" id="site-header">
+  <div class="container-x bar">
+    <div class="left">
+      <a href="../index.html" class="shrink-0" aria-label="Craft Interactive home">
+        <img phx-r src="../images/craft-logo.png" alt="Craft Interactive" width="226" height="43" class="logo w-auto select-none h-[24px] lg:h-[27px]">
+      </a>
+      <nav class="main-nav hidden lg:flex " aria-label="Main">
+        <div class="nav-item">
+          <a href="../erpnext.html" class="nav-trigger ">
+            ERPNext
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">ERPNext</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-2">
+                  <a href="../erpnext.html" class="mega-link">
+                    <b>ERPNext overview</b>
+                    <span class="d">The open-source ERP we implement</span>
+                  </a><a href="../how-erpnext-works.html" class="mega-link">
+                    <b>How it works</b>
+                    <span class="d">Watch a company run itself, in 3D</span>
+                  </a><a href="../erpnext/implementation.html" class="mega-link">
+                    <b>Implementation</b>
+                    <span class="d">Discovery to go-live, run by certified consultants</span>
+                  </a><a href="../erpnext/customization.html" class="mega-link">
+                    <b>Customization</b>
+                    <span class="d">Workflows, reports and apps around your process</span>
+                  </a><a href="../erpnext/migration.html" class="mega-link">
+                    <b>Migration</b>
+                    <span class="d">Move from Tally, QuickBooks, SAP or spreadsheets</span>
+                  </a><a href="../erpnext/hosting.html" class="mega-link">
+                    <b>Hosting</b>
+                    <span class="d">Managed cloud with backups and monitoring</span>
+                  </a><a href="../erpnext/health-check.html" class="mega-link">
+                    <b>Health check</b>
+                    <span class="d">A written review of the ERPNext you already have</span>
+                  </a><a href="../erpnext/ai.html" class="mega-link">
+                    <b>AI for ERPNext</b>
+                    <span class="d">Documents read into entries, questions in plain words</span>
+                  </a><a href="../erpnext/pricing.html" class="mega-link">
+                    <b>Pricing</b>
+                    <span class="d">What an ERPNext project really costs</span>
+                  </a><a href="../erpnext/why-erpnext.html" class="mega-link">
+                    <b>Why ERPNext</b>
+                    <span class="d">How it compares with other ERP systems</span>
+                  </a>
+                </div>
+                <a phx-r href="../erpnext/demo.html" class="mega-feature">
+  <span>
+    <b>Book an ERPNext demo</b>
+    <span>A live walkthrough built around your business</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../industries.html" class="nav-trigger ">
+            Industries
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Industries</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-3">
+                  <a href="../industries/trading.html" class="mega-link">
+                    <b>Trading</b>
+                    
+                  </a><a href="../industries/distribution.html" class="mega-link">
+                    <b>Distribution</b>
+                    
+                  </a><a href="../industries/wholesale-retail.html" class="mega-link">
+                    <b>Wholesale &amp; retail</b>
+                    
+                  </a><a href="../industries/manufacturing.html" class="mega-link">
+                    <b>Manufacturing</b>
+                    
+                  </a><a href="../industries/construction.html" class="mega-link">
+                    <b>Construction</b>
+                    
+                  </a><a href="../industries/engineering.html" class="mega-link">
+                    <b>Engineering</b>
+                    
+                  </a><a href="../industries/oil-gas.html" class="mega-link">
+                    <b>Oil &amp; gas</b>
+                    
+                  </a><a href="../industries/energy-electrical.html" class="mega-link">
+                    <b>Energy &amp; electrical</b>
+                    
+                  </a><a href="../industries/healthcare.html" class="mega-link">
+                    <b>Healthcare</b>
+                    
+                  </a><a href="../industries/food.html" class="mega-link">
+                    <b>Food</b>
+                    
+                  </a><a href="../industries/bakery.html" class="mega-link">
+                    <b>Bakery</b>
+                    
+                  </a><a href="../industries/fmcg.html" class="mega-link">
+                    <b>FMCG</b>
+                    
+                  </a><a href="../industries/facilities-management.html" class="mega-link">
+                    <b>Facilities management</b>
+                    
+                  </a><a href="../industries/education.html" class="mega-link">
+                    <b>Education</b>
+                    
+                  </a><a href="../industries/financial-services.html" class="mega-link">
+                    <b>Financial services</b>
+                    
+                  </a><a href="../industries/fintech.html" class="mega-link">
+                    <b>Fintech</b>
+                    
+                  </a><a href="../industries/accounting-firms.html" class="mega-link">
+                    <b>Accounting firms</b>
+                    
+                  </a><a href="../industries.html" class="mega-link">
+                    <b>All industries</b>
+                    
+                  </a>
+                </div>
+                <a phx-r href="../industries.html" class="mega-feature">
+  <span>
+    <b>17 industries</b>
+    <span>ERP shaped around how your sector works</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../products.html" class="nav-trigger ">
+            Products
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Products</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-1">
+                  <a href="../products/nexgpos.html" class="mega-link">
+                    <b>NexGPOS</b>
+                    <span class="d">Point of sale for UAE retail</span>
+                  </a><a href="../products/one-system.html" class="mega-link">
+                    <b>ONE SYSTEM</b>
+                    <span class="d">ERP for startups and SMEs</span>
+                  </a><a href="../products/properle.html" class="mega-link">
+                    <b>ProperLE</b>
+                    <span class="d">Property and lease management</span>
+                  </a><a href="../products/complyle.html" class="mega-link">
+                    <b>ComplyLE</b>
+                    <span class="d">UAE VAT, corporate tax, e-invoicing and WPS</span>
+                  </a>
+                </div>
+                <a phx-r href="../products.html" class="mega-feature">
+  <span>
+    <b>Our own products</b>
+    <span>POS, property and SME software on ERPNext</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../learn.html" class="nav-trigger ">
+            Learn
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Learn</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-2">
+                  <a href="../learn.html" class="mega-link">
+                    <b>ERP Compass</b>
+                    <span class="d">Free interactive guides for planning your ERP</span>
+                  </a><a href="../learn/start5c9a.html" class="mega-link">
+                    <b>ERP essentials</b>
+                    <span class="d">Why one system changes how a business runs</span>
+                  </a><a href="../learn/start858d.html" class="mega-link">
+                    <b>Why open-source ERPNext</b>
+                    <span class="d">No licence fees, no lock-in</span>
+                  </a><a href="../processes.html" class="mega-link">
+                    <b>Process maps</b>
+                    <span class="d">Every business process, step by step, by industry</span>
+                  </a><a href="../learn/start46a8.html" class="mega-link">
+                    <b>ERPNext module tour</b>
+                    <span class="d">Every module, with a scenario quiz</span>
+                  </a><a href="../learn/start54bf.html" class="mega-link">
+                    <b>Requirements builder</b>
+                    <span class="d">A phased ERP plan for your business</span>
+                  </a><a href="../erp-readiness.html" class="mega-link">
+                    <b>Readiness check</b>
+                    <span class="d">Eight questions, a score and advice</span>
+                  </a><a href="../tools.html" class="mega-link">
+                    <b>Free tax tools</b>
+                    <span class="d">VAT, corporate tax and e-invoicing, checked for the UAE</span>
+                  </a><a href="../erp-guides.html" class="mega-link">
+                    <b>ERP software guides</b>
+                    <span class="d">Choosing ERP and accounting software in the UAE</span>
+                  </a><a href="../blog.html" class="mega-link">
+                    <b>Blog</b>
+                    <span class="d">Guides and ERP insights</span>
+                  </a>
+                </div>
+                <a phx-r href="../learn.html" class="mega-feature">
+  <span>
+    <b>ERP Compass</b>
+    <span>Free guides, quizzes and certificates</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div><div class="nav-item">
+          <a href="../about.html" class="nav-trigger ">
+            Company
+            <svg class="chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.2 7.5 10 12.3l4.8-4.8 1 1L10 14.3 4.2 8.5z"></path></svg>
+          </a>
+          <div class="mega">
+            <div class="container-x">
+              <p class="mega-title">Company</p>
+              <div class="grid gap-10 grid-cols-[minmax(0,1fr)_300px]">
+                <div class="mega-grid grid-cols-2">
+                  <a href="../about.html" class="mega-link">
+                    <b>About us</b>
+                    <span class="d">Who we are and how we work</span>
+                  </a><a href="../partners/erpnext-gold-partner.html" class="mega-link">
+                    <b>Gold partner</b>
+                    <span class="d">Our ERPNext partnership</span>
+                  </a><a href="../case-studies.html" class="mega-link">
+                    <b>Case studies</b>
+                    <span class="d">Projects we have delivered</span>
+                  </a><a href="../customers.html" class="mega-link">
+                    <b>Customers</b>
+                    <span class="d">Companies running on our ERP</span>
+                  </a><a href="../locations.html" class="mega-link">
+                    <b>Locations</b>
+                    <span class="d">Dubai, Abu Dhabi, Oman, KSA and more</span>
+                  </a><a href="../careers.html" class="mega-link">
+                    <b>Careers</b>
+                    <span class="d">Join the team</span>
+                  </a><a href="../resources.html" class="mega-link">
+                    <b>Resources</b>
+                    <span class="d">Learn ERPNext</span>
+                  </a>
+                </div>
+                <a phx-r href="../about.html" class="mega-feature">
+  <span>
+    <b>About Craft</b>
+    <span>ERPNext Gold Partner since 2017</span>
+  </span>
+  <span class="go">Open →</span>
+</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </div>
+    <div class="hidden lg:flex items-center gap-2">
+      <a href="../search.html" class="nav-search" id="nav-search-button" data-search-open aria-label="Search the site" title="Search the site" aria-controls="site-search" aria-expanded="false">
+        <span phx-r class="hero-magnifying-glass size-[21px]"></span>
+      </a>
+      <a href="../contact.html" class="nav-trigger ">
+        Contact
+      </a>
+      <a href="../erpnext/demo.html" class="button-primary button-sm">Book a demo</a>
+    </div>
+    <a href="../search.html" class="nav-search lg:hidden ml-auto" id="nav-search-button-mobile" data-search-open aria-label="Search the site" aria-controls="site-search" aria-expanded="false">
+      <span phx-r class="hero-magnifying-glass size-6"></span>
+    </a>
+    <details class="mobile-nav lg:hidden">
+      <summary class="p-2 -mr-2 cursor-pointer" aria-label="Menu">
+        <span phx-r class="hero-bars-2 ic-open size-6 text-ink"></span>
+        <span phx-r class="hero-x-mark ic-close size-6 text-ink"></span>
+      </summary>
+      <div class="mobile-panel fixed inset-x-0 top-[72px] bottom-0 bg-white overflow-y-auto">
+        <div class="container-x pb-10">
+          <div class="mobile-search" id="mobile-search" data-site-search phx-update="ignore" data-text-empty="Nothing found for" data-text-hint="Try another word, or" data-text-ask="ask us" data-text-all="See all results">
+            <form phx-r action="https://craftinteractive.ae/search" method="get" role="search" class="search-box">
+  <span phx-r class="hero-magnifying-glass size-5 shrink-0 text-muted"></span>
+  <label for="mobile-search-input" class="sr-only">Search the site</label>
+  <input id="mobile-search-input" type="search" name="q" data-search-input placeholder="Search the site" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="mobile-search-results">
+  
+</form>
+<div phx-r class="search-results" id="mobile-search-results" role="listbox" data-search-results></div>
+          </div>
+          <details class="mobile-group">
+            <summary>ERPNext</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../erpnext.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERPNext overview
+              </a><a href="../how-erpnext-works.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                How it works
+              </a><a href="../erpnext/implementation.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Implementation
+              </a><a href="../erpnext/customization.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Customization
+              </a><a href="../erpnext/migration.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Migration
+              </a><a href="../erpnext/hosting.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Hosting
+              </a><a href="../erpnext/health-check.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Health check
+              </a><a href="../erpnext/ai.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                AI for ERPNext
+              </a><a href="../erpnext/pricing.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Pricing
+              </a><a href="../erpnext/why-erpnext.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Why ERPNext
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Industries</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../industries/trading.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Trading
+              </a><a href="../industries/distribution.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Distribution
+              </a><a href="../industries/wholesale-retail.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Wholesale &amp; retail
+              </a><a href="../industries/manufacturing.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Manufacturing
+              </a><a href="../industries/construction.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Construction
+              </a><a href="../industries/engineering.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Engineering
+              </a><a href="../industries/oil-gas.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Oil &amp; gas
+              </a><a href="../industries/energy-electrical.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Energy &amp; electrical
+              </a><a href="../industries/healthcare.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Healthcare
+              </a><a href="../industries/food.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Food
+              </a><a href="../industries/bakery.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Bakery
+              </a><a href="../industries/fmcg.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                FMCG
+              </a><a href="../industries/facilities-management.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Facilities management
+              </a><a href="../industries/education.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Education
+              </a><a href="../industries/financial-services.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Financial services
+              </a><a href="../industries/fintech.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Fintech
+              </a><a href="../industries/accounting-firms.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Accounting firms
+              </a><a href="../industries.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                All industries
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Products</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../products/nexgpos.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                NexGPOS
+              </a><a href="../products/one-system.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ONE SYSTEM
+              </a><a href="../products/properle.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ProperLE
+              </a><a href="../products/complyle.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ComplyLE
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Learn</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../learn.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERP Compass
+              </a><a href="../learn/start5c9a.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERP essentials
+              </a><a href="../learn/start858d.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Why open-source ERPNext
+              </a><a href="../processes.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Process maps
+              </a><a href="../learn/start46a8.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERPNext module tour
+              </a><a href="../learn/start54bf.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Requirements builder
+              </a><a href="../erp-readiness.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Readiness check
+              </a><a href="../tools.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Free tax tools
+              </a><a href="../erp-guides.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                ERP software guides
+              </a><a href="../blog.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Blog
+              </a>
+            </div>
+          </details><details class="mobile-group">
+            <summary>Company</summary>
+            <div class="grid gap-0.5 py-3">
+              <a href="../about.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                About us
+              </a><a href="../partners/erpnext-gold-partner.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Gold partner
+              </a><a href="../case-studies.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Case studies
+              </a><a href="../customers.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Customers
+              </a><a href="../locations.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Locations
+              </a><a href="../careers.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Careers
+              </a><a href="../resources.html" class="py-2.5 text-[18px] font-semibold text-ink">
+                Resources
+              </a>
+            </div>
+          </details>
+          <div class="grid gap-3 pt-8">
+            <a href="../erpnext/demo.html" class="button-primary">Book a demo</a>
+            <a href="../contact.html" class="button-soft">Contact us</a>
+            <p class="flex justify-center gap-6 pt-3 text-[15px] font-semibold">
+              <a href="tel:+97145801123">Call us</a>
+              <a href="https://wa.me/971562598881" rel="noopener" target="_blank">WhatsApp</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </details>
+  </div>
+  <div class="search-panel" id="site-search" data-site-search data-search-panel phx-update="ignore" data-text-empty="Nothing found for" data-text-hint="Try another word, or" data-text-ask="ask us" data-text-all="See all results" role="dialog" aria-label="Search the site">
+    <div class="container-mid">
+      <form phx-r action="https://craftinteractive.ae/search" method="get" role="search" class="search-box">
+  <span phx-r class="hero-magnifying-glass size-5 shrink-0 text-muted"></span>
+  <label for="site-search-input" class="sr-only">Search the site</label>
+  <input id="site-search-input" type="search" name="q" data-search-input placeholder="Search ERPNext features, industries, guides…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="site-search-results">
+  <button type="button" class="search-close" data-search-close>
+    <kbd>Esc</kbd><span class="sr-only">Close search</span>
+  </button>
+</form>
+<div phx-r class="search-results" id="site-search-results" role="listbox" data-search-results></div>
+      <div class="search-popular" data-search-popular>
+        <span>Popular:</span>
+        <a href="../search81eb.html?q=VAT" data-search-term="VAT">
+          VAT
+        </a><a href="../search7f4f.html?q=Payroll" data-search-term="Payroll">
+          Payroll
+        </a><a href="../search7156.html?q=Manufacturing" data-search-term="Manufacturing">
+          Manufacturing
+        </a><a href="../search7da5.html?q=Inventory" data-search-term="Inventory">
+          Inventory
+        </a><a href="../search1893.html?q=CRM" data-search-term="CRM">
+          CRM
+        </a><a href="../search5258.html?q=E-invoicing" data-search-term="E-invoicing">
+          E-invoicing
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+  <main id="main">
+    
+
+  <section phx-r class="site-hero !pb-14 lg:!pb-20 art-v-center">
+    <div class="container-x text-center grid justify-items-center">
+      <nav aria-label="Breadcrumb" class="crumbs">
+        <a href="../blog.html">Blog</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page" class="truncate max-w-[52vw] sm:max-w-[32ch]">How to Manage Back-to-Back Sales and Purchase Orders in a Trading Company</span>
+      </nav>
+      <h1 data-title-reveal class="mt-8 lg:mt-10 t-1 max-w-[18ch] mx-auto">
+        How to Manage Back-to-Back Sales and Purchase Orders in a Trading Company
+      </h1>
+      <p class="mt-8 t-small flex flex-wrap gap-x-2 gap-y-1 justify-center">
+        <span class="tabular-nums">4 December 2026</span>
+        <span aria-hidden="true">·</span>
+        <span>23 min read</span>
+      </p>
+      
+    </div>
+  </section>
+
+  <section phx-r class="container-x">
+    <div class="grid justify-items-center" data-after-title>
+      <div phx-r class="frame w-full max-w-[1045px] aspect-[21/9] max-md:aspect-[4/3]">
+  <img phx-r src="../media/stock/warehouse-logistics-two-workers-hard-hats-tablet-container-1000.webp" srcset="media/stock/warehouse-logistics-two-workers-hard-hats-tablet-container-1000.webp 1000w, /media/stock/warehouse-logistics-two-workers-hard-hats-tablet-container.webp 2000w" sizes="(min-width: 1100px) 1045px, 100vw" alt="Two workers in hard hats with a tablet at a container terminal" loading="eager" decoding="async" class="is-stock ">
+
+</div>
+    </div>
+    <article class="prose-craft min-w-0 mt-16 lg:mt-24">
+      <p>In a trading business, a confirmed customer order may create an immediate purchasing requirement. When the required goods are not available in stock, the company must coordinate sales, procurement, supplier delivery, inventory and finance without losing control over the original customer commitment.</p><p>Back-to-back sales and purchase orders allow a business to connect the goods it has committed to sell with the goods it needs to purchase. This is particularly useful for trading companies dealing with imported goods, special-order products, large quantities, non-stock items or products procured specifically for a customer.</p><p>However, managing this process requires more than creating a Sales Order and a Purchase Order. The business must know which supplier is fulfilling the order, what quantity is being purchased, when the goods will arrive, what the purchase cost is, what the customer has been promised and whether the transaction will generate the expected margin.</p><p>When sales and purchasing information is disconnected, the company may purchase the wrong quantity, miss the customer&#39;s delivery date, lose track of supplier commitments or discover that the selling price no longer covers the actual cost.</p><p>An integrated ERP process helps establish a connection between the customer commitment and the procurement activity that supports it.</p><p><strong>The key principle:</strong> A customer Sales Order should not remain isolated from the purchase requirement it creates. The business should be able to trace the customer demand, procurement commitment, goods receipt or direct delivery, sales fulfilment, supplier invoice and customer invoice through a connected transaction flow.</p><h2>1. What Are Back-to-Back Sales and Purchase Orders?</h2><p>A back-to-back transaction in a trading company generally refers to a procurement arrangement in which a purchase is made to fulfil a specific customer order or sales commitment.</p><p>The business receives an order from a customer and uses that order as the basis for purchasing the required goods from a supplier. The purchase is therefore connected to a particular demand rather than being made only to replenish general warehouse stock.</p><p>The process typically involves two commercial commitments:</p><ul><li><strong>Sales Order:</strong> The company commits to supplying specific goods or quantities to its customer at agreed commercial terms.</li><li><strong>Purchase Order:</strong> The company commits to purchasing the required goods or quantities from a supplier at agreed purchasing terms.</li></ul><p>The company manages the difference between the selling price and the actual cost of procurement, along with logistics, handling, freight, duties and other relevant costs where applicable.</p><h3>Back-to-back transaction versus regular stock purchasing</h3><table class="has-labels"><thead><tr><th>Regular stock purchasing</th><th>Back-to-back purchasing</th></tr></thead><tbody><tr><td data-label="Regular stock purchasing">Purchasing is based primarily on stock planning, forecasts, reorder levels or expected demand.</td><td data-label="Back-to-back purchasing">Purchasing is initiated or prioritised to fulfil a specific confirmed customer requirement.</td></tr><tr><td data-label="Regular stock purchasing">Goods are generally purchased for warehouse inventory.</td><td data-label="Back-to-back purchasing">Goods are purchased for a specific sales requirement, although they may still be received into a warehouse.</td></tr><tr><td data-label="Regular stock purchasing">Stock may be available for multiple future customers.</td><td data-label="Back-to-back purchasing">The purchase quantity and timing are often linked to a particular customer order.</td></tr><tr><td data-label="Regular stock purchasing">Inventory risk may exist if expected demand does not materialise.</td><td data-label="Back-to-back purchasing">Demand is clearer, but supplier delays, cost changes and customer cancellation risks remain.</td></tr><tr><td data-label="Regular stock purchasing">Procurement is generally driven by replenishment requirements.</td><td data-label="Back-to-back purchasing">Procurement is generally driven by the sales commitment and fulfilment plan.</td></tr></tbody></table><p>A back-to-back transaction does not necessarily mean the supplier ships directly to the customer. The goods may still be delivered to the trading company&#39;s warehouse, inspected, stored temporarily, consolidated with other goods and dispatched to the customer.</p><p>Direct supplier-to-customer delivery is a specific fulfilment model commonly known as drop shipping. It is one possible way to execute a back-to-back order, but it is not the only one.</p><h2>2. Why Trading Companies Use Back-to-Back Transactions</h2><p>Trading companies often deal with products that are expensive, specialised, imported, seasonal, customer-specific or difficult to maintain in large quantities.</p><p>Purchasing every product in advance may tie up working capital, increase warehouse costs and create the risk of unsold inventory.</p><p>Back-to-back procurement allows a business to purchase goods when a customer demand has been confirmed and the procurement requirement is understood.</p><h3>Reduce unnecessary inventory investment</h3><p>A company may not need to stock every product, brand, specification, size or model it can sell. For specialised products, buying against a confirmed order can reduce the amount of capital tied up in slow-moving inventory.</p><p>The business can still maintain stock of fast-moving items while sourcing less common items against specific customer orders.</p><h3>Manage customer-specific requirements</h3><p>Customers may request a particular brand, model, specification, packaging, country of origin or quantity that is not normally maintained in the warehouse.</p><p>The sales order becomes the reference for the purchasing team, helping ensure that the supplier is procuring the exact goods required for the customer.</p><div class="def-rows"><div class="def-row"><div><h3>Improve visibility into order fulfilment</h3></div><p>When the Sales Order and Purchase Order are connected, sales teams can obtain better visibility into procurement progress. They can review whether the supplier has been selected, whether the purchase order has been issued, whether the goods are expected, whether they have been received and whether customer delivery can proceed.</p></div><div class="def-row"><div><h3>Protect commercial margins</h3></div><p>Back-to-back transactions allow the business to evaluate a specific sales opportunity against its purchasing cost. The sales team can consider supplier pricing, freight, duties, handling, currency exposure and other relevant costs before confirming a final commercial commitment.</p></div><div class="def-row"><div><h3>Coordinate supplier and customer delivery dates</h3></div><p>A customer may expect goods within a specific period, while the supplier has its own manufacturing, dispatch, shipping and delivery lead time.</p></div></div><p>Connecting the purchase requirement to the customer order helps the team coordinate expected supplier delivery with the customer&#39;s promised date.</p><h3>Support special orders and non-stock items</h3><p>Businesses can offer a wider product range without holding every item in stock. This can be especially useful for equipment, project materials, specialised spare parts, industrial products and products with unpredictable demand.</p><h2>3. How a Typical Back-to-Back Transaction Works</h2><p>The process begins with customer demand and continues through procurement, fulfilment and financial settlement. Each stage should have a clear document, responsible team and status.</p><h3>The typical process flow</h3><ol><li>Customer Enquiry</li><li>Quotation and Commercial Confirmation</li><li>Sales Order</li><li>Procurement Requirement</li><li>Supplier Selection and Purchase Order</li><li>Supplier Confirmation and Delivery Tracking</li><li>Goods Receipt / Inspection</li><li>Customer Delivery</li><li>Sales Invoice and Supplier Invoice</li><li>Customer Collection and Supplier Payment</li></ol><h3>Step 1: Confirm the customer requirement</h3><p>The sales team records the customer&#39;s requested products, specifications, quantities, delivery location, expected delivery date, selling price and commercial terms.</p><p>Before confirming the order, the business should determine whether the required quantity is available in stock or whether additional procurement is required.</p><p>This is particularly important when the order includes products with multiple variants, technical specifications, serial numbers, brands or alternative suppliers.</p><h3>Step 2: Create the Sales Order</h3><p>Once the customer confirms the requirement, the Sales Order becomes the operational reference for the commitment.</p><p>The Sales Order should contain:</p><ul><li>Customer details</li><li>Item codes and descriptions</li><li>Quantities and units of measure</li><li>Confirmed selling rates</li><li>Taxes and commercial terms</li><li>Expected delivery date</li><li>Customer reference or purchase order number</li><li>Delivery address</li><li>Relevant salesperson or sales team</li></ul><p>A submitted Sales Order gives the business a structured record of the confirmed customer demand.</p><h3>Step 3: Identify the procurement requirement</h3><p>The sales and purchasing teams review the stock required to fulfil the customer order.</p><p>For example:</p><ul><li>Customer requires 100 units.</li><li>Warehouse has 25 usable units available.</li><li>Additional requirement is 75 units.</li><li>Purchasing must source the remaining quantity.</li></ul><p>The business must determine whether the procurement quantity should be exactly the shortage or whether additional factors such as minimum supplier order quantities, packaging multiples, shipping costs or expected demand justify a different quantity.</p><h3>Step 4: Create the Purchase Order</h3><p>The purchasing team selects the supplier and prepares the Purchase Order based on the approved procurement requirement.</p><p>The purchase order should include:</p><ul><li>Supplier</li><li>Items and quantities</li><li>Buying rates</li><li>Required delivery date</li><li>Delivery location</li><li>Payment terms</li><li>Shipping and freight terms</li><li>Taxes, where applicable</li><li>Supplier reference</li><li>Customer order reference or internal sales reference</li></ul><p>The connection between the Purchase Order and Sales Order is particularly important. It helps the business identify why the goods were purchased and which customer commitment the purchase is intended to fulfil.</p><h3>Step 5: Track supplier confirmation and delivery</h3><p>Creating a Purchase Order does not guarantee that the supplier will deliver on the expected date.</p><p>The purchasing team should track:</p><ul><li>Supplier order confirmation</li><li>Confirmed quantity</li><li>Expected dispatch date</li><li>Expected arrival date</li><li>Shipment or tracking reference</li><li>Delivery delays or quantity changes</li><li>Revised customer delivery commitment</li></ul><p>If the supplier changes the expected delivery date, the sales team should be able to evaluate whether the customer&#39;s delivery commitment needs to be revised.</p><h3>Step 6: Receive and fulfil the goods</h3><p>If the goods are delivered to the company&#39;s warehouse, the receiving team records the receipt, verifies the quantity and condition, and confirms whether the items match the purchase order.</p><p>Once the goods are available for dispatch, the warehouse fulfils the customer order through the applicable delivery process.</p><p>For direct supplier-to-customer delivery, the warehouse receipt and warehouse dispatch may not be required because the goods never physically enter the company&#39;s warehouse. This workflow needs appropriate document linkage and controls.</p><h3>Step 7: Complete invoicing and financial transactions</h3><p>The customer is invoiced according to the agreed commercial and delivery terms. The supplier&#39;s invoice is recorded based on the actual purchase and supplier billing terms.</p><p>Finance should be able to review the sales value, supplier cost, additional costs, receivable, payable and expected profitability of the transaction.</p><h2>4. A Practical Trading Business Example</h2><p>Consider a trading company in Dubai that supplies electrical and industrial products to contractors, project companies and maintenance businesses.</p><p>A customer requests 100 units of a specialised electrical component. The company does not have sufficient stock to fulfil the entire order.</p><p>The sales team confirms the customer requirement, checks available inventory and identifies the quantity that needs to be purchased.</p><p>The following example is illustrative and excludes VAT and additional costs for simplicity.</p><table class="has-labels"><thead><tr><th>Business Detail</th><th>Illustrative Value</th></tr></thead><tbody><tr><td data-label="Business Detail">Customer Order Quantity</td><td data-label="Illustrative Value">100 units</td></tr><tr><td data-label="Business Detail">Existing Available Stock</td><td data-label="Illustrative Value">25 units</td></tr><tr><td data-label="Business Detail">Required Purchase Quantity</td><td data-label="Illustrative Value">75 units</td></tr><tr><td data-label="Business Detail">Customer Selling Price per Unit</td><td data-label="Illustrative Value">AED 150</td></tr><tr><td data-label="Business Detail">Supplier Purchase Price per Unit</td><td data-label="Illustrative Value">AED 112</td></tr><tr><td data-label="Business Detail">Total Sales Value</td><td data-label="Illustrative Value">AED 15,000</td></tr><tr><td data-label="Business Detail">Purchase Value of 75 Units</td><td data-label="Illustrative Value">AED 8,400</td></tr><tr><td data-label="Business Detail">Cost of Existing 25 Units</td><td data-label="Illustrative Value">AED 2,800 (assumed cost of AED 112/unit)</td></tr><tr><td data-label="Business Detail">Total Item Cost</td><td data-label="Illustrative Value">AED 11,200</td></tr><tr><td data-label="Business Detail">Illustrative Gross Profit</td><td data-label="Illustrative Value">AED 3,800</td></tr><tr><td data-label="Business Detail">Illustrative Gross Margin</td><td data-label="Illustrative Value">25.33%</td></tr></tbody></table><h3>How the transaction progresses</h3><ol><li><strong>Sales confirms the customer order.</strong> The Sales Order is created for 100 units at AED 150 per unit.</li><li><strong>Inventory is checked.</strong> The company has 25 units available, so 75 additional units are required.</li><li><strong>Purchasing procures the shortage.</strong> The buyer creates a Purchase Order for 75 units at the agreed supplier price of AED 112 per unit.</li><li><strong>Supplier delivers the goods.</strong> The supplier delivers 75 units to the company&#39;s warehouse. The warehouse verifies and records the receipt.</li><li><strong>The order is fulfilled.</strong> The company now has the required quantity available to complete the customer&#39;s order, subject to any other reservations or stock commitments.</li><li><strong>The customer is invoiced.</strong> The company issues the customer invoice based on the actual agreed quantity and terms.</li><li><strong>Supplier and customer transactions are tracked.</strong> Finance monitors the supplier payable, customer receivable, payment dates and transaction profitability.</li></ol><p><strong>Why this matters:</strong> The business should not have to reconstruct the transaction from emails, spreadsheets and separate purchase records. Sales, procurement, inventory and finance should be able to follow the same customer requirement and understand how it was fulfilled.</p><h2>5. Managing Back-to-Back Transactions in ERPNext</h2><p>ERPNext can support this process by connecting sales commitments, purchasing, inventory and accounting through linked transactions. The exact workflow depends on whether the goods are received into the company&#39;s warehouse, delivered directly to the customer, or fulfilled from a combination of existing stock and procurement.</p><h3>Step 1: Create and submit the Sales Order</h3><p>The Sales Order records the customer, items, quantities, rates, delivery schedule, warehouse information and commercial terms.</p><p>The order becomes the starting point for fulfilment planning. Sales and purchasing can review what is available and what needs to be procured.</p><p>Learn more about the <a href="https://docs.frappe.io/erpnext/sales-order">ERPNext Sales Order</a> process.</p><h3>Step 2: Review stock availability and procurement needs</h3><p>The company reviews the available stock for the required items and warehouses.</p><p>The procurement requirement should consider:</p><ul><li>Available physical stock</li><li>Stock already reserved or committed to other orders</li><li>Projected quantity</li><li>Pending purchase receipts</li><li>Existing open Purchase Orders</li><li>Customer delivery date</li><li>Supplier lead time</li><li>Minimum order quantities</li></ul><p>The purchasing team should avoid ordering the full sales quantity when part of the requirement can be fulfilled from available stock—unless there is a commercial or operational reason to do so.</p><h3>Step 3: Create the Purchase Order from the Sales Order</h3><p>Where supported by the configured workflow, ERPNext allows the user to create downstream procurement documents from a submitted Sales Order through its Create menu.</p><p>Creating the Purchase Order from the source Sales Order can help carry relevant item details and maintain the connection between the customer requirement and procurement transaction.</p><p>The purchasing team should still review the supplier, quantity, buying rate, required date, warehouse, taxes, payment terms and other commercial details before submitting the Purchase Order.</p><p>Refer to the official <a href="https://docs.frappe.io/erpnext/purchase-order">ERPNext Purchase Order documentation</a> for the purchasing workflow.</p><h3>Step 4: Track the Purchase Order</h3><p>The Purchase Order records the company&#39;s commitment to the supplier. It does not, by itself, confirm that goods have been received or that the supplier invoice has been posted.</p><p>The purchasing team should track the order until the goods are received or the supplier completes direct delivery.</p><p>Depending on the workflow, downstream documents may include:</p><ul><li>Purchase Receipt</li><li>Purchase Invoice</li><li>Supplier payment</li><li>Stock reconciliation, if required</li></ul><h3>Step 5: Receive goods into the warehouse</h3><p>For warehouse fulfilment, a Purchase Receipt records the actual goods received. The warehouse should verify the quantity, item details, warehouse, condition and any batch or serial information required by the business.</p><p>The receipt may be for the full Purchase Order quantity or for only part of the order, depending on the supplier&#39;s delivery.</p><p>Once stock is received and available for fulfilment, the warehouse can proceed with the customer delivery.</p><h3>Step 6: Fulfil the Sales Order</h3><p>The warehouse creates the applicable Delivery Note from the Sales Order to record the goods delivered to the customer.</p><p>If the customer order is fulfilled in multiple shipments, ERPNext can support partial delivery through multiple Delivery Notes against the same Sales Order. The order&#39;s fulfilment progress can then be tracked.</p><h3>Step 7: Create the Sales Invoice</h3><p>The Sales Invoice records the customer billing transaction. Depending on the company&#39;s workflow, it may be created from the Sales Order or Delivery Note.</p><p>Finance can review the customer invoice, revenue, taxes, receivable and outstanding balance.</p><h3>Step 8: Record the Purchase Invoice and Supplier Payment</h3><p>The supplier invoice is recorded against the procurement transaction. Finance reviews the supplier&#39;s invoice against the Purchase Order and, where applicable, the Purchase Receipt before processing the payable.</p><p>The supplier payment is then recorded according to the company&#39;s payment terms and approval process.</p><h3>Connected transaction flow</h3><p><strong>Sales Order → Purchase Order → Purchase Receipt → Delivery Note → Sales Invoice</strong></p><p class="run-in"><strong>Purchase Order → Purchase Invoice → Supplier Payment</strong></p><p class="run-in"><strong>Sales Invoice → Customer Payment</strong></p><p>These flows represent the operational and financial sides of the transaction. Depending on the business process, certain steps may be skipped or combined. For example, direct supplier delivery may use a drop-shipping workflow without a Purchase Receipt or Delivery Note through the company&#39;s warehouse.</p><h2>6. Receiving Goods Versus Direct Supplier Delivery</h2><p>Back-to-back procurement can be managed through different fulfilment models. The right model depends on the nature of the goods, customer requirements, supplier reliability, quality-control requirements and logistics.</p><h3>Option 1: Supplier delivers to your warehouse</h3><p>The supplier delivers the goods to the trading company&#39;s warehouse. The receiving team inspects and records the receipt, after which the goods are prepared for delivery to the customer.</p><p>This approach is suitable when the business needs to:</p><ul><li>Inspect goods before customer delivery.</li><li>Verify quantity and quality.</li><li>Repack or relabel items.</li><li>Combine goods from multiple suppliers.</li><li>Manage customer-specific preparation.</li><li>Maintain control over final dispatch.</li></ul><p><strong>Typical flow:</strong> Sales Order → Purchase Order → Purchase Receipt → Delivery Note → Sales Invoice</p><h3>Option 2: Supplier delivers directly to the customer</h3><p>In a direct-delivery arrangement, the supplier delivers the goods to the customer without the goods passing through the trading company&#39;s warehouse.</p><p>The trading company still manages the commercial relationship with the customer and the supplier. It must track the supplier&#39;s delivery commitment, customer delivery requirements, invoicing and profitability.</p><p>ERPNext supports a <a href="https://docs.frappe.io/erpnext/drop-shipping-in-erpnext">Drop Ship workflow</a> in which the Sales Order and Purchase Order are connected to a supplier-direct fulfilment process.</p><p><strong>Typical flow:</strong> Sales Order → Supplier-linked Purchase Order → Supplier delivers to Customer → Sales Invoice and Purchase Invoice</p><h3>Which approach is better?</h3><table class="has-labels"><thead><tr><th>Requirement</th><th>Warehouse Delivery</th><th>Direct Supplier Delivery</th></tr></thead><tbody><tr><td data-label="Requirement">Physical inspection before customer delivery</td><td data-label="Warehouse Delivery">Strong fit</td><td data-label="Direct Supplier Delivery">Depends on supplier or inspection arrangement</td></tr><tr><td data-label="Requirement">Repacking or consolidation</td><td data-label="Warehouse Delivery">Strong fit</td><td data-label="Direct Supplier Delivery">Limited</td></tr><tr><td data-label="Requirement">Reducing warehouse handling</td><td data-label="Warehouse Delivery">Requires warehouse handling</td><td data-label="Direct Supplier Delivery">Strong fit</td></tr><tr><td data-label="Requirement">Supplier-direct delivery</td><td data-label="Warehouse Delivery">Not required</td><td data-label="Direct Supplier Delivery">Strong fit</td></tr><tr><td data-label="Requirement">Tracking stock through own warehouse</td><td data-label="Warehouse Delivery">Yes</td><td data-label="Direct Supplier Delivery">Goods may not enter own warehouse stock</td></tr><tr><td data-label="Requirement">Multiple suppliers for one customer order</td><td data-label="Warehouse Delivery">Can be consolidated</td><td data-label="Direct Supplier Delivery">Customer may receive separate deliveries</td></tr><tr><td data-label="Requirement">Control over dispatch</td><td data-label="Warehouse Delivery">Greater control</td><td data-label="Direct Supplier Delivery">Depends on supplier performance</td></tr></tbody></table><p>The business should select its fulfilment model based on the customer commitment and operational requirements—not simply because one process involves fewer documents.</p><h2>7. Managing Partial Deliveries, Purchase Shortages and Order Changes</h2><p>Back-to-back orders do not always go exactly as planned. Suppliers may deliver only part of the quantity, customers may request changes, goods may be damaged, or delivery dates may shift.</p><p>A connected ERP process should allow the business to track what was ordered, what was purchased, what was received, what was delivered and what remains outstanding.</p><h3>Partial supplier delivery</h3><p>If the supplier delivers 50 units against a Purchase Order for 75 units, the receiving team should record the actual quantity received rather than treating the entire purchase order as completed.</p><p>The business should be able to identify:</p><ul><li>Ordered quantity</li><li>Received quantity</li><li>Remaining quantity</li><li>Supplier&#39;s revised delivery date</li><li>Customer order quantity</li><li>Quantity already delivered to the customer</li><li>Outstanding customer requirement</li></ul><h3>Partial customer delivery</h3><p>If the customer accepts partial delivery, the business can deliver the available quantity and track the remaining balance.</p><p>For example:</p><table class="has-labels"><thead><tr><th>Transaction</th><th>Quantity</th></tr></thead><tbody><tr><td data-label="Transaction">Customer Sales Order</td><td data-label="Quantity">100 units</td></tr><tr><td data-label="Transaction">Supplier Purchase Order</td><td data-label="Quantity">75 units</td></tr><tr><td data-label="Transaction">Supplier&#39;s First Delivery</td><td data-label="Quantity">50 units</td></tr><tr><td data-label="Transaction">Available for Customer Delivery</td><td data-label="Quantity">75 units including existing stock, subject to availability</td></tr><tr><td data-label="Transaction">First Customer Delivery</td><td data-label="Quantity">60 units</td></tr><tr><td data-label="Transaction">Remaining Customer Order</td><td data-label="Quantity">40 units</td></tr></tbody></table><p>The company must determine how to fulfil the remaining 40 units, whether from the balance of the supplier order, another supplier, available stock or a revised customer arrangement.</p><h3>Customer changes the order</h3><p>If the customer changes the quantity, specification or delivery date after the purchase order has been submitted, the sales and purchasing teams should review the impact before changing either document.</p><p>The review should consider:</p><ul><li>Whether the supplier has already dispatched the goods.</li><li>Whether the supplier can accept a quantity or specification change.</li><li>Whether additional procurement is required.</li><li>Whether excess goods will remain in stock.</li><li>Whether the selling price needs to be revised.</li><li>Whether the customer delivery date remains achievable.</li><li>Whether the transaction&#39;s expected margin has changed.</li></ul><h3>Supplier price changes</h3><p>If the supplier changes the price after the customer has confirmed the order, the business should determine whether the additional cost can be absorbed, passed on to the customer under the agreed terms, negotiated with the supplier or otherwise managed.</p><p>A back-to-back transaction should not be considered complete from a commercial perspective until the business has visibility into the final procurement cost and the resulting margin.</p><h2>8. Protecting Margins and Controlling Costs</h2><p>Back-to-back procurement can reduce inventory exposure, but it does not automatically guarantee profitability. The purchase cost may change, additional charges may arise, freight may be higher than expected or the supplier may require a minimum quantity that exceeds the customer order.</p><p>The trading company should evaluate the complete cost of fulfilling the order rather than comparing only the selling price with the supplier&#39;s quoted rate.</p><h3>Costs to consider</h3><ul><li>Supplier purchase price</li><li>Freight and shipping</li><li>Insurance</li><li>Customs duty and import-related charges, where applicable</li><li>Clearing and forwarding charges</li><li>Warehouse handling</li><li>Repacking or labelling</li><li>Delivery to the customer</li><li>Currency conversion and exchange-rate exposure</li><li>Bank or payment charges</li><li>Other order-specific expenses</li></ul><h3>Illustrative margin calculation</h3><table class="has-labels"><thead><tr><th>Cost or Revenue</th><th>Amount (AED)</th></tr></thead><tbody><tr><td data-label="Cost or Revenue">Customer Sales Value</td><td data-label="Amount (AED)">15,000</td></tr><tr><td data-label="Cost or Revenue">Supplier Cost</td><td data-label="Amount (AED)">11,200</td></tr><tr><td data-label="Cost or Revenue">Freight and Logistics</td><td data-label="Amount (AED)">450</td></tr><tr><td data-label="Cost or Revenue">Other Direct Costs</td><td data-label="Amount (AED)">150</td></tr><tr><td data-label="Cost or Revenue">Total Direct Cost</td><td data-label="Amount (AED)">11,800</td></tr><tr><td data-label="Cost or Revenue">Illustrative Gross Profit</td><td data-label="Amount (AED)">3,200</td></tr><tr><td data-label="Cost or Revenue">Illustrative Gross Margin</td><td data-label="Amount (AED)">21.33%</td></tr></tbody></table><p>This example demonstrates why the procurement cost should be reviewed alongside the customer selling price. A transaction that initially appears to generate a 25.33% gross margin based on item cost may generate a lower margin once additional direct costs are considered.</p><h3>Margin visibility at the order level</h3><p>Management should ideally be able to review the expected profitability of a back-to-back order before committing to the purchase and then evaluate the actual result after supplier bills and additional costs are recorded.</p><p>The review should answer:</p><ul><li>What is the confirmed customer selling price?</li><li>What is the supplier&#39;s agreed purchase price?</li><li>Are there additional direct costs?</li><li>Has the purchase cost changed since the quotation?</li><li>Is the order still within the approved margin?</li><li>Will the supplier payment be due before customer collection?</li><li>Does the transaction create a cash-flow requirement?</li></ul><p>Where relevant, the business may also need a process for allocating freight, landed costs and other expenses to the goods so inventory valuation and profitability reporting reflect the company&#39;s accounting policies.</p><h2>9. Common Problems with Manual Back-to-Back Order Management</h2><p>Many trading businesses manage back-to-back transactions using a combination of accounting software, Excel, email, messaging applications and manually prepared purchase orders.</p><p>This may work when order volumes are low. As the business grows, the number of supplier commitments, customer orders and pending deliveries can become difficult to manage.</p><table class="has-labels"><thead><tr><th>Common Problem</th><th>Business Impact</th></tr></thead><tbody><tr><td data-label="Common Problem">Purchase Order not linked to customer requirement</td><td data-label="Business Impact">Purchasing may not know which order the goods are intended to fulfil.</td></tr><tr><td data-label="Common Problem">Manual quantity calculations</td><td data-label="Business Impact">Wrong quantities may be ordered or delivered.</td></tr><tr><td data-label="Common Problem">Supplier delivery tracked separately</td><td data-label="Business Impact">Sales may promise dates without knowing procurement status.</td></tr><tr><td data-label="Common Problem">Customer order changes not communicated</td><td data-label="Business Impact">Supplier may purchase or deliver the original quantity.</td></tr><tr><td data-label="Common Problem">Cost changes not updated</td><td data-label="Business Impact">Expected profitability may be overstated.</td></tr><tr><td data-label="Common Problem">Multiple spreadsheets</td><td data-label="Business Impact">Teams may work with different versions of the same order.</td></tr><tr><td data-label="Common Problem">Manual invoice matching</td><td data-label="Business Impact">Purchase invoices may be difficult to reconcile against orders and receipts.</td></tr><tr><td data-label="Common Problem">Limited order-level reporting</td><td data-label="Business Impact">Management cannot easily identify delayed or unprofitable orders.</td></tr><tr><td data-label="Common Problem">Unclear delivery status</td><td data-label="Business Impact">Customer service may not know whether goods are ready or still with the supplier.</td></tr><tr><td data-label="Common Problem">Uncontrolled supplier commitments</td><td data-label="Business Impact">Purchases may be made without proper approval or margin review.</td></tr></tbody></table><p>The biggest issue is often not the absence of individual features. It is the lack of a connected transaction trail that allows teams to follow the same order from customer commitment to supplier procurement, goods receipt, delivery, billing and collection.</p><h2>10. Best Practices for Managing Back-to-Back Transactions</h2><div class="def-rows"><div class="def-row"><div><h3>1. Use the Sales Order as the demand reference</h3></div><p>The confirmed customer requirement should be clearly recorded before procurement begins. This reduces the risk of purchasing against informal requests or incomplete specifications.</p></div><div class="def-row"><div><h3>2. Link the procurement to the sales requirement</h3></div><p>Where the ERP workflow supports it, create the Purchase Order from the Sales Order or through the appropriate linked procurement process. Avoid creating unrelated documents that require manual cross-referencing later.</p></div><div class="def-row"><div><h3>3. Review stock before purchasing</h3></div><p>Check the available and projected stock, open purchase orders, reserved quantities and other commitments. Purchase only what is required after considering the full stock position and fulfilment plan.</p></div><div class="def-row"><div><h3>4. Confirm supplier lead times before promising delivery</h3></div><p>Sales commitments should consider the supplier&#39;s confirmed delivery date, shipping time, inspection, warehouse handling and customer delivery requirements.</p></div><div class="def-row"><div><h3>5. Define approval controls</h3></div><p>Purchase orders should follow appropriate approval limits. The business may require additional approval for high-value purchases, unusual supplier rates, low-margin orders, unapproved suppliers or purchases that exceed the customer commitment.</p></div><div class="def-row"><div><h3>6. Track supplier performance</h3></div><p>Measure supplier delivery reliability, quantity accuracy, quality, pricing consistency and responsiveness. Back-to-back orders depend heavily on the supplier&#39;s ability to fulfil the commitment.</p></div><div class="def-row"><div><h3>7. Manage partial deliveries properly</h3></div><p>Record actual quantities received and delivered. Do not treat an order as completed simply because a supplier has issued a delivery note or invoice.</p></div><div class="def-row"><div><h3>8. Review order profitability</h3></div><p>Compare the expected cost against actual procurement and direct costs. Review margin exceptions before they become a recurring problem.</p></div><div class="def-row"><div><h3>9. Keep sales, purchasing and warehouse teams connected</h3></div><p>All relevant departments should have visibility into the same order status. Sales should not have to repeatedly contact purchasing to know whether the goods have been ordered, dispatched or received.</p></div><div class="def-row"><div><h3>10. Review pending orders regularly</h3></div><p>A daily or weekly review of open back-to-back orders can help management identify supplier delays, customer delivery risks, pending receipts, incomplete deliveries, overdue invoices and transactions that require action.</p></div></div><h2>11. What Management Should Be Able to See</h2><p>Back-to-back transactions create several commitments that management needs to monitor. An order-level dashboard or report can help identify where each transaction stands.</p><table class="has-labels"><thead><tr><th>Information</th><th>Why It Matters</th></tr></thead><tbody><tr><td data-label="Information">Customer Order Number</td><td data-label="Why It Matters">Identifies the original customer commitment.</td></tr><tr><td data-label="Information">Customer</td><td data-label="Why It Matters">Shows who the goods are being supplied to.</td></tr><tr><td data-label="Information">Sales Value</td><td data-label="Why It Matters">Provides the expected revenue from the transaction.</td></tr><tr><td data-label="Information">Purchase Order</td><td data-label="Why It Matters">Identifies the procurement commitment created for the order.</td></tr><tr><td data-label="Information">Supplier</td><td data-label="Why It Matters">Shows who is supplying the goods.</td></tr><tr><td data-label="Information">Purchase Cost</td><td data-label="Why It Matters">Tracks the expected procurement cost.</td></tr><tr><td data-label="Information">Supplier Delivery Date</td><td data-label="Why It Matters">Helps evaluate whether the customer commitment can be met.</td></tr><tr><td data-label="Information">Quantity Ordered</td><td data-label="Why It Matters">Shows the total quantity committed by the customer.</td></tr><tr><td data-label="Information">Quantity Purchased</td><td data-label="Why It Matters">Shows how much has been procured.</td></tr><tr><td data-label="Information">Quantity Received</td><td data-label="Why It Matters">Tracks actual goods received, where applicable.</td></tr><tr><td data-label="Information">Quantity Delivered</td><td data-label="Why It Matters">Shows customer fulfilment progress.</td></tr><tr><td data-label="Information">Outstanding Quantity</td><td data-label="Why It Matters">Identifies what remains to be procured, received or delivered.</td></tr><tr><td data-label="Information">Expected Margin</td><td data-label="Why It Matters">Shows the estimated profitability of the transaction.</td></tr><tr><td data-label="Information">Actual Cost and Margin</td><td data-label="Why It Matters">Supports evaluation of the transaction after costs are recorded.</td></tr><tr><td data-label="Information">Customer Payment Status</td><td data-label="Why It Matters">Tracks the receivable and collection.</td></tr><tr><td data-label="Information">Supplier Payment Status</td><td data-label="Why It Matters">Tracks the payable and cash-flow commitment.</td></tr></tbody></table><p>This information helps management move beyond asking whether an order was entered and instead understand whether the order is progressing, whether it is at risk and whether it remains commercially viable.</p><h2>Connect Sales, Purchasing and Inventory with ERPNext</h2><p>Back-to-back transactions are common in trading businesses, but managing them through disconnected systems can make it difficult to control supplier commitments, customer delivery dates, costs and margins.</p><p>A connected ERP process can help your team follow the complete transaction—from customer order and procurement to goods receipt, delivery, invoicing and payment.</p><p>Craft Interactive helps trading businesses implement ERPNext around their operational requirements, including sales workflows, purchasing, inventory, supplier coordination, warehouse processes and management reporting.</p><p>If your sales and purchasing teams are spending too much time coordinating orders manually, it may be time to review how these processes can be connected.</p><p>Explore <a href="../industries/trading.html">ERPNext for trading businesses</a>, learn more about <a href="../erpnext/implementation.html">ERPNext implementation services</a>, or <a href="../contact.html">contact Craft Interactive</a> to discuss your requirements.</p><h2>Further Reading and Official References</h2><ul><li><a href="https://docs.frappe.io/erpnext/sales-order">ERPNext – Sales Order</a></li><li><a href="https://docs.frappe.io/erpnext/purchase-order">ERPNext – Purchase Order</a></li><li><a href="https://docs.frappe.io/erpnext/selling">ERPNext – Selling Module</a></li><li><a href="https://docs.frappe.io/erpnext/drop-shipping-in-erpnext">ERPNext – Drop Shipping</a></li><li><a href="https://docs.frappe.io/erpnext/accounting-entries">ERPNext – Accounting Entries</a></li></ul><p>Back-to-back procurement workflows depend on the business model, supplier arrangement, stock availability, document linkage, accounting configuration and ERPNext version. Direct delivery, warehouse receipt, partial fulfilment, landed costs and approval requirements should be validated in the actual implementation before use.</p>
+      
+    </article>
+  </section>
+
+  <section phx-r class="container-x gap-section">
+    <div phx-r id="talk" class="form-panel grid gap-10 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] scroll-mt-28">
+  <div>
+    <p class="eyebrow">Free consultation</p>
+    <h2 class="t-3 mt-3 max-w-[18ch]">Talk to a consultant</h2>
+    <p class="t-body mt-4 max-w-[34ch]">
+      A certified consultant calls you back within one business day.
+    </p>
+  </div>
+  <form action="https://craftinteractive.ae/leads" method="post" class="grid gap-3.5 sm:grid-cols-2">
+    <input type="hidden" name="_csrf_token" value="NCRWKVMmJUBYDGsXRCwmNVtcLQU9fQ8IgF2b8oV47h-y3dO_17HrQNcB">
+    <input type="hidden" name="lead[kind]" value="consultant">
+    <input type="hidden" name="lead[source_path]" value="/blog/manage-back-to-back-sales-purchase-orders-trading-company">
+    <input type="hidden" name="t" value="SFMyNTY.g2gDYmsW7nhuBgBphZNRogFiAAFRgA.bjnIn-X73OkxaCSHH674MmyLpZmY9MRHAFVqloFpHL8">
+    <div class="hp-field" aria-hidden="true">
+      <label for="cp-website-url">Leave empty</label>
+      <input id="cp-website-url" type="text" name="website_url" tabindex="-1" autocomplete="off">
+    </div>
+    <div class="field">
+      <label for="cp-name">Full name</label>
+      <input id="cp-name" name="lead[name]" required autocomplete="name">
+    </div>
+    <div class="field">
+      <label for="cp-email">Work email</label>
+      <input id="cp-email" type="email" name="lead[email]" required autocomplete="email">
+    </div>
+    <div class="field">
+      <label for="cp-phone">Phone</label>
+      <input id="cp-phone" type="tel" name="lead[phone]" autocomplete="tel" placeholder="+971">
+    </div>
+    <div class="field">
+      <label for="cp-company">Company</label>
+      <input id="cp-company" name="lead[company]" autocomplete="organization">
+    </div>
+    <div class="sm:col-span-2 flex flex-wrap items-center gap-x-5 gap-y-3 mt-2">
+      <button type="submit" class="button-primary wpforms-submit">Request a call</button>
+      <p class="text-[13px] text-muted">
+        We only use your details to reply. <a href="../privacy.html" class="underline">Privacy</a>
+      </p>
+    </div>
+  </form>
+</div>
+  </section>
+
+  <section phx-r class="container-x gap-section">
+    
+<section phx-r class="faq-block">
+  <h2 class="t-2 text-center mx-auto max-w-[18ch]" data-rise>Frequently asked questions</h2>
+  <div class="faq mt-12" data-rise>
+    <details>
+      <summary>What is a back-to-back Sales Order and Purchase Order?</summary>
+      <div class="answer">It is a process in which the business's purchase commitment is connected to a specific customer sales requirement. The company receives a confirmed order, procures the required goods from a supplier and coordinates fulfilment of the customer order.</div>
+    </details><details>
+      <summary>Is back-to-back purchasing the same as drop shipping?</summary>
+      <div class="answer">No. Back-to-back purchasing means procuring goods against a specific customer requirement. Drop shipping is a fulfilment arrangement where the supplier delivers goods directly to the customer without the goods passing through the trading company's warehouse. Back-to-back orders can also be fulfilled through the company's own warehouse.</div>
+    </details><details>
+      <summary>Can we create a Purchase Order directly from a Sales Order in ERPNext?</summary>
+      <div class="answer">ERPNext provides procurement actions from a Sales Order, including creating purchasing documents where supported by the workflow. The user should review the resulting supplier, quantity, rates, dates, warehouse, taxes and terms before submitting the Purchase Order.</div>
+    </details><details>
+      <summary>What happens if we already have some stock?</summary>
+      <div class="answer">The company should review available stock and other commitments before purchasing. It may procure only the shortage and fulfil the order using a combination of existing inventory and newly purchased goods, depending on the stock position and fulfilment requirements.</div>
+    </details><details>
+      <summary>Can we manage partial purchase and delivery quantities?</summary>
+      <div class="answer">Yes. Supplier deliveries and customer deliveries may happen in stages. The company should record actual quantities received and delivered, track outstanding balances and coordinate the remaining fulfilment.</div>
+    </details><details>
+      <summary>How do we ensure that the Purchase Order is related to the correct Sales Order?</summary>
+      <div class="answer">Use a linked transaction flow wherever available. Maintain clear source references and review the customer, item, quantity, delivery date and procurement requirement before submitting the Purchase Order.</div>
+    </details><details>
+      <summary>How do back-to-back transactions affect cash flow?</summary>
+      <div class="answer">The business may need to pay its supplier before collecting from its customer. This creates a working capital requirement. Supplier payment terms, customer credit terms, advance payments, shipment timing and delivery conditions should therefore be reviewed when accepting the order.</div>
+    </details><details>
+      <summary>Can we deliver directly from the supplier to our customer?</summary>
+      <div class="answer">Yes, where the supplier and customer delivery arrangement supports it. ERPNext offers a drop-shipping workflow for supplier-direct fulfilment. The transaction should be configured and documented appropriately so that the sales and procurement sides remain connected.</div>
+    </details><details>
+      <summary>How can we calculate profitability for back-to-back orders?</summary>
+      <div class="answer">Start with the customer selling price and subtract the purchase cost and other relevant direct costs, such as freight, handling, customs-related costs, delivery expenses and other order-specific costs. The business should distinguish estimated margin from actual margin after costs are recorded.</div>
+    </details><details>
+      <summary>Why is ERP important for back-to-back trading?</summary>
+      <div class="answer">An ERP helps connect customer demand, purchasing, supplier delivery, inventory, sales fulfilment and finance. It can reduce manual coordination, improve transaction visibility and help management identify delayed orders, outstanding quantities, cost changes and margin risks.</div>
+    </details>
+  </div>
+</section>
+  </section>
+
+  <section phx-r class="container-x gap-section">
+
+    <div phx-r class="section-head " data-rise>
+  <div>
+    
+    <h2 class="t-2">More articles</h2>
+    
+  </div>
+  <div class="shrink-0">
+        <a phx-r href="../blog.html" class="button-soft has-arrow">View all</a>
+      </div>
+</div>
+
+        <div class="mt-12 grid gap-x-5 gap-y-14 sm:grid-cols-2" data-rise-stagger>
+          <div data-rise>
+            <a phx-r href="manage-customer-credit-limits-multiple-branches.html" class="post-card group">
+  <div class="frame">
+    <img phx-r src="../media/stock/retail-pos-bright-modern-retail-store-display-tables-1000.webp" srcset="media/stock/retail-pos-bright-modern-retail-store-display-tables-1000.webp 1000w, /media/stock/retail-pos-bright-modern-retail-store-display-tables.webp 2000w" sizes="(min-width: 1024px) 520px, 90vw" alt="Bright modern retail store with display tables" loading="lazy" decoding="async" class="is-stock ">
+
+  </div>
+  <span class="tag">ERP guides</span>
+  <h3>How to Manage Customer Credit Limits Across Multiple Branches</h3>
+  
+  <span class="hover-more">Read article →</span>
+  <p class="meta">
+    December 4, 2026
+  </p>
+</a>
+          </div><div data-rise>
+            <a phx-r href="manage-subcontracted-manufacturing-job-work.html" class="post-card group">
+  <div class="frame">
+    <img phx-r src="../media/stock/manufacturing-two-workers-hard-hats-safety-vests-1000.webp" srcset="media/stock/manufacturing-two-workers-hard-hats-safety-vests-1000.webp 1000w, /media/stock/manufacturing-two-workers-hard-hats-safety-vests.webp 2000w" sizes="(min-width: 1024px) 520px, 90vw" alt="Two workers in hard hats and safety vests reviewing a tablet in a factory" loading="lazy" decoding="async" class="is-stock ">
+
+  </div>
+  <span class="tag">Industries</span>
+  <h3>How to Manage Subcontracted Manufacturing and Job Work</h3>
+  <p class="ex line-clamp-2">Learn how to manage subcontracted manufacturing: send materials to job workers, track stock at the subcontractor, receive and cost finished goods in ERPNext.</p>
+  <span class="hover-more">Read article →</span>
+  <p class="meta">
+    December 1, 2026
+  </p>
+</a>
+          </div><div data-rise>
+            <a phx-r href="manage-partial-deliveries-backorders-wholesale-distribution.html" class="post-card group">
+  <div class="frame">
+    <img phx-r src="../media/stock/warehouse-logistics-warehouse-interior-shelves-packaged-goods-1000.webp" srcset="media/stock/warehouse-logistics-warehouse-interior-shelves-packaged-goods-1000.webp 1000w, /media/stock/warehouse-logistics-warehouse-interior-shelves-packaged-goods.webp 2000w" sizes="(min-width: 1024px) 520px, 90vw" alt="Warehouse interior with shelves of packaged goods" loading="lazy" decoding="async" class="is-stock ">
+
+  </div>
+  <span class="tag">Industries</span>
+  <h3>How to Manage Partial Deliveries and Backorders in Wholesale Distribution</h3>
+  <p class="ex line-clamp-2">Learn how wholesale distributors manage partial deliveries, backorders, stock reservations, replenishment and customer fulfilment using ERPNext.</p>
+  <span class="hover-more">Read article →</span>
+  <p class="meta">
+    November 25, 2026
+  </p>
+</a>
+          </div><div data-rise>
+            <a phx-r href="e-invoicing-uae.html" class="post-card group">
+  <div class="frame">
+    <img phx-r src="../media/stock/tax-einvoicing-calculator-printed-charts-desk-next-laptop-1000.webp" srcset="media/stock/tax-einvoicing-calculator-printed-charts-desk-next-laptop-1000.webp 1000w, /media/stock/tax-einvoicing-calculator-printed-charts-desk-next-laptop.webp 2000w" sizes="(min-width: 1024px) 520px, 90vw" alt="Calculator and printed charts on a desk next to a laptop" loading="lazy" decoding="async" class="is-stock ">
+
+  </div>
+  <span class="tag">E-invoicing</span>
+  <h3>E-Invoicing in the UAE: A Company Guide to Getting Ready and Connecting ERPNext</h3>
+  <p class="ex line-clamp-2">تعرّف على متطلبات الفوترة الإلكترونية في الإمارات ومواعيد التطبيق، ودور أنظمة ERP وERPNext في تجهيز البيانات وربط أعمالك بمزوّد خدمة معتمد.</p>
+  <span class="hover-more">Read article →</span>
+  <p class="meta">
+    October 23, 2026
+  </p>
+</a>
+          </div>
+        </div>
+
+  </section>
+
+  
+  <section phx-r class="cta-wrap cta-v-center">
+  
+      <div class="container-x cta-close" data-rise>
+        <h2 class="t-1">See what your business looks like when every team works from one system</h2>
+        <p class="t-lede mt-7">A 45-minute ERPNext demo built around your own processes, run by a certified consultant.</p>
+        <div class="mt-10 flex flex-wrap justify-center gap-2">
+          <a href="../erpnext/demo.html" class="button-primary">Book an ERPNext demo</a>
+          <a href="../contact.html" class="button-soft has-arrow">
+            Talk to a consultant
+          </a>
+        </div>
+      </div>
+  
+</section>
+
+  </main>
+</div>
+<footer phx-r class="site-footer is-reveal">
+  <div class="container-x pt-20 lg:pt-20">
+    <div class="grid gap-14 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,2.2fr)]">
+      <div>
+        <a href="../index.html" class="logo-plate" aria-label="Craft Interactive home"><img phx-r src="../images/craft-logo.png" alt="Craft Interactive" width="226" height="43" class="logo w-auto select-none h-[22px]"></a>
+        <p class="foot-meta mt-6 max-w-[26ch] !text-[15px] leading-snug">
+          ERPNext Gold Partner in the UAE. Implementation, customisation, migration and support since 2017.
+        </p>
+        <ul class="mt-8 grid gap-2.5">
+          <li><a href="tel:+97145801123">+971 4 580 1123</a></li>
+          <li><a href="mailto:hello@craftinteractive.ae">hello@craftinteractive.ae</a></li>
+          <li>
+            <a href="https://wa.me/971562598881" rel="noopener" target="_blank">WhatsApp</a>
+          </li>
+        </ul>
+      </div>
+      <div class="grid gap-10 grid-cols-2 sm:grid-cols-3 lg:grid-cols-5">
+        <div>
+          <h3>ERPNext</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../erpnext.html">Overview</a></li><li><a href="../erpnext/implementation.html">Implementation</a></li><li><a href="../erpnext/customization.html">Customization</a></li><li><a href="../erpnext/migration.html">Migration</a></li><li><a href="../erpnext/hosting.html">Hosting</a></li><li><a href="../erpnext/health-check.html">Health check</a></li><li><a href="../erpnext/ai.html">AI for ERPNext</a></li><li><a href="../erpnext/pricing.html">Pricing</a></li>
+          </ul>
+        </div><div>
+          <h3>Industries</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../industries/trading.html">Trading</a></li><li><a href="../industries/manufacturing.html">Manufacturing</a></li><li><a href="../industries/construction.html">Construction</a></li><li><a href="../industries/healthcare.html">Healthcare</a></li><li><a href="../industries.html">All industries</a></li>
+          </ul>
+        </div><div>
+          <h3>Products</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../products/nexgpos.html">NexGPOS</a></li><li><a href="../products/one-system.html">ONE SYSTEM</a></li><li><a href="../products/properle.html">ProperLE</a></li><li><a href="../products/complyle.html">ComplyLE</a></li>
+          </ul>
+        </div><div>
+          <h3>Learn</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../learn.html">ERP Compass</a></li><li><a href="../learn/start5c9a.html">ERP essentials</a></li><li><a href="../learn/start46a8.html">Module tour</a></li><li><a href="../learn/start54bf.html">Requirements builder</a></li><li><a href="../erp-readiness.html">Readiness check</a></li><li><a href="../tools.html">Free tax tools</a></li>
+          </ul>
+        </div><div>
+          <h3>Company</h3>
+          <ul class="mt-5 grid gap-2.5">
+            <li><a href="../about.html">About us</a></li><li><a href="../case-studies.html">Case studies</a></li><li><a href="../customers.html">Customers</a></li><li><a href="../careers.html">Careers</a></li><li><a href="../blog.html">Blog</a></li><li><a href="../locations.html">Locations</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="mt-12 grid gap-6 md:grid-cols-3 foot-meta leading-relaxed">
+      <p>
+        <b class="font-semibold text-white">Dubai</b><br>Office 204, Bin Khedia Building, Sheikh Rashid Road, Al Garhoud, Dubai, UAE
+      </p><p>
+        <b class="font-semibold text-white">Abu Dhabi</b><br>Office A33, Khalidiya Tower A, Abu Dhabi, UAE
+      </p><p>
+        <b class="font-semibold text-white">Kozhikode, India</b><br>F5-6, FCC Building, Mavoor Road, Arayedathpalam, Kozhikode 673 016, Kerala · +91 98464 99464
+      </p>
+    </div>
+    <div class="mt-10 flex flex-col md:flex-row gap-4 justify-between foot-meta">
+      <p>© 2026 Craft Interactive Technology LLC.</p>
+      <div class="flex flex-wrap gap-6">
+        <a href="../privacy.html">Privacy</a>
+        <a href="../credits.html">Photo credits</a>
+        <a href="https://www.linkedin.com/company/craft-interactive-technology" rel="noopener" target="_blank">LinkedIn</a>
+        <a href="https://www.facebook.com/craftinteractivetechnology/" rel="noopener" target="_blank">Facebook</a>
+      </div>
+    </div>
+  </div>
+  <p id="footer-wordmark" class="wordmark" aria-hidden="true" data-wordmark phx-update="ignore">
+    Craft Interactive
+  </p>
+</footer>
+<details phx-r class="wa-float">
+  <summary aria-label="Chat with us on WhatsApp">
+    <span class="wa-icon"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.04 3C8.86 3 3.02 8.83 3.02 16c0 2.3.6 4.53 1.74 6.5L3 29l6.68-1.74A13 13 0 0 0 16.04 29C23.2 29 29.05 23.17 29.05 16S23.2 3 16.04 3Zm0 23.8c-2 0-3.94-.53-5.64-1.54l-.4-.24-3.96 1.03 1.06-3.86-.26-.4a10.75 10.75 0 0 1-1.65-5.78c0-5.96 4.86-10.8 10.85-10.8 5.98 0 10.84 4.84 10.84 10.8 0 5.95-4.86 10.8-10.84 10.8Zm5.95-8.09c-.33-.16-1.93-.95-2.23-1.06-.3-.11-.52-.16-.73.16-.22.33-.84 1.06-1.03 1.27-.19.22-.38.25-.71.08-.33-.16-1.38-.5-2.63-1.62a9.86 9.86 0 0 1-1.82-2.26c-.19-.33-.02-.5.14-.67.15-.15.33-.38.49-.57.17-.19.22-.33.33-.54.11-.22.05-.41-.03-.57-.08-.16-.73-1.76-1-2.41-.27-.64-.54-.55-.73-.56h-.63c-.22 0-.57.08-.87.41-.3.33-1.14 1.11-1.14 2.71s1.17 3.15 1.33 3.36c.16.22 2.3 3.5 5.56 4.91.78.33 1.39.53 1.86.68.78.25 1.49.21 2.05.13.63-.09 1.93-.79 2.2-1.55.27-.76.27-1.41.19-1.55-.08-.13-.3-.22-.63-.38Z"></path></svg></span>
+  </summary>
+  <div class="wa-card" role="dialog" aria-label="Start a conversation on WhatsApp">
+    <div class="wa-card-head">
+      <b>Start a conversation</b>
+      <span>Hi! Click below to chat with us on WhatsApp.</span>
+    </div>
+    <a href="https://wa.me/971562598881" target="_blank" rel="noopener" class="wa-account">
+      <span class="wa-avatar"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.04 3C8.86 3 3.02 8.83 3.02 16c0 2.3.6 4.53 1.74 6.5L3 29l6.68-1.74A13 13 0 0 0 16.04 29C23.2 29 29.05 23.17 29.05 16S23.2 3 16.04 3Zm0 23.8c-2 0-3.94-.53-5.64-1.54l-.4-.24-3.96 1.03 1.06-3.86-.26-.4a10.75 10.75 0 0 1-1.65-5.78c0-5.96 4.86-10.8 10.85-10.8 5.98 0 10.84 4.84 10.84 10.8 0 5.95-4.86 10.8-10.84 10.8Zm5.95-8.09c-.33-.16-1.93-.95-2.23-1.06-.3-.11-.52-.16-.73.16-.22.33-.84 1.06-1.03 1.27-.19.22-.38.25-.71.08-.33-.16-1.38-.5-2.63-1.62a9.86 9.86 0 0 1-1.82-2.26c-.19-.33-.02-.5.14-.67.15-.15.33-.38.49-.57.17-.19.22-.33.33-.54.11-.22.05-.41-.03-.57-.08-.16-.73-1.76-1-2.41-.27-.64-.54-.55-.73-.56h-.63c-.22 0-.57.08-.87.41-.3.33-1.14 1.11-1.14 2.71s1.17 3.15 1.33 3.36c.16.22 2.3 3.5 5.56 4.91.78.33 1.39.53 1.86.68.78.25 1.49.21 2.05.13.63-.09 1.93-.79 2.2-1.55.27-.76.27-1.41.19-1.55-.08-.13-.3-.22-.63-.38Z"></path></svg></span>
+      <span class="grid">
+        <b>Craft Interactive</b>
+        <span>Sales &amp; Support · +971 56 259 8881</span>
+      </span>
+    </a>
+  </div>
+</details>
+<div phx-r id="flash-group" aria-live="polite">
+  
+  
+
+  <div phx-r id="client-error" phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;key&quot;:&quot;error&quot;},&quot;event&quot;:&quot;lv:clear-flash&quot;}],[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}]]" role="alert" class="toast toast-top toast-end z-50" hidden phx-connected="[[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}],[&quot;set_attr&quot;,{&quot;attr&quot;:[&quot;hidden&quot;,&quot;&quot;]}]]" phx-disconnected="[[&quot;show&quot;,{&quot;time&quot;:300,&quot;to&quot;:&quot;.phx-client-error #client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-out&quot;,&quot;duration-300&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;]]}],[&quot;remove_attr&quot;,{&quot;attr&quot;:&quot;hidden&quot;,&quot;to&quot;:&quot;.phx-client-error #client-error&quot;}]]">
+  <div class="alert w-80 sm:w-96 max-w-80 sm:max-w-96 text-wrap alert-error">
+    
+    <span phx-r class="hero-exclamation-circle size-5 shrink-0"></span>
+    <div>
+      <p class="font-semibold">We can&#39;t find the internet</p>
+      <p>
+    Attempting to reconnect
+    <span phx-r class="hero-arrow-path ml-1 size-3 motion-safe:animate-spin"></span>
+  </p>
+    </div>
+    <div class="flex-1"></div>
+    <button type="button" class="group self-start cursor-pointer" aria-label="close">
+      <span phx-r class="hero-x-mark size-5 opacity-40 group-hover:opacity-70"></span>
+    </button>
+  </div>
+</div>
+
+  <div phx-r id="server-error" phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;key&quot;:&quot;error&quot;},&quot;event&quot;:&quot;lv:clear-flash&quot;}],[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}]]" role="alert" class="toast toast-top toast-end z-50" hidden phx-connected="[[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}],[&quot;set_attr&quot;,{&quot;attr&quot;:[&quot;hidden&quot;,&quot;&quot;]}]]" phx-disconnected="[[&quot;show&quot;,{&quot;time&quot;:300,&quot;to&quot;:&quot;.phx-server-error #server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-out&quot;,&quot;duration-300&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;]]}],[&quot;remove_attr&quot;,{&quot;attr&quot;:&quot;hidden&quot;,&quot;to&quot;:&quot;.phx-server-error #server-error&quot;}]]">
+  <div class="alert w-80 sm:w-96 max-w-80 sm:max-w-96 text-wrap alert-error">
+    
+    <span phx-r class="hero-exclamation-circle size-5 shrink-0"></span>
+    <div>
+      <p class="font-semibold">Something went wrong!</p>
+      <p>
+    Attempting to reconnect
+    <span phx-r class="hero-arrow-path ml-1 size-3 motion-safe:animate-spin"></span>
+  </p>
+    </div>
+    <div class="flex-1"></div>
+    <button type="button" class="group self-start cursor-pointer" aria-label="close">
+      <span phx-r class="hero-x-mark size-5 opacity-40 group-hover:opacity-70"></span>
+    </button>
+  </div>
+</div>
+</div>
+  </body>
+
+<!-- Mirrored from craftinteractive.ae/blog/manage-back-to-back-sales-purchase-orders-trading-company by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 07 Dec 2026 17:42:27 GMT -->
+</html>
