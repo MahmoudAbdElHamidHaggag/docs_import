@@ -1,0 +1,3 @@
+<p>The <b>Fetch API interface</b> lets you download (fetch) data from an HTTP server.</p>
+<p><b>await fetch()</b> is the modern API for fetching data from a web server.</p>
+<p><b>XMLHttpRequest()</b> was the old legacy API for fetching data from a web server.</p>

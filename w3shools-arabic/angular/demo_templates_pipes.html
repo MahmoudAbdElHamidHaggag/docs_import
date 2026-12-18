@@ -1,0 +1,18 @@
+<html dir="rtl" lang="ar"><body><h3>أنابيب مدمجة (قيم منسقة)</h3>
+<p id="today"></p>
+<p id="name"></p>
+<p id="chained"></p>
+<script>
+(function(){
+  const today = document.getElementById('today');
+  const name = document.getElementById('name');
+  const chained = document.getElementById('chained');
+  const d = new Date();
+  function pad(n){ return String(n).padStart(2,'0'); }
+  today.textContent = `Today: ${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+  name.textContent = `Name: ${'Ada Lovelace'.toUpperCase()}`;
+  const pct = (0.756*100).toFixed(2) + '%';
+  chained.textContent = `Chained: ${pct.toUpperCase()}`;
+})();
+</script>
+</body></html>

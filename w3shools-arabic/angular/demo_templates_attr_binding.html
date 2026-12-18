@@ -1,0 +1,23 @@
+<html dir="rtl" lang="ar"><body><h3>مفهوم الربط (attr.)</h3>
+<button aria-label="Toggle label" id="btn">تبديل اللصاقة</button>
+<table border="1" style="margin-top:8px">
+<tr><th>ألف ألف</th><th>B ب</th><th>جيم جيم</th></tr>
+<tr>
+<td colspan="2" id="cell">الصف الأول</td>
+<td>خلية</td>
+</tr>
+</table>
+<script>
+(function(){
+  let wide = true;
+  const btn = document.getElementById('btn');
+  const cell = document.getElementById('cell');
+  function render(){
+    btn.setAttribute('aria-label', wide ? 'Collapse' : 'Expand');
+    cell.setAttribute('colspan', wide ? '2' : '1');
+  }
+  btn.addEventListener('click', ()=>{ wide = !wide; render(); });
+  render();
+})();
+</script>
+</body></html>

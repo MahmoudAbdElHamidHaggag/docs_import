@@ -1,0 +1,23 @@
+<html dir="rtl" lang="ar"><body><div id="root">
+<div>
+<input id="input" oninput="search()" placeholder="نوع البحث..." type="text"/>
+<p><span id="results"></span></p>
+</div>
+</div>
+<script>
+function search() {
+  const input = document.getElementById('input').value;
+  const results = document.getElementById('results');
+  results.innerHTML = "Loading results...";
+  let txt;
+  window.setTimeout(function () {
+    txt = "<ul>";
+    for (let i = 0; i < 1000; i++) {
+      txt += "<li>Result for " + input + " - " + i + "</li>";
+    }
+    txt += "</ul>";
+    results.innerHTML = txt;
+  }, 200);
+}
+</script>
+</body></html>

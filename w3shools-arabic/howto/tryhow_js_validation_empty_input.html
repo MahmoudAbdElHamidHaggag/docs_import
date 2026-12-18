@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<!-- Mirrored from www.w3schools.com/howto/tryhow_js_validation_empty_input.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 11:25:51 GMT -->
+<head>
+<script>
+function validateForm() {
+  var x = document.forms["myForm"]["fname"].value;
+  if (x == "" || x == null) {
+    alert("Name must be filled out");
+    return false;
+  }
+}
+</script>
+</head>
+<body>
+<h2>JavaScript validation for empty input field</h2>
+<p>Try to submit the form without entering any text.</p>
+<form action="https://www.w3schools.com/action_page.php" method="post" name="myForm" onsubmit="return validateForm()" required="">
+  Name: <input name="fname" type="text"/>
+<input type="submit" value="Submit"/>
+</form>
+</body>
+<!-- Mirrored from www.w3schools.com/howto/tryhow_js_validation_empty_input.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 11:25:51 GMT -->
+</html>

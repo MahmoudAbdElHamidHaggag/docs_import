@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<!-- Mirrored from www.w3schools.com/howto/tryhow_css_js_dropdown_right.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 11:25:43 GMT -->
+<head>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<style>
+.dropbtn {
+  background-color: #04AA6D;
+  color: white;
+  padding: 16px;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+}
+
+.dropbtn:hover, .dropbtn:focus {
+  background-color: #3e8e41;
+}
+
+.dropdown {
+  float: right;
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f1f1f1;
+  min-width: 160px;
+  overflow: auto;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  right: 0;
+  z-index: 1;
+}
+
+.dropdown-content a {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown a:hover {background-color: #ddd;}
+
+.show {display: block;}
+</style>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head>
+<body style="background-color:white;">
+<h2>المحتوى المنسدل المتوافق</h2>
+<p>استخدم <strong>تعويم: حق</strong> في فئة القائمة المنسدلة لتعويم القائمة المنسدلة إلى اليمين ، و <strong>يمين:0</strong> على المحتوى المنسدل إذا كنت تريد أن ينتقل المحتوى المنسدل من اليمين إلى اليسار.</p>
+<div class="dropdown">
+<button class="dropbtn" onclick="myFunction()">إسقاط أسفل</button>
+<div class="dropdown-content" id="myDropdown">
+<a href="#home">منزل</a>
+<a href="#about">حول</a>
+<a href="#contact">الاتصال</a>
+</div>
+</div>
+<script>
+/* When the user clicks on the button, 
+toggle between hiding and showing the dropdown content */
+function myFunction() {
+  document.getElementById("myDropdown").classList.toggle("show");
+}
+
+// Close the dropdown if the user clicks outside of it
+window.onclick = function(event) {
+  if (!event.target.matches('.dropbtn')) {
+    var dropdowns = document.getElementsByClassName("dropdown-content");
+    var i;
+    for (i = 0; i < dropdowns.length; i++) {
+      var openDropdown = dropdowns[i];
+      if (openDropdown.classList.contains('show')) {
+        openDropdown.classList.remove('show');
+      }
+    }
+  }
+}
+</script>
+</body>
+<!-- Mirrored from www.w3schools.com/howto/tryhow_css_js_dropdown_right.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 11:25:43 GMT -->
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<!-- Mirrored from www.w3schools.com/js/tryjs_debugging_breakpoint.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 11:47:10 GMT -->
+<body>
+<h1>JavaScript Debugging</h1>
+<h2>Setting Breakpoints</h2>
+<p>Activate debugging in your browser with F12.</p>
+<p>Select "Source" in the debugger menu.</p>
+<p>Click on line number 19,20,21,22 to set 4 breakpoints.</p>
+<p>Reload the page to trigger the breakpoint.</p>
+<p>Use the play button to run your code line by line.</p>
+<p id="demo"></p>
+<script>
+function add(a, b) {
+  let result = a + b;
+  return result;
+}
+
+document.getElementById("demo").innerHTML = add(10, 5);
+document.getElementById("demo").innerHTML = add(10, 50);
+document.getElementById("demo").innerHTML = add(10, 500);
+document.getElementById("demo").innerHTML = add(10, 5000);
+</script>
+</body>
+<!-- Mirrored from www.w3schools.com/js/tryjs_debugging_breakpoint.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 11:47:10 GMT -->
+</html>

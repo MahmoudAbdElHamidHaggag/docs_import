@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<!-- Mirrored from www.w3schools.com/appml/php_products.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:02:42 GMT -->
+<head>
+<meta charset="utf-8"/>
+<title>المنتجات</title>
+<link href="../w3css/4/w3.css" rel="stylesheet"/>
+<script src="2.0.3/appml.js"></script>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head>
+<body>
+<div class="w3-container w3-content">
+<h1>المنتجات</h1>
+<div appml-controller="myFormController" class="w3-container w3-light-grey w3-padding-large w3-margin-bottom" id="Form01" style="display:none;">
+<div appml-include-html="inc_formcommands.html"></div>
+<p>
+<label>اسم المنتج:</label>
+<input class="w3-input w3-border" id="ProductName"/>
+</p>
+<p>
+<label>المورد:</label>
+</p><div appml-data="appmlb2e4.json?model=model_dropdown_suppliers">
+<select class="w3-select w3-border" id="SupplierID">
+<option appml-repeat="records" value="{{SupplierID}}">الموردName</option>
+</select>
+</div>
+<p>
+<label>الفئة:</label>
+</p><div appml-data="appml2f42.json?model=model_dropdown_categories">
+<select class="w3-select w3-border" id="CategoryID">
+<option appml-repeat="records" value="{{CategoryID}}">الفئةName</option>
+</select>
+</div>
+<p>
+<label>الوحدة:</label>
+<input class="w3-input w3-border" id="Unit"/>
+</p>
+<p>
+<label>السعر:</label>
+<input class="w3-input w3-border" id="Price" onchange="myValidator(this)"/>
+</p>
+</div>
+<div appml-controller="myListController" appml-data="appml.php?model=model_productslist">
+<div appml-include-html="inc_listcommands.html"></div>
+<div appml-include-html="inc_productsquery.html"></div>
+<table class="w3-table-all">
+<tr>
+<th></th>
+<th>اسم المنتج</th>
+<th>الفئة</th>
+<th>المورد</th>
+<th>السعر</th>
+</tr>
+<tr appml-repeat="records">
+<td onclick="appml('Form01').run({{ProductID}})" style="cursor:pointer">✎</td>
+<td>اسم المنتج</td>
+<td>الفئةName</td>
+<td>الموردName</td>
+<td>السعر</td>
+</tr>
+</table>
+</div>
+<h3 id="sumprice"></h3>
+</div>
+<script>
+function myValidator(item) {
+    var obj = appml("Form01");
+    obj.message = "validate";
+    obj.validate = {};
+    obj.validate.item = item.id;
+    obj.validate.value = item.value;
+    myFormController(obj);
+}
+
+function myListController($appml) {
+    if ($appml.message == "done") {
+        var i, x, tot = 0;
+        x = $appml.data.records;
+        for (i = 0; i < x.length; i++) {
+            tot += Number(x[i].Price);
+        }
+        document.getElementById("sumprice").innerHTML = x.length + " products. Total price: $" + tot.toFixed(2);
+    }
+    if ($appml.message == "display") {
+        if ($appml.display.name == "ProductName") {
+            $appml.display.value = $appml.display.value.toUpperCase();
+        }
+    }
+}
+
+function myFormController($appml) {
+    if ($appml.message == "ready") {
+        $appml.appName = "Form01";
+        $appml.dataSource = "appml865d.json?model=model_productsform";
+        return -1;
+    }
+    if ($appml.message == "loaded") {
+        document.getElementById("Form01").style.display = "";
+    }
+    if ($appml.message == "submit") {
+        if (isNaN(document.getElementById("Price").value)) { 
+            $appml.setError(15, "Price must be a number");
+            return -1;            
+        }
+    }
+    if ($appml.message == "validate") {
+        if ($appml.validate.item == "Price") { 
+            if (isNaN($appml.validate.value)) { 
+                $appml.setError(15, "Price must be a number");
+                return;                            
+            }
+        }
+    }
+}
+</script>
+</body>
+<!-- Mirrored from www.w3schools.com/appml/php_products.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:02:46 GMT -->
+</html>

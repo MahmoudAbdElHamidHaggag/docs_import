@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<!-- Mirrored from www.w3schools.com/sql/trysqlserver.asp?filename=trysql_func_sqlserver_concat_ws by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 11:47:56 GMT -->
+<head>
+<title>SQLSERVER Tryit محرر v1.0</title>
+<meta content="width=device-width" name="viewport"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script data-cfasync="false" data-no-optimize="1" data-wpmeteor-nooptimize="true" nowprocket="">window.FAST_CMP_OPTIONS={domainUid:"849c868d-5fd6-58f9-8963-b1468ae3b279",countryCode:"NO",jurisdiction:"tcfeuv2",customOpener: true,policyUrl:"https://www.w3schools.com/about/about_privacy.asp",displaySynchronous:!1,publisherName:"W3Schools",publisherLogo:function(r){return r.createElement("img",{src:"https://www.w3schools.com/images/w3schools_logo_500_04AA6D.webp",height:"40"})},bootstrap:{excludedIABVendors:[],excludedGoogleVendors:[]},custom:{vendors:[]},},function(){var o={484:function(r){window.FAST_CMP_T0=Date.now(),window.FAST_CMP_QUEUE={},window.FAST_CMP_QUEUE_ID=0,r.exports={name:"light",handler:function(){var r=Array.prototype.slice.call(arguments);if(!r.length)return Object.values(window.FAST_CMP_QUEUE);"ping"===r[0]?"function"==typeof r[2]&&r[2]({cmpLoaded:!1,cmpStatus:"stub",apiVersion:"2.0",cmpId:parseInt("388",10)}):window.FAST_CMP_QUEUE[window.FAST_CMP_QUEUE_ID++]=r}}}},n={};function e(r){return(e="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(r){return typeof r}:function(r){return r&&"function"==typeof Symbol&&r.constructor===Symbol&&r!==Symbol.prototype?"symbol":typeof r})(r)}var r,a=function r(e){var a=n[e];if(void 0!==a)return a.exports;var t=n[e]={exports:{}};return o[e](t,t.exports,r),t.exports}(484),i="__tcfapiLocator",c=window,t=c;for(;t;){try{if(t.frames[i]){r=t;break}}catch(o){}if(t===c.top)break;t=t.parent}if("custom"!==c.FAST_CMP_HANDLER)for(var s in r?(c.__tcfapi=a.handler,c.FAST_CMP_HANDLER=a.name):(function r(){var e=c.document,a=!!c.frames[i];if(!a)if(e.body){var t=e.createElement("iframe");t.style.cssText="display:none",t.name=i,e.body.appendChild(t)}else setTimeout(r,5);return!a}(),c.__tcfapi=a.handler,c.FAST_CMP_HANDLER=a.name,c.addEventListener("message",function(t){var o="string"==typeof t.data,r={};if(o)try{r=JSON.parse(t.data)}catch(t){}else r=t.data;var n="object"===e(r)?r.__tcfapiCall:null;n&&window.__tcfapi(n.command,n.version,function(r,e){var a={__tcfapiReturn:{returnValue:r,success:e,callId:n.callId}};t&&t.source&&t.source.postMessage&&t.source.postMessage(o?JSON.stringify(a):a,"*")},n.parameter)},!1)),window.FAST_CMP_QUEUE||{})c.__tcfapi.apply(null,window.FAST_CMP_QUEUE[s])}()</script>
+<script async="" charset="UTF-8" data-cfasync="false" data-no-optimize="1" data-wpmeteor-nooptimize="true" nowprocket="" src="https://static.fastcmp.com/fast-cmp-stub.js"></script>
+<script src="../lib/uic6421.js?v=1.0.12"></script>
+<script data-cfasync="false" type="text/javascript">
+var subjectFolder = location.pathname;
+subjectFolder = subjectFolder.replace("../index.html", "");
+if (subjectFolder.startsWith("python/index.html") == true ) {
+  if (subjectFolder.includes("../numpy/index.html") == true ) {
+    subjectFolder = "numpy/index.html"
+  } else if (subjectFolder.includes("../pandas/index.html") == true ) {
+      subjectFolder = "pandas/index.html"
+  } else if (subjectFolder.includes("../scipy/index.html") == true ) {
+      subjectFolder = "scipy/index.html"
+  }
+}
+subjectFolder = subjectFolder.substr(0, subjectFolder.indexOf("../index.html"));
+</script>
+<script src="../lib/uic_prov.v1.5.6.js"></script>
+<script data-cfasync="false" type="text/javascript">
+uic_prov_pre("tryitdb","",subjectFolder);
+</script>
+<link href="../lib/w3css/w3css.v6.0.5.css" rel="stylesheet"/>
+<link href="../lib/w3schools/main.v1.0.8.css" rel="stylesheet"/>
+<link href="../w3css/3/w3.css" rel="stylesheet"/>
+<link href="../lib/codemirror.css" rel="stylesheet"/>
+<script src="../lib/codemirror.js"></script>
+<script src="../lib/codemirror_sql.js"></script>
+<!-- Google Tag Manager -->
+<script>
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KTCFC3S');
+</script>
+<!-- End Google Tag Manager -->
+<script data-cfasync="false" type="text/javascript">
+if (window.addEventListener) {              
+    window.addEventListener("resize", browserResize);
+} else if (window.attachEvent) {                 
+    window.attachEvent("onresize", browserResize);
+}
+var xbeforeResize = window.innerWidth;
+
+function browserResize() {
+    var afterResize = window.innerWidth;
+    if ((xbeforeResize < (970) && afterResize >= (970)) || (xbeforeResize >= (970) && afterResize < (970)) ||
+        (xbeforeResize < (728) && afterResize >= (728)) || (xbeforeResize >= (728) && afterResize < (728)) ||
+        (xbeforeResize < (468) && afterResize >= (468)) ||(xbeforeResize >= (468) && afterResize < (468))) {
+        xbeforeResize = afterResize;
+        uic_prov_run();
+    }
+}
+</script>
+<style>
+#tryitLeaderboard {
+    margin-top:5px;
+    margin-bottom:5px;    
+    text-align:center;
+    height:90px;
+}
+
+#resultSQL {
+    font-size:14px;
+    font-family:Verdana, Geneva, Tahoma, Arial, Helvetica, sans-serif;
+    background-color:#F1F1F1;
+    height:auto;
+    width:auto;
+}
+#iframeResultSQL {
+    display:none;
+    background-color: #ffffff;
+    height:95%;
+    min-height:400px;
+    top:25px;
+    width:100%;
+    border:1px solid #d3d3d3;
+    border:none;
+}
+#divResultSQL {
+    background-color: #ffffff;
+    border:1px solid #d3d3d3;
+    border:none;
+    overflow:auto;
+}
+#textareaCodeSQL {
+    font-size:15px;
+    font-family:Consolas,"courier new";
+    height:140px;
+    width:100%;
+    border:1px solid #d3d3d3;
+    resize: none;
+}
+.CodeMirror.cm-s-default {
+  height:140px;
+}
+#footerSQL {
+    height:20px;
+    font-family:verdana;
+}
+#dbInfo {
+    height:auto;
+    font-family:verdana;
+    font-size:12px;
+    text-align:center;
+    max-width:300px;
+    margin:auto;
+}
+
+#getwebsitebtn {
+  background-color:#04AA6D;
+  font-family: 'Source Sans Pro', sans-serif;  
+  color: white;
+  font-size: 18px;
+  padding:6px 15px;
+  margin-top:4px;
+  margin-right: 10px;
+  display: block;
+  float: right;
+  border-radius: 5px;
+  top: -15px;
+  position: relative;
+}
+#getwebsitebtn:hover {
+  background-color: #059862 !important;
+  color:white!important;
+}
+
+.chromesupport,.iesupport,.safarisupport,.firefoxsupport,.operasupport {
+	width:20px; height:20px; float:left; margin-left:15px;background-repeat:no-repeat;
+}
+.iesupport		{background-image:url('../images/incompatible_ie2020.gif');}
+.chromesupport	{background-image:url('../images/compatible_chrome2020.gif');}
+.firefoxsupport	{background-image:url('../images/incompatible_firefox2020.gif');}
+.safarisupport	{background-image:url('../images/compatible_safari2020.gif');}
+.operasupport	{background-image:url('../images/compatible_opera2020.gif');}
+</style>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<script>
+(
+function setThemeMode() {
+  var x = localStorage.getItem("preferredmode");
+  if (x == "dark") {
+    document.body.className += " darktheme darkpagetheme";
+  }
+})();
+</script>
+<noscript><iframe height="0" src="https://www.googletagmanager.com/ns.html?id=GTM-KTCFC3S" style="display:none;visibility:hidden" width="0"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div class="w3-white" id="tryitLeaderboard">
+<!-- TryitLeaderboard -->
+</div>
+<div class="w3-container">
+<div class="w3-row">
+<div class="w3-col l10">
+<div class="ws-grey" style="padding:15px;padding-bottom:40px;margin-bottom:40px;box-shadow: 0 1px 3px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.24);">
+<form id="tryitform" method="post" name="tryitform" onsubmit="validateForm();" target="view">
+<a class="w3-button w3-bar-item w3-hover-white w3-hover-text-green w3-hide-small" href="../spaces/index-2.html" id="getwebsitebtn" target="_blank">احصل على خادم SQL الخاص بك</a>
+<h3>بيان SQL:</h3>
+<textarea id="textareaCodeSQL" wrap="logical">
+اختر CONCAT_WS( '.', 'www', 'W3Schools', 'com');
+
+        </textarea>
+<p>قم بتحرير بيان SQL، وانقر على "تشغيل SQL" لرؤية النتيجة.</p>
+<input id="code" name="code" type="hidden"/>
+<input id="bt" name="bt" type="hidden"/>
+</form>
+<button class="ws-btn" onclick="w3schoolsSQLSubmit();uic_prov_run();" type="button">تشغيل SQL »</button>
+<h3>النتيجة:</h3>
+<div id="resultSQL">
+<iframe frameborder="0" id="iframeResultSQL" name="view"></iframe>
+<div id="divResultSQL">
+<div style="margin:10px;margin-bottom:30px;">انقر فوق <b>"تشغيل SQL"</b> لتنفيذ بيان SQL أعلاه.</div>
+</div>
+</div>
+</div>
+<h3 style="text-align:center;font-size:16px;">
+    محرر Try-SQLSERVER <br/> في <a href="../index.html">w3schools.com (العربية)</a>
+</h3>
+<div id="descriptionDIV" style="text-align:center;display:none;">
+<div id="nostatementsupport" style="display:none;">
+<p>هذا البيان SQL غير مدعوم في قاعدة بيانات WebSQL.</p>
+<p>المثال لا يزال يعمل، لأنه يستخدم نسخة معدلة من SQL.</p>
+</div>
+<div id="nobrowsersupport" style="display:none;">
+<p>متصفحك لا يدعم WebSQL.</p>
+<p>تستخدم الآن إصدارًا خفيفًا من محرر Try-SQL ، مع قاعدة بيانات للقراءة فقط.</p>
+<p>إذا قمت بالتبديل إلى متصفح بدعم WebSQL ، يمكنك تجربة أي عبارة SQL ، واللعب مع قاعدة البيانات بقدر ما تريد. يمكن أيضًا استعادة قاعدة البيانات في أي وقت.</p>
+</div>
+<div id="yesbrowsersupport">
+<p>يستخدم محررنا Try-SQL WebSQL لعرض SQL.</p>
+<p>يتم إنشاء كائن قاعدة بيانات في المتصفح الخاص بك، لأغراض الاختبار.</p>
+<p>يمكنك تجربة أي عبارة SQL ، واللعب مع قاعدة البيانات بقدر ما تريد. يمكن استعادة قاعدة البيانات في أي وقت ، ببساطة عن طريق النقر على زر "استعادة قاعدة البيانات".</p>
+</div>
+<div id="websqlexplain">
+<h3 style="font-size:16px;">W3C ويبسكل</h3>
+<p>يقوم WebSQL بتخزين قاعدة بيانات محليًا ، على كمبيوتر المستخدم. يحصل كل مستخدم على كائن قاعدة البيانات الخاص به.</p>
+<h3 style="font-size:16px;">دعم متصفح WebSQL</h3>
+<div style="width:180px;margin:auto;margin-bottom:10px;">
+<div class="chromesupport"> </div>
+<div class="iesupport"> </div>
+<div class="safarisupport"> </div>
+<div class="firefoxsupport"> </div>
+<div class="operasupport"> </div>
+<div style="clear:both;"></div>
+</div>
+<p>يتم دعم WebSQL في Chrome و Safari و Opera.</p>
+<div id="yesbrowsersupport2">
+<p>إذا كنت تستخدم متصفحًا آخر ، فستظل قادرًا على استخدام محرر Try SQL ، ولكن إصدارًا مختلفًا ، باستخدام تطبيق ASP يستند إلى الخادم ، مع قاعدة بيانات Access للقراءة فقط ، حيث لا يُسمح للمستخدمين بإجراء أي تغييرات على البيانات.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="w3-col l2 w3-padding">
+<div id="dbInfo">
+<div style="font-size:16px;">قاعدة بيانات SQLSERVER:
+        </div>
+<div>
+<div id="yourDB" style="margin-top:10px;margin-bottom:20px;"></div>
+<div id="yourRC" style="margin-top:10px;margin-bottom:20px;"></div>
+<div id="yourIX" style="margin-top:10px;margin-bottom:20px;"></div>
+<button class="w3-btn w3-dark-gray" id="restoreDBBtn" onclick="w3schoolsWebSQL1.w3ClearDatabase()" style="display:none;" title="Restore the database back to its original content" type="button">قاعدة بيانات الاستعادة</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<input id="sSupport" type="hidden" value=""/>
+<script type="text/javascript">
+function colorcoding() {  
+  var ua = navigator.userAgent;
+  //Opera Mini refreshes the page when trying to edit the textarea.
+  if (ua && ua.toUpperCase().indexOf("OPERA MINI") > -1) { return false; }
+  window.editor = CodeMirror.fromTextArea(document.getElementById("textareaCodeSQL"), {
+    mode: "text/x-sql",
+    htmlMode: true,
+    lineWrapping: true,
+    smartIndent: false,
+    addModeClass: true
+  });
+//  window.editor.on("change", function () {window.editor.save();});
+}
+colorcoding();
+
+
+
+//var w3schoolsWebSQLOK = !!window.openDatabase;
+//var statementSupport = document.getElementById("sSupport").value;
+//if (w3schoolsWebSQLOK === true && statementSupport === "") {
+//	w3schoolsWebSQL1 = new w3WebSQLInit();
+//} else {
+	var ifr = document.getElementById("iframeResultSQL");
+	var idoc = (ifr.contentWindow || ifr.contentDocument);
+	if (idoc.document) idoc=idoc.document;
+	idoc.write("<div style='margin:10px;font-family:verdana;font-size:12px;'>Click <b>'Run SQL'</b> to execute the SQL statement above.</div>");
+  idoc.close();
+//}
+
+function showDescription() {
+	document.getElementById("descriptionDIV").style.display = "block";
+}
+
+function hideDescription() {
+	document.getElementById("descriptionDIV").style.display = "none";
+}
+
+function w3schoolsSQLSubmit() {
+	var txt;
+  if (window.editor) {
+    window.editor.save();
+  }
+//	if (w3schoolsWebSQLOK === true && statementSupport === "") {
+//		w3schoolsWebSQL1.runSQL();
+//	} else {
+		var t=document.getElementById("textareaCodeSQL").value;
+		t=t.replace(/=/gi,"w3equalsign");
+		w3schoolsNoWebSQLSubmit();
+//	}
+}
+
+function w3schoolsWriteDBInfo() {
+	var txt;
+//	if (w3schoolsWebSQLOK === true && statementSupport === "") {
+//		document.getElementById("iframeResultSQL").style.display="none";
+//		document.getElementById("divResultSQL").style.display="block";
+//		document.getElementById("restoreDBBtn").style.display="inline";
+//		document.getElementById("nobrowsersupport").style.display="none";
+//		document.getElementById("nostatementsupport").style.display="none";		
+//		document.getElementById("yesbrowsersupport").style.display="block";
+//		w3schoolsWebSQL1.myDatabase();
+//	} else {
+//		if (w3schoolsWebSQLOK === true && statementSupport === "-1") {
+//			document.getElementById("nostatementsupport").style.display="block";
+//			document.getElementById("nobrowsersupport").style.display="none";
+//			document.getElementById("yesbrowsersupport").style.display="none";
+//			document.getElementById("yesbrowsersupport2").style.display="none";
+//			document.getElementById("websqlexplain").style.display="none";			
+//			document.getElementById("descriptionDIV").style.display = "block";
+//		} else {
+			document.getElementById("nobrowsersupport").style.display="block";
+			document.getElementById("nostatementsupport").style.display="none";
+			document.getElementById("yesbrowsersupport").style.display="none";
+			document.getElementById("yesbrowsersupport2").style.display="none";
+//		}
+		document.getElementById("divResultSQL").style.display="none";
+		document.getElementById("iframeResultSQL").style.display="inline";
+		txt = '';
+		txt = txt + '<table width="100%" class="notranslate">';
+		txt = txt + '<tr><th style="text-align:left;">Tablenames</th><th style="text-align:right;">Records</th></tr>';
+		txt = txt + '<tr><td style="text-align:left;cursor:pointer;text-decoration:underline;" onclick="w3schoolsNoWebSQLSelectStar(\'Customers\')">Customers</td>';
+		txt = txt + '<td style="text-align:right;">91</td>';
+		txt = txt + '</tr><tr><td style="text-align:left;cursor:pointer;text-decoration:underline;" onclick="w3schoolsNoWebSQLSelectStar(\'Categories\')">Categories</td>';
+		txt = txt + '<td style="text-align:right;">8</td>';
+		txt = txt + '</tr><tr><td style="text-align:left;cursor:pointer;text-decoration:underline;" onclick="w3schoolsNoWebSQLSelectStar(\'Employees\')">Employees</td>';
+		txt = txt + '<td style="text-align:right;">9</td></tr>';
+		txt = txt + '<tr><td style="text-align:left;cursor:pointer;text-decoration:underline;" onclick="w3schoolsNoWebSQLSelectStar(\'OrderDetails\')">OrderDetails</td>';
+		txt = txt + '<td style="text-align:right;">2155</td></tr>';
+		txt = txt + '<tr><td style="text-align:left;cursor:pointer;text-decoration:underline;" onclick="w3schoolsNoWebSQLSelectStar(\'Orders\')">Orders</td>';
+		txt = txt + '<td style="text-align:right;">830</td></tr>';
+		txt = txt + '<tr><td style="text-align:left;cursor:pointer;text-decoration:underline;" onclick="w3schoolsNoWebSQLSelectStar(\'Products\')">Products</td>';
+		txt = txt + '<td style="text-align:right;">77</td></tr>';
+		txt = txt + '<tr><td style="text-align:left;cursor:pointer;text-decoration:underline;" onclick="w3schoolsNoWebSQLSelectStar(\'Shippers\')">Shippers</td>';
+		txt = txt + '<td style="text-align:right;">3</td></tr>';
+		txt = txt + '<tr><td style="text-align:left;cursor:pointer;text-decoration:underline;" onclick="w3schoolsNoWebSQLSelectStar(\'Suppliers\')">Suppliers</td>';
+		txt = txt + '<td style="text-align:right;">29</td></tr>';
+		txt = txt + '</table>';
+		document.getElementById("yourDB").innerHTML = txt;
+//	}
+}
+
+function w3schoolsNoWebSQLSelectStar(x) {
+	var sql = "SELECT * FROM " + x + ";";
+	document.getElementById("textareaCodeSQL").value = sql;
+  window.editor.getDoc().setValue(sql);
+	w3schoolsNoWebSQLSubmit();
+}
+
+function w3schoolsNoWebSQLSubmit() {
+	var t = document.getElementById("textareaCodeSQL").value;
+	document.getElementById("code").value = t;
+		
+	document.getElementById("tryitform").action="https://tryit.w3schools.com/trysqlserver_view.php?x=" + Math.random();
+	validateForm();
+	document.getElementById("tryitform").submit();
+}
+
+function validateForm() {
+	var code=document.getElementById("code").value;
+	if (code.length>5000) {
+		document.getElementById("code").value="<h1>Error</h1>";
+	}
+}
+
+w3schoolsWriteDBInfo();
+function docReady(fn) {
+  document.addEventListener("DOMContentLoaded", fn);
+  if (document.readyState === "interactive" || document.readyState === "complete" ) {
+    fn();
+  }
+}
+uic_prov_al();
+</script>
+</body>
+<!-- Mirrored from www.w3schools.com/sql/trysqlserver.asp?filename=trysql_func_sqlserver_concat_ws by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 11:47:56 GMT -->
+</html>

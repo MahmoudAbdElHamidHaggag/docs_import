@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<!-- Mirrored from www.w3schools.com/asp/try_razor_cs_013.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:45 GMT -->
+<head>
+<meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
+<link href="../oldtryitfiles/showrazor.html" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+<span class="marked">@{<br/>var message="";<br/>var weekday=DateTime.Now.DayOfWeek;<br/>
+var day=weekday.ToString();<br/>}<br/></span>&lt;html&gt;<br/>&lt;body&gt;<br/>
+<span class="marked">@switch(day)<br/>{<br/>case "Monday":<br/>    
+message="This is the first weekday.";<br/>    break;<br/>case 
+"Thursday":<br/>    message="Only one day before weekend.";<br/>    
+break;<br/>case "Friday":<br/>    message="Tomorrow is weekend!";<br/>    
+break;<br/>default:<br/>    message="Today is " + day;<br/>    
+break;<br/>}<br/></span>&lt;p&gt;<span class="marked">@message</span>&lt;/p&gt;<br/>&lt;/body&gt;<br/>&lt;/html&gt;<br/>
+</body>
+<!-- Mirrored from www.w3schools.com/asp/try_razor_cs_013.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:45 GMT -->
+</html>

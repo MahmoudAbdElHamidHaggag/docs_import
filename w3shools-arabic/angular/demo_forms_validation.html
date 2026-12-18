@@ -1,0 +1,44 @@
+<html dir="rtl" lang="ar"><body><h3>التحقق من صحة النماذج</h3>
+<form id="form" style="display:grid;gap:10px;max-width:360px;">
+<label style="display:grid;gap:6px;">
+    الاسم:
+    <input id="name"/>
+<small id="nameErr" style="color:crimson;display:none">الاسم مطلوب.</small>
+</label>
+<label style="display:grid;gap:6px;">
+    البريد الإلكتروني:
+    <input id="email"/>
+<small id="emailErr" style="color:crimson;display:none">البريد الإلكتروني مطلوب ويجب أن يكون ساري المفعول.</small>
+</label>
+<button disabled="" id="submit">إرسال</button>
+</form>
+<p id="submitted">المقدم:</p>
+<script>
+  (function(){
+    var name = document.getElementById('name');
+    var email = document.getElementById('email');
+    var nameErr = document.getElementById('nameErr');
+    var emailErr = document.getElementById('emailErr');
+    var submitBtn = document.getElementById('submit');
+    var submitted = document.getElementById('submitted');
+    function validEmail(v){ return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(String(v||'')); }
+    function validate(){
+      var nOk = !!(name.value && name.value.trim());
+      var eOk = !!(email.value && email.value.trim()) && validEmail(email.value);
+      nameErr.style.display = nOk ? 'none' : 'block';
+      emailErr.style.display = eOk ? 'none' : 'block';
+      submitBtn.disabled = !(nOk && eOk);
+    }
+    name.addEventListener('input', validate);
+    email.addEventListener('input', validate);
+    document.getElementById('form').addEventListener('submit', function(e){
+      e.preventDefault();
+      validate();
+      if (submitBtn.disabled) return;
+      var payload = { name: name.value.trim(), email: email.value.trim() };
+      submitted.textContent = 'Submitted: ' + JSON.stringify(payload);
+    });
+    validate();
+  })();
+  </script>
+</body></html>

@@ -1,0 +1,11 @@
+<html dir="rtl" lang="ar"><body><div id="root">
+<form>
+<label>اكتب هنا:<textarea id="name" oninput="updateName()"></textarea></label>
+<p>القيمة الحالية: <span id="currentname"></span></p>
+</form>
+</div>
+<script>
+function updateName() {
+  document.getElementById("currentname").innerHTML = document.getElementById("name").value;
+}
+</script></body></html>

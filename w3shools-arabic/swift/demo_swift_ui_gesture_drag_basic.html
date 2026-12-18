@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_gesture_drag_basic.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+<head>
+<meta charset="utf-8"/>
+<title>السحب إلى التحرك (النتيجة)</title>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<style>
+  body{font-family:-apple-system,system-ui,Segoe UI,Roboto,Arial,sans-serif;margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center}
+  .box{padding:12px;background:rgba(10,132,255,.1);border-radius:8px;cursor:grab;position:relative;user-select:none;}
+</style>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head>
+<body>
+<div class="box" id="label">اسحبني</div>
+<script>
+(function(){
+  const el=document.getElementById('label');
+  let startX=0,startY=0,ox=0,oy=0,drag=false;
+  function down(e){drag=true;el.style.cursor='grabbing';const p=e.touches?e.touches[0]:e;startX=p.clientX;startY=p.clientY;}
+  function move(e){if(!drag) return;const p=e.touches?e.touches[0]:e;ox=p.clientX-startX;oy=p.clientY-startY;el.style.transform=`translate(${ox}px, ${oy}px)`;}
+  function up(){if(!drag) return;drag=false;el.style.cursor='grab';el.style.transition='transform .35s cubic-bezier(.2,.9,.2,1)';el.style.transform='translate(0,0)';setTimeout(()=>{el.style.transition='';},400)}
+  el.addEventListener('mousedown',down);window.addEventListener('mousemove',move);window.addEventListener('mouseup',up);
+  el.addEventListener('touchstart',down,{passive:false});window.addEventListener('touchmove',move,{passive:false});window.addEventListener('touchend',up);
+})();
+</script>
+</body>
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_gesture_drag_basic.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+</html>

@@ -1,0 +1,63 @@
+<html dir="rtl" lang="ar"><body><h3>تصفية وفرز</h3>
+<p>اكتب لتصفية القائمة وتبديل الفرز حسب الاسم أو السعر.</p>
+<div class="controls" style="display:flex;gap:8px;margin-bottom:8px;">
+<label>البحث: <input id="q" placeholder="نوع إلى تصفية."/></label>
+<button id="sortName">ترتيب حسب الاسم</button>
+<button id="sortPrice">ترتيب حسب السعر</button>
+<button id="toggleDir">أسك</button>
+</div>
+<table style="width:100%;border-collapse:collapse;">
+<thead>
+<tr><th style="border:1px solid #ddd;padding:8px;background:#f7f7f7;">الاسم</th><th style="border:1px solid #ddd;padding:8px;background:#f7f7f7;width:140px;">السعر</th></tr>
+</thead>
+<tbody id="body"></tbody>
+</table>
+<script>
+  (function(){
+    var items = [
+      { name: 'Angular', price: 0 },
+      { name: 'React', price: 0 },
+      { name: 'Vue', price: 0 },
+      { name: 'Svelte', price: 0 },
+      { name: 'Solid', price: 0 },
+      { name: 'Lit', price: 0 }
+    ];
+    var query = '';
+    var sortKey = 'name';
+    var sortDir = 1; // 1 asc, -1 desc
+    var fmtMoney = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' });
+    var body = document.getElementById('body');
+    function view(){
+      var q = (query || '').toLowerCase();
+      var filtered = items.filter(function(it){ return it.name.toLowerCase().includes(q); });
+      var dir = sortDir;
+      var key = sortKey;
+      return filtered.slice().sort(function(a,b){
+        var av = a[key], bv = b[key];
+        return av < bv ? -1 * dir : av > bv ? 1 * dir : 0;
+      });
+    }
+    function render(){
+      var rows = view().map(function(p){
+        return '<tr>'+
+          '<td style="border:1px solid #ddd;padding:8px;">'+p.name+'</td>'+
+          '<td style="border:1px solid #ddd;padding:8px;">'+fmtMoney.format(p.price)+'</td>'+
+        '</tr>';
+      }).join('');
+      body.innerHTML = rows;
+      document.getElementById('toggleDir').textContent = sortDir === 1 ? 'Asc' : 'Desc';
+    }
+    document.getElementById('q').addEventListener('input', function(e){ query = e.target.value || ''; render(); });
+    document.getElementById('sortName').addEventListener('click', function(){
+      if (sortKey === 'name') { sortDir = -sortDir; } else { sortKey = 'name'; }
+      render();
+    });
+    document.getElementById('sortPrice').addEventListener('click', function(){
+      if (sortKey === 'price') { sortDir = -sortDir; } else { sortKey = 'price'; }
+      render();
+    });
+    document.getElementById('toggleDir').addEventListener('click', function(){ sortDir = -sortDir; render(); });
+    render();
+  })();
+  </script>
+</body></html>

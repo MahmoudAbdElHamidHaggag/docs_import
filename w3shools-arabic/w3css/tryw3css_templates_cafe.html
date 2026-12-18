@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head><title>قالب مقهى W3.CSS</title>
+<!-- Mirrored from www.w3schools.com/w3css/tryw3css_templates_cafe.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 00:34:56 GMT -->
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="6/w3.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css?family=Inconsolata" rel="stylesheet"/>
+<style>
+body,html {
+  height:100%;
+  font-family:"Inconsolata",sans-serif;
+}
+
+.bgimg {
+  background-position:center;
+  background-size:cover;
+  background-image:url("../w3images/coffeehouse.jpg");
+  min-height:75%;
+}
+
+.menu {
+  display:none;
+}
+</style>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head><body>
+<!-- Navigation -->
+<div class="w3-top">
+<nav class="w3-flex w3-padding w3-black">
+<a class="w3-button w3-black" href="#home" style="flex:1">
+منزل
+</a>
+<a class="w3-button w3-black" href="#about" style="flex:1">
+حول
+</a>
+<a class="w3-button w3-black" href="#menu" style="flex:1">
+منو
+</a>
+<a class="w3-button w3-black" href="#where" style="flex:1">
+أين
+</a>
+</nav>
+</div>
+<!-- Header -->
+<header class="bgimg w3-display-container w3-grayscale-min" id="home">
+<div class="w3-display-bottomleft w3-center w3-padding-large w3-hide-small">
+<span class="w3-tag">مفتوح من الساعة 6 صباحًا حتى 5 مساءً</span>
+</div>
+<div class="w3-display-middle w3-center">
+<span class="w3-text-white" style="font-size:90px">
+    الـ...<br/>مقهى
+    </span>
+</div>
+<div class="w3-display-bottomright w3-center w3-padding-large">
+<span class="w3-text-white">
+    15 شارع أدري، 5015
+    </span>
+</div>
+</header>
+<!-- Page Content -->
+<div class="w3-sand w3-grayscale w3-large">
+<!-- About -->
+<section class="w3-container" id="about">
+<div class="w3-content" style="max-width:700px">
+<h5 class="w3-center w3-padding-64">
+<span class="w3-tag w3-wide">حول المقهى</span>
+</h5>
+<p>
+تأسس المقهى في بلابلا من قبل السيد سميث في lorem ipsum dolor sit amet ، consectetur adipiscing elit ، sed do eiusmod tempor incididont ut labore et dolore magna aliqua.
+</p>
+<p>
+بالإضافة إلى قائمة الإسبريسو والبار الكاملة ، نقدم شطائر الإفطار والغداء الطازجة حسب الطلب ، بالإضافة إلى مجموعة مختارة من الجوانب والسلطات وغيرها من الأشياء الجيدة.
+</p>
+<div class="w3-panel w3-leftbar w3-light-grey">
+<p>
+<i>
+  "استخدام المنتجات من الطبيعة لما يستحق - ولكن ليس في وقت مبكر جدا، ولا بعد فوات الأوان." الطازجة هي حلوة جديدة.
+  </i>
+</p>
+<p>
+  الشيف ، القهوة والمالك: ليام براون
+  </p>
+</div>
+<img alt="Coffee Shop" src="../w3images/coffeeshop.jpg" style="width:100%;margin-top:16px"/>
+<p>
+<b>ساعات العمل:</b> يومياً من الساعة 6 صباحاً حتى 5 مساءً.
+</p>
+<p>
+<b>العنوان:</b> 15 Adr Street, 5015, الولايات المتحدة الأمريكية
+</p>
+</div>
+</section>
+<!-- Menu -->
+<section class="w3-container" id="menu">
+<div class="w3-content" style="max-width:700px">
+<h5 class="w3-center w3-padding-48">
+<span class="w3-tag w3-wide">قائمة الطعام</span>
+</h5>
+<!-- Menu Tabs -->
+<div class="w3-flex w3-card w3-padding">
+<a class="tablink w3-center" href="javascript:void(0)" id="myLink" onclick="openMenu(event,'Eat')" style="flex:1">
+  تناول الطعام
+  </a>
+<a class="tablink w3-center" href="javascript:void(0)" onclick="openMenu(event,'Drinks')" style="flex:1">
+  مشروب
+  </a>
+</div>
+<!-- Eat -->
+<div class="w3-container menu w3-padding-48 w3-card" id="Eat">
+<h5>سلة الخبز</h5>
+<p class="w3-text-grey">
+  تشكيلة من خبز الفاكهة المخبوز الطازج والكعك 5.50
+  </p>
+<br/>
+<h5>العسل اللوز غرانولا مع الفواكه</h5>
+<p class="w3-text-grey">
+  حبوب طبيعية من العسل الشوفان المحمص والزبيب واللوز والتمور 7.00
+  </p>
+<br/>
+<h5>وافل بلجيكي</h5>
+<p class="w3-text-grey">
+  عجينة الفانيليا بنكهة الطحين المملح 7.50
+  </p>
+<br/>
+<h5>البيض المخفوق</h5>
+<p class="w3-text-grey">
+  البيض المخفوق والفلفل الأحمر المحمص والثوم، مع البصل الأخضر 7.50
+  </p>
+<br/>
+<h5>فطائر التوت الأزرق</h5>
+<p class="w3-text-grey">
+  مع شراب والزبدة والكثير من التوت 8.50
+  </p>
+</div>
+<!-- Drinks -->
+<div class="w3-container menu w3-padding-48 w3-card" id="Drinks">
+<h5>قهوة</h5>
+<p class="w3-text-grey">قهوة عادية 2.50</p>
+<br/>
+<h5>شوكولاتو</h5>
+<p class="w3-text-grey">
+  اسبريسو الشوكولاتة بالحليب 4.50
+  </p>
+<br/>
+<h5>كوريتو</h5>
+<p class="w3-text-grey">
+  الويسكي والقهوة 5.00
+  </p>
+<br/>
+<h5>الشاي المثلج</h5>
+<p class="w3-text-grey">
+  الشاي الساخن ، باستثناء ليس ساخن 3.00
+  </p>
+<br/>
+<h5>صودا</h5>
+<p class="w3-text-grey">
+  فحم الكوك، العفريت، فانتا، الخ 2.50
+  </p>
+</div>
+<img alt="Coffee" src="../w3images/coffeehouse2.jpg" style="width:100%;margin-top:32px"/>
+```
+
+  </div>
+</section>
+<!-- Contact -->
+<section class="w3-container" id="where" style="padding-bottom:32px">
+<div class="w3-content" style="max-width:700px">
+
+```
+<h5 class="w3-center w3-padding-48">
+<span class="w3-tag w3-wide">
+  أين تجدنا
+  </span>
+</h5>
+<p>
+تجدنا في عنوان ما في مكان ما.
+</p>
+<img alt="Map" src="../w3images/map.jpg" style="width:100%"/>
+<p>
+<span class="w3-tag">لمعلوماتك!</span> نحن نقدم خدمة تقديم الطعام الكاملة لأي حدث ، كبير أو صغير. نحن نفهم احتياجاتك وسوف نلبي الطعام لإرضاء كل من المظهر والذوق.
+</p>
+<p>
+<b>الاحتياطي</b> طاولة ، اطلب عرض اليوم الخاص ، أو فقط أرسل لنا رسالة:
+</p>
+<form action="https://www.w3schools.com/action_page.php" target="_blank">
+<p>
+<input class="w3-input w3-padding-16 w3-border" name="Name" placeholder="الاسم" required="" type="text"/>
+</p>
+<p>
+<input class="w3-input w3-padding-16 w3-border" name="People" placeholder="كم عدد الناس" required="" type="number"/>
+</p>
+<p>
+<input class="w3-input w3-padding-16 w3-border" name="date" required="" type="datetime-local"/>
+</p>
+<p>
+<input class="w3-input w3-padding-16 w3-border" name="Message" placeholder="رسالة / متطلبات خاصة" required="" type="text"/>
+</p>
+<p>
+<button class="w3-button w3-black" type="submit">
+  إرسال رسالة نصية
+  </button>
+</p>
+</form>
+</div>
+</section>
+</div>
+<!-- Footer -->
+<footer class="w3-center w3-light-grey w3-padding-48 w3-large">
+<p>
+مدعوم من <a class="w3-hover-text-green" href="default.html" target="_blank" title="W3.CSS">
+w3.css, المملكة المتحدة
+</a>
+</p>
+</footer>
+<script>
+function openMenu(evt,menuName) {
+  var i,x,tablinks;
+
+  x = document.getElementsByClassName("menu");
+
+  for (i = 0; i < x.length; i++) {
+    x[i].style.display = "none";
+  }
+
+  tablinks = document.getElementsByClassName("tablink");
+
+  for (i = 0; i < tablinks.length; i++) {
+    tablinks[i].className =
+      tablinks[i].className.replace(" w3-dark-grey","");
+  }
+
+  document.getElementById(menuName).style.display = "block";
+  evt.currentTarget.className += " w3-dark-grey";
+}
+
+document.getElementById("myLink").click();
+</script>
+</body>
+<!-- Mirrored from www.w3schools.com/w3css/tryw3css_templates_cafe.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 00:34:59 GMT -->
+</html>

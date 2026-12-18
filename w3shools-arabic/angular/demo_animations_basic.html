@@ -1,0 +1,31 @@
+<html dir="rtl" lang="ar"><body><h3>الرسوم المتحركة</h3>
+<button id="toggle">بدّل</button>
+<div class="panel in" id="panel">الفريق</div>
+<style>
+  .panel {
+    margin-top: 10px;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background: #f7f9fc;
+    transform-origin: top;
+    transition: transform .20s ease, opacity .20s ease, height .20s ease, margin .20s ease, padding .20s ease;
+  }
+  .panel.in { opacity: 1; transform: scaleY(1); }
+  .panel.out { opacity: 0; transform: scaleY(0.6); height: 0; margin-top: 0; padding-top: 0; padding-bottom: 0; border-width: 0; }
+  </style>
+<script>
+  (function(){
+    var open = true;
+    var btn = document.getElementById('toggle');
+    var panel = document.getElementById('panel');
+    function render(){
+      btn.textContent = open ? 'Hide' : 'Show';
+      panel.classList.toggle('in', open);
+      panel.classList.toggle('out', !open);
+    }
+    btn.addEventListener('click', function(){ open = !open; render(); });
+    render();
+  })();
+  </script>
+</body></html>

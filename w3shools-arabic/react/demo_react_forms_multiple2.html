@@ -1,0 +1,12 @@
+<html dir="rtl" lang="ar"><body><div id="root">
+<form>
+<label>الاسم الأول:<input id="firstname" oninput="updateName()" type="text" value="John"/></label>
+<label>الاسم الأخير:<input id="lastname" oninput="updateName()" type="text" value="Doe"/></label>
+<p>القيم الحالية: <span id="currentname">جون دو</span></p>
+</form>
+</div>
+<script>
+function updateName() {
+  document.getElementById("currentname").innerHTML = document.getElementById("firstname").value + " " + document.getElementById("lastname").value;
+}
+</script></body></html>

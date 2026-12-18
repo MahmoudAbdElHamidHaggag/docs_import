@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<!-- Mirrored from www.w3schools.com/w3css/tryw3css_templates_bw_portfolio.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 00:35:29 GMT -->
+<head>
+<title>قالب W3.CSS</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="6/w3.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css?family=Montserrat" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet"/>
+<style>
+body, h1,h2,h3,h4,h5,h6 {font-family: "Montserrat", sans-serif}
+.bgimg {
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-image: url('../w3images/profile_girl.jpg');
+  min-height: 100%;
+}
+</style>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head>
+<body>
+<!-- Sidebar with image -->
+<nav class="w3-sidebar w3-hide-medium w3-hide-small" style="width:40%">
+<div class="bgimg"></div>
+</nav>
+<!-- Hidden Sidebar (reveals when clicked on menu icon)-->
+<nav class="w3-sidebar w3-black w3-animate-right w3-xxlarge" id="mySidebar" style="display:none;padding-top:150px;right:0;z-index:2">
+<a class="w3-button w3-black w3-xxxlarge w3-display-topright" href="javascript:void(0)" onclick="closeNav()" style="padding:0 12px;">
+<i class="fa fa-remove"></i>
+</a>
+<div class="w3-bar-block w3-center">
+<a class="w3-bar-item w3-button w3-text-grey w3-hover-black" href="#" onclick="closeNav()">منزل</a>
+<a class="w3-bar-item w3-button w3-text-grey w3-hover-black" href="#portfolio" onclick="closeNav()">حافظة</a>
+<a class="w3-bar-item w3-button w3-text-grey w3-hover-black" href="#about" onclick="closeNav()">حول</a>
+<a class="w3-bar-item w3-button w3-text-grey w3-hover-black" href="#contact" onclick="closeNav()">الاتصال</a>
+</div>
+</nav>
+<!-- Page Content -->
+<div class="w3-main w3-padding-large" style="margin-left:40%">
+<!-- Menu icon to open sidebar -->
+<span class="w3-button w3-top w3-white w3-xxlarge w3-text-grey w3-hover-text-black" onclick="openNav()" style="width:auto;right:0;"><i class="fa fa-bars"></i></span>
+<!-- Header -->
+<header class="w3-container w3-center" id="home" style="padding:128px 16px">
+<h1 class="w3-jumbo"><b>جين دو</b></h1>
+<p>مصور ومصمم ويب.</p>
+<img alt="Jane Doe" class="w3-hide-large w3-hide-small w3-round" src="../w3images/profile_girl.jpg" style="display:block;width:60%;margin:auto;"/>
+<img alt="Jane Doe" class="w3-image w3-hide-large w3-hide-medium w3-round" height="1333" src="../w3images/profile_girl.jpg" width="1000"/>
+<button class="w3-button w3-light-grey w3-padding-large w3-margin-top">
+<i class="fa fa-download"></i> تحميل السيرة الذاتية
+    </button>
+</header>
+<!-- Portfolio Section -->
+<div class="w3-padding-32 w3-content" id="portfolio">
+<h2 class="w3-text-grey">محفظتي</h2>
+<hr class="w3-opacity"/>
+<!-- Grid for photos -->
+<div class="w3-row-padding" style="margin:0 -16px">
+<div class="w3-half">
+<img src="../w3images/wedding.jpg" style="width:100%"/>
+<img src="../w3images/rocks.jpg" style="width:100%"/>
+<img src="../w3images/sailboat.jpg" style="width:100%"/>
+</div>
+<div class="w3-half">
+<img src="../w3images/underwater.jpg" style="width:100%"/>
+<img src="../w3images/chef.jpg" style="width:100%"/>
+<img src="../w3images/wedding.jpg" style="width:100%"/>
+<img src="../w3images/p6.jpg" style="width:100%"/>
+</div>
+<!-- End photo grid -->
+</div>
+<!-- End Portfolio Section -->
+</div>
+<!-- About Section -->
+<div class="w3-content w3-justify w3-text-grey w3-padding-32" id="about">
+<h2>حول</h2>
+<hr class="w3-opacity"/>
+<p>بعض الرسائل عني بعض الرسائل عني أنا lorem ipsum consectetur adispiscing elit, sed do eiusmod tempor incididont ut labore et dolore magna aliqua (باللغة الإنجليزية). u200f"أوت إنيم أد مينيم فينيام"، u200f"كويس نوسترود إكستراكتيون أولامكو لابوريس" u200f"أوتيس أوت أليكيوب إكس إي كومودو كونسيكويت". Duis aute irure dolor in rerehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. (باللغة الإنجليزية). باستثناء سينت occaecat cupidatat غير proident, sunt in culpa qui officia deserunt mollit anim id est laborum consectetur adipiscing elit, sed do eiusmod tempor inciidunt ut labore et dolore magna aliqua. u200f"أوت إنيم أد مينيم فينيام"، u200f"كويس نوسترود إكستراكتيون أولامكو لابوريس" u200f"أوتيس أوت أليكيوب إكس إي كومودو كونسيكويت".
+    </p>
+<h3 class="w3-padding-16">مهاراتي</h3>
+<p class="w3-wide">التصوير الفوتوغرافي</p>
+<div class="w3-light-grey">
+<div class="w3-container w3-center w3-padding-small w3-dark-grey" style="width:95%">95%</div>
+</div>
+<p class="w3-wide">تصميم مواقع الإنترنت</p>
+<div class="w3-light-grey">
+<div class="w3-container w3-center w3-padding-small w3-dark-grey" style="width:85%">85%</div>
+</div>
+<p class="w3-wide">فوتوشوب</p>
+<div class="w3-light-grey">
+<div class="w3-container w3-center w3-padding-small w3-dark-grey" style="width:80%">80%</div>
+</div><br/>
+<div class="w3-grid w3-center w3-dark-grey w3-padding-16 w3-section" style="grid-template-columns:repeat(auto-fit,minmax(120px,1fr))">
+<div class="w3-section">
+<span class="w3-xlarge">14+</span><br/>
+        الشركاء
+      </div>
+<div class="w3-section">
+<span class="w3-xlarge">55+</span><br/>
+        المشاريع المنجزة
+      </div>
+<div class="w3-section">
+<span class="w3-xlarge">89+</span><br/>
+        عملاء سعداء
+      </div>
+<div class="w3-section">
+<span class="w3-xlarge">150+</span><br/>
+        الاجتماعات
+      </div>
+</div>
+<button class="w3-button w3-light-grey w3-padding-large w3-section">
+<i class="fa fa-download"></i> تحميل السيرة الذاتية
+    </button>
+<!-- Testimonials -->
+<h3 class="w3-padding-24">سمعتي</h3>
+<img alt="Avatar" class="w3-left w3-circle w3-margin-right" src="../w3images/avatar_smoke.jpg" style="width:80px"/>
+<p><span class="w3-large w3-text-black w3-margin-right">تشاندلر بنج</span> مصمم ويب.</p>
+<p>(جين دو) رائعة أنا سعيدة جداً بمقابلتها</p><br/>
+<img alt="Avatar" class="w3-left w3-circle w3-margin-right" src="../w3images/bandmember.jpg" style="width:80px"/>
+<p><span class="w3-large w3-text-black w3-margin-right">كريس فوكس.</span> الرئيس التنفيذي في المدارس العزيزة.</p>
+<p>(جين دو) أنقذتنا من كارثة على الإنترنت</p><br/>
+<img alt="Avatar" class="w3-left w3-circle w3-margin-right" src="../w3images/avatar_g2.jpg" style="width:80px"/>
+<p><span class="w3-large w3-text-black w3-margin-right">ريبيكا فليكس</span> الرئيس التنفيذي للشركة.</p>
+<p>لا أحد أفضل من (جين دو)</p><br/>
+<!-- Pricing tables -->
+<h3 class="w3-padding-16">سعري</h3>
+<div class="w3-grid" style="grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px">
+<div>
+<ul class="w3-ul w3-center w3-card w3-hover-shadow">
+<li class="w3-dark-grey w3-xlarge w3-padding-32">الأساسي</li>
+<li class="w3-padding-16">تصميم مواقع الإنترنت</li>
+<li class="w3-padding-16">التصوير الفوتوغرافي</li>
+<li class="w3-padding-16">تخزين 5GB</li>
+<li class="w3-padding-16">دعم البريد</li>
+<li class="w3-padding-16">
+<h2>$ 10</h2>
+<span class="w3-opacity">per month</span>
+</li>
+<li class="w3-light-grey w3-padding-24">
+<button class="w3-button w3-white w3-padding-large w3-hover-black">تسجيل الدخول</button>
+</li>
+</ul>
+</div>
+<div>
+<ul class="w3-ul w3-center w3-card w3-hover-shadow">
+<li class="w3-black w3-xlarge w3-padding-32">برو</li>
+<li class="w3-padding-16">تصميم مواقع الإنترنت</li>
+<li class="w3-padding-16">التصوير الفوتوغرافي</li>
+<li class="w3-padding-16">تخزين 50 جيجابايت</li>
+<li class="w3-padding-16">دعم لا نهاية لها</li>
+<li class="w3-padding-16">
+<h2>$ 25</h2>
+<span class="w3-opacity">per month</span>
+</li>
+<li class="w3-light-grey w3-padding-24">
+<button class="w3-button w3-white w3-padding-large w3-hover-black">تسجيل الدخول</button>
+</li>
+</ul>
+</div>
+<!-- End pricing tables -->
+</div>
+<!-- End About Section -->
+</div>
+<!-- Contact Section -->
+<div class="w3-padding-32 w3-content w3-text-grey" id="contact" style="margin-bottom:64px">
+<h2>اتصل بنا</h2>
+<hr class="w3-opacity"/>
+<div class="w3-section">
+<p><i class="fa fa-map-marker fa-fw w3-xxlarge w3-margin-right"></i> شيكاغو, الولايات المتحدة الأمريكية</p>
+<p><i class="fa fa-phone fa-fw w3-xxlarge w3-margin-right"></i> هاتف: 00 151515</p>
+<p><i class="fa fa-envelope fa-fw w3-xxlarge w3-margin-right"> </i> البريد الإلكتروني: mailmail.com</p>
+</div>
+<!-- Image of location/map -->
+<img alt="Location map" class="w3-greyscale" src="../w3images/map.jpg" style="width:100%;margin:32px 0"/>
+<p>دعنا نتواصل معك أرسل لي رسالة</p>
+<form action="https://www.w3schools.com/action_page.php" target="_blank">
+<p><input class="w3-input w3-padding-16 w3-border" name="Name" placeholder="الاسم" required="" type="text"/></p>
+<p><input class="w3-input w3-padding-16 w3-border" name="Email" placeholder="البريد الإلكتروني" required="" type="email"/></p>
+<p><input class="w3-input w3-padding-16 w3-border" name="Subject" placeholder="الموضوع" required="" type="text"/></p>
+<p><input class="w3-input w3-padding-16 w3-border" name="Message" placeholder="الرسالة" required="" type="text"/></p>
+<p>
+<button class="w3-button w3-light-grey w3-padding-large" type="submit">
+<i class="fa fa-paper-plane"></i> إرسال رسالة نصية
+        </button>
+</p>
+</form>
+<!-- End Contact Section -->
+</div>
+<!-- Footer -->
+<footer class="w3-container w3-padding-64 w3-light-grey w3-center w3-opacity w3-xlarge" style="margin:-24px">
+<i class="fa fa-facebook-official w3-hover-opacity"></i>
+<i class="fa fa-instagram w3-hover-opacity"></i>
+<i class="fa fa-snapchat w3-hover-opacity"></i>
+<i class="fa fa-pinterest-p w3-hover-opacity"></i>
+<i class="fa fa-twitter w3-hover-opacity"></i>
+<i class="fa fa-linkedin w3-hover-opacity"></i>
+<p class="w3-medium">مدعوم من <a class="w3-hover-text-green" href="default.html" target="_blank">w3.css, المملكة المتحدة</a></p>
+<!-- End footer -->
+</footer>
+<!-- END PAGE CONTENT -->
+</div>
+<script>
+// Open and close sidebar
+function openNav() {
+  document.getElementById("mySidebar").style.width = "60%";
+  document.getElementById("mySidebar").style.display = "block";
+}
+
+function closeNav() {
+  document.getElementById("mySidebar").style.display = "none";
+}
+</script>
+</body>
+<!-- Mirrored from www.w3schools.com/w3css/tryw3css_templates_bw_portfolio.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 00:35:30 GMT -->
+</html>

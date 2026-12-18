@@ -1,0 +1,23 @@
+<html dir="rtl" lang="ar"><body><div id="root">
+<nav>
+<a data-discover="true" href="#" onclick="navigate('home')">منزل</a> |
+    <a data-discover="true" href="#" onclick="navigate('about')">حول</a> |
+    <a data-discover="true" href="#" onclick="navigate('contact')">الاتصال</a>
+</nav>
+<div id="content">
+<h1>الصفحة الرئيسية</h1>
+</div>
+</div>
+<script>
+function navigate(page) {
+  const content = document.getElementById('content');
+  if (page === 'home') {
+    content.innerHTML = '<h1>Home Page</h1>';
+  } else if (page === 'about') {
+    content.innerHTML = '<h1>About Page</h1>';
+  } else if (page === 'contact') {
+    content.innerHTML = '<h1>Contact Page</h1>';
+  }
+}
+</script>
+</body></html>

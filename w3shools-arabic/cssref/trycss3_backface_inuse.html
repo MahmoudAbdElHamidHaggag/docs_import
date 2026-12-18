@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<!-- Mirrored from www.w3schools.com/cssref/trycss3_backface_inuse.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 12:40:05 GMT -->
+<head>
+<style>
+div#div1 {
+  -webkit-backface-visibility: visible;  /* Safari */
+  backface-visibility: visible;
+}
+
+div#div1 {
+  width:100px;
+  height:100px;
+  background:red;
+  position:relative;
+  border:1px solid #000000;
+  animation:mymove 3s infinite;
+}
+
+@keyframes mymove {
+  from {transform: rotateY(0deg);}
+  to {transform: rotateY(360deg);}
+}
+</style>
+<script>
+function checkBackface() {
+  if (document.getElementById("bf").checked == true) {
+    document.getElementById('div1').style.backfaceVisibility = "hidden";
+    document.getElementById('div1').style.webkitBackfaceVisibility = "hidden";
+  } else {
+    document.getElementById('div1').style.backfaceVisibility = "visible";
+    document.getElementById('div1').style.webkitBackfaceVisibility = "visible";
+  }
+}
+</script>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head>
+<body>
+<div id="div1">مرحباً</div>
+<p>حدد/ألغ تحديد خانة الاختيار لتغيير الرؤية الخلفية لعنصر DIV المتحرك:</p>
+<p>إخفاء المؤخر: <input id="bf" onchange="checkBackface()" type="checkbox"/></p>
+</body>
+<!-- Mirrored from www.w3schools.com/cssref/trycss3_backface_inuse.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 12:40:05 GMT -->
+</html>

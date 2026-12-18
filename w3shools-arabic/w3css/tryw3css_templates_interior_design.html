@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<!-- Mirrored from www.w3schools.com/w3css/tryw3css_templates_interior_design.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 00:35:30 GMT -->
+<head>
+<title>قالب W3.CSS</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="6/w3.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css?family=Poppins" rel="stylesheet"/>
+<style>
+body,h1,h2,h3,h4,h5 {font-family: "Poppins", sans-serif}
+body {font-size:16px;}
+.photo-grid {column-count:2;column-gap:16px}
+.photo-grid img {display:block;width:100%;margin-top:16px;opacity:0.8;cursor:pointer}
+.photo-grid img:hover {opacity:1}
+dialog {
+  border:0;
+  padding:0;
+  width:min(900px,90%);
+}
+dialog::backdrop {
+  background:rgba(0,0,0,0.85);
+}
+@media (max-width:600px) {
+  .photo-grid {column-count:1}
+}
+</style>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head>
+<body>
+<!-- Sidebar/menu -->
+<nav class="w3-sidebar w3-red w3-collapse w3-top w3-large w3-padding" id="mySidebar" style="z-index:3;width:300px;font-weight:bold;"><br/>
+<a class="w3-button w3-hide-large w3-display-topleft" href="javascript:void(0)" onclick="w3_close()" style="width:100%;font-size:22px">إغلاق القائمة</a>
+<div class="w3-container">
+<h3 class="w3-padding-64"><b>الشركة<br/>Name</b></h3>
+</div>
+<div class="w3-bar-block">
+<a class="w3-bar-item w3-button w3-hover-white" href="#" onclick="w3_close()">منزل</a>
+<a class="w3-bar-item w3-button w3-hover-white" href="#showcase" onclick="w3_close()">معرض الصور</a>
+<a class="w3-bar-item w3-button w3-hover-white" href="#services" onclick="w3_close()">الخدمات</a>
+<a class="w3-bar-item w3-button w3-hover-white" href="#designers" onclick="w3_close()">المصممين والمصممين</a>
+<a class="w3-bar-item w3-button w3-hover-white" href="#packages" onclick="w3_close()">الباقات</a>
+<a class="w3-bar-item w3-button w3-hover-white" href="#contact" onclick="w3_close()">الاتصال</a>
+</div>
+</nav>
+<!-- Top menu on small screens -->
+<header class="w3-container w3-top w3-hide-large w3-red w3-xlarge w3-padding">
+<a class="w3-button w3-red w3-margin-right" href="javascript:void(0)" onclick="w3_open()">☰</a>
+<span>اسم الشركة</span>
+</header>
+<!-- Overlay effect when opening sidebar on small screens -->
+<div class="w3-overlay w3-hide-large" id="myOverlay" onclick="w3_close()" style="cursor:pointer" title="close side menu"></div>
+<!-- !PAGE CONTENT! -->
+<div class="w3-main" style="margin-left:340px;margin-right:40px">
+<!-- Header -->
+<div class="w3-container" id="showcase" style="margin-top:80px">
+<h1 class="w3-jumbo"><b>التصميم الداخلي</b></h1>
+<h1 class="w3-xxxlarge w3-text-red"><b>عرض.</b></h1>
+<hr class="w3-round" style="width:50px;border:5px solid red"/>
+</div>
+<!-- Photo gallery (modal) -->
+<div class="photo-grid">
+<img alt="Concrete meets bricks" height="578" onclick="onClick(this)" src="../w3images/kitchenconcrete.jpg" width="700"/>
+<img alt="Light, white and tight Scandinavian design" height="500" onclick="onClick(this)" src="../w3images/livingroom.jpg" width="900"/>
+<img alt="White walls with designer chairs" height="500" onclick="onClick(this)" src="../w3images/diningroom.jpg" width="900"/>
+<img alt="Windows for the atrium" height="578" onclick="onClick(this)" src="../w3images/atrium.jpg" width="700"/>
+<img alt="Bedroom and office in one space" height="500" onclick="onClick(this)" src="../w3images/bedroom.jpg" width="900"/>
+<img alt="Scandinavian design" height="500" onclick="onClick(this)" src="../w3images/livingroom2.jpg" width="900"/>
+</div>
+<!-- Image Dialog -->
+<dialog class="w3-black w3-animate-zoom" id="modal01">
+<button class="w3-button w3-black w3-xxlarge w3-display-topright" command="close" commandfor="modal01" title="Close image">
+  ×
+  </button>
+<div class="w3-center w3-transparent w3-padding-64">
+<img alt="" class="w3-image" id="img01"/>
+<p class="w3-large" id="caption"></p>
+</div>
+</dialog>
+<!-- Services -->
+<div class="w3-container" id="services" style="margin-top:75px">
+<h1 class="w3-xxxlarge w3-text-red"><b>الخدمات.</b></h1>
+<hr class="w3-round" style="width:50px;border:5px solid red"/>
+<p>نحن خدمة التصميم الداخلي التي تركز على ما هو الأفضل لمنزلك وما هو الأفضل بالنسبة لك!</p>
+<p>بعض النصوص حول خدماتنا - ماذا نفعل وماذا نقدم. نحن lorem ipsum consectetur adipiscing elit ، sed do eiusmod tempor incididont ut labore et dolore magna aliqua. u200f"أوت إنيم أد مينيم فينيام"، u200f"كويس نوسترود إكستراكتيون أولامكو لابوريس" u200f"أوتيس أوت أليكيوب إكس إي كومودو كونسيكويت". Duis aute irure dolor in rerehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. (باللغة الإنجليزية). باستثناء سينت سينت occaecat cupidatat غير proident, sunt in culpa qui officia deserunt mollit anim id est laborum consectetur adipiscing elit, sed do eiusmod tempor inciidunt ut labore et dolore magna aliqua. u200f"أوت إنيم أد مينيم فينيام"، u200f"كويس نوسترود إكستراكتيون أولامكو لابوريس" u200f"أوتيس أوت أليكيوب إكس إي كومودو كونسيكويت".
+    </p>
+</div>
+<!-- Designers -->
+<div class="w3-container" id="designers" style="margin-top:75px">
+<h1 class="w3-xxxlarge w3-text-red"><b>المصممين.</b></h1>
+<hr class="w3-round" style="width:50px;border:5px solid red"/>
+<p>أفضل فريق في العالم.</p>
+<p>نحن lorem ipsum consectetur adipiscing elit ، sed do eiusmod tempor incididont ut labore et dolore magna aliqua. u200f"أوت إنيم أد مينيم فينيام"، u200f"كويس نوسترود إكستراكتيون أولامكو لابوريس" u200f"أوتيس أوت أليكيوب إكس إي كومودو كونسيكويت". Duis aute irure dolor in rerehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. (باللغة الإنجليزية). باستثناء سينت occaecat cupidatat غير proident, sunt in culpa qui officia deserunt mollit anim id est laborum consectetur adipiscing elit, sed do eiusmod tempor incididont ut labore et quis nostrud exercitation ulation ulmco laboris laboris nis ut ut ut ut ut ali ali ali ali ali ali pex com commod com commododododod comcomm comm cup cuidididididump cument cument cument cument cument cuident cument cuident cument cuididor cuper cures cuper أو غير رسمي غير رسمي غير رسمي غير رسمي غير رسمي غير رسمي غير رسمي غير رسمي غير رسمي غير رسمي غير رسمي غير رسمي غير رسمي غير رسمي غير رسمي غير رسمي غير رسمي غير رسمي غير رسمي غير رسمي
+    </p>
+<p><b>يتم اختيار مصممينا بعناية</b>:</p>
+</div>
+<!-- The Team -->
+<div class="w3-grid w3-grayscale" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px">
+<div>
+<div class="w3-light-grey">
+<img alt="John" src="../w3images/team2.jpg" style="width:100%"/>
+<div class="w3-container">
+<h3>جون دو</h3>
+<p class="w3-opacity">الرئيس التنفيذي والمؤسس</p>
+<p>فيصلوس إيغيت إنيم الاتحاد الأوروبي ليكتوس فوكسيبوس الدهليز. سوبينجيسي سولاس بيلينتيسك العنصر.</p>
+</div>
+</div>
+</div>
+<div>
+<div class="w3-light-grey">
+<img alt="Jane" src="../w3images/team1.jpg" style="width:100%"/>
+<div class="w3-container">
+<h3>جين دو</h3>
+<p class="w3-opacity">مصمم</p>
+<p>فيصلوس إيغيت إنيم الاتحاد الأوروبي ليكتوس فوكسيبوس الدهليز. سوبينجيسي سولاس بيلينتيسك العنصر.</p>
+</div>
+</div>
+</div>
+<div>
+<div class="w3-light-grey">
+<img alt="Mike" src="../w3images/team3.jpg" style="width:100%"/>
+<div class="w3-container">
+<h3>مايك روس</h3>
+<p class="w3-opacity">مهندس معماري</p>
+<p>فيصلوس إيغيت إنيم الاتحاد الأوروبي ليكتوس فوكسيبوس الدهليز. سوبينجيسي سولاس بيلينتيسك العنصر.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Packages / Pricing Tables -->
+<div class="w3-container" id="packages" style="margin-top:75px">
+<h1 class="w3-xxxlarge w3-text-red"><b>الحزم.</b></h1>
+<hr class="w3-round" style="width:50px;border:5px solid red"/>
+<p>بعض النص حول أسعارنا. Lorem ipsum consectetur adipiscing elit, sed do eiusmod tempor incididont ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut ut ut a aliquip exa como consequat. دويس أ أوت إنست أوت أوست أوست أوست أوست أوست أوست أوست أوست أوست أوست أوست أوست أوت أوست أوست أوست أوست أوست أوست أوست أوست أوست أوست أوست أوست أوست أوست أوست أوست أوست أوست أوست أوت أوست أوست أوست أوست أوست أوست أوست أوست أوست أوست أوست أوت أوت أوت أوت أوت أوت أوت أوت أوست أوت أوت أوت أوت أوت أوت أوت أوت أوت أوت أوت</p>
+</div>
+<div class="w3-grid" style="grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px">
+<div>
+<ul class="w3-ul w3-light-grey w3-center">
+<li class="w3-dark-grey w3-xlarge w3-padding-32">الأساسي</li>
+<li class="w3-padding-16">تخطيط الأرضيات</li>
+<li class="w3-padding-16">دعم 10 ساعات</li>
+<li class="w3-padding-16">التصوير الفوتوغرافي</li>
+<li class="w3-padding-16">خصم 20% على الأثاث</li>
+<li class="w3-padding-16">صفقات جيدة</li>
+<li class="w3-padding-16">
+<h2>$ 199</h2>
+<span class="w3-opacity">per room</span>
+</li>
+<li class="w3-light-grey w3-padding-24">
+<button class="w3-button w3-white w3-padding-large w3-hover-black">تسجيل الدخول</button>
+</li>
+</ul>
+</div>
+<div>
+<ul class="w3-ul w3-light-grey w3-center">
+<li class="w3-red w3-xlarge w3-padding-32">برو</li>
+<li class="w3-padding-16">تخطيط الأرضيات</li>
+<li class="w3-padding-16">50 ساعة دعم</li>
+<li class="w3-padding-16">التصوير الفوتوغرافي</li>
+<li class="w3-padding-16">خصم 50% على الأثاث</li>
+<li class="w3-padding-16">صفقات رائعة</li>
+<li class="w3-padding-16">
+<h2>$ 249</h2>
+<span class="w3-opacity">per room</span>
+</li>
+<li class="w3-light-grey w3-padding-24">
+<button class="w3-button w3-red w3-padding-large w3-hover-black">تسجيل الدخول</button>
+</li>
+</ul>
+</div>
+</div>
+<!-- Contact -->
+<div class="w3-container" id="contact" style="margin-top:75px">
+<h1 class="w3-xxxlarge w3-text-red"><b>الاتصال.</b></h1>
+<hr class="w3-round" style="width:50px;border:5px solid red"/>
+<p>هل تريد منا أن نصمم منزلك؟ املأ النموذج وأخبرنا بالتفاصيل. نحن نحب لقاء أشخاص جدد!</p>
+<form action="https://www.w3schools.com/action_page.php" target="_blank">
+<div class="w3-section">
+<label>الاسم</label>
+<input class="w3-input w3-border" name="Name" required="" type="text"/>
+</div>
+<div class="w3-section">
+<label>البريد الإلكتروني</label>
+<input class="w3-input w3-border" name="Email" required="" type="email"/>
+</div>
+<div class="w3-section">
+<label>الرسالة</label>
+<input class="w3-input w3-border" name="Message" required="" type="text"/>
+</div>
+<button class="w3-button w3-block w3-padding-large w3-red w3-margin-bottom" type="submit">إرسال رسالة</button>
+</form>
+</div>
+<!-- End page content -->
+</div>
+<!-- W3.CSS Container -->
+<div class="w3-light-grey w3-container w3-center w3-padding-32" style="margin-top:75px;padding-right:58px">
+<p>مدعوم من <a class="w3-hover-opacity" href="default.html" target="_blank" title="W3.CSS">w3.css, المملكة المتحدة</a></p></div>
+<script>
+const sidebar = document.getElementById("mySidebar");
+const overlay = document.getElementById("myOverlay");
+const imageDialog = document.getElementById("modal01");
+const dialogImage = document.getElementById("img01");
+const caption = document.getElementById("caption");
+
+function w3_open() {
+  sidebar.style.display = "block";
+  overlay.style.display = "block";
+}
+
+function w3_close() {
+  sidebar.style.display = "none";
+  overlay.style.display = "none";
+}
+
+function onClick(image) {
+  dialogImage.src = image.src;
+  dialogImage.alt = image.alt;
+  caption.textContent = image.alt;
+  imageDialog.showModal();
+}
+</script>
+</body>
+<!-- Mirrored from www.w3schools.com/w3css/tryw3css_templates_interior_design.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 00:35:36 GMT -->
+</html>

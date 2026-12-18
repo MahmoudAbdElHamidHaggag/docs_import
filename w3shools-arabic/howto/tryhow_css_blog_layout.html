@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<!-- Mirrored from www.w3schools.com/howto/tryhow_css_blog_layout.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 11:26:17 GMT -->
+<head>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<style>
+* {
+  box-sizing: border-box;
+}
+
+/* Add a gray background color with some padding */
+body {
+  font-family: Arial;
+  padding: 20px;
+  background: #f1f1f1;
+}
+
+/* Header/Blog Title */
+.header {
+  padding: 30px;
+  font-size: 40px;
+  text-align: center;
+  background: white;
+}
+
+/* Create two unequal columns that floats next to each other */
+/* Left column */
+.leftcolumn {   
+  float: left;
+  width: 75%;
+}
+
+/* Right column */
+.rightcolumn {
+  float: left;
+  width: 25%;
+  padding-left: 20px;
+}
+
+/* Fake image */
+.fakeimg {
+  background-color: #aaa;
+  width: 100%;
+  padding: 20px;
+}
+
+/* Add a card effect for articles */
+.card {
+   background-color: white;
+   padding: 20px;
+   margin-top: 20px;
+}
+
+/* Clear floats after the columns */
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Footer */
+.footer {
+  padding: 20px;
+  text-align: center;
+  background: #ddd;
+  margin-top: 20px;
+}
+
+/* Responsive layout - when the screen is less than 800px wide, make the two columns stack on top of each other instead of next to each other */
+@media screen and (max-width: 800px) {
+  .leftcolumn, .rightcolumn {   
+    width: 100%;
+    padding: 0;
+  }
+}
+</style>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head>
+<body>
+<div class="header">
+<h2>اسم المدونة</h2>
+</div>
+<div class="row">
+<div class="leftcolumn">
+<div class="card">
+<h2>العنوان الرئيسي للعنوان</h2>
+<h5>وصف العنوان, Dec 7, 2017</h5>
+<div class="fakeimg" style="height:200px;">الصورة</div>
+<p>بعض النص..</p>
+<p>Sunt in culpa qui officia deserunt mollit anim id est laborum consectetur adipscing elit, sed do eiusmod tempor inciididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, كيس نوسترود exercitation ullamco.</p>
+</div>
+<div class="card">
+<h2>العنوان الرئيسي للعنوان</h2>
+<h5>وصف العنوان, Sep 2, 2017</h5>
+<div class="fakeimg" style="height:200px;">الصورة</div>
+<p>بعض النص..</p>
+<p>Sunt in culpa qui officia deserunt mollit anim id est laborum consectetur adipscing elit, sed do eiusmod tempor inciididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, كيس نوسترود exercitation ullamco.</p>
+</div>
+</div>
+<div class="rightcolumn">
+<div class="card">
+<h2>عني</h2>
+<div class="fakeimg" style="height:100px;">الصورة</div>
+<p>بعض النصوص عني في culpa qui officia deserunt mollit anim..</p>
+</div>
+<div class="card">
+<h3>شعبية آخر</h3>
+<div class="fakeimg">الصورة</div><br/>
+<div class="fakeimg">الصورة</div><br/>
+<div class="fakeimg">الصورة</div>
+</div>
+<div class="card">
+<h3>تابعني</h3>
+<p>بعض النص..</p>
+</div>
+</div>
+</div>
+<div class="footer">
+<h2>التذييلات</h2>
+</div>
+</body>
+<!-- Mirrored from www.w3schools.com/howto/tryhow_css_blog_layout.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 11:26:17 GMT -->
+</html>

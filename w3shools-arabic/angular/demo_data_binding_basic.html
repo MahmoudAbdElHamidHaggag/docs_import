@@ -1,0 +1,22 @@
+<html dir="rtl" lang="ar"><body><h3>ربط البيانات</h3>
+<input id="name" placeholder="اكتب اسمك" value="Angular"/>
+<p id="greet">مرحبا Angular!</p>
+<button id="countBtn">نقرت 0 مرة</button>
+<button disabled="">لا يمكن النقر فوق لي</button>
+<script>
+  (function() {
+    var nameInput = document.getElementById('name');
+    var greet = document.getElementById('greet');
+    var countBtn = document.getElementById('countBtn');
+    var count = 0;
+    nameInput.addEventListener('input', function(e){
+      var v = e && e.target ? e.target.value : '';
+      greet.textContent = 'Hello ' + v + '!';
+    });
+    countBtn.addEventListener('click', function(){
+      count++;
+      countBtn.textContent = 'Clicked ' + count + ' times';
+    });
+  })();
+  </script>
+</body></html>

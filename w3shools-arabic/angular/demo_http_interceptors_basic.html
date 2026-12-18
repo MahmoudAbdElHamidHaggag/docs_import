@@ -1,0 +1,22 @@
+<html dir="rtl" lang="ar"><body><h3>HTTP اعتراضية</h3>
+<button id="btn">تحميل</button>
+<pre dir="ltr" id="out" lang="en"></pre>
+<script>
+  (function() {
+    var btn = document.getElementById('btn');
+    var out = document.getElementById('out');
+    var mock = { id: 1, title: 'Mocked todo', completed: false };
+    btn.addEventListener('click', function() {
+      btn.disabled = true;
+      out.textContent = '';
+      // Simulate an interceptor logging the request
+      console.log('Request GET https://jsonplaceholder.typicode.com/todos/1');
+      // Simulate network delay and success response
+      setTimeout(function() {
+        out.textContent = JSON.stringify(mock, null, 2);
+        btn.disabled = false;
+      }, 400);
+    });
+  })();
+  </script>
+</body></html>

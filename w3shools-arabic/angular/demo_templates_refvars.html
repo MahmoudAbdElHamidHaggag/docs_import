@@ -1,0 +1,28 @@
+<html dir="rtl" lang="ar"><body><h3>متغيرات مرجع القالب (var)</h3>
+<p>استخدم <code dir="ltr" lang="en">#box</code> للإشارة إلى المدخلات من القالب وقراءته أو تركيزه من الأحداث.</p>
+<div class="toolbar" style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+<input id="box" placeholder="اكتب شيء"/>
+<button id="btnRead">القيمة المقروءة</button>
+<button id="btnFocus">إدخال التركيز</button>
+<span id="len" style="margin-left:8px;color:#666">طول0</span>
+</div>
+<p id="current">الحالي: (فارغة)</p>
+<script>
+  (function(){
+    const box = document.getElementById('box');
+    const len = document.getElementById('len');
+    const current = document.getElementById('current');
+    function render(){
+      len.textContent = `length=${box.value.length}`;
+    }
+    document.getElementById('btnRead').addEventListener('click', ()=>{
+      current.textContent = `Current: ${box.value || '(empty)'}`;
+    });
+    document.getElementById('btnFocus').addEventListener('click', ()=>{
+      box.focus();
+    });
+    box.addEventListener('input', render);
+    render();
+  })();
+</script>
+</body></html>

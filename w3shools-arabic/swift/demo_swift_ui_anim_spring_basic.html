@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_anim_spring_basic.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+<head>
+<meta charset="utf-8"/>
+<title>الربيع: التبديل الأساسي (النتيجة)</title>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<style>
+  body{font-family:-apple-system,system-ui,Segoe UI,Roboto,Arial,sans-serif;margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center}
+  .wrap{display:flex;flex-direction:column;gap:12px;align-items:center}
+  .dot{width:60px;height:60px;border-radius:50%;background:#8e8e93;transition:all .45s cubic-bezier(.2,.9,.2,1)}
+  .dot.on{width:120px;height:120px;background:#34c759}
+  button{appearance:none;border:none;background:#0a84ff;color:#fff;border-radius:8px;padding:8px 12px;cursor:pointer}
+</style>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head>
+<body>
+<div class="wrap">
+<div class="dot" id="dot"></div>
+<button id="btn">بدّل</button>
+</div>
+<script>
+(function(){
+  const d=document.getElementById('dot');
+  const b=document.getElementById('btn');
+  let on=false; function render(){ d.classList.toggle('on', on); b.textContent=on?'Reset':'Toggle'; }
+  b.onclick=()=>{ on=!on; render(); };
+  render();
+})();
+</script>
+</body>
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_anim_spring_basic.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+</html>

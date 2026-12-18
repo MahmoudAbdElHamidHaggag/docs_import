@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head><title>W3.CSS قالب وسائل الاعلام الاجتماعية</title>
+<!-- Mirrored from www.w3schools.com/w3css/tryw3css_templates_social.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 00:35:59 GMT -->
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="6/w3.css" rel="stylesheet"/>
+<link href="../lib/w3-theme-blue-grey.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css?family=Open+Sans" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet"/>
+<style>
+html,body,h1,h2,h3,h4,h5 {font-family:"Open Sans",sans-serif}
+</style>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head><body class="w3-theme-l5">
+<!-- Navbar -->
+<div class="w3-top">
+<nav class="w3-flex w3-theme-d2 w3-large">
+<a class="w3-button w3-padding-large w3-theme-d4" href="#">
+<i class="fa fa-home w3-margin-right"></i>الشعار
+    </a>
+<a class="w3-button w3-padding-large w3-hover-white w3-hide-small" href="#" title="News">
+<i class="fa fa-globe"></i>
+</a>
+<a class="w3-button w3-padding-large w3-hover-white w3-hide-small" href="#" title="Account Settings">
+<i class="fa fa-user"></i>
+</a>
+<a class="w3-button w3-padding-large w3-hover-white w3-hide-small" href="#" title="Messages">
+<i class="fa fa-envelope"></i>
+</a>
+<div class="w3-dropdown-hover w3-hide-small">
+<button class="w3-button w3-padding-large" title="Notifications">
+<i class="fa fa-bell"></i>
+<span class="w3-badge w3-small w3-green">3</span>
+</button>
+<div class="w3-dropdown-content w3-card-4 w3-bar-block" style="width:300px">
+<a class="w3-bar-item w3-button" href="#">طلب صديق جديد</a>
+<a class="w3-bar-item w3-button" href="#">جون دو نشر على الحائط الخاص بك</a>
+<a class="w3-bar-item w3-button" href="#">Jane likes Your post (باللغة الإنجليزية).</a>
+</div>
+</div>
+<a class="w3-button w3-padding-large w3-hover-white w3-hide-small" href="#" style="margin-left:auto" title="My Account">
+<img alt="Avatar" class="w3-circle" src="../w3images/avatar2.png" style="height:23px;width:23px"/>
+</a>
+<button class="w3-button w3-padding-large w3-hide-medium w3-hide-large" onclick="document.getElementById('mobileMenu').classList.toggle('w3-show')" style="margin-left:auto" title="Open Navigation Menu">
+<i class="fa fa-bars"></i>
+</button>
+</nav>
+<!-- Navbar on small screens -->
+<div class="w3-bar-block w3-theme-d2 w3-hide w3-hide-medium w3-hide-large w3-large" id="mobileMenu">
+<a class="w3-bar-item w3-button w3-padding-large" href="#">الرابط 1</a>
+<a class="w3-bar-item w3-button w3-padding-large" href="#">لينك 2</a>
+<a class="w3-bar-item w3-button w3-padding-large" href="#">لينك 3</a>
+<a class="w3-bar-item w3-button w3-padding-large" href="#">ملفي الشخصي</a>
+</div>
+</div>
+<!-- Page Container -->
+<div class="w3-container w3-content" style="max-width:1400px;margin-top:80px">
+<!-- Main Grid -->
+<div class="w3-grid" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px">
+<!-- Left Column -->
+<aside>
+<!-- Profile -->
+<div class="w3-card w3-round w3-white">
+<div class="w3-container">
+<h4 class="w3-center">ملفي الشخصي</h4>
+<p class="w3-center">
+<img alt="Avatar" class="w3-circle" src="../w3images/avatar3.png" style="height:106px;width:106px"/>
+</p>
+<hr/>
+<p><i class="fa fa-pencil fa-fw w3-margin-right w3-text-theme"></i>مصمم, واجهة المستخدم</p>
+<p><i class="fa fa-home fa-fw w3-margin-right w3-text-theme"></i>لندن, المملكة المتحدة</p>
+<p><i class="fa fa-birthday-cake fa-fw w3-margin-right w3-text-theme"></i> 1 أبريل 1988</p>
+</div>
+</div>
+<br/>
+<!-- Accordion -->
+<div class="w3-card w3-round w3-white">
+<details>
+<summary class="w3-button w3-block w3-theme-l1 w3-left-align">
+<i class="fa fa-circle-o-notch fa-fw w3-margin-right"></i>مجموعاتي
+          </summary>
+<div class="w3-container">
+<p>بعض النص.</p>
+</div>
+</details>
+<details>
+<summary class="w3-button w3-block w3-theme-l1 w3-left-align">
+<i class="fa fa-calendar-check-o fa-fw w3-margin-right"></i>أحداثي
+          </summary>
+<div class="w3-container">
+<p>بعض النصوص الأخرى.</p>
+</div>
+</details>
+<details>
+<summary class="w3-button w3-block w3-theme-l1 w3-left-align">
+<i class="fa fa-users fa-fw w3-margin-right"></i>صوري
+          </summary>
+<div class="w3-container w3-padding-16">
+<div class="w3-grid" style="grid-template-columns:1fr 1fr;gap:8px">
+<img alt="Northern lights" src="../w3images/lights.jpg" style="width:100%"/>
+<img alt="Nature" src="../w3images/nature.jpg" style="width:100%"/>
+<img alt="Mountains" src="../w3images/mountains.jpg" style="width:100%"/>
+<img alt="Forest" src="../w3images/forest.jpg" style="width:100%"/>
+<img alt="Nature" src="../w3images/nature.jpg" style="width:100%"/>
+<img alt="Snow" src="../w3images/snow.jpg" style="width:100%"/>
+</div>
+</div>
+</details>
+</div>
+<br/>
+<!-- Interests -->
+<div class="w3-card w3-round w3-white w3-hide-small">
+<div class="w3-container">
+<p>مصالحه</p>
+<p>
+<span class="w3-tag w3-small w3-theme-d5">اخبار</span>
+<span class="w3-tag w3-small w3-theme-d4">W3Schools</span>
+<span class="w3-tag w3-small w3-theme-d3">تسميات</span>
+<span class="w3-tag w3-small w3-theme-d2">العاب</span>
+<span class="w3-tag w3-small w3-theme-d1">الأصدقاء</span>
+<span class="w3-tag w3-small w3-theme">العاب</span>
+<span class="w3-tag w3-small w3-theme-l1">الأصدقاء</span>
+<span class="w3-tag w3-small w3-theme-l2">الغذاء</span>
+<span class="w3-tag w3-small w3-theme-l3">التصميم</span>
+<span class="w3-tag w3-small w3-theme-l4">الفن</span>
+<span class="w3-tag w3-small w3-theme-l5">الصور</span>
+</p>
+</div>
+</div>
+<br/>
+<!-- Alert Box -->
+<div class="w3-container w3-display-container w3-round w3-theme-l4 w3-border w3-theme-border w3-margin-bottom w3-hide-small">
+<button class="w3-button w3-theme-l3 w3-display-topright" onclick="this.parentElement.remove()" title="Close">
+          ×
+        </button>
+<p><b>أنت!</b></p>
+<p>الناس ينظرون إلى ملفك الشخصي اكتشف من</p>
+</div>
+</aside>
+<!-- Middle Column -->
+<main>
+<!-- Status -->
+<div class="w3-card w3-round w3-white">
+<div class="w3-container w3-padding">
+<h6 class="w3-opacity">قالب وسائل الاعلام الاجتماعية من قبل w3.css</h6>
+<p class="w3-border w3-padding" contenteditable="true">
+          الحالة: شعور أزرق
+          </p>
+<button class="w3-button w3-theme" type="button">
+<i class="fa fa-pencil"></i> البريد
+          </button>
+</div>
+</div>
+<!-- Post -->
+<article class="w3-container w3-card w3-white w3-round w3-margin-top">
+<br/>
+<img alt="Avatar" class="w3-left w3-circle w3-margin-right" src="../w3images/avatar2.png" style="width:60px"/>
+<span class="w3-right w3-opacity">1 دقيقة</span>
+<h4>جون دو</h4>
+<br/>
+<hr class="w3-clear"/>
+<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididont ut labore et dolore magna aliqua. ut enim ad minim veniam, quis nostrud exercitation ullamco laboris ni ut ut lat aliquip ex com com co co coco consequat.</p>
+<div class="w3-grid" style="grid-template-columns:1fr 1fr;gap:8px">
+<img alt="Northern Lights" src="../w3images/lights.jpg" style="width:100%"/>
+<img alt="Nature" src="../w3images/nature.jpg" style="width:100%"/>
+</div>
+<p>
+<button class="w3-button w3-theme-d1" type="button">
+<i class="fa fa-thumbs-up"></i> أعجبني
+          </button>
+<button class="w3-button w3-theme-d2" type="button">
+<i class="fa fa-comment"></i> التعليق
+          </button>
+</p>
+</article>
+<!-- Post -->
+<article class="w3-container w3-card w3-white w3-round w3-margin-top">
+<br/>
+<img alt="Avatar" class="w3-left w3-circle w3-margin-right" src="../w3images/avatar5.png" style="width:60px"/>
+<span class="w3-right w3-opacity">16 دقيقة</span>
+<h4>جين دو</h4>
+<br/>
+<hr class="w3-clear"/>
+<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididont ut labore et dolore magna aliqua. ut enim ad minim veniam, quis nostrud exercitation ullamco laboris ni ut ut lat aliquip ex com com co co coco consequat.</p>
+<p>
+<button class="w3-button w3-theme-d1" type="button">
+<i class="fa fa-thumbs-up"></i> أعجبني
+          </button>
+<button class="w3-button w3-theme-d2" type="button">
+<i class="fa fa-comment"></i> التعليق
+          </button>
+</p>
+</article>
+<!-- Post -->
+<article class="w3-container w3-card w3-white w3-round w3-margin-top">
+<br/>
+<img alt="Avatar" class="w3-left w3-circle w3-margin-right" src="../w3images/avatar6.png" style="width:60px"/>
+<span class="w3-right w3-opacity">32 دقيقة</span>
+<h4>أنجي جين</h4>
+<br/>
+<hr class="w3-clear"/>
+<p>هل رأيت هذا؟</p>
+<img alt="Nature" src="../w3images/nature.jpg" style="width:100%"/>
+<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididont ut labore et dolore magna aliqua. ut enim ad minim veniam, quis nostrud exercitation ullamco laboris ni ut ut lat aliquip ex com com co co coco consequat.</p>
+<p>
+<button class="w3-button w3-theme-d1" type="button">
+<i class="fa fa-thumbs-up"></i> أعجبني
+          </button>
+<button class="w3-button w3-theme-d2" type="button">
+<i class="fa fa-comment"></i> التعليق
+          </button>
+</p>
+</article>
+</main>
+<!-- Right Column -->
+<aside>
+<div class="w3-card w3-round w3-white w3-center">
+<div class="w3-container">
+<p>الأحداث القادمة:</p>
+<img alt="Forest" src="../w3images/forest.jpg" style="width:100%"/>
+<p><b>عطلة</b></p>
+<p>الجمعة 15:00</p>
+<p>
+<button class="w3-button w3-block w3-theme-l4">
+            معلومات
+            </button>
+</p>
+</div>
+</div>
+<br/>
+<div class="w3-card w3-round w3-white w3-center">
+<div class="w3-container">
+<p>طلب صديق</p>
+<img alt="Avatar" src="../w3images/avatar6.png" style="width:50%"/>
+<p>جين دو</p>
+<div class="w3-flex w3-opacity">
+<button class="w3-button w3-green w3-section" style="flex:1" title="Accept">
+<i class="fa fa-check"></i>
+</button>
+<button class="w3-button w3-red w3-section" style="flex:1" title="Decline">
+<i class="fa fa-remove"></i>
+</button>
+</div>
+</div>
+</div>
+<br/>
+<div class="w3-card w3-round w3-white w3-padding-16 w3-center">
+<p>إعلانات ADS</p>
+</div>
+<br/>
+<div class="w3-card w3-round w3-white w3-padding-32 w3-center">
+<p><i class="fa fa-bug w3-xxlarge"></i></p>
+</div>
+</aside>
+</div>
+</div>
+<br/>
+<!-- Footer -->
+<footer class="w3-container w3-theme-d3 w3-padding-16">
+<h5>التذييلات</h5>
+</footer>
+<footer class="w3-container w3-theme-d5">
+<p>مدعوم من <a href="default.html" target="_blank">w3.css, المملكة المتحدة</a>
+</p>
+</footer>
+</body>
+<!-- Mirrored from www.w3schools.com/w3css/tryw3css_templates_social.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 00:36:04 GMT -->
+</html>

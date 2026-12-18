@@ -1,0 +1,21 @@
+<html dir="rtl" lang="ar"><body><h3>بيانات القالب والأحداث</h3>
+<button id="inc">الزيادة التزايدي</button>
+<input id="txt" placeholder="النوع"/>
+<p id="cnt">عدد: 0</p>
+<p id="show">النص: (فارغ)</p>
+<script>
+(function(){
+  let count = 0;
+  const input = document.getElementById('txt');
+  const cnt = document.getElementById('cnt');
+  const show = document.getElementById('show');
+  function render(){
+    cnt.textContent = `Count: ${count}`;
+    show.textContent = `Text: ${input.value || '(empty)'}`;
+  }
+  document.getElementById('inc').addEventListener('click', ()=>{ count += 1; render(); });
+  input.addEventListener('input', render);
+  render();
+})();
+</script>
+</body></html>

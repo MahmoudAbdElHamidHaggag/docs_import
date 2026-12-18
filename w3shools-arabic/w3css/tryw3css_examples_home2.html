@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head><title>W3.CSS</title>
+<!-- Mirrored from www.w3schools.com/w3css/tryw3css_examples_home2.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 11:25:39 GMT -->
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="6/w3.css" rel="stylesheet"/>
+<link href="../lib/w3-theme-teal.css" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet"/>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head><body>
+<div class="w3-sidebar w3-collapse w3-white w3-animate-left w3-large" id="mySidebar" style="z-index:3;width:300px;">
+<div class="w3-bar w3-black w3-center">
+<a class="w3-bar-item w3-button" href="javascript:void(0)" onclick="openNav('nav01')" style="width:33.33%">
+<i class="fa fa-bars w3-xlarge"></i></a>
+<a class="w3-bar-item w3-button" href="javascript:void(0)" onclick="openNav('nav03')" style="width:33.33%">
+<i class="fa fa-file w3-xlarge"></i></a>
+<a class="w3-bar-item w3-button" href="javascript:void(0)" onclick="openNav('nav02')" style="width:33.33%">
+<i class="fa fa-camera w3-xlarge"></i></a>
+</div>
+<div class="w3-bar-block" id="nav01">
+<a class="w3-button w3-hover-teal w3-hide-large w3-large w3-right" href="javascript:void(0)" onclick="w3_close()">×</a>
+<a class="w3-bar-item w3-button w3-border-bottom w3-large" href="#"><img src="../images/w3schools.png" style="width:80%;"/></a>
+<a class="w3-bar-item w3-button" href="#">تعلم HTML</a>
+<a class="w3-bar-item w3-button" href="#">تعلم W3.CSS</a>
+<a class="w3-bar-item w3-button" href="#">تعلم JavaScript</a>
+<a class="w3-bar-item w3-button" href="#">تعلم SQL</a>
+<a class="w3-bar-item w3-button" href="#">تعلم PHP</a>
+</div>
+<div id="nav02">
+<a class="w3-bar-item w3-button" href="tryw3css_templates_black.html" target="_blank"><img src="img_demo_black.png" style="width:100%;"/></a>
+<a class="w3-bar-item w3-button" href="tryw3css_examples_album.html" target="_blank"><img src="img_demo_summer.jpg" style="width:100%;"/></a>
+<a class="w3-bar-item w3-button" href="tryw3css_examples_blog.html" target="_blank"><img src="img_demo_blog.jpg" style="width:100%;"/></a>
+</div>
+<div id="nav03">
+<div class="w3-container w3-border-bottom">
+<h1 class="w3-text-theme">W3.CSS</h1>
+</div>
+<ul class="w3-ul w3-large">
+<li class="w3-padding-16">أصغر وأسرع</li>
+<li class="w3-padding-16">أسهل في الاستخدام</li>
+<li class="w3-padding-16">أسهل للتعلم</li>
+<li class="w3-padding-16">CSS فقط</li>
+<li class="w3-padding-16">يسرع التطبيقات</li>
+<li class="w3-padding-16">CSS المساواة للجميع</li>
+<li class="w3-padding-16">الكمبيوتر المحمول الكمبيوتر اللوحي المحمول</li>
+</ul>
+</div>
+</div>
+<div class="w3-overlay w3-hide-large" id="myOverlay" onclick="w3_close()" style="cursor:pointer"></div>
+<div class="w3-main" style="margin-left:300px;">
+<div class="w3-top w3-theme w3-large w3-hide-large">
+<i class="fa fa-bars w3-button w3-teal w3-xlarge" onclick="w3_open()"></i>
+</div>
+<header class="w3-container w3-theme w3-padding-64 w3-center">
+<h1 class="w3-xxxlarge w3-padding-16">W3Schools.com (العربية)</h1>
+</header>
+<div class="w3-container w3-padding-large w3-section w3-light-grey">
+<h1 class="w3-jumbo">CSS</h1>
+<p class="w3-xlarge">لغة تصميم صفحات الويب</p>
+<a class="w3-button w3-theme w3-hover-white" href="../css/default.html">تعلم CSS</a>
+<a class="w3-button w3-theme w3-hover-white" href="../cssref/index.html">CSS المرجع</a>
+<p class="w3-large">
+</p><p></p><div class="w3-code cssHigh notranslate">
+  الجسم<br/>
+      الخلفية-اللون: d0e4fe;<br/>}<br/>H1<br/>
+      اللون: برتقالي.<br/>
+      النص محاذاة: مركز؛<br/>}<br/>ع<br/>
+      font-family: "تايمز نيو رومان";<br/>
+      حجم الخط: 20px.<br/>}
+  </div>
+<a class="w3-button w3-theme w3-hover-white" href="../css/tryit438d.html?filename=trycss_default" target="_blank">جربها بنفسك</a>
+</div>
+<div class="w3-container w3-padding-large w3-section w3-light-grey">
+<h1 class="w3-jumbo">JavaScript</h1>
+<p class="w3-xlarge">لغة برمجة صفحات الويب</p>
+<a class="w3-button w3-theme w3-hover-white" href="../js/default.html">تعلم JS</a>
+<a class="w3-button w3-theme w3-hover-white" href="../jsref/default.html">JS المرجع</a>
+<p></p><div class="w3-code jsHigh notranslate">
+   // انقر فوق الزر لتغيير لون هذه الفقرة<br/><br/>الدالة myFunction ()<br/>
+      فار س؛<br/>
+      document.getElementById("demo")؛<br/>
+      x.style.fontSize  "25px"; <br/>
+      x.style.color  "أحمر"; <br/>}
+  </div>
+<a class="w3-button w3-theme w3-hover-white" href="../js/tryit8004.html?filename=tryjs_default" target="_blank">جربها بنفسك</a>
+</div>
+<footer class="w3-container w3-padding-large w3-light-grey w3-justify w3-opacity">
+<p><nav>
+<a href="../forum/index.html" target="_blank">منتدى المنتدى</a> |
+  <a href="../about/default.html" target="_top">حول</a>
+</nav></p>
+</footer>
+</div>
+<script>
+function w3_open() {
+  document.getElementById("mySidebar").style.display = "block";
+  document.getElementById("myOverlay").style.display = "block";
+}
+
+function w3_close() {
+  document.getElementById("mySidebar").style.display = "none";
+  document.getElementById("myOverlay").style.display = "none";
+}
+
+openNav("nav01");
+function openNav(id) {
+  document.getElementById("nav01").style.display = "none";
+  document.getElementById("nav02").style.display = "none";
+  document.getElementById("nav03").style.display = "none";
+  document.getElementById(id).style.display = "block";
+}
+</script>
+<script src="../lib/w3codecolor.js"></script>
+<script>
+w3CodeColor();
+</script>
+</body>
+<!-- Mirrored from www.w3schools.com/w3css/tryw3css_examples_home2.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 11:25:42 GMT -->
+</html> 

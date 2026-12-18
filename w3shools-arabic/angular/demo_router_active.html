@@ -1,0 +1,25 @@
+<html dir="rtl" lang="ar"><body><h3>روابط نشطة (routerLinkActive)</h3>
+<nav>
+<a class="active" href="#" id="home">منزل</a>
+<a href="#" id="about">حول</a>
+</nav>
+<hr/>
+<p>هذا المقتطف يبين كيف يمكن أن يكون على غرار الروابط النشطة. انقر على الروابط لتبديل الفئة النشطة.</p>
+<style>
+  nav a { text-decoration:none; padding:2px 6px; border-radius:4px; }
+  nav a.active { color:#fff; background:#10b981; }
+  </style>
+<script>
+  (function(){
+    var home = document.getElementById('home');
+    var about = document.getElementById('about');
+    function set(route){
+      home.classList.toggle('active', route==='home');
+      about.classList.toggle('active', route==='about');
+    }
+    home.addEventListener('click', function(e){ e.preventDefault(); set('home'); });
+    about.addEventListener('click', function(e){ e.preventDefault(); set('about'); });
+    set('home');
+  })();
+  </script>
+</body></html>

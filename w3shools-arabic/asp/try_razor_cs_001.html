@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<!-- Mirrored from www.w3schools.com/asp/try_razor_cs_001.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:34 GMT -->
+<head>
+<meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
+<link href="../oldtryitfiles/showrazor.html" rel="stylesheet"/>
+</head>
+<body>
+&lt;html&gt;<br/>
+&lt;body&gt;<br/>
+&lt;!-- Single statement block --&gt;<br/>
+<span class="marked">@{ var myMessage =    "Hello World"; }</span><br/><br/>
+&lt;!-- Inline expression or variable --&gt;<br/>
+&lt;p&gt;The value of myMessage is: <span class="marked">@myMessage</span>&lt;/p&gt; <br/><br/>
+&lt;!--    Multi-statement block --&gt;<br/>
+<span class="marked">@{<br/>
+var greeting = "Welcome to our site!";<br/>
+var weekDay = DateTime.Now.DayOfWeek;<br/>
+var greetingMessage = greeting + " Here in Huston it is: " + weekDay;<br/>
+}<br/><br/></span>&lt;p&gt;The greeting is: <span class="marked">@greetingMessage</span>&lt;/p&gt;<br/>
+&lt;/body&gt;<br/>
+&lt;/html&gt;
+</body>
+<!-- Mirrored from www.w3schools.com/asp/try_razor_cs_001.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:34 GMT -->
+</html>

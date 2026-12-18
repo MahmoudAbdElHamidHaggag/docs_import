@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head><title>قالب تحليلات W3.CSS</title>
+<!-- Mirrored from www.w3schools.com/w3css/tryw3css_templates_analytics.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 00:36:04 GMT -->
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="6/w3.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css?family=Raleway" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet"/>
+<style>
+html,body,h1,h2,h3,h4,h5 {font-family:"Raleway",sans-serif}
+</style>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head><body class="w3-light-grey">
+<!-- Top Container -->
+<div class="w3-flex w3-top w3-black w3-large" style="z-index:4">
+<button class="w3-button w3-hide-large w3-hover-none w3-hover-text-light-grey" onclick="w3_open()">
+<i class="fa fa-bars"></i> القائمة
+  </button>
+<span class="w3-padding" style="margin-left:auto">الشعار</span>
+</div>
+<!-- Sidebar -->
+<nav class="w3-sidebar w3-collapse w3-white w3-animate-left" id="mySidebar" style="z-index:3;width:300px">
+<br/>
+<div class="w3-container w3-flex" style="align-items:center">
+<img alt="Mike" class="w3-circle w3-margin-right" src="../w3images/avatar2.png" style="width:46px"/>
+<div>
+<span>مرحبا بكم، <b>مايك</b></span><br/>
+<a class="w3-button" href="#">
+<i class="fa fa-envelope"></i>
+</a>
+<a class="w3-button" href="#">
+<i class="fa fa-user"></i>
+</a>
+<a class="w3-button" href="#">
+<i class="fa fa-cog"></i>
+</a>
+</div>
+</div>
+<hr/>
+<div class="w3-container">
+<h5>لوحة المعلومات</h5>
+</div>
+<div class="w3-bar-block">
+<a class="w3-bar-item w3-button w3-padding-16 w3-hide-large w3-dark-grey w3-hover-black" href="#" onclick="w3_close()">
+<i class="fa fa-remove fa-fw"></i> إغلاق القائمة
+    </a>
+<a class="w3-bar-item w3-button w3-padding w3-blue" href="#">
+<i class="fa fa-users fa-fw"></i> استعراض عام
+    </a>
+<a class="w3-bar-item w3-button w3-padding" href="#">
+<i class="fa fa-eye fa-fw"></i> المشاهدات
+    </a>
+<a class="w3-bar-item w3-button w3-padding" href="#">
+<i class="fa fa-users fa-fw"></i> حركة المرور
+    </a>
+<a class="w3-bar-item w3-button w3-padding" href="#">
+<i class="fa fa-bullseye fa-fw"></i> جيو
+    </a>
+<a class="w3-bar-item w3-button w3-padding" href="#">
+<i class="fa fa-diamond fa-fw"></i> أوامر
+    </a>
+<a class="w3-bar-item w3-button w3-padding" href="#">
+<i class="fa fa-bell fa-fw"></i> اخبار
+    </a>
+<a class="w3-bar-item w3-button w3-padding" href="#">
+<i class="fa fa-bank fa-fw"></i> عام
+    </a>
+<a class="w3-bar-item w3-button w3-padding" href="#">
+<i class="fa fa-history fa-fw"></i> التاريخ
+    </a>
+<a class="w3-bar-item w3-button w3-padding" href="#">
+<i class="fa fa-cog fa-fw"></i> إعدادات
+    </a>
+<br/><br/>
+</div>
+</nav>
+<!-- Overlay -->
+<div class="w3-overlay w3-hide-large w3-animate-opacity" id="myOverlay" onclick="w3_close()" style="cursor:pointer" title="Close side menu"></div>
+<!-- Page Content -->
+<main class="w3-main" style="margin-left:300px;margin-top:43px">
+<!-- Header -->
+<header class="w3-container" style="padding-top:22px">
+<h5><b><i class="fa fa-dashboard"></i> لوحة التحكم الخاصة بي</b></h5>
+</header>
+<!-- Dashboard Cards -->
+<div class="w3-grid w3-padding" style="grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px">
+<div class="w3-container w3-red w3-padding-16">
+<div class="w3-flex" style="justify-content:space-between;align-items:center">
+<i class="fa fa-comment w3-xxxlarge"></i>
+<h3>52</h3>
+</div>
+<h4>رسائلنا</h4>
+</div>
+<div class="w3-container w3-blue w3-padding-16">
+<div class="w3-flex" style="justify-content:space-between;align-items:center">
+<i class="fa fa-eye w3-xxxlarge"></i>
+<h3>99</h3>
+</div>
+<h4>المشاهدات</h4>
+</div>
+<div class="w3-container w3-teal w3-padding-16">
+<div class="w3-flex" style="justify-content:space-between;align-items:center">
+<i class="fa fa-share-alt w3-xxxlarge"></i>
+<h3>23</h3>
+</div>
+<h4>الأسهم.</h4>
+</div>
+<div class="w3-container w3-orange w3-text-white w3-padding-16">
+<div class="w3-flex" style="justify-content:space-between;align-items:center">
+<i class="fa fa-users w3-xxxlarge"></i>
+<h3>50</h3>
+</div>
+<h4>المستخدمون</h4>
+</div>
+</div>
+<!-- Regions and Feeds -->
+<div class="w3-panel">
+<div class="w3-grid" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px">
+<div>
+<h5>المناطق والمناطق</h5>
+<img alt="Regional map" src="../w3images/region.jpg" style="width:100%"/>
+</div>
+<div>
+<h5>التلقيمات</h5>
+<table class="w3-table w3-striped w3-white">
+<tr>
+<td><i class="fa fa-user w3-text-blue w3-large"></i></td>
+<td>سجل جديد، أكثر من 90 وجهات النظر.</td>
+<td><i>10 دقائق</i></td>
+</tr>
+<tr>
+<td><i class="fa fa-bell w3-text-red w3-large"></i></td>
+<td>خطأ قاعدة بيانات.</td>
+<td><i>15 دقيقة</i></td>
+</tr>
+<tr>
+<td><i class="fa fa-users w3-text-yellow w3-large"></i></td>
+<td>سجل جديد، أكثر من 40 مستخدما.</td>
+<td><i>17 دقيقة</i></td>
+</tr>
+<tr>
+<td><i class="fa fa-comment w3-text-red w3-large"></i></td>
+<td>تعليقات جديدة.</td>
+<td><i>25 دقيقة</i></td>
+</tr>
+<tr>
+<td><i class="fa fa-bookmark w3-text-blue w3-large"></i></td>
+<td>التحقق من المعاملات.</td>
+<td><i>28 دقيقة</i></td>
+</tr>
+<tr>
+<td><i class="fa fa-laptop w3-text-red w3-large"></i></td>
+<td>وحدة المعالجة المركزية الزائد.</td>
+<td><i>35 دقيقة</i></td>
+</tr>
+<tr>
+<td><i class="fa fa-share-alt w3-text-green w3-large"></i></td>
+<td>أسهم جديدة.</td>
+<td><i>39 دقيقة</i></td>
+</tr>
+</table>
+</div>
+</div>
+</div>
+<hr/>
+<!-- General Stats -->
+<div class="w3-container">
+<h5>إحصائيات عامة</h5>
+<p>الزوار الجدد</p>
+<div class="w3-grey">
+<div class="w3-container w3-center w3-padding w3-green" style="width:25%">+25%</div>
+</div>
+<p>مستخدمون جدد</p>
+<div class="w3-grey">
+<div class="w3-container w3-center w3-padding w3-orange" style="width:50%">50%</div>
+</div>
+<p>معدل الارتداد</p>
+<div class="w3-grey">
+<div class="w3-container w3-center w3-padding w3-red" style="width:75%">75%</div>
+</div>
+</div>
+<hr/>
+<!-- Countries -->
+<div class="w3-container">
+<h5>البلدان</h5>
+<table class="w3-table w3-striped w3-bordered w3-border w3-hoverable w3-white">
+<tr><td>الولايات المتحدة</td><td>65%</td></tr>
+<tr><td>المملكة المتحدة</td><td>15.7%</td></tr>
+<tr><td>روسيا</td><td>5.6%</td></tr>
+<tr><td>إسبانيا</td><td>2.1%</td></tr>
+<tr><td>الهند</td><td>1.9%</td></tr>
+<tr><td>فرنسا</td><td>1.5%</td></tr>
+</table>
+<br/>
+<button class="w3-button w3-dark-grey">
+    المزيد من البلدان <i class="fa fa-arrow-right"></i>
+</button>
+</div>
+<hr/>
+<!-- Recent Users -->
+<div class="w3-container">
+<h5>المستخدمين الجدد</h5>
+<ul class="w3-ul w3-card-4 w3-white">
+<li class="w3-padding-16">
+<img alt="Mike" class="w3-left w3-circle w3-margin-right" src="../w3images/avatar2.png" style="width:35px"/>
+<span class="w3-xlarge">مايك</span><br/>
+</li>
+<li class="w3-padding-16">
+<img alt="Jill" class="w3-left w3-circle w3-margin-right" src="../w3images/avatar5.png" style="width:35px"/>
+<span class="w3-xlarge">جيل</span><br/>
+</li>
+<li class="w3-padding-16">
+<img alt="Jane" class="w3-left w3-circle w3-margin-right" src="../w3images/avatar6.png" style="width:35px"/>
+<span class="w3-xlarge">جين</span><br/>
+</li>
+</ul>
+</div>
+<hr/>
+<!-- Recent Comments -->
+<div class="w3-container">
+<h5>التعليقات الأخيرة</h5>
+<div class="w3-grid" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;align-items:start">
+<div class="w3-flex">
+<img alt="John" class="w3-circle w3-margin-right" src="../w3images/avatar3.png" style="width:96px;height:96px"/>
+<div>
+<h4>يوحنا <span class="w3-opacity w3-medium">سبتمبر 29, 2014, 9:12 م</span></h4>
+<p>الحفاظ على العمل العظيم! أنا أهتف لك!! Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididont ut labore et dolore magna aliqua.</p>
+</div>
+</div>
+<div class="w3-flex">
+<img alt="Bo" class="w3-circle w3-margin-right" src="../w3images/avatar1.png" style="width:96px;height:96px"/>
+<div>
+<h4>بو <span class="w3-opacity w3-medium">سبتمبر 28, 2014, 10:15 م</span></h4>
+<p>(سيد دو إيوسمود تيمبور إنسيدونت أوت لابور إيت دولور ماجنا أليكوا).</p>
+</div>
+</div>
+</div>
+</div>
+<br/>
+<!-- Footer Links -->
+<div class="w3-grid w3-dark-grey w3-padding-32" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr))">
+<div class="w3-container">
+<h5 class="w3-bottombar w3-border-green">الديموغرافية</h5>
+<p>اللغة</p>
+<p>البلد</p>
+<p>المدينة</p>
+</div>
+<div class="w3-container">
+<h5 class="w3-bottombar w3-border-red">النظام</h5>
+<p>المتصفح</p>
+<p>نظام التشغيل</p>
+<p>المزيد</p>
+</div>
+<div class="w3-container">
+<h5 class="w3-bottombar w3-border-orange">الهدف</h5>
+<p>المستخدمون</p>
+<p>نشط</p>
+<p>جيو</p>
+<p>مصالحه</p>
+</div>
+</div>
+<!-- Footer -->
+<footer class="w3-container w3-padding-16 w3-light-grey">
+<h4>فوتر</h4>
+<p>مدعوم من <a href="default.html" target="_blank">w3.css, المملكة المتحدة</a>
+</p>
+</footer>
+</main>
+<script>
+const sidebar = document.getElementById("mySidebar");
+const overlay = document.getElementById("myOverlay");
+
+function w3_open() {
+  sidebar.style.display = "block";
+  overlay.style.display = "block";
+}
+
+function w3_close() {
+  sidebar.style.display = "none";
+  overlay.style.display = "none";
+}
+</script>
+</body>
+<!-- Mirrored from www.w3schools.com/w3css/tryw3css_templates_analytics.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 00:36:06 GMT -->
+</html>

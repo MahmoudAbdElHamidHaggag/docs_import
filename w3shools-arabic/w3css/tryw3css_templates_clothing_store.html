@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head><title>W3.CSS قالب متجر الملابس</title>
+<!-- Mirrored from www.w3schools.com/w3css/tryw3css_templates_clothing_store.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 00:34:59 GMT -->
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="6/w3.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css?family=Roboto" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css?family=Montserrat" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet"/>
+<style>
+.w3-sidebar a {
+  font-family:"Roboto",sans-serif
+}
+
+body,h1,h2,h3,h4,h5,h6,.w3-wide {
+  font-family:"Montserrat",sans-serif
+}
+</style>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head><body class="w3-content" style="max-width:1200px">
+<!-- Sidebar -->
+<nav class="w3-sidebar w3-bar-block w3-white w3-collapse w3-top" id="mySidebar" style="z-index:3;width:250px">
+<div class="w3-container w3-display-container w3-padding-16">
+<button class="w3-button w3-hide-large w3-display-topright" onclick="w3_close()">
+×
+</button>
+<h3 class="w3-wide"><b>شعار LOGO</b></h3>
+</div>
+<div class="w3-padding-64 w3-large w3-text-grey" style="font-weight:bold">
+<a class="w3-bar-item w3-button" href="#">القمصان</a>
+<a class="w3-bar-item w3-button" href="#">فساتين</a>
+<a class="w3-button w3-block w3-white w3-left-align" href="javascript:void(0)" id="myBtn" onclick="myAccFunc()">
+جينز <i class="fa fa-caret-down"></i>
+</a>
+<div class="w3-bar-block w3-hide w3-padding-large w3-medium" id="demoAcc">
+<a class="w3-bar-item w3-button w3-light-grey" href="#">
+<i class="fa fa-caret-right w3-margin-right"></i>
+  نحيف
+  </a>
+<a class="w3-bar-item w3-button" href="#">استرخاء</a>
+<a class="w3-bar-item w3-button" href="#">بوتكوت</a>
+<a class="w3-bar-item w3-button" href="#">مستقيم مستقيم</a>
+</div>
+<a class="w3-bar-item w3-button" href="#">جاكيتات</a>
+<a class="w3-bar-item w3-button" href="#">ملابس رياضية</a>
+<a class="w3-bar-item w3-button" href="#">البلوزرات</a>
+<a class="w3-bar-item w3-button" href="#">أحذية</a>
+</div>
+<a class="w3-bar-item w3-button w3-padding" href="#footer">
+الاتصال </a>
+<a class="w3-bar-item w3-button w3-padding" href="javascript:void(0)" onclick="document.getElementById('newsletter').style.display='block'">
+النشرة الإخبارية </a>
+<a class="w3-bar-item w3-button w3-padding" href="#footer">
+الاشتراك </a>
+</nav>
+<!-- Top Menu on Small Screens -->
+<header class="w3-flex w3-top w3-hide-large w3-black w3-xlarge" style="align-items:center">
+<div class="w3-padding-24 w3-wide">
+  شعار LOGO
+  </div>
+<button class="w3-button w3-padding-24" onclick="w3_open()" style="margin-left:auto"> <i class="fa fa-bars"></i> </button>
+</header>
+<!-- Overlay -->
+<div class="w3-overlay w3-hide-large" id="myOverlay" onclick="w3_close()" style="cursor:pointer" title="Close side menu">
+</div>
+<!-- Page Content -->
+<main class="w3-main" style="margin-left:250px">
+<!-- Push content down on small screens -->
+<div class="w3-hide-large" style="margin-top:83px"></div>
+<!-- Page Header -->
+<header class="w3-flex w3-container w3-xlarge" style="align-items:center">
+<p>جينز</p>
+<p style="margin-left:auto">
+<i class="fa fa-shopping-cart w3-margin-right"></i>
+<i class="fa fa-search"></i>
+</p>
+</header>
+<!-- Hero -->
+<div class="w3-display-container w3-container">
+<img alt="Jeans" src="../w3images/jeans.jpg" style="width:100%"/>
+<div class="w3-display-topleft w3-text-white" style="padding:24px 48px">
+<h1 class="w3-jumbo w3-hide-small">
+الوافدون الجدد
+</h1>
+<h1 class="w3-hide-large w3-hide-medium">
+الوافدون الجدد
+</h1>
+<h1 class="w3-hide-small">
+جمع 2016 2016
+</h1>
+<p>
+<a class="w3-button w3-black w3-padding-large w3-large" href="#jeans">
+تسوق الآن
+</a>
+</p>
+</div>
+</div>
+<div class="w3-container w3-text-grey" id="jeans">
+<p>8 قطعة</p>
+</div>
+<!-- Product Grid -->
+<section class="w3-grid w3-grayscale w3-padding" style="grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px">
+<article>
+<img alt="Ripped Skinny Jeans" src="../w3images/jeans1.jpg" style="width:100%"/>
+<p>
+ممزق نحيف جينز <br/> <b>$24.99</b>
+</p>
+</article>
+<article>
+<img alt="Mega Ripped Jeans" src="../w3images/jeans2.jpg" style="width:100%"/>
+<p>
+ميجا ممزق جينز<br/> <b>$19.99</b>
+</p>
+</article>
+<article>
+<div class="w3-display-container">
+<img alt="Mega Ripped Jeans" src="../w3images/jeans2.jpg" style="width:100%"/>
+<span class="w3-tag w3-display-topleft">
+  جديد
+  </span>
+<div class="w3-display-middle w3-display-hover">
+<button class="w3-button w3-black">
+    اشتر الآن
+    <i class="fa fa-shopping-cart"></i>
+</button>
+</div>
+</div>
+<p>
+ميجا ممزق جينز<br/> <b>$19.99</b>
+</p>
+</article>
+<article>
+<img alt="Washed Skinny Jeans" src="../w3images/jeans3.jpg" style="width:100%"/>
+<p>
+مغسلة نحيف جينز<br/> <b>$20.50</b>
+</p>
+</article>
+<article>
+<img alt="Washed Skinny Jeans" src="../w3images/jeans3.jpg" style="width:100%"/>
+<p>
+مغسلة نحيف جينز<br/> <b>$20.50</b>
+</p>
+</article>
+<article>
+<div class="w3-display-container">
+<img alt="Vintage Skinny Jeans" src="../w3images/jeans4.jpg" style="width:100%"/>
+<span class="w3-tag w3-display-topleft">
+  بيع
+  </span>
+<div class="w3-display-middle w3-display-hover">
+<button class="w3-button w3-black">
+    اشتر الآن
+    <i class="fa fa-shopping-cart"></i>
+</button>
+</div>
+</div>
+<p>
+خمر نحيف جينز<br/> <b class="w3-text-red">$14.99</b>
+</p>
+</article>
+<article>
+<img alt="Vintage Skinny Jeans" src="../w3images/jeans4.jpg" style="width:100%"/>
+<p>
+خمر نحيف جينز<br/> <b>$14.99</b>
+</p>
+</article>
+<article>
+<img alt="Ripped Skinny Jeans" src="../w3images/jeans1.jpg" style="width:100%"/>
+<p>
+ممزق نحيف جينز <br/> <b>$24.99</b>
+</p>
+</article>
+</section>
+<!-- Subscribe -->
+<section class="w3-container w3-black w3-padding-32">
+<h1>الاشتراك</h1>
+<p>للحصول على عروض خاصة ومعاملة VIP:</p>
+<p>
+<input class="w3-input w3-border" placeholder="أدخل البريد الإلكتروني" type="email"/>
+</p>
+<button class="w3-button w3-red w3-margin-bottom" type="button">
+الاشتراك </button>
+</section>
+<!-- Footer -->
+<footer class="w3-grid w3-padding-64 w3-light-grey w3-small w3-center" id="footer" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:32px">
+<!-- Contact -->
+<div>
+<h4>الاتصال</h4>
+<p>-هل لديك أسئلة؟</p>
+<form action="https://www.w3schools.com/action_page.php" target="_blank">
+<p>
+<input class="w3-input w3-border" name="Name" placeholder="الاسم" required="" type="text"/>
+</p>
+<p>
+<input class="w3-input w3-border" name="Email" placeholder="البريد الإلكتروني" required="" type="email"/>
+</p>
+<p>
+<input class="w3-input w3-border" name="Subject" placeholder="الموضوع" required="" type="text"/>
+</p>
+<p>
+<input class="w3-input w3-border" name="Message" placeholder="الرسالة" required="" type="text"/>
+</p>
+<button class="w3-button w3-block w3-black" type="submit">
+ارسال </button>
+</form>
+</div>
+<!-- About -->
+<div>
+<h4>حول</h4>
+<p><a href="#">من نحن</a></p>
+<p><a href="#">نحن نوظف</a></p>
+<p><a href="#">الدعم الفني</a></p>
+<p><a href="#">البحث عن متجر</a></p>
+<p><a href="#">شحنة</a></p>
+<p><a href="#">الدفع</a></p>
+<p><a href="#">بطاقة هدية</a></p>
+<p><a href="#">العودة</a></p>
+<p><a href="#">مساعدة</a></p>
+</div>
+<!-- Store -->
+<div class="w3-justify">
+<h4>المتجر</h4>
+<p>
+<i class="fa fa-fw fa-map-marker"></i> اسم الشركة
+</p>
+<p>
+<i class="fa fa-fw fa-phone"></i>
+0044123123
+</p>
+<p>
+<i class="fa fa-fw fa-envelope"></i> exmail.com السابق
+</p>
+<h4>نحن نقبل</h4>
+<p>
+<i class="fa fa-fw fa-cc-amex"></i> أميكس
+</p>
+<p>
+<i class="fa fa-fw fa-credit-card"></i> بطاقة الائتمان
+</p>
+<p class="w3-large">
+<i class="fa fa-facebook-official w3-hover-opacity"></i>
+<i class="fa fa-instagram w3-hover-opacity"></i>
+<i class="fa fa-snapchat w3-hover-opacity"></i>
+<i class="fa fa-pinterest-p w3-hover-opacity"></i>
+<i class="fa fa-twitter w3-hover-opacity"></i>
+<i class="fa fa-linkedin w3-hover-opacity"></i>
+</p>
+</div>
+</footer>
+<div class="w3-black w3-center w3-padding-24">
+
+مدعوم من <a class="w3-hover-opacity" href="default.html" target="_blank" title="W3.CSS">
+w3.css, المملكة المتحدة </a>
+</div>
+</main>
+<!-- Newsletter Modal -->
+<div class="w3-modal" id="newsletter">
+<div class="w3-modal-content w3-animate-zoom" style="padding:32px">
+<div class="w3-container w3-white w3-center">
+<button class="w3-button w3-xxlarge w3-right" onclick="document.getElementById('newsletter').style.display='none'">
+� </button>
+<h2 class="w3-wide">النشرة الاخبارية</h2>
+<p>
+انضم إلى قائمتنا البريدية لتلقي التحديثات على الوافدين الجدد والعروض الخاصة.
+</p>
+<p>
+<input class="w3-input w3-border" placeholder="أدخل البريد الإلكتروني" type="email"/>
+</p>
+<button class="w3-button w3-padding-large w3-red w3-margin-bottom" onclick="document.getElementById('newsletter').style.display='none'" type="button">
+الاشتراك </button>
+</div>
+</div>
+</div>
+<script>
+// Accordion
+function myAccFunc() {
+  var x = document.getElementById("demoAcc");
+
+  if (x.className.indexOf("w3-show") == -1) {
+    x.className += " w3-show";
+  } else {
+    x.className = x.className.replace(" w3-show","");
+  }
+}
+
+// Open Jeans accordion on page load
+document.getElementById("myBtn").click();
+
+// Open sidebar
+function w3_open() {
+  document.getElementById("mySidebar").style.display = "block";
+  document.getElementById("myOverlay").style.display = "block";
+}
+
+// Close sidebar
+function w3_close() {
+  document.getElementById("mySidebar").style.display = "none";
+  document.getElementById("myOverlay").style.display = "none";
+}
+</script>
+</body>
+<!-- Mirrored from www.w3schools.com/w3css/tryw3css_templates_clothing_store.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 00:35:03 GMT -->
+</html>

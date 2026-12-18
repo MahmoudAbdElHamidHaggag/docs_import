@@ -1,0 +1,2225 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<!-- Mirrored from www.w3schools.com/tags/canvas_clip.asp by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 11:39:48 GMT -->
+<head>
+<title>HTML قماش كليب () طريقة</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<script data-cfasync="false" data-no-optimize="1" data-wpmeteor-nooptimize="true" nowprocket="">window.FAST_CMP_OPTIONS={domainUid:"849c868d-5fd6-58f9-8963-b1468ae3b279",countryCode:"NO",jurisdiction:"tcfeuv2",customOpener: true,policyUrl:"https://www.w3schools.com/about/about_privacy.asp",displaySynchronous:!1,publisherName:"W3Schools",publisherLogo:function(r){return r.createElement("img",{src:"https://www.w3schools.com/images/w3schools_logo_500_04AA6D.webp",height:"40"})},bootstrap:{excludedIABVendors:[],excludedGoogleVendors:[]},custom:{vendors:[]},},function(){var o={484:function(r){window.FAST_CMP_T0=Date.now(),window.FAST_CMP_QUEUE={},window.FAST_CMP_QUEUE_ID=0,r.exports={name:"light",handler:function(){var r=Array.prototype.slice.call(arguments);if(!r.length)return Object.values(window.FAST_CMP_QUEUE);"ping"===r[0]?"function"==typeof r[2]&&r[2]({cmpLoaded:!1,cmpStatus:"stub",apiVersion:"2.0",cmpId:parseInt("388",10)}):window.FAST_CMP_QUEUE[window.FAST_CMP_QUEUE_ID++]=r}}}},n={};function e(r){return(e="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(r){return typeof r}:function(r){return r&&"function"==typeof Symbol&&r.constructor===Symbol&&r!==Symbol.prototype?"symbol":typeof r})(r)}var r,a=function r(e){var a=n[e];if(void 0!==a)return a.exports;var t=n[e]={exports:{}};return o[e](t,t.exports,r),t.exports}(484),i="__tcfapiLocator",c=window,t=c;for(;t;){try{if(t.frames[i]){r=t;break}}catch(o){}if(t===c.top)break;t=t.parent}if("custom"!==c.FAST_CMP_HANDLER)for(var s in r?(c.__tcfapi=a.handler,c.FAST_CMP_HANDLER=a.name):(function r(){var e=c.document,a=!!c.frames[i];if(!a)if(e.body){var t=e.createElement("iframe");t.style.cssText="display:none",t.name=i,e.body.appendChild(t)}else setTimeout(r,5);return!a}(),c.__tcfapi=a.handler,c.FAST_CMP_HANDLER=a.name,c.addEventListener("message",function(t){var o="string"==typeof t.data,r={};if(o)try{r=JSON.parse(t.data)}catch(t){}else r=t.data;var n="object"===e(r)?r.__tcfapiCall:null;n&&window.__tcfapi(n.command,n.version,function(r,e){var a={__tcfapiReturn:{returnValue:r,success:e,callId:n.callId}};t&&t.source&&t.source.postMessage&&t.source.postMessage(o?JSON.stringify(a):a,"*")},n.parameter)},!1)),window.FAST_CMP_QUEUE||{})c.__tcfapi.apply(null,window.FAST_CMP_QUEUE[s])}()</script>
+<script async="" charset="UTF-8" data-cfasync="false" data-no-optimize="1" data-wpmeteor-nooptimize="true" nowprocket="" src="https://static.fastcmp.com/fast-cmp-stub.js"></script>
+<script src="../lib/uic6421.js?v=1.0.12"></script>
+<script data-cfasync="false" type="text/javascript">
+var subjectFolder = location.pathname;
+subjectFolder = subjectFolder.replace("../index.html", "");
+if (subjectFolder.startsWith("python/index.html") == true ) {
+  if (subjectFolder.includes("../numpy/index.html") == true ) {
+    subjectFolder = "numpy/index.html"
+  } else if (subjectFolder.includes("../pandas/index.html") == true ) {
+      subjectFolder = "pandas/index.html"
+  } else if (subjectFolder.includes("../scipy/index.html") == true ) {
+      subjectFolder = "scipy/index.html"
+  }
+}
+subjectFolder = subjectFolder.substr(0, subjectFolder.indexOf("../index.html"));
+</script>
+<script src="../lib/uic_prov.v1.5.6.js"></script>
+<script data-cfasync="false" type="text/javascript">
+uic_prov_pre("default","",subjectFolder);
+</script>
+<meta content="W3Schools.com (العربية)" name="title" property="og:title"/>
+<meta content="HTML, Python, CSS, SQL, JavaScript, How to, PHP, Java, C, C++, C#, jQuery, Bootstrap, Colors, W3.CSS, XML, MySQL, Icons, NodeJS, React, Graphics, Angular, R, AI, Git, Data Science, Code Game, Tutorials, Programming, Web Development, Training, Learning, Quiz, Exercises, Courses, Lessons, References, Examples, Learn to code, Source code, Demos, Tips, Website" name="Keywords"/>
+<meta content="Well organized and easy to understand Web building tutorials with lots of examples of how to use HTML, CSS, JavaScript, SQL, Python, PHP, Bootstrap, Java, XML and more." name="Description"/>
+<meta content="https://www.w3schools.com/images/w3schools_logo_436_2.png" property="og:image"/>
+<meta content="image/png" property="og:image:type"/>
+<meta content="436" property="og:image:width"/>
+<meta content="228" property="og:image:height"/>
+<meta content="W3Schools يقدم دروس مجانية على الانترنت, المراجع والتمارين في جميع اللغات الرئيسية على شبكة الإنترنت. تغطي الموضوعات شعبية مثل HTML, CSS, JavaScript, Python, SQL, جافا, وغيرها الكثير, الكثير." property="og:description"/>
+<meta content="https://www.w3schools.com/tags/canvas_clip.asp" property="og:url"/>
+<link href="canvas_clip.html" rel="canonical"/>
+<meta content="article" property="og:type"/>
+<meta content="W3Schools" property="og:site_name"/>
+<meta content="summary" name="twitter:card"/>
+<meta content="@w3schools" name="twitter:site"/>
+<meta content="W3Schools.com (العربية)" name="twitter:title"/>
+<meta content="W3Schools يقدم دروس مجانية على الانترنت, المراجع والتمارين في جميع اللغات الرئيسية على شبكة الإنترنت. تغطي الموضوعات شعبية مثل HTML, CSS, JavaScript, Python, SQL, جافا, وغيرها الكثير, الكثير." name="twitter:description"/>
+<meta content="https://www.w3schools.com/images/w3schools_logo_436_2.png" name="twitter:image"/>
+<meta content="app-id=6770531503" name="apple-itunes-app"/>
+<link href="../favicon.ico" rel="icon"/>
+<link href="../apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+<link href="../favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="../favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+<link crossorigin="use-credentials" href="../site.webmanifest" rel="manifest"/>
+<link color="#04aa6d" href="../safari-pinned-tab.svg" rel="mask-icon"/>
+<meta content="#00a300" name="msapplication-TileColor"/>
+<meta content="#ffffff" name="theme-color"/>
+<meta content="telephone=no" name="format-detection"/>
+<link as="font" crossorigin="" href="../lib/fonts/fontawesome8deb.woff2?14663396" rel="preload" type="font/woff2"/>
+<link as="font" crossorigin="" href="../lib/fonts/source-code-pro-v14-latin-regular.woff2" rel="preload" type="font/woff2"/>
+<link as="font" crossorigin="" href="../lib/fonts/source-sans-pro-v14-latin-700.woff2" rel="preload" type="font/woff2"/>
+<link as="font" crossorigin="" href="../lib/fonts/source-sans-pro-v14-latin-600.woff2" rel="preload" type="font/woff2"/>
+<link as="font" crossorigin="" href="../lib/fonts/W3HomeSSans-400.woff2" rel="preload" type="font/woff2"/>
+<link href="../lib/topnav/main.v1.0.157.css" rel="stylesheet"/>
+<link href="../lib/my-learning/main.v1.0.109.css" rel="stylesheet"/>
+<link href="../lib/pathfinder/main.v1.0.12.css" rel="stylesheet"/>
+<link href="../lib/w3css/w3css.v6.0.5.css" rel="stylesheet"/>
+<link href="../lib/w3schools/main.v1.0.8.css" rel="stylesheet"/>
+<link href="../plus/plans/main.v1.0.3.css" rel="stylesheet"/>
+<link href="../lib/sparteoc924.css?v=1.0.6" rel="stylesheet"/>
+<style>
+#nav_tutorials,#nav_references,#nav_certified,#nav_services,#nav_exercises {display:none;letter-spacing:0;position:absolute;width:100%;background-color:#282A35;color:white;padding-bottom:40px;z-index: 5 !important;font-family: 'Source Sans Pro Topnav', sans-serif !important;}
+</style>
+<!-- Google Tag Manager -->
+<script>
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KTCFC3S');
+</script>
+<!-- End Google Tag Manager -->
+<script data-cfasync="false" type="text/javascript">
+var stickyadstatus = "";
+function fix_stickyad() {
+  document.getElementById("stickypos").style.position = "sticky";
+  var elem = document.getElementById("stickyadcontainer");
+  if (!elem) {return false;}
+  if (document.getElementById("skyscraper")) {
+    var skyWidth = Number(w3_getStyleValue(document.getElementById("skyscraper"), "width").replace("px", ""));
+    if (isNaN(skyWidth) && document.getElementById("upperfeatureshowcaselink").parentElement) {
+      skyWidth = Number(w3_getStyleValue(document.getElementById("upperfeatureshowcaselink").parentElement, "width").replace("px", ""));
+    }
+  }
+  else {
+    var skyWidth = Number(w3_getStyleValue(document.getElementById("right"), "width").replace("px", ""));  
+  }
+  elem.style.width = skyWidth + "px";
+  if (window.innerWidth <= 992) {
+    elem.style.position = "";
+    elem.style.top = stickypos + "px";
+    return false;
+  }
+  var stickypos = document.getElementById("stickypos").offsetTop;
+  var docTop = window.pageYOffset || document.documentElement.scrollTop || document.body.scrollTop;
+  var adHeight = Number(w3_getStyleValue(elem, "height").replace("px", ""));
+  if (stickyadstatus == "") {
+    if ((stickypos - docTop) < 100) {
+      elem.style.position = "fixed";
+      elem.style.top = "100px";
+      stickyadstatus = "sticky";
+      document.getElementById("stickypos").style.position = "sticky";
+
+    }
+  } else {
+    if ((docTop + 100) - stickypos < 0) {  
+      elem.style.position = "";
+      elem.style.top = stickypos + "px";
+      stickyadstatus = "";
+      document.getElementById("stickypos").style.position = "static";
+    }
+  }
+  if (stickyadstatus == "sticky") {
+    if ((docTop + adHeight + 100) > document.getElementById("footer").offsetTop) {
+      elem.style.position = "absolute";
+      elem.style.top = (document.getElementById("footer").offsetTop - adHeight) + "px";
+      document.getElementById("stickypos").style.position = "static";
+    } else {
+        elem.style.position = "fixed";
+        elem.style.top = "100px";
+        stickyadstatus = "sticky";
+        document.getElementById("stickypos").style.position = "sticky";
+    }
+  }
+}
+function w3_getStyleValue(elmnt,style) {
+  if (window.getComputedStyle) {
+    return window.getComputedStyle(elmnt,null).getPropertyValue(style);
+  } else {
+    return elmnt.currentStyle[style];
+  }
+}
+</script>
+<script src="../lib/common-deps/main.v1.0.24.js"></script>
+<script src="../lib/user-session/main.v1.0.55.js"></script>
+<script src="../lib/topnav/main.v1.0.157.js"></script>
+<script src="../lib/my-learning/main.v1.0.109.js"></script>
+<link href="../browserref.css" rel="stylesheet" type="text/css"/>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe height="0" src="https://www.googletagmanager.com/ns.html?id=GTM-KTCFC3S" style="display:none;visibility:hidden" width="0"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<script>
+(
+function setThemeMode() {
+  var x = localStorage.getItem("preferredmode");
+  var y = localStorage.getItem("preferredpagemode");  
+  if (x == "dark") {
+    document.body.className += " darktheme";
+  }
+  if (y == "dark") {
+    document.body.className += " darkpagetheme";
+  }
+})();
+</script>
+<style>
+#subtopnav {
+  position:fixed;
+  background-color: #282A35;
+  color:#f1f1f1;
+  padding:0;
+  letter-spacing:1px;
+  font-family: 'Source Sans Pro Topnav', sans-serif;
+  font-size:0;
+  top:56px;
+  z-index:2;
+  width:100%;
+  white-space:nowrap;
+  overflow:auto;
+  scrollbar-width: none;
+  max-width:1750px;
+  margin:auto;
+  left:0;
+  right:0;
+}
+#subtopnav a{
+  display:inline-block;
+  width:auto;
+  margin:0!important;
+  padding:5px 15px 5px 15px !important;
+  font-size:15px!important;
+  text-decoration: none;  
+  line-height: 1.5;
+}
+#subtopnav a:hover,#subtopnav a:focus,#subtopnav a:active{
+  background-color:#000000 !important;
+  color:#ffffff !important;
+}
+#subtopnav a.active{
+  background-color: #ebedee!important;font-weight:bold;
+  color:#000!important;  
+}
+#btn_container_subtopnav {
+  position:fixed;
+  right:0;
+  top:56px;
+  font-size:0;
+  xxborder-left:10px solid rgba(40, 42, 53,0.5);
+  
+}
+#btn_container_subtopnav a{
+  line-height:1.3!important;
+  padding-top:7px!important;
+  padding-bottom:6px!important; 
+  font-size:15px;
+  background-color:#282A35;  
+}
+#scroll_left_btn {
+  cursor:pointer;
+  display:none;
+  position:fixed;
+  left:0;
+  top:56px;
+  font-size: 15px;
+  xborder-right: 10px solid rgba(40, 42, 53,0.5);
+  xbackground: red;
+  }
+#scroll_left_btn > span {
+  xbackground-color:#282A35;
+  background: linear-gradient(to right, #282A35 70%, transparent 100%);
+  display:block;
+  padding-top:5px;
+  padding-bottom:5px;  
+}
+#scroll_left_btn > span:hover {
+  background: linear-gradient(to right, #000 95%, transparent 100%);
+}
+#scroll_right_btn {
+  cursor:pointer;
+  float:left;
+  font-size:15px;
+  xxbackground-color:#282A35;
+  background: linear-gradient(to left, #282A35 70%, transparent 100%);
+  
+  padding-top:5px;
+  padding-bottom:5px;  
+}
+#scroll_right_btn:hover {
+  background: linear-gradient(to left, #000 95%, transparent 100%);
+}
+#menubtn_container {
+  position:fixed;
+  left:0;
+  top:56px;
+  xborder-right:10px solid rgba(40, 42, 53,0.5);
+  height:33px;
+  color:white;
+  font-size:15px;
+}
+#menubtn_container span {
+  background-color:#282A35;  
+}
+#darkmodemenu {
+  position:fixed!important;
+  right:0;!important;  
+}
+#subtopnav::-webkit-scrollbar {
+  display:none!important;
+}
+
+@media screen and (max-width: 992px){
+  #subtopnav a.subtopnav_firstitem {
+    margin-left:50px!important;
+  }
+}
+
+#google_translate_element a{
+  font-size:13px!important;
+
+  line-height: normal;
+}
+#google_translate_element a:hover{
+  background-color:#fff!important;  
+  color:#000!important;    
+}
+</style>
+<script>
+activate_subtopnav_scroll = 0;
+from_scrollpos = -1;
+start_scrollpos = -1;
+current_scrollpos = -1;
+goto_tut = 1;
+function startscrolling_subtopnav(event) {
+  event.preventDefault();
+  from_scrollpos = event.clientX;
+  start_scrollpos = event.clientX;
+  goto_tut = 1;
+  activate_subtopnav_scroll = 1;
+}
+function scrolling_subtopnav(event) {
+  current_scrollpos = event.clientX;
+  if (current_scrollpos == from_scrollpos) return false;
+  event.preventDefault();
+  if (event.buttons == 0) return false;
+  var scrollspeed;
+  if (activate_subtopnav_scroll == 1) {
+    if (Math.abs(current_scrollpos - start_scrollpos) > 5) goto_tut = 0;
+    scrollspeed = current_scrollpos - from_scrollpos;
+    scrollspeed = Math.abs(scrollspeed);
+    if (current_scrollpos < from_scrollpos) {
+     document.getElementById("scroll_left_btn").style.display = "block";     
+     document.getElementById("subtopnav").scrollLeft += scrollspeed;        
+    } else {
+      document.getElementById("subtopnav").scrollLeft -= scrollspeed;        
+    }
+    scrollbtn_visible();
+    from_scrollpos = current_scrollpos;
+  }
+}
+function endscrolling_subtopnav(event) {
+  event.preventDefault();
+  activate_subtopnav_scroll = 0;
+  from_scrollpos = -1;
+  current_scrollpos = -1;
+}
+function pellessii(event) {
+  if (goto_tut == 0) {
+    event.preventDefault();  
+    goto_tut = 1;
+    return false;
+  }
+}
+var scrollspeed = 1;
+var scrollinterval
+function scrollmenow(n) {
+  scrollinterval = window.setInterval(function() {
+    scrollspeed = scrollspeed * 1.1;
+    if (scrollspeed > 10) {scrollspeed = 10;}
+    if (n == 1) {
+      document.getElementById("subtopnav").scrollLeft += scrollspeed;  
+    } else {
+      document.getElementById("subtopnav").scrollLeft -= scrollspeed;  
+      
+    }
+    scrollbtn_visible();
+  }, 10);
+}
+
+var p_s_l = 0;
+var x_s_l = 0;
+function scrollbtn_visible() {
+  var c_s_l = document.getElementById("subtopnav").scrollLeft;
+  if (c_s_l < 1) {
+    document.getElementById("scroll_left_btn").style.display = "none";    
+  } else {
+    document.getElementById("scroll_left_btn").style.display = "block";    
+  }
+  if (c_s_l > 1 && c_s_l == p_s_l) {
+    x_s_l++;
+  } else {
+    x_s_l = 0;  
+  }
+  if (x_s_l > 3) {
+    document.getElementById("scroll_right_btn").style.display = "none";    
+  } else {
+    document.getElementById("scroll_right_btn").style.display = "block";  
+  }
+  p_s_l = document.getElementById("subtopnav").scrollLeft;
+}
+
+function stopscrollmenow() {
+  scrollspeed = 1;
+  window.clearInterval(scrollinterval);
+}
+
+window.addEventListener("load", scrollbtn_visible);
+
+function subtopnav_intoview() {
+  var a, b, c, d, i = 0;
+  a = document.getElementById("subtopnav");
+  if (!a || !a.getElementsByClassName) {return false;}
+  var x = a.getElementsByTagName("A");
+  b = document.location.pathname;
+  if (b.indexOf("../python/numpy/index.html") > -1 || b.indexOf("../python/pandas/index.html") > -1 || b.indexOf("../python/scipy/index.html") > -1) {
+    for (i = 0; i < x.length; i++) {
+      c = x[i].pathname;
+      if ((b.indexOf("../python/numpy/index.html") > -1 && c == "../python/numpy/default.html") || (b.indexOf("../python/pandas/index.html") > -1 && c == "../python/pandas/default.html") || (b.indexOf("../python/scipy/index.html") > -1 && c == "../python/scipy/index-2.html")) {
+        x[i].className += " active";
+        break;
+      }
+    }
+  } else {
+    for (i = 0; i < x.length; i++) {
+      c = x[i].pathname;
+      if (c.indexOf("void(0)") == -1 && b.substr(0, b.indexOf("../index.html",1)) ==  c.substr(0, c.indexOf("../index.html",1))) {
+        x[i].className += " active";
+        break;
+      }
+    }
+  }
+  d = a.getElementsByClassName("active");
+  if (d.length < 1) {return false;}  
+  while (!amIIntoView(a, d[0])) {
+    i++
+    if (i > 1000) {break;}
+    a.scrollLeft += 10;
+    //console.log(i);
+  }
+  //scrollbtn_visible();
+}
+
+function amIIntoView(x, y) {
+  var a = x.scrollLeft;
+  var width = Math.min(window.innerWidth, 1750);
+  var b = a + width - 20;
+  var ytop = y.offsetLeft;
+  var c = y.offsetWidth;
+  var d = 0;
+  if (document.getElementById("btn_container_subtopnav")) d = document.getElementById("btn_container_subtopnav").offsetWidth;
+  var ybottom = ytop + c + d + 20;
+  return ((ybottom <= b) && (ytop >= a));
+}
+
+</script>
+<style>
+.topnavcontainer {
+  background-color: #282A35;
+  width:100%;
+  max-width:1750px;
+  left:0;
+  right:0;
+  margin:auto;
+  height:33px;
+  top:56px;
+  position:fixed;
+  z-index:3;
+}
+#scroll_left_btn {
+    cursor: pointer;
+    display: none;
+    position: fixed;
+    left: auto;
+    top: auto;
+    font-size: 15px;
+}
+#scroll_right_btn {
+    cursor: pointer;
+    position: fixed;
+    right: 0;
+    font-size: 15px;
+    display:none;
+}
+.topnavbackground {
+  background-color:#282A35;
+  position:fixed;
+  width:100%;
+  height:33px;
+  top:56px;
+}
+body.darkpagetheme .topnavbackground, body.darkpagetheme .topnavcontainer, body.darkpagetheme #subtopnav  {
+  background-color:rgb(13,23,33)!important
+}
+
+body.darkpagetheme #scroll_right_btn {
+  background: linear-gradient(to left, rgb(13,23,33) 70%, transparent 100%)
+}
+body.darkpagetheme #scroll_left_btn > span {
+  background: linear-gradient(to right, rgb(13,23,33) 70%, transparent 100%)
+}
+</style>
+<div class="topnavbackground"></div>
+<div class="topnavcontainer">
+<div id="subtopnav" onclick="return pellessii(event)" onmousedown="startscrolling_subtopnav(event)" onmousemove="scrolling_subtopnav(event)" onmouseup="endscrolling_subtopnav(event)">
+<div class="w3-hide-medium w3-hide-small" id="scroll_left_btn">
+<span onmousedown="scrollmenow(-1)" onmouseout="stopscrollmenow()" onmouseup="stopscrollmenow()">   <span style="font-family:'Source Sans Pro',sans-serif;line-height:1">❮</span>     </span>
+</div>
+<div class="w3-hide-medium w3-hide-small" id="scroll_right_btn" style="display:none">
+<span onmousedown="scrollmenow(1)" onmouseout="stopscrollmenow()" onmouseup="stopscrollmenow()">     <span style="font-family:'Source Sans Pro',sans-serif;line-height:1">❯</span>   </span>
+</div>
+<div id="menubtn_container">
+<span>
+<a class="topnav-icons fa fa-menu w3-hide-large w3-left w3-bar-item w3-button ga-nav" href="javascript:void(0);" onclick="open_menu()" style="line-height:1.1;padding-top:8px!important;padding-bottom:8px!important;" title="Menu"></a>
+</span>
+</div>
+<a class="ga-nav subtopnav_firstitem" href="../html/default.html" title="HTML Tutorial">HTML</a>
+<a class="ga-nav" href="../css/default.html" title="CSS Tutorial">CSS</a>
+<a class="ga-nav" href="../js/default.html" title="JavaScript Tutorial">جافا سكريبت</a>
+<a class="ga-nav" href="../sql/default.html" title="SQL Tutorial">SQL</a>
+<a class="ga-nav" href="../python/default.html" title="Python Tutorial">فيثون</a>
+<a class="ga-nav" href="../java/default.html" title="Java Tutorial">جافا</a>
+<a class="ga-nav" href="../php/default.html" title="PHP Tutorial">PHP</a>
+<a class="ga-nav" href="../c/index.html" title="C Tutorial">جيم جيم</a>
+<a class="ga-nav" href="../cpp/default.html" title="C++ Tutorial">سي</a>
+<a class="ga-nav" href="../cs/index.html" title="C# Tutorial">سي</a>
+<a class="ga-nav" href="../aws/index.html" title="AWS Tutorial">أوس</a>
+<a class="ga-nav" href="../w3css/default.html" title="W3.CSS Tutorial">W3.CSS</a>
+<a class="ga-nav" href="../howto/default.html" title="How to">كيف يمكن</a>
+<a class="ga-nav" href="../bootstrap/bootstrap_ver.html" title="Bootstrap Tutorial">بوتستراب</a>
+<a class="ga-nav" href="../react/default.html" title="React Tutorial">رد الفعل</a>
+<a class="ga-nav" href="../mysql/default.html" title="MySQL Tutorial">مايسكل</a>
+<a class="ga-nav" href="../jquery/default.html" title="JQuery Tutorial">يقوري</a>
+<a class="ga-nav" href="../excel/index.html" title="Excel Tutorial">إكسيل</a>
+<a class="ga-nav" href="../xml/default.html" title="XML Tutorial">XML</a>
+<a class="ga-nav" href="../django/index.html" title="Django Tutorial">DJANGO منظمة</a>
+<a class="ga-nav" href="../python/numpy/default.html" title="NumPy Tutorial">نومبي NUMPY</a>
+<a class="ga-nav" href="../python/pandas/default.html" title="Pandas Tutorial">بانداس</a>
+<a class="ga-nav" href="../nodejs/default.html" title="Node.js Tutorial">نوديجس</a>
+<a class="ga-nav" href="../dsa/index.html" title="DSA Tutorial">بدل الإقامة اليومي</a>
+<a class="ga-nav" href="../typescript/index.html" title="TypeScript Tutorial">اكتبSCRIPT</a>
+<a class="ga-nav" href="../angular/default.html" title="Angular Tutorial">أنغولار</a>
+<a class="ga-nav" href="../angularjs/default.html" title="Angular.js Tutorial">الأنغولية</a>
+<a class="ga-nav" href="../git/default.html" title="Git Tutorial">جيت</a>
+<a class="ga-nav" href="../postgresql/index.html" title="PostgreSQL Tutorial">بوستجريسكل</a>
+<a class="ga-nav" href="../sqlite/default.html" title="SQLite Tutorial">سكليتي</a>
+<a class="ga-nav" href="../mongodb/index.html" title="MongoDB Tutorial">مونغودب</a>
+<a class="ga-nav" href="../asp/default.html" title="ASP Tutorial">أسب</a>
+<a class="ga-nav" href="../ai/default.html" title="A.I. Tutorial">AI</a>
+<a class="ga-nav" href="../r/default.html" title="R Tutorial">صاد -</a>
+<a class="ga-nav" href="../go/index.html" title="Go Tutorial">اذهبي</a>
+<a class="ga-nav" href="../kotlin/index.html" title="Kotlin Tutorial">كوتلين</a>
+<a class="ga-nav" href="../swift/default.html" title="Swift Tutorial">سويفت</a>
+<a class="ga-nav" href="../sass/default.html" title="Sass Tutorial">ساس SASSS</a>
+<a class="ga-nav" href="../vue/index.html" title="Vue.js Tutorial">صوتية</a>
+<a class="ga-nav" href="../gen_ai/index.html" title="Gen A.I. Tutorial">جين AI</a>
+<a class="ga-nav" href="../python/scipy/index-2.html" title="SciPy Tutorial">سكيبى</a>
+<a class="ga-nav" href="../cybersecurity/index.html" title="Cyber security Tutorial">الأمن السيبراني.</a>
+<a class="ga-nav" href="../datascience/default.html" title="Data science Tutorial">علم البيانات علم البيانات</a>
+<a class="ga-nav" href="../programming/index.html" title="Introduction to Programming">مقدمة في البرمجة - Intro to Programming</a>
+<a class="ga-nav" href="../htmlcss/default.html" title="Introduction to HTML &amp; CSS">مدخل إلى HTML و CSS</a>
+<a class="ga-nav" href="../bash/index.html" title="Bash Tutorial">باش</a>
+<a class="ga-nav" href="../rust/index.html" title="Rust Tutorial">رست</a>
+<a class="ga-nav" href="../dart/index.html" title="Dart Tutorial">نبل</a>
+<a class="ga-nav" href="../playwright/index.html" title="Playwright Tutorial">شغّل</a>
+<a class="ga-nav" href="../tools/index.html" title="Web Developer Tools">أدوات وأدوات</a>
+<a class="ga-nav" href="../math/index.html" title="Math Tutorial">ماث</a>
+<a class="ga-nav" href="../googlesheets/index.html" title="Google Sheets Tutorial">صحائف</a>
+<a class="ga-nav" href="../powerbi/index.html" title="Power BI Tutorial">باور باي</a>
+<a href="javascript:void(0)" style="width:50px;visibility:hidden;"></a>
+</div>
+</div>
+<!--
+<div class="topnav notranslate" id='topnav' style="position:fixed!important;top:56px">
+  <div style="overflow:auto;">
+    <div class="w3-bar w3-left topnavbar" style="width:100%;overflow:hidden;height:32px">
+
+      <a href='javascript:void(0);' class='topnav-icons fa fa-menu w3-hide-large w3-left w3-bar-item w3-button ga-nav' style="line-height:1.1;padding-top:8px!important;padding-bottom:7px!important;" onclick='open_menu()' title='Menu'></a>
+
+      <a href='/default.asp' style="display:none" class='topnav-icons fa fa-home w3-left w3-bar-item w3-button ga-nav' title='Home'></a>
+      <a class="w3-bar-item w3-button ga-nav" href='/html/default.asp' title='HTML Tutorial' style="padding-left:18px!important;padding-right:18px!important;">HTML</a>
+      <a class="w3-bar-item w3-button ga-nav" href='/css/default.asp' title='CSS Tutorial'>CSS</a>
+      <a class="w3-bar-item w3-button ga-nav" href='/js/default.asp' title='JavaScript Tutorial'>JAVASCRIPT</a>
+      <a class="w3-bar-item w3-button ga-nav" href='/sql/default.asp' title='SQL Tutorial'>SQL</a>
+      <a class="w3-bar-item w3-button ga-nav" href='/python/default.asp' title='Python Tutorial'>PYTHON</a>
+      <a class="w3-bar-item w3-button ga-nav" href='/java/default.asp' title='Java Tutorial'>JAVA</a>
+      <a class="w3-bar-item w3-button ga-nav" href='/php/default.asp' title='PHP Tutorial'>PHP</a>
+      <a class="w3-bar-item w3-button ga-nav" href='/bootstrap/bootstrap_ver.asp' title='Bootstrap Tutorial'>BOOTSTRAP</a>
+      <a class="w3-bar-item w3-button ga-nav" href='/howto/default.asp' title='How To'>HOW TO</a>
+      <a class="w3-bar-item w3-button ga-nav" href='/w3css/default.asp' title='W3.CSS Tutorial'>W3.CSS</a>
+      <a class="w3-bar-item w3-button ga-nav" href='/c/index.php' title='C Tutorial'>C</a>
+      <a class="w3-bar-item w3-button ga-nav" href='/cpp/default.asp' title='C++ Tutorial'>C++</a>
+      <a class="w3-bar-item w3-button ga-nav" href='/cs/index.php' title='C# Tutorial'>C#</a>
+      <a class="w3-bar-item w3-button ga-nav" href='/react/default.asp' title='React Tutorial'>REACT</a>
+      <a class="w3-bar-item w3-button ga-nav" href='/r/default.asp' title='R Tutorial'>R</a>
+      <a class="w3-bar-item w3-button ga-nav" href='/jquery/default.asp' title='jQuery Tutorial'>JQUERY</a>
+      <a class="w3-bar-item w3-button ga-nav" href='/django/index.php' title='Django Tutorial'>DJANGO</a>
+      <a class="w3-bar-item w3-button ga-nav" href='/typescript/index.php' title='Typescript Tutorial'>TYPESCRIPT</a>
+      <a class="w3-bar-item w3-button ga-nav" href='/nodejs/default.asp' title='NodeJS Tutorial'>NODEJS</a>
+      <a class="w3-bar-item w3-button ga-nav" href='/mysql/default.asp' title='MySQL Tutorial'>MYSQL</a>
+      <a class="w3-bar-item w3-button ga-nav" href='/swift/default.asp' title='Swift Tutorial'>SWIFT</a>
+    </div>
+  </div>
+</div>
+-->
+<script>
+subtopnav_intoview();
+</script>
+<style>
+.belowtopnavcontainer {
+  max-width:1750px;
+  margin:auto;
+}
+.contentcontainer {
+   background-color: #ebedee;
+}
+body.darkpagetheme .contentcontainer {
+   background-color: rgb(21,32,43);
+}
+#leftmenuinner {width:230px;}
+@media (max-width:992px) {
+ #leftmenuinner {width:260px;}
+ #sidenav{width:260px;}
+}
+</style>
+<div class="contentcontainer">
+<div class="belowtopnavcontainer">
+<div class="w3-sidebar w3-collapse" id="sidenav">
+<div id="leftmenuinner">
+<div id="leftmenuinnerinner">
+<!--  <a href='javascript:void(0)' onclick='close_menu()' class='w3-button w3-hide-large w3-large w3-display-topright' style='right:16px;padding:3px 12px;font-weight:bold;'>&times;</a>-->
+<h2 class="left"><span class="left_h2">HTML</span> المراجع</h2>
+<a class="no-checkmark" href="default.html" target="_top">HTML من الأبجدية</a>
+<a class="no-checkmark" href="ref_byfunc.html" target="_top">HTML حسب الفئة</a>
+<a class="no-checkmark" href="ref_html_browsersupport.html" target="_top">دعم المتصفح HTML</a>
+<a class="no-checkmark" href="ref_attributes.html" target="_top">HTML السمات</a>
+<a class="no-checkmark" href="ref_standardattributes.html" target="_top">HTML السمات العالمية</a>
+<a class="no-checkmark" href="ref_eventattributes.html" target="_top">HTML سمات الحدث</a>
+<a class="no-checkmark" href="ref_colornames.html" target="_top">HTML أسماء الألوان</a>
+<a class="no-checkmark" href="ref_canvas.html" target="_top">قماش HTML</a>
+<a class="no-checkmark" href="ref_av_dom.html" target="_top">HTML الصوت / الفيديو</a>
+<a class="no-checkmark" href="ref_charactersets.html" target="_top">مجموعات الأحرف HTML</a>
+<a class="no-checkmark" href="ref_html_dtd.html" target="_top">HTML Doctypes HTML Doctypes</a>
+<a class="no-checkmark" href="ref_urlencode.html" target="_top">HTML URL الترميز</a>
+<a class="no-checkmark" href="ref_language_codes.html" target="_top">HTML رموز اللغة</a>
+<a class="no-checkmark" href="ref_country_codes.html" target="_top">HTML رموز البلد</a>
+<a class="no-checkmark" href="ref_httpmessages.html" target="_top">HTTP رموز الحالة</a>
+<a class="no-checkmark" href="ref_httpmethods.html" target="_top">HTTP طرق طلب</a>
+<a class="no-checkmark" href="ref_pxtoemconversion.html" target="_top">PX لتحويل EM</a>
+<a class="no-checkmark" href="ref_keyboardshortcuts.html" target="_top">اختصارات لوحة المفاتيح</a>
+<br/>
+<div class="notranslate">
+<h2 class="left"><span class="left_h2">HTML</span> الكلمات الدلائلية</h2>
+<a class="no-checkmark" href="tag_comment.html" target="_top">&lt;!--&gt;</a>
+<a class="no-checkmark" href="tag_doctype.html" target="_top">!DOCTYPE&gt;</a>
+<a class="no-checkmark" href="tag_a.html" target="_top">a&gt;</a>
+<a class="no-checkmark" href="tag_abbr.html" target="_top">abbr&gt;</a>
+<a class="no-checkmark" href="tag_address.html" target="_top">العنوان&gt;</a>
+<a class="no-checkmark" href="tag_area.html" target="_top">منطقة&gt;</a>
+<a class="no-checkmark" href="tag_article.html" target="_top">المادة&gt;</a>
+<a class="no-checkmark" href="tag_aside.html" target="_top">جانب&gt;</a>
+<a class="no-checkmark" href="tag_audio.html" target="_top">صوت&gt;</a>
+<a class="no-checkmark" href="tag_b.html" target="_top">b&gt;</a>
+<a class="no-checkmark" href="tag_base.html" target="_top">قاعدة&gt;</a>
+<a class="no-checkmark" href="tag_bdi.html" target="_top">bdi&gt; بدي&gt;</a>
+<a class="no-checkmark" href="tag_bdo.html" target="_top">bdo&gt;</a>
+<a class="no-checkmark" href="tag_blockquote.html" target="_top">بلوك&gt;</a>
+<a class="no-checkmark" href="tag_body.html" target="_top">الجسم&gt;</a>
+<a class="no-checkmark" href="tag_br.html" target="_top">br&gt;</a>
+<a class="no-checkmark" href="tag_button.html" target="_top">زر&gt;</a>
+<a class="no-checkmark" href="tag_canvas.html" target="_top">canvas&gt; العنب&gt;</a>
+<a class="no-checkmark" href="tag_caption.html" target="_top">العنوان&gt;</a>
+<a class="no-checkmark" href="tag_cite.html" target="_top">استشهاد&gt;</a>
+<a class="no-checkmark" href="tag_code.html" target="_top">رمز&gt;</a>
+<a class="no-checkmark" href="tag_col.html" target="_top">col&gt;</a>
+<a class="no-checkmark" href="tag_colgroup.html" target="_top">مجموعة العمل&gt;</a>
+<a class="no-checkmark" href="tag_data.html" target="_top">بيانات&gt;</a>
+<a class="no-checkmark" href="tag_datalist.html" target="_top">قائمة البيانات&gt;</a>
+<a class="no-checkmark" href="tag_dd.html" target="_top">dd&gt;</a>
+<a class="no-checkmark" href="tag_del.html" target="_top">دل&gt;</a>
+<a class="no-checkmark" href="tag_details.html" target="_top">تفاصيل&gt;</a>
+<a class="no-checkmark" href="tag_dfn.html" target="_top">dfn&gt;</a>
+<a class="no-checkmark" href="tag_dialog.html" target="_top">الحوار&gt;</a>
+<a class="no-checkmark" href="tag_div.html" target="_top">div&gt; دِيف&gt;</a>
+<a class="no-checkmark" href="tag_dl.html" target="_top">dl&gt;dl&gt;&gt;dl&gt;&gt;dl&gt;&gt;dl&gt;&gt;</a>
+<a class="no-checkmark" href="tag_dt.html" target="_top">dt&gt;</a>
+<a class="no-checkmark" href="tag_em.html" target="_top">م&gt;</a>
+<a class="no-checkmark" href="tag_embed.html" target="_top">ضمّن&gt;</a>
+<a class="no-checkmark" href="tag_fieldset.html" target="_top">fieldset&gt; حقل&gt;</a>
+<a class="no-checkmark" href="tag_figcaption.html" target="_top">figcaption&gt;ملف</a>
+<a class="no-checkmark" href="tag_figure.html" target="_top">شكل&gt;</a>
+<a class="no-checkmark" href="tag_footer.html" target="_top">footer&gt; قدم&gt;</a>
+<a class="no-checkmark" href="tag_form.html" target="_top">شكل&gt;</a>
+<a class="no-checkmark" href="tag_hn.html" target="_top">h1&gt; - h6&gt;</a>
+<a class="no-checkmark" href="tag_head.html" target="_top">رأس&gt;</a>
+<a class="no-checkmark" href="tag_header.html" target="_top">هدير&gt;</a>
+<a class="no-checkmark" href="tag_hgroup.html" target="_top">hgroup&gt; مجموعة&gt;</a>
+<a class="no-checkmark" href="tag_hr.html" target="_top">HR&gt;</a>
+<a class="no-checkmark" href="tag_html.html" target="_top">html&gt;</a>
+<a class="no-checkmark" href="tag_i.html" target="_top">i&gt;</a>
+<a class="no-checkmark" href="tag_iframe.html" target="_top">إطار&gt;</a>
+<a class="no-checkmark" href="tag_img.html" target="_top">img&gt;</a>
+<a class="no-checkmark" href="tag_input.html" target="_top">مدخلات&gt;</a>
+<a class="no-checkmark" href="tag_ins.html" target="_top">ins&gt; الصور&gt;</a>
+<a class="no-checkmark" href="tag_kbd.html" target="_top">kbd&gt;اضغط هنا</a>
+<a class="no-checkmark" href="tag_label.html" target="_top">label&gt;</a>
+<a class="no-checkmark" href="tag_legend.html" target="_top">أسطورة&gt;</a>
+<a class="no-checkmark" href="tag_li.html" target="_top">li&gt;</a>
+<a class="no-checkmark" href="tag_link.html" target="_top">رابط&gt;</a>
+<a class="no-checkmark" href="tag_main.html" target="_top">الرئيسية&gt;</a>
+<a class="no-checkmark" href="tag_map.html" target="_top">خريطة&gt;</a>
+<a class="no-checkmark" href="tag_mark.html" target="_top">علامة&gt;</a>
+<a class="no-checkmark" href="tag_menu.html" target="_top">القائمة&gt;</a>
+<a class="no-checkmark" href="tag_meta.html" target="_top">ميتا&gt;</a>
+<a class="no-checkmark" href="tag_meter.html" target="_top">متر&gt;</a>
+<a class="no-checkmark" href="tag_nav.html" target="_top">nav&gt;بحر</a>
+<a class="no-checkmark" href="tag_noscript.html" target="_top">noscript&gt;</a>
+<a class="no-checkmark" href="tag_object.html" target="_top">موضوع&gt;</a>
+<a class="no-checkmark" href="tag_ol.html" target="_top">l&gt;</a>
+<a class="no-checkmark" href="tag_optgroup.html" target="_top">optgroup&gt; مجموعة الإختيار</a>
+<a class="no-checkmark" href="tag_option.html" target="_top">خيار&gt;</a>
+<a class="no-checkmark" href="tag_output.html" target="_top">المخرجات&gt;</a>
+<a class="no-checkmark" href="tag_p.html" target="_top">p&gt;</a>
+<a class="no-checkmark" href="tag_param.html" target="_top">بارام&gt;</a>
+<a class="no-checkmark" href="tag_picture.html" target="_top">صورة&gt;</a>
+<a class="no-checkmark" href="tag_pre.html" target="_top">pre&gt;</a>
+<a class="no-checkmark" href="tag_progress.html" target="_top">تقدم&gt;</a>
+<a class="no-checkmark" href="tag_q.html" target="_top">&gt;&gt;</a>
+<a class="no-checkmark" href="tag_rp.html" target="_top">rp&gt;</a>
+<a class="no-checkmark" href="tag_rt.html" target="_top">rt&gt;</a>
+<a class="no-checkmark" href="tag_ruby.html" target="_top">ruby&gt; اللعبة&gt;</a>
+<a class="no-checkmark" href="tag_s.html" target="_top">s&gt;</a>
+<a class="no-checkmark" href="tag_samp.html" target="_top">samp&gt;</a>
+<a class="no-checkmark" href="tag_script.html" target="_top">script&gt;</a>
+<a class="no-checkmark" href="tag_search.html" target="_top">بحث&gt;</a>
+<a class="no-checkmark" href="tag_section.html" target="_top">القسم&gt;</a>
+<a class="no-checkmark" href="tag_select.html" target="_top">اختر&gt;</a>
+<a class="no-checkmark" href="tag_small.html" target="_top">صغير&gt;</a>
+<a class="no-checkmark" href="tag_source.html" target="_top">مصدر&gt;</a>
+<a class="no-checkmark" href="tag_span.html" target="_top">سبان&gt;</a>
+<a class="no-checkmark" href="tag_strong.html" target="_top">قوي&gt;</a>
+<a class="no-checkmark" href="tag_style.html" target="_top">style&gt; style&gt;الأسلوب&gt;</a>
+<a class="no-checkmark" href="tag_sub.html" target="_top">sub&gt;</a>
+<a class="no-checkmark" href="tag_summary.html" target="_top">ملخص&gt;</a>
+<a class="no-checkmark" href="tag_sup.html" target="_top">sup&gt;</a>
+<a class="no-checkmark" href="tag_svg.html" target="_top">svg&gt;</a>
+<a class="no-checkmark" href="tag_table.html" target="_top">طاولة&gt;</a>
+<a class="no-checkmark" href="tag_tbody.html" target="_top">جسم&gt;</a>
+<a class="no-checkmark" href="tag_td.html" target="_top">td&gt;</a>
+<a class="no-checkmark" href="tag_template.html" target="_top">قالب&gt;</a>
+<a class="no-checkmark" href="tag_textarea.html" target="_top">textarea&gt; النص&gt;</a>
+<a class="no-checkmark" href="tag_tfoot.html" target="_top">tfoot&gt; قدم&gt;</a>
+<a class="no-checkmark" href="tag_th.html" target="_top">التالي&gt;</a>
+<a class="no-checkmark" href="tag_thead.html" target="_top">رأس&gt;</a>
+<a class="no-checkmark" href="tag_time.html" target="_top">وقت&gt;</a>
+<a class="no-checkmark" href="tag_title.html" target="_top">العنوان&gt;</a>
+<a class="no-checkmark" href="tag_tr.html" target="_top">tr&gt;</a>
+<a class="no-checkmark" href="tag_track.html" target="_top">المسار&gt;</a>
+<a class="no-checkmark" href="tag_u.html" target="_top">u&gt;</a>
+<a class="no-checkmark" href="tag_ul.html" target="_top">ul&gt;/span&gt;</a>
+<a class="no-checkmark" href="tag_var.html" target="_top">var&gt;</a>
+<a class="no-checkmark" href="tag_video.html" target="_top">فيديو&gt;</a>
+<a class="no-checkmark" href="tag_wbr.html" target="_top">wbr&gt;</a>
+</div>
+<br/><br/>
+</div>
+</div>
+</div>
+<!--original:
+<div class='w3-main w3-light-grey' id='belowtopnav' style='margin-left:230px;'>
+ny:-->
+<div class="w3-main ws-light-grey" id="belowtopnav" style="margin-left:230px;">
+<!--original:
+  <div class='w3-row w3-white'>
+  ny:-->
+<div class="w3-row">
+<!--original:
+    <div class='w3-col l10 m12' id='main'>
+ny:-->
+<div class="w3-col l10 m12 w3-white" id="main">
+<div id="mainLeaderboard" style="overflow:hidden;">
+<!-- MainLeaderboard-->
+</div>
+<h1>قماش <span class="color_h1">مقطع ()</span> طريقة</h1>
+<p><a class="w3-btn w3-white w3-border" href="ref_canvas.html" title="Canvas Reference">مرجع قماش</a></p>
+<div class="w3-example">
+<h3>مثال</h3>
+<p>قصاصة a 200*120 بكسل منطقة من السياق بعد ذلك ارسم أحمر مستطيل فقط جزء من أحمر مستطيل هو داخل قصاصة منطقة مرئي:</p>
+<p>بدون مقطع ()):</p>
+<canvas height="150" id="myCanvas1" style="border:1px solid grey" width="300"></canvas>
+<p>مع كليب ():</p>
+<canvas height="150" id="myCanvas2" style="border:1px solid grey" width="300"></canvas>
+<script>
+const c1 = document.getElementById("myCanvas1");
+const ctx1 = c1.getContext("2d");
+// Draw a rectangle
+ctx1.rect(50, 20, 200, 120);
+ctx1.stroke();
+// Draw red rectangle
+ctx1.fillStyle = "red";
+ctx1.fillRect(0, 0, 150, 100);
+
+const c2 = document.getElementById("myCanvas2");
+const ctx2 = c2.getContext("2d");
+// Clip a rectangular area
+ctx2.rect(50, 20, 200, 120);
+ctx2.stroke();
+ctx2.clip();
+// Draw red rectangle after clip()
+ctx2.fillStyle = "red";
+ctx2.fillRect(0, 0, 150, 100);
+</script>
+<p>JavaScript:</p>
+<div class="w3-code notranslate jsHigh">
+قماش const  document.getElementById("myCanvas")؛<br/>
+const ctx  canvas.getContext("2d")؛<br/>
+<br/>
+// مقطع منطقة مستطيلة<br/>
+ctx.rect (50 ، 20 ، 200 ، 120) ؛<br/>
+ctx.stroke();<br/>
+ctx.clip();<br/>
+<br/>
+// ارسم مستطيل أحمر بعد القصاصة()<br/>
+ctx.fillStyle  "أحمر";<br/>
+ctx.fillRect (0، 0، 150، 100)؛<br/>
+/script&gt;</div>
+<a class="w3-btn w3-margin-bottom" href="tryitc46e.html?filename=tryhtml5_canvas_clip" target="_blank">جربها بنفسك »</a>
+</div>
+<hr/>
+<h2>الوصف</h2>
+<p>تقوم طريقة <code class="w3-codespan" dir="ltr" lang="en">clip()</code> بقص منطقة من أي حجم من السياق الأصلي.</p>
+<div class="ws-note">
+<h2>ملاحظة</h2>
+<p>عندما يتم قص منطقة ، يقتصر الرسم المستقبلي على المنطقة المقطوعة.</p>
+<p>ومع ذلك، يمكنك حفظ إعدادات السياق باستخدام طريقة save() قبل استخدام طريقة clip() واستخدام repair() لاستعادتها لاحقًا.</p>
+</div>
+<hr/>
+<h2>بناء الجملة</h2>
+<table class="ws-table-all">
+<tr>
+<td><i>السياق</i>.clip();</td>
+</tr>
+</table>
+<hr/>
+<h2>معلمات</h2>
+<table class="ws-table-all notranslate">
+<tr>
+<td>لا شيء</td>
+</tr>
+</table>
+<hr/>
+<h2>قيمة الإرجاع</h2>
+<table class="ws-table-all notranslate">
+<tr>
+<td>لا شيء</td>
+</tr>
+</table>
+<hr/>
+<h2>دعم المتصفح</h2>
+<p>العنصر <code class="w3-codespan" dir="ltr" lang="en">&lt;canvas&gt;</code> هو معيار HTML5 (2014).</p>
+<p><code class="w3-codespan" dir="ltr" lang="en">clip()</code> مدعوم في جميع المتصفحات الحديثة:</p>
+<table class="browserref notranslate" style="font-size:14px">
+<tr style="height:60px">
+<th class="bsChrome" style="width:16.6%;" title="Chrome"></th>
+<th class="bsEdge" style="width:16.6%;" title="Edge"></th>
+<th class="bsFirefox" style="width:16.6%;" title="Firefox"></th>
+<th class="bsSafari" style="width:16.6%;" title="Safari"></th>
+<th class="bsOpera" style="width:16.6%;" title="Opera"></th>
+<th class="bsIE" style="width:16.6%;" title="Internet Explorer"></th>
+</tr>
+<tr>
+<td style="padding-left:2px;padding-right:2px">كروم</td>
+<td style="padding-left:2px;padding-right:2px">حافة الحافة</td>
+<td style="padding-left:2px;padding-right:2px">فايرفوكس</td>
+<td style="padding-left:2px;padding-right:2px">سفاري</td>
+<td style="padding-left:2px;padding-right:2px">أوبرا</td>
+<td style="padding-left:2px;padding-right:2px">هاء هاء هاء</td>
+</tr>
+<tr>
+<td style="padding-left:2px;padding-right:2px">أجل</td>
+<td style="padding-left:2px;padding-right:2px">أجل</td>
+<td style="padding-left:2px;padding-right:2px">أجل</td>
+<td style="padding-left:2px;padding-right:2px">أجل</td>
+<td style="padding-left:2px;padding-right:2px">أجل</td>
+<td style="padding-left:2px;padding-right:2px">9-11</td>
+</tr>
+</table>
+<hr/>
+<a class="w3-btn w3-white w3-border" href="ref_canvas.html" title="Canvas Reference">مرجع قماش</a>
+<div class="user-profile-bottom-wrapper" id="user-profile-bottom-wrapper">
+<div class="user-authenticated w3-hide">
+<a aria-label="Your W3Schools Profile" class="user-profile-btn user-profile-bottom-btn ga-bottom ga-bottom-profile" href="https://profile.w3schools.com/log-in?redirect_url=https%3A%2F%2Fmy-learning.w3schools.com" target="_top" title="Your W3Schools Profile">
+<svg aria-label="Your W3Schools Profile Icon" class="user-profile-icon" version="1.1" viewbox="0 0 2048 2048" xmlns="http://www.w3.org/2000/svg">
+<path d="M 843.500 1148.155 C 837.450 1148.515, 823.050 1149.334, 811.500 1149.975 C 742.799 1153.788, 704.251 1162.996, 635.391 1192.044 C 517.544 1241.756, 398.992 1352.262, 337.200 1470 C 251.831 1632.658, 253.457 1816.879, 340.500 1843.982 C 351.574 1847.431, 1696.426 1847.431, 1707.500 1843.982 C 1794.543 1816.879, 1796.169 1632.658, 1710.800 1470 C 1649.008 1352.262, 1530.456 1241.756, 1412.609 1192.044 C 1344.588 1163.350, 1305.224 1153.854, 1238.500 1150.039 C 1190.330 1147.286, 1196.307 1147.328, 1097 1149.035 C 1039.984 1150.015, 1010.205 1150.008, 950 1149.003 C 851.731 1147.362, 856.213 1147.398, 843.500 1148.155" fill="#2a93fb" fill-rule="evenodd" stroke="none"></path>
+<path d="M 1008 194.584 C 1006.075 194.809, 999.325 195.476, 993 196.064 C 927.768 202.134, 845.423 233.043, 786 273.762 C 691.987 338.184, 622.881 442.165, 601.082 552 C 588.496 615.414, 592.917 705.245, 611.329 760.230 C 643.220 855.469, 694.977 930.136, 763.195 979.321 C 810.333 1013.308, 839.747 1026.645, 913.697 1047.562 C 1010.275 1074.879, 1108.934 1065.290, 1221 1017.694 C 1259.787 1001.221, 1307.818 965.858, 1339.852 930.191 C 1460.375 795.998, 1488.781 609.032, 1412.581 451.500 C 1350.098 322.327, 1240.457 235.724, 1097.500 202.624 C 1072.356 196.802, 1025.206 192.566, 1008 194.584" fill="#0aaa8a" fill-rule="evenodd" stroke="none"></path>
+</svg>
+<svg aria-label="Your W3Schools Profile Progress" class="user-progress" xmlns="http://www.w3.org/2000/svg">
+<path class="user-progress-circle1" d="M 25.99650934151373 15.00000030461742 A 20 20 0 1 0 26 15" fill="none"></path>
+<path class="user-progress-circle2" d="M 26 15 A 20 20 0 0 0 26 15" fill="none"></path>
+</svg>
+<span class="user-progress-star">★</span>
+<span class="user-progress-point">+1</span>
+</a>
+</div>
+<div class="w3s-pathfinder -teaser user-anonymous w3-hide">
+<div class="track-progress-btn-wrapper">
+<a aria-label="Sign in to track your progress" class="-login-btn w3-button ga-bottom ga-bottom-login track-progress-btn" href="https://profile.w3schools.com/log-in?redirect_url=https%3A%2F%2Fpathfinder.w3schools.com" target="_blank" title="Sign in to track your progress">
+    تسجيل الدخول لتتبع التقدم المحرز
+  </a>
+</div>
+</div>
+<style>
+.w3s-pathfinder.-teaser {
+  background-color: transparent!important;
+}
+.track-progress-btn-wrapper {
+  display: flex;
+  justify-content: center;
+}
+a.track-progress-btn {
+  position: absolute;
+  padding: 8px 20px;
+  border: 1px solid #ddd;
+  top:-65px;
+  background-color: #fff;
+  color: #333;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 18px;
+}
+@media screen and (max-width: 600px) {
+  a.track-progress-btn {
+    top: 6px;
+    width: 100%;
+  }
+}
+</style>
+</div>
+</div>
+<div class="w3-col l2 m12" id="right">
+<div class="sidesection" id="footer-skyscraper">
+<div id="skyscraper">
+</div>
+</div>
+<style>
+.ribbon-vid {
+  font-size:12px;
+  font-weight:bold;
+  padding: 6px 20px;
+  left:-20px;
+  top:-10px;
+  text-align: center;
+  color:black;
+  border-radius:25px;
+}
+</style>
+<div class="sidesection" style="position: relative;margin-top:20px;margin-bottom:20px;">
+<a class="ga-right ga-2026-bw-fullaccess_neon" href="https://campus.w3schools.com/products/w3schools-full-access-course" id="upperfeatureshowcaselink" target="_blank">
+<picture id="upperfeatureshowcase">
+<source id="upperfeatureshowcase3001" media="(max-width: 990px)" srcset="/images/img_bw_fullaccess_neon_300.webp" style="border-radius: 5px;">
+<source id="upperfeatureshowcase120" media="(max-width: 1260px)" srcset="/images/img_bw_fullaccess_neon_300.webp" style="border-radius: 5px;">
+<source id="upperfeatureshowcase160" media="(max-width: 1700px)" srcset="/images/img_bw_fullaccess_neon_300.webp" style="border-radius: 5px;">
+<img alt="W3Schools Black Week: get everything, 85% off" id="upperfeatureshowcase300" src="../images/img_bw_fullaccess_neon_300.png" style="width:auto;border-radius: 5px;"/>
+</source></source></source></picture>
+</a>
+<div id="upperfeatureshowcase-text" style="display:none;"></div>
+</div>
+<div class="sidesection" style="margin-bottom:10px">
+<div class="sharethis">
+<a href="https://www.youtube.com/@w3schools" rel="noopener" target="_blank" title="W3Schools on YouTube"><span class="fa fa-youtube ga-right w3-hover-text-red" style="font-size:25px;"></span></a>
+<a href="https://www.linkedin.com/company/w3schools.com/" rel="noopener" target="_blank" title="W3Schools on LinkedIn"><span class="fa fa-linkedin-square ga-right" style="font-size:25px;"></span></a>
+<a href="https://discord.com/invite/w3schools" rel="noopener" target="_blank" title="Join the W3schools community on Discord"><span class="fa fa-discord ga-right" style="font-size:25px;"></span></a>
+<a href="https://www.facebook.com/w3schoolscom/" rel="noopener" target="_blank" title="W3Schools on Facebook"><span class="fa fa-facebook-square ga-right" style="font-size:25px;"></span></a>
+<a href="https://www.instagram.com/w3schools.com_official/" rel="noopener" target="_blank" title="W3Schools on Instagram"><span class="fa fa-instagram ga-right" style="font-size:25px;"></span></a>
+<a href="https://www.tiktok.com/@w3schools.com" rel="noopener" target="_blank" title="New: W3Schools on TikTok"><span class="fa fa-tiktok ga-right w3-hover-text-grey" style="font-size:20px;"></span></a>
+</div>
+</div>
+<div class="sidesection" id="vidpos" style="text-align:center;margin-bottom:0;height:0;">
+</div>
+<div class="sidesection" id="stickypos" style="text-align:center;position:sticky;top:50px;">
+<div id="stickyadcontainer">
+<div style="position:relative;margin:auto;">
+</div>
+<p class="remove-ads-container" style="margin-bottom:5px;"><a class="remove-ads ga-right ga-remove-ads" href="https://order.w3schools.com/plans" target="_blank">إزالة الإعلانات</a></p>
+</div>
+</div>
+</div>
+</div>
+<div class="footer w3-container w3-white" id="footer">
+<hr/>
+<div id="bottomads" style="overflow:auto">
+</div>
+<!--<hr>-->
+</div>
+</div>
+</div>
+</div>
+<div id="wrappercontainer">
+<style>
+.topnavbackground {
+  z-index:3;
+}
+
+#wrappercontainer {
+  width:100%;
+  height:100px;
+  background-color:red;
+  position:relative;
+  z-index:2;
+}
+#footerwrapper {
+  background-color: #282A35;
+/*  background-image:url('/images/background_in_space.webp');
+  background-repeat: repeat;
+  background-position: right bottom;*/
+}
+#spacemyfooter {
+  padding:40px 80px 20px 80px;
+  max-width:1500px;
+  margin:auto;
+}
+.footerlinks_1 {
+  width:auto;
+  float:left;
+  padding:40px 60px;
+  color:#FFF4A3;
+  font-family: Source Sans Pro, sans-serif;
+  font-size:15px;
+}
+.footerlinks_1 .fa-logo {
+  font-size:46px!important;
+  color:#ddd;
+}
+.footerlinks_1:nth-child(1) {
+  padding:30px 10px 30px 40px;
+}
+.footerlinks_1 a{
+  text-decoration:none;
+}
+.footerlinks_1 a:hover,.footerlinks_1 a:active{
+  text-decoration:underline;
+  color:#FFF4A3;
+}
+.footerlinks_1 a:hover,.footerlinks_1 a:active{
+  text-decoration:underline;
+  color:#FFF4A3!;
+}
+.footerlinks_1 a:hover i{
+  color:#FFF4A3!important;
+}
+.footerlinks_2 {
+  width:auto;
+  float:left;
+  padding-left:90px;
+  padding-right:135px;
+  color:#ddd;
+  font-family: Source Sans Pro, sans-serif;
+  font-size:12px;
+  line-height:15px;
+  text-align:center;
+}
+.footerlinks_2:nth-child(4) {
+  padding-right:0;
+}
+.footerlinks_2 h5 {
+  margin-bottom:20px;
+}
+.footerlinks_2 a:visited,.footerlinks_2 a:link{
+  text-decoration:none;
+}
+.footerlinks_2 a:hover,.footerlinks_2 a:active{
+  color:#FFF4A3;
+}
+.footersome {
+  padding:60px 40px 10px 40px;
+  color:#ddd;
+  font-size:20px;
+  text-align:center;
+}
+.footersome a {
+  margin-right:10px;
+}
+.footersome a:hover,.footersome a:active{
+  color:#FFF4A3;
+}
+.footersome .textlink {
+  font-size:15px;
+  text-decoration:none;
+}
+.footersome .textlink:active,.footersome .textlink:hover {
+  text-decoration:underline;
+}
+.footertext {
+  color:#ddd;
+  font-size:12px;
+  line-height:15px;
+  text-align:center;
+}
+.footertext a:hover,.footertext a:active{
+  color:#FFF4A3;
+}
+@media screen and (max-width: 992px) {
+  #wrappercontainer {
+    z-index:0;
+  }
+  .footerlinks_1 {
+    width:100%;
+    margin:auto;
+    float:none;
+    text-align:center;
+    padding:10px 20px!important;
+    font-size:20px;
+  }
+  .footerlinks_1:nth-child(1) {
+    padding:40px 20px;
+  }
+  .footerlinks_2 {
+    width:100%;
+    float:none;
+    margin:auto;
+    font-size:16px;
+    line-height:20px;
+    padding:0;
+  }
+  .footerlinks_2 h5 {
+    font-size:26px;
+    margin-top:40px;
+  }
+  .footertext {
+    padding:0;
+  }
+  .footer-hide-special {
+    display:none;
+  }
+}
+/*
+@media screen and (max-width: 992px) {
+  #footerwrapper {
+    background-image:url('/images/background_in_space.webp');
+    background-color: #282A35;
+    background-repeat: repeat;
+    background-position: left top;
+  }
+}*/
+</style>
+<div id="footerwrapper">
+<style>
+@media screen and (max-width: 1450px) {
+  #spacemyfooter {
+    max-width:1100px;
+  }
+  .footerlinks_1 {
+    padding-left:30px;
+    padding-right:30px;
+  }
+  .footerlinks_2 {
+    padding-right:30px;
+  }
+  .footerlinks_2:nth-child(1) {
+    padding-left:50px;
+  }
+  .footer-hide-special {
+    display:none;
+  }
+}
+@media screen and (max-width: 1100px) {
+  #spacemyfooter {
+    max-width:1000px;
+  }
+  .footerlinks_1 {
+    padding-left:20px;
+    padding-right:20px;
+  }
+  .footerlinks_2 {
+    padding-right:20px;
+  }
+  .footerlinks_2:nth-child(1) {
+    padding-left:20px;
+  }
+}
+</style>
+<!-- Footer banner. Shown in both session states: signed out gets
+     the account card plus the app half, signed in gets the app half
+     alone. The include handles that itself. -->
+<style>
+/* =========================================================
+   ACCOUNT + ADVENTURE FOOTER BANNER
+
+   Shown to everyone. Only the left half is session-gated:
+   TopNavBar strips .w3-hide from .user-anonymous elements once
+   the session is known, so signed-out visitors get the account
+   card and signed-in visitors get the app half alone. It also
+   puts w3s-user-authenticated on <body>, which is what the
+   signed-in layout below hangs off.
+
+   One band, no seam. The left is a card on plain white. The
+   world is built from the 32px tileset and dissolves in from
+   the middle, so the game grows in gradually rather than
+   starting at a line. A signpost divides the two halves.
+
+   Include it with
+     ASP   [SSI]  #include virtual="/lib/adventure/footer-signin-banner.html"
+     PHP   require dirname(__FILE__) . "/lib/adventure/footer-signin-banner.html"
+   ========================================================= */
+
+.advb {
+  --far: #DCE9EF;
+  --far-rgb: 220,233,239;
+
+  position: relative;
+  width: 100%;
+  height: 340px;
+  overflow: hidden;
+
+  background: var(--far);
+  color: #16181D;
+  font-family: "Source Sans Pro", Arial, sans-serif;
+}
+
+.advb,
+.advb * {
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   THE WORLD
+   Tiles are 32px. The road's grass boundary sprites are the
+   tileset's vertical originals rotated 90 degrees on disk,
+   which is why they are separate files.
+   ========================================================= */
+
+.advb-field {
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  height: 214px;
+  z-index: 1;
+
+  pointer-events: none;
+  image-rendering: pixelated;
+
+  background: url(../adventure/img/map/grass.webp) repeat;
+  background-size: 32px 32px;
+}
+
+.advb-road {
+  position: absolute;
+  left: 0; right: 0;
+
+  pointer-events: none;
+  image-rendering: pixelated;
+
+  background-repeat: repeat;
+  background-size: 32px 32px;
+
+}
+
+.advb-road-top { bottom: 84px; height: 32px; z-index: 2;
+  background-image: url(../adventure/img/map/roadEdgeTop.webp); }
+.advb-road-mid { bottom: 66px; height: 26px; z-index: 2;
+  background-image: url(../adventure/img/map/ground1.webp); }
+.advb-road-bot { bottom: 46px; height: 32px; z-index: 2;
+  background-image: url(../adventure/img/map/roadEdgeBottom.webp); }
+
+
+/* every prop carries the same dissolve as the ground, a touch
+   ahead of it, so a stump can never sit on faded grass. The
+   grass-backed tiles were cut out against grass.webp to make
+   real sprites, which is why leaf and mushroom are separate. */
+
+.advb-props {
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  height: 300px;
+  z-index: 4;
+
+  pointer-events: none;
+
+}
+
+.advb-prop {
+  position: absolute;
+  display: block;
+  image-rendering: pixelated;
+  pointer-events: none;
+}
+
+
+/* the wash that reads as forest rather than clearing */
+
+.advb-wash {
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  height: 200px;
+  z-index: 6;
+
+  pointer-events: none;
+
+  background: linear-gradient(180deg, rgba(20,48,26,.16) 0%, rgba(20,48,26,.05) 100%);
+
+}
+
+
+/* aerial mist: one constant gradient, top to bottom */
+
+.advb-mist {
+  position: absolute;
+  left: 0; right: 0; top: 0;
+  height: 300px;
+  z-index: 7;
+
+  pointer-events: none;
+
+  background: linear-gradient(180deg,
+    rgba(var(--far-rgb),.90) 0%,
+    rgba(var(--far-rgb),0) 100%);
+
+}
+
+.advb-sign {
+  position: absolute;
+  z-index: 7;
+  bottom: 30px;
+  left: 44%;
+
+  display: block;
+  width: 128px;
+  height: auto;
+
+  filter: drop-shadow(0 6px 10px rgba(20,40,24,.22));
+}
+
+
+/* =========================================================
+   THE OBJECT COLUMN
+   Terrain and atmosphere stay full-bleed, or a wide screen
+   would show bare background past the grass. The discrete
+   objects sit in the same 1300px column as the copy, so on a
+   very wide monitor the chest and the treeline stay with the
+   banner instead of drifting to the screen edge.
+   ========================================================= */
+
+.advb-stage {
+  position: absolute;
+  top: 0; bottom: 0; left: 0; right: 0;
+  max-width: 1750px;
+  margin: 0 auto;
+  /* no z-index, so the children keep competing with .advb-inner
+     rather than being trapped in a new stacking context */
+  pointer-events: none;
+}
+
+
+/* =========================================================
+   THE CHEST
+   Flavour only: not a link, nothing claimed. There is no
+   open-lid art, so the sprite is drawn twice and clipped at
+   the gold band, and the top half rotates about the seam.
+   It sits outside .advb-props because that layer is
+   pointer-events:none and so could never take a hover.
+   ========================================================= */
+
+.advb-chest {
+  position: absolute;
+  right: 8px;
+  bottom: 16px;
+  /* above .advb-inner, which is a transparent full-band box at 8 and
+     comes later in the DOM. At 8 it swallowed the chest's hover. */
+  z-index: 10;
+
+  display: block;
+  width: 76px;
+  height: 76px;
+
+  pointer-events: auto;
+}
+
+.advb-chest-lid,
+.advb-chest-body {
+  position: absolute;
+  inset: 0;
+
+  display: block;
+  width: 76px;
+  height: 76px;
+
+  image-rendering: pixelated;
+}
+
+.advb-chest-lid {
+  clip-path: inset(0 0 50% 0);
+  transform-origin: 50% 50%;
+  transition: transform .22s cubic-bezier(.34,1.56,.64,1);
+}
+
+.advb-chest-body {
+  clip-path: inset(50% 0 0 0);
+}
+
+.advb-chest:hover .advb-chest-lid {
+  transform: rotate(-26deg) translateY(-2px);
+}
+
+.advb-chest-glow {
+  position: absolute;
+  left: 50%; top: 46%;
+
+  width: 58px;
+  height: 58px;
+  margin: -29px 0 0 -29px;
+
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255,222,89,.9) 0%, rgba(255,222,89,0) 70%);
+
+  opacity: 0;
+  transition: opacity .2s ease;
+  pointer-events: none;
+}
+
+.advb-chest:hover .advb-chest-glow { opacity: 1; }
+
+.advb-coin {
+  position: absolute;
+  left: 50%; top: 44%;
+
+  width: 6px;
+  height: 6px;
+  margin: -3px 0 0 -3px;
+
+  background: #FFC900;
+  box-shadow: 0 0 0 2px rgba(43,32,22,.55);
+
+  opacity: 0;
+  pointer-events: none;
+}
+
+.advb-chest:hover .advb-coin {
+  animation: advbBurst .6s ease-out forwards;
+  animation-delay: var(--d, 0s);
+}
+
+@keyframes advbBurst {
+  0%   { opacity: 0; transform: translate(0,0) scale(.4); }
+  18%  { opacity: 1; }
+  100% { opacity: 0; transform: translate(var(--x), var(--y)) scale(1); }
+}
+
+
+/* =========================================================
+   THE WALKER
+   The lynx walks the road carrying the bubble. Slow and
+   short so the link stays easy to hit, paused on hover, off
+   entirely on reduced motion.
+   ========================================================= */
+
+.advb-walk {
+  position: absolute;
+  z-index: 9;
+  bottom: 50px;
+  left: 56%;
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  pointer-events: auto;
+
+  animation: advbWalk 13s ease-in-out infinite alternate;
+}
+
+.advb-walk:hover { animation-play-state: paused; }
+
+@keyframes advbWalk {
+  from { transform: translateX(0); }
+  to   { transform: translateX(74px); }
+}
+
+.advb-lynx {
+  display: block;
+  width: 84px;
+  height: auto;
+
+  image-rendering: pixelated;
+
+  animation: advbBob .62s steps(2, end) infinite;
+}
+
+@keyframes advbBob {
+  from { transform: translateY(0); }
+  to   { transform: translateY(-3px); }
+}
+
+.advb-bubble {
+  position: relative;
+  display: block;
+
+  width: 202px;
+  padding: 12px 13px;
+
+  background: #fff;
+  border: 3px solid #2b2016;
+  box-shadow: 4px 4px 0 rgba(43,32,22,.32);
+
+  color: #2b2016 !important;
+
+  font-family: "Courier New", monospace;
+  font-size: 13px;
+  line-height: 1.4;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none !important;
+
+  transition: background-color .15s ease;
+}
+
+.advb-bubble:hover { background: #FFF4A3; }
+
+/* tail: dark diamond behind, white diamond over the border */
+.advb-bubble::before,
+.advb-bubble::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  transform: rotate(45deg);
+}
+.advb-bubble::before {
+  left: -13px;
+  width: 20px; height: 20px;
+  margin-top: -10px;
+  background: #2b2016;
+}
+.advb-bubble::after {
+  left: -8px;
+  width: 18px; height: 18px;
+  margin-top: -9px;
+  background-color: #fff;
+}
+.advb-bubble:hover::after { background-color: #FFF4A3; }
+
+.advb-bubble i {
+  font-style: normal;
+  font-size: 17px;
+  line-height: 1;
+  margin-left: 5px;
+}
+
+
+/* =========================================================
+   COPY
+   ========================================================= */
+
+.advb-inner {
+  position: relative;
+  z-index: 8;
+
+  display: flex;
+  align-items: flex-start;
+
+  width: 100%;
+  max-width: 1750px;
+  height: 100%;
+
+  margin: 0 auto;
+  padding: 20px 0;
+}
+
+/* centred, so the leftover height sits above and below the card
+   rather than as one dead white block beneath it */
+.advb-left  { flex: 0 0 auto; min-width: 0; align-self: flex-start; margin-left: 8px; }
+.advb-right { flex: 1 1 auto; min-width: 0; padding-left: 54px; padding-top: 15px; }
+
+.advb-kicker {
+  margin: 0 0 6px;
+
+  color: #04624a;
+
+  font-size: 12px;
+  line-height: 1;
+  font-weight: 700;
+
+  letter-spacing: 2.6px;
+  text-transform: uppercase;
+}
+.advb-right .advb-kicker { color: #7a4a12; }
+
+.advb-title {
+  margin: 0;
+
+  font-size: 25px;
+  line-height: 1.08;
+  font-weight: 700;
+
+  letter-spacing: -.4px;
+}
+
+/* the wide heading is the default; the mobile block swaps them.
+   This has to sit before the media queries, not after, or it
+   outranks them on source order. */
+.advb-t-narrow { display: none; }
+
+.advb-text {
+  max-width: 400px;
+  margin: 8px 0;
+
+  color: #2f3d4a;
+
+  font-size: 14.5px;
+  line-height: 1.42;
+  font-weight: 600;
+}
+
+.advb-cta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+
+  gap: 8px 14px;
+
+  margin-top: 0;
+}
+
+.advb-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  min-height: 38px;
+  padding: 7px 8px;
+
+  background: #04AA6D;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(22,24,29,.16);
+
+  color: #fff !important;
+
+  font-size: 15px;
+  text-decoration: none !important;
+
+  transition:
+    background-color .15s ease,
+    transform .15s ease;
+}
+
+.advb-btn:hover {
+  background: #059862;
+  transform: translateY(-1px);
+}
+
+
+/* ---- store and browser badges, all three the same SVG
+        geometry so their two text baselines cannot drift ---- */
+
+.advb-badges {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.advb-badges a { text-decoration: none; }
+
+.advb-badge {
+  display: block;
+  width: auto;
+  height: 50px;
+
+  transition:
+    opacity .15s ease,
+    transform .15s ease;
+}
+
+.advb-badges a:hover .advb-badge {
+  opacity: .84;
+  transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   THE ACCOUNT CARD
+   Site type, site colours, nothing pixel. Narrow and upright
+   so the world keeps the rest of the band.
+   ========================================================= */
+
+.advb-card {
+  width: 207px;
+  padding: 15px 12px 17px;
+
+  background: #fff;
+  border: 1px solid #e4e4e4;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(22,24,29,.10);
+}
+
+.advb-card .advb-kicker {
+  margin-bottom: 7px;
+  font-size: 11px;
+  letter-spacing: 2.2px;
+}
+
+.advb-card .advb-title { font-size: 19px; line-height: 1.12; }
+.advb-card .advb-cta { margin-top: 14px; }
+
+.advb-stats {
+  margin: 12px 0 0;
+
+  background: #f7f9fa;
+  border: 1px solid #e4e4e4;
+  border-radius: 8px;
+
+  overflow: hidden;
+}
+
+.advb-stat {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+
+  padding: 6px 11px;
+
+  color: #5b6b63;
+
+  font-family: "Segoe UI", -apple-system, Arial, sans-serif;
+  font-size: 12px;
+}
+
+.advb-stat + .advb-stat { border-top: 1px solid #e8ecee; }
+
+.advb-stat b {
+  color: #16181D;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   SIGNED IN
+   The account card is gone, so there is nothing on the left
+   for the world to dissolve into. Same treatment as mobile:
+   world edge to edge, flat ground colour, copy hard left.
+   ========================================================= */
+
+body.w3s-user-authenticated .advb-right { padding-left: 20px; padding-top: 0; }
+
+/* the signpost divides the two halves, so with no card there is
+   nothing for it to divide. Tablet and mobile already drop it. */
+body.w3s-user-authenticated .advb-sign { display: none; }
+
+
+/* =========================================================
+   TABLET
+   Both halves survive, everything tightens
+   ========================================================= */
+
+@media (max-width: 992px) {
+
+  .advb { height: 320px; }
+  .advb-inner { padding: 18px 20px; }
+
+  .advb-sign { display: none; }
+
+  .advb-right { padding-left: 34px; padding-top: 13px; }
+  body.w3s-user-authenticated .advb-right { padding-left: 22px; }
+
+  .advb-card { width: 216px; padding: 13px 14px 15px; }
+  .advb-card .advb-title { font-size: 18px; }
+  .advb-kicker { font-size: 11px; letter-spacing: 2.2px; }
+  .advb-text { font-size: 13px; max-width: 250px; }
+
+  .advb-badge { height: 34px; }
+  .advb-badges { gap: 10px; }
+
+  .advb-walk { left: 46%; bottom: 46px; }
+  .advb-lynx { width: 74px; }
+  .advb-bubble { width: 178px; font-size: 12px; }
+}
+
+
+@media (min-width: 601px) and (max-width: 768px) {
+
+  .advb-badge-browser { display: none; }
+  .advb-walk { bottom: 42px; }
+  .advb-right .advb-title { font-size: 20px; }
+
+}
+
+
+/* =========================================================
+   MOBILE
+   The account offer goes, so the heading becomes the app's
+   own name and the world fills the full width with nothing
+   left to dissolve into.
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+  .advb {
+    height: auto;
+    min-height: 330px;
+    background: var(--far);
+  }
+
+  .advb-inner {
+    display: block;
+    padding: 22px 20px 176px;
+  }
+
+  .advb-left,
+  body.w3s-user-anonymous .advb .advb-left { display: none !important; }
+  .advb-right { padding-left: 0; }
+  body.w3s-user-authenticated .advb-right { padding-left: 0; }
+  .advb-right .advb-text { max-width: 100%; font-size: 14px; }
+
+  .advb-t-wide { display: none; }
+  .advb-t-narrow { display: inline; }
+  .advb-title { font-size: 26px; }
+  .advb-kicker { font-size: 11.5px; }
+
+  /* on a phone the browser CTA is beside the point */
+  .advb-badge-browser { display: none; }
+
+  /* the tall birch runs into the heading at this width */
+  .advb-prop.-tall { display: none; }
+
+  .advb-walk { left: 16px; bottom: 60px; }
+  .advb-lynx { width: 78px; }
+  .advb-bubble { width: 188px; font-size: 12.5px; }
+
+  @keyframes advbWalk {
+    from { transform: translateX(0); }
+    to   { transform: translateX(44px); }
+  }
+
+}
+
+
+/* =========================================================
+   DARK MODE
+   Same scene at night. The pixel art is left alone: the sky
+   and mist take the site's dark surface colour, a blue wash
+   dims the grass, and the card and copy move to the dark
+   theme's greys. The speech bubble stays light, it is the
+   game's own object and the one thing that should still pop.
+   ========================================================= */
+
+body.darkpagetheme .advb {
+  --far: #0f1a24;
+  --far-rgb: 15,26,36;
+  color: #ddd;
+}
+
+/* The light-mode wash is an overlay only 200px tall, so it dimmed the
+   grass but not the tops of the tall trees, which stood out bright.
+   Dimming an overlay tall enough to catch them would also dim the sky,
+   so at night the ground and every prop are dimmed directly instead.
+   The lynx, bubble, chest and sign stay lit. */
+body.darkpagetheme .advb-wash { display: none; }
+
+body.darkpagetheme .advb-field,
+body.darkpagetheme .advb-road,
+body.darkpagetheme .advb-prop { filter: brightness(.5) saturate(.9); }
+
+/* The full-height mist fogged the whole treeline and left the trees
+   looking ghostly. At night it becomes a haze band that straddles the
+   horizon only: sky colour at the grass edge, clearing 40px above it
+   and 70px below it, so the trees keep their shape. The field is 214px
+   tall, so the band is anchored to the bottom of the banner. */
+body.darkpagetheme .advb-mist {
+  /* under the props (4), over the ground (1-2): the haze softens the
+     horizon without washing over the trees that stand on it */
+  z-index: 3;
+  top: auto;
+  bottom: 144px;
+  height: 110px;
+  background: linear-gradient(180deg,
+    rgba(var(--far-rgb),0) 0%,
+    rgba(var(--far-rgb),.9) 36%,
+    rgba(var(--far-rgb),.45) 62%,
+    rgba(var(--far-rgb),0) 100%);
+}
+
+body.darkpagetheme .advb-sign { filter: brightness(.8) drop-shadow(0 6px 10px rgba(0,0,0,.45)); }
+
+body.darkpagetheme .advb-kicker { color: #3fd69a; }
+body.darkpagetheme .advb-right .advb-kicker { color: #f2b45c; }
+body.darkpagetheme .advb-title { color: #f1f1f1; }
+body.darkpagetheme .advb-text { color: #b9c6d0; }
+
+body.darkpagetheme .advb-card {
+  background: #15202b;
+  border-color: #38444d;
+  box-shadow: 0 6px 20px rgba(0,0,0,.45);
+}
+
+body.darkpagetheme .advb-stats {
+  background: #1d2a35;
+  border-color: #38444d;
+}
+
+body.darkpagetheme .advb-stat { color: #9fb0bb; }
+body.darkpagetheme .advb-stat + .advb-stat { border-top-color: #38444d; }
+body.darkpagetheme .advb-stat b { color: #f1f1f1; }
+
+body.darkpagetheme .advb-btn { box-shadow: 0 2px 5px rgba(0,0,0,.4); }
+
+/* the badges are black, so on the dark band they need an edge */
+body.darkpagetheme .advb-badge rect { stroke: #4a5964; stroke-width: 1; }
+
+
+/* =========================================================
+   REDUCED MOTION
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .advb-walk,
+  .advb-lynx { animation: none !important; }
+
+  .advb-chest-lid { transition: none; }
+  .advb-coin { display: none; }
+
+}
+
+</style>
+<div class="advb">
+<!-- WORLD -->
+<span class="advb-field"></span>
+<span class="advb-road advb-road-top"></span>
+<span class="advb-road advb-road-mid"></span>
+<span class="advb-road advb-road-bot"></span>
+<div class="advb-stage">
+<div class="advb-props">
+<!-- treeline crowding in from the right -->
+<img alt="" class="advb-prop" src="../adventure/img/map/oakTree.webp" style="right:24px;bottom:150px"/>
+<img alt="" class="advb-prop -tall" src="../adventure/img/map/birchTree.webp" style="right:92px;bottom:158px"/>
+<img alt="" class="advb-prop" src="../adventure/img/map/oakTree.webp" style="right:166px;bottom:138px"/>
+<img alt="" class="advb-prop" src="../adventure/img/map/birchTree.webp" style="right:236px;bottom:78px"/>
+<img alt="" class="advb-prop" src="../adventure/img/map/oakTree.webp" style="right:310px;bottom:112px"/>
+<img alt="" class="advb-prop" src="../adventure/img/map/bush.webp" style="right:390px;bottom:100px"/>
+<!-- clutter along the lower grass lip -->
+<img alt="" class="advb-prop" src="../adventure/img/map/leaf.png" style="right:612px;bottom:36px"/>
+<img alt="" class="advb-prop" src="../adventure/img/map/oakTreeLog.webp" style="right:560px;bottom:10px"/>
+<img alt="" class="advb-prop" src="../adventure/img/map/leaf.png" style="right:500px;bottom:16px"/>
+<img alt="" class="advb-prop" src="../adventure/img/map/stone.webp" style="right:430px;bottom:10px"/>
+<img alt="" class="advb-prop" src="../adventure/img/map/mushroom.png" style="right:370px;bottom:20px"/>
+<img alt="" class="advb-prop" src="../adventure/img/map/oakTreeLog.webp" style="right:300px;bottom:14px"/>
+<img alt="" class="advb-prop" src="../adventure/img/map/mushroom.png" style="right:176px;bottom:10px"/>
+<img alt="" class="advb-prop" src="../adventure/img/map/leaf.png" style="right:120px;bottom:18px"/>
+<img alt="" class="advb-prop" src="../adventure/img/map/stone.webp" style="right:74px;bottom:12px"/>
+</div>
+<img alt="This way to the W3Schools Adventure app" class="advb-sign" src="../adventure/img/map/adventure_sign.webp"/>
+<!-- CHEST: opens on hover, claims nothing -->
+<span class="advb-chest">
+<span class="advb-chest-glow"></span>
+<span class="advb-coin" style="--x:-26px;--y:-30px;--d:0s"></span>
+<span class="advb-coin" style="--x:-12px;--y:-40px;--d:.04s"></span>
+<span class="advb-coin" style="--x:4px;--y:-44px;--d:.02s"></span>
+<span class="advb-coin" style="--x:20px;--y:-36px;--d:.06s"></span>
+<span class="advb-coin" style="--x:32px;--y:-22px;--d:.03s"></span>
+<span class="advb-coin" style="--x:-32px;--y:-14px;--d:.07s"></span>
+<span class="advb-coin" style="--x:12px;--y:-52px;--d:.09s"></span>
+<img alt="" class="advb-chest-body" src="../adventure/img/map/chest.webp"/>
+<img alt="" class="advb-chest-lid" src="../adventure/img/map/chest.webp"/>
+</span>
+<!-- WALKER -->
+<div class="advb-walk">
+<img alt="" class="advb-lynx" src="../adventure/img/lynx-7.webp"/>
+<a class="advb-bubble ga-bottom ga-adventure-learnmore" href="../adventure/index-2.html" title="Learn more about W3Schools Adventure Mode">
+      تعرف على المزيد حول وضع المغامرة<i>›</i>
+</a>
+</div>
+</div><!-- /advb-stage -->
+<span class="advb-wash"></span>
+<span class="advb-mist"></span>
+<div class="advb-inner">
+<!-- LEFT: the account -->
+<section class="advb-left user-anonymous w3-hide">
+<div class="advb-card">
+<p class="advb-kicker">حساب مجاني</p>
+<h2 class="advb-title">تتبع تقدمك</h2>
+<div class="advb-stats">
+<span class="advb-stat">XP المكتسبة <b>0</b></span>
+<span class="advb-stat">خط اليوم <b>0</b></span>
+<span class="advb-stat">مساحات <b>0</b></span>
+<span class="advb-stat">الدوري <b>—</b></span>
+</div>
+<div class="advb-cta">
+<a class="advb-btn ga-bottom ga-bottom-signin-banner" href="https://profile.w3schools.com/log-in?redirect_url=https%3A%2F%2Fmy-learning.w3schools.com" target="_top" title="Sign in to track your progress">
+            تسجيل الدخول لتتبع التقدم المحرز
+          </a>
+</div>
+</div>
+</section>
+<!-- RIGHT: the game -->
+<section class="advb-right">
+<p class="advb-kicker">جديد</p>
+<h2 class="advb-title">
+<span class="advb-t-wide">تعلم في وضع المغامرة</span>
+<span class="advb-t-narrow">W3Schools مغامرة التطبيق</span>
+</h2>
+<p class="advb-text">
+        ترميز الأساسيات كدروس وتحديات صغيرة الحجم.
+      </p>
+<div class="advb-cta">
+<div class="advb-badges">
+<a aria-label="Download on the App Store" class="ga-bottom ga-appstore-signinbanner" href="https://apps.apple.com/us/app/w3schools/id6770531503" rel="noopener" target="_blank" title="Get W3Schools Adventure App on App Store">
+<svg class="advb-badge" viewbox="0 0 216 64" xmlns="http://www.w3.org/2000/svg">
+<rect fill="#000" height="62" rx="12" width="214" x="1" y="1"></rect>
+<g transform="translate(20,12) scale(0.078)">
+<path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z" fill="#fff" transform="translate(30,-10)"></path>
+</g>
+<text fill="#fff" font-family="Helvetica,Arial,sans-serif" font-size="12" x="66" y="27">Download on the</text>
+<text fill="#fff" font-family="Helvetica,Arial,sans-serif" font-size="21" font-weight="600" x="66" y="49">App Store</text>
+</svg>
+</a>
+<a aria-label="Get it on Google Play" class="ga-bottom ga-googleplay-signinbanner" href="https://play.google.com/store/apps/details?id=com.w3schools.app.prod" rel="noopener" target="_blank" title="Get W3Schools Adventure App on Google Play">
+<svg class="advb-badge" viewbox="0 0 216 64" xmlns="http://www.w3.org/2000/svg">
+<rect fill="#000" height="62" rx="12" width="214" x="1" y="1"></rect>
+<g transform="translate(20,14) scale(0.070)">
+<path d="M47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3l256.6-256L47 0z" fill="#00C9FF"></path>
+<path d="M325.3 234.3L104.6 13l280.8 161.2-60.1 60.1z" fill="#00E981"></path>
+<path d="M472.2 225.6l-58.9-34.1-65.7 64.5 65.7 64.5 60.1-34.1c18-14.3 18-46.5-1.2-60.8z" fill="#FFC900"></path>
+<path d="M104.6 499l280.8-161.2-60.1-60.1L104.6 499z" fill="#FF3A44"></path>
+</g>
+<text fill="#fff" font-family="Helvetica,Arial,sans-serif" font-size="12" letter-spacing="1" x="66" y="27">GET IT ON</text>
+<text fill="#fff" font-family="Helvetica,Arial,sans-serif" font-size="21" font-weight="600" x="66" y="49">Google Play</text>
+</svg>
+</a>
+<a aria-label="Try Adventure Mode now in your browser" class="ga-bottom ga-adventure-desktop" href="https://app.w3schools.com/" rel="noopener" target="_blank" title="Try W3Schools Adventure Mode in your browser">
+<svg class="advb-badge advb-badge-browser" viewbox="0 0 216 64" xmlns="http://www.w3.org/2000/svg">
+<rect fill="#000" height="62" rx="12" width="214" x="1" y="1"></rect>
+<image height="38" href="../adventure/img/map/Computer.webp" style="image-rendering:pixelated" width="38" x="13" y="13"/>
+<text fill="#fff" font-family="Helvetica,Arial,sans-serif" font-size="12" letter-spacing="1" x="66" y="27">TRY NOW IN</text>
+<text fill="#fff" font-family="Helvetica,Arial,sans-serif" font-size="21" font-weight="600" x="66" y="49">Browser</text>
+</svg>
+</a>
+</div>
+</div>
+</section>
+</div>
+</div>
+<div id="spacemyfooter">
+<div style="overflow:hidden;">
+<div class="footerlinks_1">
+<a alt="W3Schools.com" aria-label="W3Schools.com" class="ga-bottom" href="../index.html">
+<i class="fa fa-logo"></i>
+</a>
+</div>
+<div class="footerlinks_1"><a class="ga-bottom ga-bottom-plus" href="https://order.w3schools.com/plans" target="_blank" title="Become a PLUS user and unlock powerful features">بلس</a></div>
+<div class="footerlinks_1"><a class="ga-bottom ga-bottom-spaces" href="../spaces/index.html" title="Get your own website with W3Schools Spaces">المساحات:</a></div>
+<div class="footerlinks_1"><a class="ga-bottom ga-bottom-cert" href="https://campus.w3schools.com/collections/certifications" target="_blank" title="Document your knowledge by getting certified">الحصول على شهادة معتمدة</a></div>
+<div class="footerlinks_1"><a class="ga-bottom ga-bottom-teachers" href="https://campus.w3schools.com/pages/for-teams" target="_blank" title="Contact us about W3Schools Campus for educational institutions">للمدرسين</a></div>
+<div class="footerlinks_1"><a href="../practice/index.html" title="W3Schools Practice Problems">الممارسة العملية:</a></div>
+<div class="footerlinks_1"><a href="javascript:void(0);" onclick="reportError();return false" title="Contact us about sales or errors">اتصل بنا</a></div>
+</div>
+<style>
+/*Remove this style after 20. April 2024*/
+#err_message {
+  padding:8px 16px 16px 40px;
+  border-radius:5px;
+  display:none;
+  position:relative;
+  background-color:#2D3748;
+  color:#FFF4A3;
+  font-family:'Source Sans Pro', sans-serif;
+}
+#err_message h2 {
+  font-family:'Source Sans Pro', sans-serif;
+}
+#err_message p {
+  color:#f1f1f1;
+}
+#err_message #close_err_message {
+  position:absolute;
+  right:0;
+  top:0;
+  font-size:20px;
+  cursor:pointer;
+  width:30px;
+  height:30px;
+  text-align:center;
+}
+#err_message #close_err_message:hover {
+  background-color:#FFF4A3;
+  color:#2D3748;
+  border-radius:50%
+}
+</style>
+<div id="err_message">
+<span id="close_err_message" onclick="this.parentElement.style.display='none'">×</span>
+<h2>الاتصال المبيعات</h2>
+<p>إذا كنت ترغب في استخدام خدمات W3Schools كمؤسسة تعليمية أو فريق أو مؤسسة ، فأرسل لنا بريدًا إلكترونيًا: <br/>salesw3schools.com</p>
+<h2>تقرير خطأ</h2>
+<p>إذا كنت ترغب في الإبلاغ عن خطأ، أو إذا كنت ترغب في تقديم اقتراح، أرسل لنا بريد إلكتروني: <br/>helpw3schools.com</p>
+</div>
+<div style="overflow:hidden;">
+<div class="footerlinks_2">
+<h5 style="font-family: 'Source Sans Pro', sans-serif;">أهم الدروس</h5>
+<a class="ga-bottom" href="../html/default.html">HTML تعليمي</a><br/>
+<a class="ga-bottom" href="../css/default.html">CSS تعليمي</a><br/>
+<a class="ga-bottom" href="../js/default.html">JavaScript تعليمي</a><br/>
+<a class="ga-bottom" href="../howto/default.html">كيفية البرنامج التعليمي</a><br/>
+<a class="ga-bottom" href="../sql/default.html">SQL تعليمي</a><br/>
+<a class="ga-bottom" href="../python/default.html">Python تعليمي</a><br/>
+<a class="ga-bottom" href="../w3css/default.html">W3.CSS تعليمي</a><br/>
+<a class="ga-bottom" href="../bootstrap/bootstrap_ver.html">Bootstrap تعليمي</a><br/>
+<a class="ga-bottom" href="../php/default.html">PHP تعليمي</a><br/>
+<a class="ga-bottom" href="../java/default.html">جافا تعليمي</a><br/>
+<a class="ga-bottom" href="../cpp/default.html">C  البرنامج التعليمي</a><br/>
+<a class="ga-bottom" href="../jquery/default.html">jQuery تعليمي</a><br/>
+</div>
+<div class="footerlinks_2">
+<h5 style="font-family: 'Source Sans Pro', sans-serif;">أعلى المراجع</h5>
+<a class="ga-bottom" href="default.html">HTML المرجع</a><br/>
+<a class="ga-bottom" href="../cssref/index.html">CSS المرجع</a><br/>
+<a class="ga-bottom" href="../jsref/default.html">JavaScript المرجع</a><br/>
+<a class="ga-bottom" href="../sql/sql_ref_keywords.html">SQL المرجع</a><br/>
+<a class="ga-bottom" href="../python/python_reference.html">Python المرجع</a><br/>
+<a class="ga-bottom" href="../w3css/w3css_references.html">W3.CSS المرجع</a><br/>
+<a class="ga-bottom" href="../bootstrap/bootstrap_ref_all_classes.html">Bootstrap المرجع</a><br/>
+<a class="ga-bottom" href="../php/php_ref_overview.html">PHP المرجع</a><br/>
+<a class="ga-bottom" href="../colors/colors_names.html">HTML الألوان</a><br/>
+<a class="ga-bottom" href="../java/java_ref_keywords.html">مرجع جافا</a><br/>
+<a class="ga-bottom" href="../angularjs/angularjs_ref_directives.html">AngularJS المرجع</a><br/>
+<a class="ga-bottom" href="../jquery/jquery_ref_overview.html">jQuery المرجع</a><br/>
+</div>
+<div class="footerlinks_2">
+<h5 style="font-family: 'Source Sans Pro', sans-serif;">أهم الأمثلة</h5>
+<a class="ga-bottom" href="../html/html_examples.html">HTML أمثلة</a><br/>
+<a class="ga-bottom" href="../css/css_examples.html">CSS أمثلة</a><br/>
+<a class="ga-bottom" href="../js/js_examples.html">JavaScript أمثلة</a><br/>
+<a class="ga-bottom" href="../howto/default.html">كيفية أمثلة</a><br/>
+<a class="ga-bottom" href="../sql/sql_examples.html">SQL أمثلة</a><br/>
+<a class="ga-bottom" href="../python/python_examples.html">Python أمثلة</a><br/>
+<a class="ga-bottom" href="../w3css/w3css_examples.html">W3.CSS أمثلة</a><br/>
+<a class="ga-bottom" href="../bootstrap/bootstrap_examples.html">Bootstrap أمثلة</a><br/>
+<a class="ga-bottom" href="../php/php_examples.html">PHP أمثلة</a><br/>
+<a class="ga-bottom" href="../java/java_examples.html">أمثلة جافا</a><br/>
+<a class="ga-bottom" href="../xml/xml_examples.html">XML أمثلة</a><br/>
+<a class="ga-bottom" href="../jquery/jquery_examples.html">jQuery أمثلة</a><br/>
+</div>
+<div class="footerlinks_2">
+<a class="ga-bottom" href="https://campus.w3schools.com/collections/course-catalog" target="_blank"><h5 style="font-family: 'Source Sans Pro', sans-serif;">الحصول على شهادة</h5></a>
+<a class="ga-bottom" href="https://campus.w3schools.com/collections/certifications/products/html-certificate" target="_blank">شهادة HTML</a><br/>
+<a class="ga-bottom" href="https://campus.w3schools.com/collections/certifications/products/css-certificate" target="_blank">شهادة CSS</a><br/>
+<a class="ga-bottom" href="https://campus.w3schools.com/collections/certifications/products/javascript-certificate" target="_blank">شهادة JavaScript</a><br/>
+<a class="ga-bottom" href="https://campus.w3schools.com/collections/certifications/products/front-end-certificate" target="_blank">شهادة الواجهة الأمامية</a><br/>
+<a class="ga-bottom" href="https://campus.w3schools.com/collections/certifications/products/sql-certificate" target="_blank">شهادة SQL</a><br/>
+<a class="ga-bottom" href="https://campus.w3schools.com/collections/certifications/products/python-certificate" target="_blank">شهادة Python</a><br/>
+<a class="ga-bottom" href="https://campus.w3schools.com/collections/certifications/products/php-certificate" target="_blank">شهادة PHP</a><br/>
+<a class="ga-bottom" href="https://campus.w3schools.com/collections/certifications/products/jquery-certificate" target="_blank">شهادة jQuery</a><br/>
+<a class="ga-bottom" href="https://campus.w3schools.com/collections/certifications/products/java-certificate" target="_blank">شهادة جافا</a><br/>
+<a class="ga-bottom" href="https://campus.w3schools.com/collections/certifications/products/c-certificate" target="_blank">شهادة C</a><br/>
+<a class="ga-bottom" href="https://campus.w3schools.com/collections/certifications/products/c-certificate-1" target="_blank">شهادة C</a><br/>
+<a class="ga-bottom" href="https://campus.w3schools.com/collections/certifications/products/xml-certificate" target="_blank">شهادة XML</a><br/>
+</div>
+</div>
+<div class="footersome">
+<a href="https://www.youtube.com/@w3schools" rel="noopener" target="_blank" title="W3Schools on YouTube"><i class="fa fa-youtube"></i></a>
+<a href="https://www.linkedin.com/company/w3schools.com/" rel="noopener" target="_blank" title="W3Schools on LinkedIn"><i class="fa"></i></a>
+<a href="https://discord.com/invite/w3schools" rel="noopener" target="_blank" title="Join the W3schools community on Discord"><i class="fa"></i></a>
+<a href="https://www.facebook.com/w3schoolscom/" rel="noopener" target="_blank" title="W3Schools on Facebook"><i class="fa"></i></a>
+<a href="https://www.instagram.com/w3schools.com_official/" rel="noopener" target="_blank" title="W3Schools on Instagram"><i class="fa"></i></a>
+<div class="w3-hide-large" style="margin-top:16px"></div>
+<a class="textlink" href="../forum/index.html" target="_blank" title="Forum">منتدى المنتدى</a>
+<a class="textlink" href="../about/default.html" target="_blank" title="About W3Schools">حول</a>
+<a class="textlink ga-bottom-textlink-academy" href="https://campus.w3schools.com/pages/for-teams" target="_blank" title="Contact us about W3Schools Campus (previously Academy) for educational institutions and organizations">كامبوس</a>
+</div>
+<div class="footertext">
+تم تحسين W3Schools للتعلم والتدريب. قد يتم تبسيط الأمثلة لتحسين القراءة والتعلم.<br class="footer-hide-special"/>
+تتم مراجعة البرامج التعليمية والمراجع والأمثلة باستمرار لتجنب الأخطاء ، ولكن لا يمكننا ضمان الدقة الكاملة.<br class="footer-hide-special"/>
+من جميع المحتويات. أثناء استخدام W3Schools ، فإنك توافق على قراءة وقبول موقعنا <a class="ga-bottom" href="../about/about_copyright.html">شروط الاستخدام</a>,
+<a class="ga-bottom" onclick="window.FastCMP.open();" style="cursor:pointer;text-decoration:underline">الكوكيز</a> و 
+<a class="ga-bottom" href="../about/about_privacy.html">سياسة الخصوصية</a>.<br/><br/>
+<a class="ga-bottom" href="../about/about_copyright.html">حقوق الطبع والنشر 1999-2026</a> بواسطة W3Schools. جميع الحقوق محفوظة.
+<a class="ga-bottom" href="../w3css/default.html">W3Schools مدعوم من W3.CSS</a>.<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+</div>
+</div>
+</div>
+</div>
+<!-- <script src="/lib/topnav/main.v1.0.157.js"></script> -->
+<script src="../lib/w3schools_footer.v1.0.2.js"></script>
+<script src="../lib/w3schools_features9688.js?update=20261117"></script>
+<script>
+  MyLearning.loadUser('footer', function () {
+    // if (!UserSession.loggedIn) {
+    //  addMyLearnButt();
+    // }
+  });
+  function docReady(fn) {
+    document.addEventListener("DOMContentLoaded", fn);
+    if (document.readyState === "interactive" || document.readyState === "complete" ) {
+      fn();
+    }
+  }
+  uic_prov_al();
+
+const upperfeatureshowcaselink = document.getElementById("upperfeatureshowcaselink");
+if (upperfeatureshowcaselink) {
+ displayInternalFeatures();
+}
+/*
+function addMyLearnButt() {
+  let nav = document.getElementsByClassName("nextprev");
+  if (document.body.contains(nav[1])) {
+    if ((nav[1].firstElementChild.innerHTML.indexOf("Previous") || nav[1].firstElementChild.innerHTML.indexOf("Home") !== -1) && (nav[1].firstElementChild.nextElementSibling.innerHTML.indexOf("Next") !== -1)) {
+      let myLearnButt = document.createElement("a");
+      myLearnButt.innerHTML="Log in to track progress";
+      myLearnButt.classList.add("w3-btn", "w3-hide-small", "myl-nav-butt");
+      myLearnButt.href="https://www.w3schools.com/signup/?utm_source=classic&utm_medium=" + subjectFolder + "_tutorial&utm_campaign=button_lower_navigation";
+      myLearnButt.setAttribute("title", "Sign Up and improve Your Learning Experience");
+      myLearnButt.setAttribute("target", "_blank");
+      nav[1].classList.add("w3-center");
+      nav[1].firstElementChild.insertAdjacentElement("afterend", myLearnButt);
+    }
+  }
+}
+*/
+</script>
+<!--[if lt IE 9]>
+<script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+<script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+<![endif]-->
+</body>
+<!-- Mirrored from www.w3schools.com/tags/canvas_clip.asp by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 11:39:49 GMT -->
+</html>

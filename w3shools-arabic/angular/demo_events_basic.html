@@ -1,0 +1,29 @@
+<html dir="rtl" lang="ar"><body><h3>أحداث</h3>
+<p id="count">عدد: 0</p>
+<button id="btn">انقر فوق لي</button>
+<div style="margin-top:12px">
+<input id="inp" placeholder="النوع..."/>
+<p>القيمة: <span id="val"></span></p>
+<p>المفتاح الأخير: <span id="key"></span></p>
+</div>
+<script>
+  (function() {
+    var btn = document.getElementById('btn');
+    var countEl = document.getElementById('count');
+    var inp = document.getElementById('inp');
+    var valEl = document.getElementById('val');
+    var keyEl = document.getElementById('key');
+    var count = 0;
+    btn.addEventListener('click', function(){
+      count++;
+      countEl.textContent = 'Count: ' + count;
+    });
+    inp.addEventListener('input', function(e){
+      valEl.textContent = (e && e.target) ? e.target.value : '';
+    });
+    inp.addEventListener('keyup', function(e){
+      keyEl.textContent = e && e.key ? e.key : '';
+    });
+  })();
+  </script>
+</body></html>

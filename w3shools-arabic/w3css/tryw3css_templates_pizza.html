@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<!-- Mirrored from www.w3schools.com/w3css/tryw3css_templates_pizza.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 00:35:37 GMT -->
+<head>
+<title>قالب W3.CSS</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="6/w3.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css?family=Amatic+SC" rel="stylesheet"/>
+<style>
+body, html {height: 100%}
+body,h1,h2,h3,h4,h5,h6 {font-family: "Amatic SC", sans-serif}
+.menu {display: none}
+.bgimg {
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-image: url("../w3images/pizza.jpg");
+  min-height: 90%;
+}
+</style>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head>
+<body>
+<!-- Navbar (sit on top) -->
+<div class="w3-top w3-hide-small">
+<div class="w3-bar w3-xlarge w3-black w3-opacity w3-hover-opacity-off" id="myNavbar">
+<a class="w3-bar-item w3-button" href="#">منزل</a>
+<a class="w3-bar-item w3-button" href="#menu">منو</a>
+<a class="w3-bar-item w3-button" href="#about">حول</a>
+<a class="w3-bar-item w3-button" href="#myMap">الاتصال</a>
+</div>
+</div>
+<!-- Header with image -->
+<header class="bgimg w3-display-container w3-grayscale-min" id="home">
+<div class="w3-display-bottomleft w3-padding">
+<span class="w3-tag w3-xlarge">مفتوح من الساعة 10 صباحًا حتى 12 ظهرًا</span>
+</div>
+<div class="w3-display-middle w3-center">
+<span class="w3-text-white w3-hide-small" style="font-size:100px">رقيقة<br/>بيتزا كروست</span>
+<span class="w3-text-white w3-hide-large w3-hide-medium" style="font-size:60px"><b>رقيقة<br/>بيتزا كروست</b></span>
+<p><a class="w3-button w3-xxlarge w3-black" href="#menu">دعني أرى القائمة</a></p>
+</div>
+</header>
+<!-- Menu Container -->
+<div class="w3-container w3-black w3-padding-64 w3-xxlarge" id="menu">
+<div class="w3-content">
+<h1 class="w3-center w3-jumbo" style="margin-bottom:64px">قائمة الطعام</h1>
+<div class="w3-row w3-center w3-border w3-border-dark-grey">
+<a href="javascript:void(0)" id="myLink" onclick="openMenu(event, 'Pizza');">
+<div class="w3-col s4 tablink w3-padding-large w3-hover-red">بيتزا</div>
+</a>
+<a href="javascript:void(0)" onclick="openMenu(event, 'Pasta');">
+<div class="w3-col s4 tablink w3-padding-large w3-hover-red">سلطات السلطة</div>
+</a>
+<a href="javascript:void(0)" onclick="openMenu(event, 'Starter');">
+<div class="w3-col s4 tablink w3-padding-large w3-hover-red">كاتبة</div>
+</a>
+</div>
+<div class="w3-container menu w3-padding-32 w3-white" id="Pizza">
+<h1><b>مارغريتا</b> <span class="w3-right w3-tag w3-dark-grey w3-round">$12.50</span></h1>
+<p class="w3-text-grey">طماطم طازجة ، موزاريلا طازجة ، ريحان طازج</p>
+<hr/>
+<h1><b>فورماجيو</b> <span class="w3-right w3-tag w3-dark-grey w3-round">$15.50</span></h1>
+<p class="w3-text-grey">أربعة جبن (موزاريلا ، بارميزان ، بيكورينو ، جارلسبيرج)</p>
+<hr/>
+<h1><b>دجاج</b> <span class="w3-right w3-tag w3-dark-grey w3-round">$17.00</span></h1>
+<p class="w3-text-grey">طماطم طازجة ، موزاريلا ، دجاج ، بصل</p>
+<hr/>
+<h1><b>الأناناس'ساعة</b> <span class="w3-right w3-tag w3-dark-grey w3-round">$16.50</span></h1>
+<p class="w3-text-grey">طماطم طازجة ، موزاريلا ، أناناس طازج ، لحم مقدد ، ريحان طازج</p>
+<hr/>
+<h1><b>مدينة اللحوم</b> <span class="w3-tag w3-red w3-round">حار!</span><span class="w3-right w3-tag w3-dark-grey w3-round">$20.00</span></h1>
+<p class="w3-text-grey">طماطم طازجة ، موزاريلا ، بيبوروني ساخن ، نقانق ساخنة ، لحم بقر ، دجاج</p>
+<hr/>
+<h1><b>بارما</b> <span class="w3-tag w3-grey w3-round">جديد</span><span class="w3-right w3-tag w3-dark-grey w3-round">$21.50</span></h1>
+<p class="w3-text-grey">الطماطم الطازجة، موزاريلا، بارما، لحم الخنزير المقدد، جرجير طازج</p>
+</div>
+<div class="w3-container menu w3-padding-32 w3-white" id="Pasta">
+<h1><b>لازانيا</b> <span class="w3-tag w3-grey w3-round">شعبية</span> <span class="w3-right w3-tag w3-dark-grey w3-round">$13.50</span></h1>
+<p class="w3-text-grey">صلصة خاصة ، موزاريلا ، بارميزان ، لحم البقر المطحون</p>
+<hr/>
+<h1><b>رافيولي</b> <span class="w3-right w3-tag w3-dark-grey w3-round">$14.50</span></h1>
+<p class="w3-text-grey">رافيولي مليئة الجبن</p>
+<hr/>
+<h1><b>سباغيتي كلاسيكا</b> <span class="w3-right w3-tag w3-dark-grey w3-round">$11.00</span></h1>
+<p class="w3-text-grey">الطماطم الطازجة والبصل ولحم البقر المطحون</p>
+<hr/>
+<h1><b>معكرونة المأكولات البحرية</b> <span class="w3-right w3-tag w3-dark-grey w3-round">$25.50</span></h1>
+<p class="w3-text-grey">سمك السلمون والروبيان وجراد البحر والثوم</p>
+</div>
+<div class="w3-container menu w3-padding-32 w3-white" id="Starter">
+<h1><b>حساء اليوم</b> <span class="w3-tag w3-grey w3-round">الموسمي</span><span class="w3-right w3-tag w3-dark-grey w3-round">$5.50</span></h1>
+<p class="w3-text-grey">اسأل النادل</p>
+<hr/>
+<h1><b>بروشيتا</b> <span class="w3-right w3-tag w3-dark-grey w3-round">$8.50</span></h1>
+<p class="w3-text-grey">الخبز مع بيستو والطماطم والبصل والثوم</p>
+<hr/>
+<h1><b>خبز الثوم</b> <span class="w3-right w3-tag w3-dark-grey w3-round">$9.50</span></h1>
+<p class="w3-text-grey">سياباطا مشوي، زبدة الثوم والبصل</p>
+<hr/>
+<h1><b>توموززاريلا</b> <span class="w3-right w3-tag w3-dark-grey w3-round">$10.50</span></h1>
+<p class="w3-text-grey">الطماطم والموزاريلا</p>
+</div><br/>
+</div>
+</div>
+<!-- About Container -->
+<div class="w3-container w3-padding-64 w3-red w3-grayscale w3-xlarge" id="about">
+<div class="w3-content">
+<h1 class="w3-center w3-jumbo" style="margin-bottom:64px">حول</h1>
+<p>تأسست مطعم البيتزا في بلابلا من قبل السيد الإيطالي في لورم ipsum dolor الجلوس amet ، consectetur adipiscing elit. sed do eiusmod tempor inciididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco labor laboris nici ut aut a aliquat a aliqua</p>
+<p><strong>الشيف؟</strong> السيد الإيطالي نفسه<img alt="Chef" class="w3-circle w3-right" src="../w3images/chef.jpg" style="width:150px"/></p>
+<p>نحن فخورون بالديكورات الداخلية لدينا.</p>
+<img alt="Restaurant" class="w3-margin-top w3-margin-bottom" src="../w3images/onepage_restaurant.jpg" style="width:100%"/>
+<h1><b>ساعات العمل</b></h1>
+<div class="w3-row">
+<div class="w3-col s6">
+<p>الاثنين والثلاثاء مغلقان</p>
+<p>الأربعاء 10.00 - 24.00</p>
+<p>الخميس 10:00 - 24:00</p>
+</div>
+<div class="w3-col s6">
+<p>الجمعة 10:00 - 12:00</p>
+<p>السبت 10:00 - 23:00</p>
+<p>الأحد مغلق</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Image of location/map -->
+<img class="w3-image w3-greyscale" id="myMap" src="../w3images/map.jpg" style="width:100%;"/>
+<!-- Contact -->
+<div class="w3-container w3-padding-64 w3-blue-grey w3-grayscale-min w3-xlarge">
+<div class="w3-content">
+<h1 class="w3-center w3-jumbo" style="margin-bottom:64px">الاتصال</h1>
+<p>تجدنا في عنوان ما في مكان ما أو الاتصال بنا على 05050515-122330</p>
+<p><span class="w3-tag">لمعلوماتك!</span> نحن نقدم خدمة كاملة لتقديم الطعام لأي حدث ، كبير أو صغير. نحن نتفهم احتياجاتك وسنلبي الطعام لتلبية أكبر المعايير منها جميعًا ، سواء المظهر أو الذوق.</p>
+<p class="w3-xxlarge"><strong>الاحتياطي</strong> طاولة ، اطلب عرض اليوم الخاص أو فقط أرسل لنا رسالة:</p>
+<form action="https://www.w3schools.com/action_page.php" target="_blank">
+<p><input class="w3-input w3-padding-16 w3-border" name="Name" placeholder="الاسم" required="" type="text"/></p>
+<p><input class="w3-input w3-padding-16 w3-border" name="People" placeholder="كم عدد الناس" required="" type="number"/></p>
+<p><input class="w3-input w3-padding-16 w3-border" name="date" placeholder="التاريخ والوقت" required="" type="datetime-local" value="2020-11-16T20:00"/></p>
+<p><input class="w3-input w3-padding-16 w3-border" name="Message" placeholder="رسالة  متطلبات خاصة" required="" type="text"/></p>
+<p><button class="w3-button w3-light-grey w3-block" type="submit">إرسال رسالة نصية</button></p>
+</form>
+</div>
+</div>
+<!-- Footer -->
+<footer class="w3-center w3-black w3-padding-48 w3-xxlarge">
+<p>مدعوم من <a class="w3-hover-text-green" href="default.html" target="_blank" title="W3.CSS">w3.css, المملكة المتحدة</a></p>
+</footer>
+<script>
+// Tabbed Menu
+function openMenu(evt, menuName) {
+  var i, x, tablinks;
+  x = document.getElementsByClassName("menu");
+  for (i = 0; i < x.length; i++) {
+     x[i].style.display = "none";
+  }
+  tablinks = document.getElementsByClassName("tablink");
+  for (i = 0; i < x.length; i++) {
+     tablinks[i].className = tablinks[i].className.replace(" w3-red", "");
+  }
+  document.getElementById(menuName).style.display = "block";
+  evt.currentTarget.firstElementChild.className += " w3-red";
+}
+document.getElementById("myLink").click();
+</script>
+</body>
+<!-- Mirrored from www.w3schools.com/w3css/tryw3css_templates_pizza.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 00:35:38 GMT -->
+</html>

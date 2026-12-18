@@ -1,0 +1,48 @@
+<html dir="rtl" lang="ar"><body><h3>DI: مقدمي متعددة</h3>
+<p>حدد مقدمي الخدمات ونفذ لرؤية جميع المساهمات المجمعة (مثل متعددة: الرموز الحقيقية).</p>
+<div class="controls" style="display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:8px 0;">
+<label><input checked="" id="pSearch" type="checkbox"/> بحث</label>
+<label><input checked="" id="pShare" type="checkbox"/> حصة</label>
+<label><input id="pAi" type="checkbox"/> منظمة العفو الدولية</label>
+<button id="exec">نفّذ</button>
+<button id="clear">امسح</button>
+<span style="color:#666">(محاكاة مقدمي متعددة)</span>
+</div>
+<pre dir="ltr" id="out" lang="en" style="background:#0f172a;color:#e2e8f0;padding:10px;border-radius:6px;white-space:pre-wrap;min-height:42px;margin:0;"></pre>
+<script>
+  (function(){
+    // Simulated registry of multi providers under one token
+    function registry(){
+      var list = [];
+      return {
+        set: function(id, fn){
+          var i = list.findIndex(function(x){ return x.id===id; });
+          if (fn){ if (i===-1) list.push({id:id,fn:fn}); else list[i] = {id:id,fn:fn}; }
+          else if (i!==-1) list.splice(i,1);
+        },
+        all: function(){ return list.map(function(x){ return x.fn; }); }
+      };
+    }
+    var token = registry();
+    function updateProviders(){
+      token.set('search', document.getElementById('pSearch').checked ? function(){ return 'search:index()'; } : null);
+      token.set('share',  document.getElementById('pShare').checked  ? function(){ return 'share:clipboard()'; } : null);
+      token.set('ai',     document.getElementById('pAi').checked     ? function(){ return 'ai:assistant()'; } : null);
+    }
+    function exec(){
+      var out = document.getElementById('out');
+      var fns = token.all();
+      if (!fns.length){ out.textContent = '(no providers)'; return; }
+      var results = fns.map(function(fn){ return '• ' + fn(); }).join('\n');
+      out.textContent = 'Executing '+ fns.length +' providers:\n' + results;
+    }
+    document.getElementById('pSearch').addEventListener('change', function(){ updateProviders(); });
+    document.getElementById('pShare').addEventListener('change', function(){ updateProviders(); });
+    document.getElementById('pAi').addEventListener('change', function(){ updateProviders(); });
+    document.getElementById('exec').addEventListener('click', exec);
+    document.getElementById('clear').addEventListener('click', function(){ document.getElementById('out').textContent=''; });
+    updateProviders();
+    exec();
+  })();
+  </script>
+</body></html>

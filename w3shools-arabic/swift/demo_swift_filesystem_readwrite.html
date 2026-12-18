@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_filesystem_readwrite.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+<head>
+<meta charset="utf-8"/>
+<title>نظام الملفات: القراءة والكتابة (النتيجة)</title>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<style>
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; margin: 0; padding: 16px; }
+  .row { display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+  input[type=text] { padding:8px; border:1px solid #ccc; border-radius:6px; min-width:240px; }
+  textarea { width:100%; min-height: 120px; padding:8px; border:1px solid #ccc; border-radius:6px; margin-top:8px; }
+  button { padding:8px 12px; border:1px solid #ccc; background:#fff; cursor:pointer; border-radius:6px; }
+  .out { margin-top:12px; padding:12px; background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; white-space:pre-wrap; }
+</style>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head>
+<body>
+<h2>كتابة ملف نصي وقراءته مرة أخرى (محاكاة)</h2>
+<div class="row">
+<label>اسم الملف <input id="fname" type="text" value="hello.txt"/></label>
+<button id="save">احفظ</button>
+<button id="load">تحميل</button>
+<button id="reset">إعادة تعيين</button>
+</div>
+<textarea id="content" placeholder="أدخل النص..."></textarea>
+<div class="out" id="out"></div>
+<script>
+(function(){
+  const KEY_PREFIX = 'fs:'; // simulated documents directory
+  const name = document.getElementById('fname');
+  const area = document.getElementById('content');
+  const out = document.getElementById('out');
+  function show(msg){ out.textContent = msg; }
+  document.getElementById('save').addEventListener('click', ()=>{
+    const k = KEY_PREFIX + (name.value || 'file.txt');
+    localStorage.setItem(k, area.value);
+    show('Wrote ' + (area.value.length) + ' bytes to ' + k);
+  });
+  document.getElementById('load').addEventListener('click', ()=>{
+    const k = KEY_PREFIX + (name.value || 'file.txt');
+    const data = localStorage.getItem(k);
+    area.value = data || '';
+    show('Read ' + (data ? data.length : 0) + ' bytes from ' + k);
+  });
+  document.getElementById('reset').addEventListener('click', ()=>{ area.value=''; show('Cleared editor'); });
+})();
+</script>
+</body>
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_filesystem_readwrite.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+</html>

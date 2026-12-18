@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<!-- Mirrored from www.w3schools.com/w3css/tryw3css_templates_app_launch.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 00:35:48 GMT -->
+<head>
+<title>قالب W3.CSS</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="6/w3.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css?family=Poppins" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet"/>
+<style>
+body,h1,h2,h3,h4,h5 {font-family: "Poppins", sans-serif}
+body {font-size: 16px;}
+img {margin-bottom: -8px;}
+.mySlides {display:none;}
+.app-grid {display:grid;grid-template-columns:minmax(0,2fr) minmax(280px,1fr);gap:32px;align-items:center}
+.clarity-grid {display:grid;grid-template-columns:minmax(280px,1fr) minmax(0,2fr);gap:32px;align-items:center}
+@media (max-width:600px) {
+  .app-grid,.clarity-grid {grid-template-columns:1fr}
+}
+</style>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head>
+<body class="w3-content w3-black" style="max-width:1500px;">
+<!-- Header with Slideshow -->
+<header class="w3-display-container w3-center">
+<button class="w3-button w3-block w3-green w3-hide-large w3-hide-medium" command="show-modal" commandfor="download">تحميل <i class="fa fa-android"></i> <i class="fa fa-apple"></i> <i class="fa fa-windows"></i></button>
+<div class="mySlides w3-animate-opacity">
+<img alt="Image 1" class="w3-image" height="1000" src="../w3images/app.jpg" style="min-width:500px" width="1500"/>
+<div class="w3-display-left w3-padding w3-hide-small" style="width:35%">
+<div class="w3-black w3-opacity w3-hover-opacity-off w3-padding-large w3-round-large">
+<h1 class="w3-xlarge">التقط الصور مع تطبيقنا</h1>
+<hr class="w3-opacity"/>
+<p>تركيب سوبر بسيطة: مجانا</p>
+<p><button class="w3-button w3-block w3-green w3-round" command="show-modal" commandfor="download">تحميل <i class="fa fa-android"></i> <i class="fa fa-apple"></i> <i class="fa fa-windows"></i></button></p>
+</div>
+</div>
+</div>
+<div class="mySlides w3-animate-opacity">
+<img alt="Image 2" class="w3-image" height="1000" src="../w3images/app2.jpg" style="min-width:500px" width="1500"/>
+<div class="w3-display-left w3-padding w3-hide-small" style="width:35%">
+<div class="w3-black w3-opacity w3-hover-opacity-off w3-padding-large w3-round-large">
+<h1 class="w3-xlarge w3-text-red"><b>إضغط!</b> سريعة وسهلة</h1>
+<hr class="w3-opacity"/>
+<p>اختر من بين آلاف الميزات</p>
+<p><button class="w3-button w3-block w3-red w3-round" command="show-modal" commandfor="download">تحميل <i class="fa fa-android"></i> <i class="fa fa-apple"></i> <i class="fa fa-windows"></i></button></p>
+</div>
+</div>
+</div>
+<div class="mySlides w3-animate-opacity">
+<img alt="Image 3" class="w3-image" height="1000" src="../w3images/app4.jpg" style="min-width:500px" width="1500"/>
+<div class="w3-display-left w3-padding w3-hide-small" style="width:35%">
+<div class="w3-black w3-opacity w3-hover-opacity-off w3-padding-large w3-round-large">
+<h1 class="w3-xlarge">التصميم الذكي</h1>
+<hr class="w3-opacity"/>
+<p>تخصيص الصور كما تذهب</p>
+<p><button class="w3-button w3-block w3-indigo w3-round" command="show-modal" commandfor="download">تحميل <i class="fa fa-android"></i> <i class="fa fa-apple"></i> <i class="fa fa-windows"></i></button></p>
+</div>
+</div>
+</div>
+<a class="w3-button w3-black w3-display-right w3-margin-right w3-round w3-hide-small w3-hover-light-grey" onclick="plusDivs(1)">خذ جولة <i class="fa fa-angle-right"></i></a>
+<a class="w3-button w3-block w3-black w3-hide-large w3-hide-medium" onclick="plusDivs(1)">خذ جولة <i class="fa fa-angle-right"></i></a>
+</header>
+<!-- The App Section -->
+<div class="w3-padding-64 w3-white">
+<div class="app-grid">
+<div class="w3-container">
+<h1 class="w3-jumbo"><b>التطبيق هو</b></h1>
+<h1 class="w3-xxxlarge w3-text-green"><b>لماذا شرائه؟</b></h1>
+<p><span class="w3-xlarge">التقاط الصور مثل الموالية.</span> يجب عليك شراء هذا التطبيق لأن lorem ipsum consectetur adipiscing elit, sed do eiusmod tempor incididont ut labore et dolore magna aliqua. u200f"أوت إنيم أد مينيم فينيام"، u200f"كويس نوسترود إكستراكتيون أولامكو لابوريس" u200f"أوتيس أوت أليكيوب إكس إي كومودو كونسيكويت". Duis aute irure dolor in rerehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. (باللغة الإنجليزية).</p>
+<button class="w3-button w3-light-grey w3-padding-large w3-section w3-hide-small" command="show-modal" commandfor="download">
+<i class="fa fa-download"></i> تحميل التطبيق
+      </button>
+<p>متاح لل <i class="fa fa-android w3-xlarge w3-text-green"></i> <i class="fa fa-apple w3-xlarge"></i> <i class="fa fa-windows w3-xlarge w3-text-blue"></i></p>
+</div>
+<div>
+<img alt="App preview" class="w3-image w3-right w3-hide-small" height="471" src="../w3images/img_app.jpg" width="335"/>
+<div class="w3-center w3-hide-large w3-hide-medium">
+<button class="w3-button w3-block w3-padding-large" command="show-modal" commandfor="download">
+<i class="fa fa-download"></i> تحميل التطبيق
+        </button>
+<img alt="App preview" class="w3-image w3-margin-top" height="471" src="../w3images/img_app.jpg" width="335"/>
+</div>
+</div>
+</div>
+</div>
+<!-- Download Dialog -->
+<dialog class="w3-animate-opacity" id="download">
+<div class="w3-container w3-white w3-padding-32">
+<button class="w3-button w3-transparent w3-right w3-xlarge" command="close" commandfor="download">
+    ×
+    </button>
+<h2 class="w3-wide">تحميل تحميل:</h2>
+<p>قم بتنزيل التطبيق في App Store أو Google Play أو Microsoft Store.</p>
+<p>
+<i class="fa fa-android w3-large"></i>
+<i class="fa fa-apple w3-large"></i>
+<i class="fa fa-windows w3-large"></i>
+</p>
+<p>
+<input class="w3-input w3-border" placeholder="أدخل البريد الإلكتروني" type="email"/>
+</p>
+<button class="w3-button w3-block w3-padding-large w3-red w3-margin-bottom" command="close" commandfor="download" type="button">
+    Fake تحميل
+    </button>
+</div>
+</dialog>
+<!-- Clarity Section -->
+<div class="w3-padding-64 w3-light-grey">
+<div class="clarity-grid">
+<div>
+<img alt="App" class="w3-image w3-round-large w3-hide-small w3-grayscale" height="471" src="../w3images/app5.jpg" width="335"/>
+</div>
+<div class="w3-container">
+<h1 class="w3-jumbo"><b>الوضوح.</b></h1>
+<h1 class="w3-xxxlarge w3-text-red"><b>بكسل، من؟</b></h1>
+<p><span class="w3-xlarge">ثورة في القرار.</span> صور واضحة وواضحة مع أفضل محرك صور في العالم ، incididunt ut labore et dolore magna aliqua. u200f"أوت إنيم أد مينيم فينيام"، u200f"كويس نوسترود إكستراكتيون أولامكو لابوريس" u200f"أوتيس أوت أليكيوب إكس إي كومودو كونسيكويت". Duis aute irure dolor in rerehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. (باللغة الإنجليزية).</p>
+</div>
+</div>
+</div>
+<!-- Features Section -->
+<div class="w3-container w3-padding-64 w3-dark-grey w3-center">
+<h1 class="w3-jumbo"><b>الميزات</b></h1>
+<p>هذا التطبيق هو مجرد لورم إيبسوم.</p>
+<div class="w3-grid" style="grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:48px 16px;margin-top:64px">
+<div>
+<i class="fa fa-bolt w3-text-orange w3-jumbo"></i>
+<p>سريع</p>
+</div>
+<div>
+<i class="fa fa-heart w3-text-red w3-jumbo"></i>
+<p>عاشق</p>
+</div>
+<div>
+<i class="fa fa-camera w3-text-yellow w3-jumbo"></i>
+<p>الوضوح.</p>
+</div>
+<div>
+<i class="fa fa-battery-full w3-text-green w3-jumbo"></i>
+<p>الطاقة</p>
+</div>
+<div>
+<i class="fa fa-diamond w3-text-white w3-jumbo"></i>
+<p>شارب</p>
+</div>
+<div>
+<i class="fa fa-cloud w3-text-blue w3-jumbo"></i>
+<p>Cloud</p>
+</div>
+<div>
+<i class="fa fa-globe w3-text-amber w3-jumbo"></i>
+<p>العالمية</p>
+</div>
+<div>
+<i class="fa fa-hdd-o w3-text-cyan w3-jumbo"></i>
+<p>التخزين</p>
+</div>
+<div>
+<i class="fa fa-user w3-text-sand w3-jumbo"></i>
+<p>آمنة</p>
+</div>
+<div>
+<i class="fa fa-shield w3-text-orange w3-jumbo"></i>
+<p>مستقرة مستقرة</p>
+</div>
+<div>
+<i class="fa fa-wifi w3-text-grey w3-jumbo"></i>
+<p>متصل</p>
+</div>
+<div>
+<i class="fa fa-image w3-text-pink w3-jumbo"></i>
+<p>HD عالية الدقة</p>
+</div>
+</div>
+</div>
+<!-- Pricing Section -->
+<div class="w3-padding-64 w3-center w3-white">
+<h1 class="w3-jumbo"><b>التسعير</b></h1>
+<p class="w3-large">اختر خطة تسعير تناسب احتياجاتك.</p>
+<div class="w3-grid" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:64px">
+<div class="w3-section">
+<ul class="w3-ul w3-card w3-hover-shadow">
+<li class="w3-dark-grey w3-xlarge w3-padding-32">الأساسي</li>
+<li class="w3-padding-16"><b>250</b> صور</li>
+<li class="w3-padding-16"><b>10</b> الميزات</li>
+<li class="w3-padding-16"><b>لا</b> الاعلانات</li>
+<li class="w3-padding-16"><b>ساعات العمل المكتبية</b> الدعم</li>
+<li class="w3-padding-16">
+<h2 class="w3-opacity">$ 25</h2>
+</li>
+<li class="w3-light-grey w3-padding-24">
+<button class="w3-button w3-black w3-padding-large" command="show-modal" commandfor="download"><i class="fa fa-download"></i> تحميل</button>
+</li>
+</ul>
+</div>
+<div class="w3-section">
+<ul class="w3-ul w3-card w3-hover-shadow">
+<li class="w3-red w3-xlarge w3-padding-32">بريميوم</li>
+<li class="w3-padding-16"><b>1000</b> صور</li>
+<li class="w3-padding-16"><b>50</b> الميزات</li>
+<li class="w3-padding-16"><b>لا</b> الاعلانات</li>
+<li class="w3-padding-16"><b>لا نهاية لها</b> الدعم</li>
+<li class="w3-padding-16">
+<h2 class="w3-opacity">$ 99</h2>
+</li>
+<li class="w3-light-grey w3-padding-24">
+<button class="w3-button w3-black w3-padding-large" command="show-modal" commandfor="download"> <i class="fa fa-download"></i> تحميل</button>
+</li>
+</ul>
+</div>
+</div>
+<br/>
+</div>
+<!-- Footer -->
+<footer class="w3-container w3-padding-32 w3-light-grey w3-center w3-xlarge">
+<div class="w3-section">
+<i class="fa fa-facebook-official w3-hover-opacity"></i>
+<i class="fa fa-instagram w3-hover-opacity"></i>
+<i class="fa fa-snapchat w3-hover-opacity"></i>
+<i class="fa fa-pinterest-p w3-hover-opacity"></i>
+<i class="fa fa-twitter w3-hover-opacity"></i>
+<i class="fa fa-linkedin w3-hover-opacity"></i>
+</div>
+<p class="w3-medium">مدعوم من <a class="w3-hover-text-green" href="default.html" target="_blank">w3.css, المملكة المتحدة</a></p>
+</footer>
+<script>
+// Slideshow
+let slideIndex = 0;
+const slides = document.querySelectorAll(".mySlides");
+
+showSlide(slideIndex);
+
+function plusDivs(step) {
+  slideIndex = (slideIndex + step + slides.length) % slides.length;
+  showSlide(slideIndex);
+}
+
+function showSlide(index) {
+  slides.forEach((slide, i) => {
+    slide.style.display = i === index ? "block" : "none";
+  });
+}
+</script>
+</body>
+<!-- Mirrored from www.w3schools.com/w3css/tryw3css_templates_app_launch.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 00:35:53 GMT -->
+</html>

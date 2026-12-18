@@ -1,0 +1,17 @@
+<html dir="rtl" lang="ar"><body><div id="root">
+<form>
+<p>اختر الفاكهة المفضلة لديك:</p>
+<label><input checked="" name="fruit" type="radio" value="apple"/> أبل</label>
+<br/>
+<label><input checked="" name="fruit" type="radio" value="banana"/> الموز</label>
+<br/>
+<label><input name="fruit" type="radio" value="cherry"/> الكرز</label>
+<br/>
+<button onclick="favfruit()" type="button">إرسال</button>
+</form>
+</div>
+<script>
+function favfruit() {
+  alert('Your favorite fruit is: ' + document.querySelector('input[name="fruit"]:checked').value);
+}
+</script></body></html>

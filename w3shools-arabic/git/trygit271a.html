@@ -1,0 +1,1671 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<!-- Mirrored from www.w3schools.com/git/trygit.php?filename=demo_git_help_status by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 12:13:40 GMT -->
+<!-- Added by HTTrack --><head><meta content="text/html;charset=utf-8" http-equiv="content-type"/><!-- /Added by HTTrack -->
+<title>W3Schools Tryit محرر</title>
+<meta content="width=device-width" name="viewport"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script data-cfasync="false" data-no-optimize="1" data-wpmeteor-nooptimize="true" nowprocket="">window.FAST_CMP_OPTIONS={domainUid:"849c868d-5fd6-58f9-8963-b1468ae3b279",countryCode:"NO",jurisdiction:"tcfeuv2",customOpener: true,policyUrl:"https://www.w3schools.com/about/about_privacy.asp",displaySynchronous:!1,publisherName:"W3Schools",publisherLogo:function(r){return r.createElement("img",{src:"https://www.w3schools.com/images/w3schools_logo_500_04AA6D.webp",height:"40"})},bootstrap:{excludedIABVendors:[],excludedGoogleVendors:[]},custom:{vendors:[]},},function(){var o={484:function(r){window.FAST_CMP_T0=Date.now(),window.FAST_CMP_QUEUE={},window.FAST_CMP_QUEUE_ID=0,r.exports={name:"light",handler:function(){var r=Array.prototype.slice.call(arguments);if(!r.length)return Object.values(window.FAST_CMP_QUEUE);"ping"===r[0]?"function"==typeof r[2]&&r[2]({cmpLoaded:!1,cmpStatus:"stub",apiVersion:"2.0",cmpId:parseInt("388",10)}):window.FAST_CMP_QUEUE[window.FAST_CMP_QUEUE_ID++]=r}}}},n={};function e(r){return(e="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(r){return typeof r}:function(r){return r&&"function"==typeof Symbol&&r.constructor===Symbol&&r!==Symbol.prototype?"symbol":typeof r})(r)}var r,a=function r(e){var a=n[e];if(void 0!==a)return a.exports;var t=n[e]={exports:{}};return o[e](t,t.exports,r),t.exports}(484),i="__tcfapiLocator",c=window,t=c;for(;t;){try{if(t.frames[i]){r=t;break}}catch(o){}if(t===c.top)break;t=t.parent}if("custom"!==c.FAST_CMP_HANDLER)for(var s in r?(c.__tcfapi=a.handler,c.FAST_CMP_HANDLER=a.name):(function r(){var e=c.document,a=!!c.frames[i];if(!a)if(e.body){var t=e.createElement("iframe");t.style.cssText="display:none",t.name=i,e.body.appendChild(t)}else setTimeout(r,5);return!a}(),c.__tcfapi=a.handler,c.FAST_CMP_HANDLER=a.name,c.addEventListener("message",function(t){var o="string"==typeof t.data,r={};if(o)try{r=JSON.parse(t.data)}catch(t){}else r=t.data;var n="object"===e(r)?r.__tcfapiCall:null;n&&window.__tcfapi(n.command,n.version,function(r,e){var a={__tcfapiReturn:{returnValue:r,success:e,callId:n.callId}};t&&t.source&&t.source.postMessage&&t.source.postMessage(o?JSON.stringify(a):a,"*")},n.parameter)},!1)),window.FAST_CMP_QUEUE||{})c.__tcfapi.apply(null,window.FAST_CMP_QUEUE[s])}()</script>
+<script async="" charset="UTF-8" data-cfasync="false" data-no-optimize="1" data-wpmeteor-nooptimize="true" nowprocket="" src="https://static.fastcmp.com/fast-cmp-stub.js"></script><script src="../lib/uic6421.js?v=1.0.12"></script>
+<script data-cfasync="false" type="text/javascript">
+var subjectFolder = location.pathname;
+subjectFolder = subjectFolder.replace("../index.html", "");
+if (subjectFolder.startsWith("python/index.html") == true ) {
+  if (subjectFolder.includes("../numpy/index.html") == true ) {
+    subjectFolder = "numpy/index.html"
+  } else if (subjectFolder.includes("../pandas/index.html") == true ) {
+      subjectFolder = "pandas/index.html"
+  } else if (subjectFolder.includes("../scipy/index.html") == true ) {
+      subjectFolder = "scipy/index.html"
+  }
+}
+subjectFolder = subjectFolder.substr(0, subjectFolder.indexOf("../index.html"));
+</script>
+<script src="../lib/uic_prov.v1.5.6.js"></script>
+<script data-cfasync="false" type="text/javascript">
+uic_prov_pre("tryit","",subjectFolder);
+</script>
+<meta content="https://www.w3schools.com/images/w3schools_logo_436_2.png" property="og:image"/>
+<meta content="image/png" property="og:image:type"/>
+<meta content="436" property="og:image:width"/>
+<meta content="228" property="og:image:height"/>
+<meta content="W3Schools على الانترنت Git محرر" property="og:title"/>
+<meta content="W3Schools محرر التعليمات البرمجية على الانترنت يسمح لك لتحرير التعليمات البرمجية وعرض النتيجة في المتصفح الخاص بك" property="og:description"/>
+<link href="../favicon.ico" rel="icon"/>
+<link href="../apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+<link href="../favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="../favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+<link crossorigin="use-credentials" href="../site.webmanifest" rel="manifest"/>
+<link color="#04aa6d" href="../safari-pinned-tab.svg" rel="mask-icon"/>
+<meta content="#00a300" name="msapplication-TileColor"/>
+<meta content="#ffffff" name="theme-color"/>
+<link href="../lib/w3css/w3css.v6.0.5.css" rel="stylesheet"/>
+<link href="../lib/w3schools/main.v1.0.8.css" rel="stylesheet"/>
+<link href="../lib/tryit_langs4358.css?v=1.4.2" rel="stylesheet"/>
+<script src="../lib/tryit_langs62b4.js?v=1.4.3"></script>
+<link href="../lib/codemirror_multi.css" rel="stylesheet"/><script src="../lib/codemirror_multi.js"></script><script src="../lib/codemirror_shell.js"></script><link href="../lib/sparteoc924.css?v=1.0.6" rel="stylesheet"/>
+<!-- Google Tag Manager -->
+<script>
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KTCFC3S');
+</script>
+<!-- End Google Tag Manager -->
+<script data-cfasync="false" type="text/javascript">
+if (window.addEventListener) {              
+    window.addEventListener("resize", browserResize);
+} else if (window.attachEvent) {                 
+    window.attachEvent("onresize", browserResize);
+}
+var xbeforeResize = window.innerWidth;
+
+function browserResize() {
+    var afterResize = window.innerWidth;
+    if ((xbeforeResize < (970) && afterResize >= (970)) || (xbeforeResize >= (970) && afterResize < (970)) ||
+        (xbeforeResize < (728) && afterResize >= (728)) || (xbeforeResize >= (728) && afterResize < (728)) ||
+        (xbeforeResize < (468) && afterResize >= (468)) ||(xbeforeResize >= (468) && afterResize < (468))) {
+        xbeforeResize = afterResize;
+        uic_prov_run();
+    }
+    if (window.screen.availWidth <= 768) {
+      restack(window.innerHeight > window.innerWidth);
+    }
+    fixDragBtn();
+    showFrameSize();    
+    
+}
+var fileID = "";
+</script>
+<style>
+* {
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+}
+body {
+  color:#000000;
+  margin:0px;
+  font-size:100%;
+}
+.trytopnav {
+  height:48px;
+  overflow:hidden;
+  min-width:380px;
+  position:absolute;
+  width:100%;
+  top:99px;
+  background-color:#E7E9EB;
+}
+.topnav-icons {
+  margin-right:8px;
+}
+.trytopnav a,.trytopnav button {
+  color:#999999;
+}
+.w3-bar .w3-bar-item:hover {
+  color:#757575 !important;
+}
+a.w3schoolslink {
+  padding:0 !important;
+  display:inline !important;
+}
+a.w3schoolslink:hover,a.w3schoolslink:active {
+  text-decoration:underline !important;
+  background-color:transparent !important;
+}
+#dragbar{
+  position:absolute;
+  cursor: col-resize;
+  z-index:3;
+  padding:5px;
+}
+#shield {
+  display:none;
+  top:0;
+  left:0;
+  width:100%;
+  position:absolute;
+  height:100%;
+  z-index:4;
+}
+#framesize {
+  font-family: 'Montserrat', 'Source Sans Pro', sans-serif;
+  font-size: 14px;
+}
+#container {
+  background-color:#E7E9EB;
+  width:100%;
+  overflow:auto;
+  position:absolute;
+  top:144px;
+  bottom:0;
+  height:auto;
+}
+#textareacontainer, #iframecontainer {
+  float:left;
+  height:100%;
+  width:50%;
+}
+#textarea, #textarea2, #iframe {
+  height:100%;
+  width:100%;
+  padding-bottom:10px;
+  padding-top:1px;
+}
+#textarea {
+  padding-left:10px;
+  padding-right:5px;  
+}
+#iframe {
+  padding-left:5px;
+  padding-right:10px;  
+  position:relative;
+    
+    color:#ffffff;
+    font-family: consolas,"courier new",monospace;    
+  }
+#textareawrapper {
+  width:100%;
+  height:100%;
+  overflow:auto;
+    background-color: #ffffff;
+  position:relative;
+        box-shadow:0 1px 3px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.24);
+      
+}
+#iframewrapper {
+  width:100%;
+  height:100%;
+  -webkit-overflow-scrolling: touch;
+  background-color: #ffffff;
+      box-shadow:0 1px 3px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.24);
+        color:#ffffff;
+    font-family: consolas,"courier new",monospace;  
+  <? }
+  if ($tryit_type == "PHP") {?>
+    color:#ffffff;
+    font-family: "Times New Roman";
+    font-size: 16px;
+  }
+#textareaCode, #textareaCode2 {
+  background-color: #ffffff;
+  font-family: consolas,Menlo,"courier new",monospace;
+  font-size:15px;
+  height:100%;
+  width:100%;
+  padding:8px;
+  resize: none;
+  border:none;
+  line-height:normal;    
+}
+/*
+  .localhostcontainer {
+    position:absolute;
+    width:auto;
+    right:0;
+    left:0;
+    z-index:2;
+    padding:4px 12px;
+    border-bottom:1px solid #d9d9d9;
+    background-color:#E7E9EB;
+  }
+  .localhostdiv {
+    overflow:hidden;
+    font-family:arial;
+    border:1px solid #d9d9d9;
+    background-color:#fff;
+    font-size:14px;
+    padding-left:10px;
+  }
+*/
+.localhostoutercontainer {
+  position: absolute;
+  width: auto;
+  left:5px;
+  right:10px;
+  background-color: #E7E9EB;
+  height: 30px;
+  z-index: 9;
+}
+.localhostoutercontainer.horizontal {
+  left:10px;
+}
+.localhostcontainer {
+  position:relative;
+  width:auto;
+  right:0;
+  left:0;
+  z-index:2;
+  xpadding:6px 12px;
+  xxborder-bottom:1px solid #d9d9d9;
+  background-color:#F1F1F1;
+  background-color:#38444d;
+  border-top-right-radius:10px;
+  border-top-left-radius:10px;
+  overflow:hidden;
+  padding-top:4px;
+}
+.localhostdiv {
+  overflow:hidden;
+  font-family:arial;
+  color:#000;
+  background-color:#fff;
+  font-size:15px;
+  padding-left:10px;
+  border-radius:20px;
+  width:60%;
+  float:left;
+  font-family: consolas,Menlo,"courier new",monospace;  
+}
+.localhostbuttoncontainer {
+  width:20%;
+  min-width:100px;
+  color:#ffc107;
+  float:left;  
+  font-size:16px;
+  overflow:auto;
+}
+div.localhostbuttoncontainer span{
+  display:inline-block;
+  color:#ffc107;
+  position:relative;
+  padding-bottom:4px;
+  padding-left:2px;  
+}
+
+div.localhostbuttoncontainer span:first-child{
+  color:#dc3545;
+  padding-left:12px;
+
+}
+div.localhostbuttoncontainer span:last-child{
+  color:#04AA6D;
+  padding-left:2px;    
+}
+
+body.darktheme .localhostoutercontainer {
+  background-color: #38444d;
+}
+body.darktheme .localhostcontainer {
+  background-color:rgb(21,32,43)
+}
+
+body.darktheme .localhostdiv {
+  border:1px solid #595959;
+  background-color:#ffffff;
+}
+
+/**/
+
+
+
+
+
+  #filenamecontainer {
+    position:absolute;
+    text-align:center;
+    z-index:4;
+    width:100%;
+  }
+  #filenamecontainer span {
+    opacity:0.9;
+    padding:1px 6px;
+    font-family:Consolas;
+    background-color:#E7E9EB;
+    font-size:16px;
+  }
+  body.darktheme #filenamecontainer span {
+    background-color:#555555;
+    color:#E7E9EB;
+  }
+.CodeMirror.cm-s-default {
+  line-height:normal;
+  padding: 4px;
+    height:100%;
+  width:100%;
+}
+.iframeResult, #iframeSource {
+  background-color: #ffffff;
+      background-color: #000000;
+    color:#ffffff;
+    font-family: consolas,"courier new",monospace!important;      
+        height:100%;
+  width:100%;  
+}
+  iframe.iframeResult {
+    padding:0!important;
+  }
+  div.iframeResult {
+    padding:8px;
+  }
+  .iframeResult * {
+    font-family: consolas,"courier new",monospace!important;  
+  }
+#stackV {background-color:#999999;}
+#stackV:hover {background-color:#BBBBBB !important;}
+#stackV.horizontal {background-color:transparent;}
+#stackV.horizontal:hover {background-color:#BBBBBB !important;}
+#stackH.horizontal {background-color:#999999;}
+#stackH.horizontal:hover {background-color:#999999 !important;}
+#textareacontainer.horizontal,#iframecontainer.horizontal{
+  height:50%;
+  float:none;
+  width:100%;
+}
+
+#textarea.horizontal{
+  height:100%;
+  padding-left:10px;
+  padding-right:10px;
+}
+#iframe.horizontal{
+  height:100%;
+  padding-right:10px;
+  padding-bottom:10px;
+  padding-left:10px;  
+}
+#container.horizontal{
+  min-height:200px;
+  margin-left:0;
+}
+#tryitLeaderboard {
+  overflow:hidden;
+  text-align:center;
+  margin-top:5px;
+  height:90px;
+}
+.w3-dropdown-content {width:350px}
+
+#breadcrumb ul {
+  font-family:'Montserrat', 'Source Sans Pro', sans-serif;
+  list-style: none;
+  display: inline-table;
+  padding-inline-start: 1px;
+  font-size: 12px;
+  margin-block-start: 6px;
+  margin-block-end: 6px;	
+}
+#breadcrumb li {
+  display: inline;
+}
+#breadcrumb a {
+  float: left;
+  background: #E7E9EB;
+  padding: 3px 10px 3px 20px;
+  position: relative;
+  margin: 0 5px 0 0; 
+  text-decoration: none;
+  color: #555;
+}
+#breadcrumb a:after {
+  content: "";  
+  border-top: 12px solid transparent;
+  border-bottom: 12px solid transparent;
+  border-left: 12px solid #E7E9EB;
+  position: absolute; 
+  right: -12px;
+  top: 0;
+  z-index: 1;
+}
+#breadcrumb a:before {
+  content: "";  
+  border-top: 12px solid transparent;
+  border-bottom: 12px solid transparent;
+  border-left: 12px solid #fff;
+  position: absolute; 
+  left: 0; 
+  top: 0;
+}
+#breadcrumb ul li:first-child a:before {
+  display: none; 
+}
+#breadcrumb ul:last-child li{
+  padding-right: 5px;
+}
+#breadcrumb ul li a:hover {
+  background: #04AA6D;
+  color:#fff;
+}
+#breadcrumb ul li a:hover:after {
+  border-left-color: #04AA6D;
+  color:#fff;
+}
+#breadcrumb li:last-child {
+  display: inline-block!important;
+  margin-top: 3px!important;
+}
+#runbtn {
+  background-color:#04AA6D;
+  color:white;
+  font-family: 'Source Sans Pro', sans-serif;
+  font-size:18px;
+  padding:6px 25px;
+  margin-top:3px;
+  border-radius:5px;
+  word-spacing:10px;
+}
+#runbtn:hover {
+  background-color: #059862 !important;
+  color:white!important;
+}
+#getwebsitebtn {
+  background-color:#04AA6D;
+  font-family: 'Source Sans Pro', sans-serif;  
+  color: white;
+  font-size: 18px;
+  padding:6px 15px;
+  margin-top:3px;
+  margin-right: 10px;
+  display: block;
+  float: right;
+  border-radius: 5px;
+}
+#getwebsitebtn:hover {
+  background-color: #059862 !important;
+  color:white!important;
+}
+@media screen and (max-width: 727px) {
+  .trytopnav {top:70px;}
+  #container {top:116px;}
+  #breadcrumb {display:none;}
+  #tryhome  {display:block;}
+}
+@media screen and (max-width: 467px) {
+  .trytopnav {top:60px;}
+  #container {top:106px;}
+  .w3-dropdown-content {width:100%}
+}
+@media only screen and (max-device-width: 768px) {
+  #iframewrapper {overflow: auto;}
+  #container     {min-width:310px;}
+  .stack         {display:none;}
+  #tryhome       {display:block;}
+  .trytopnav     {min-width:310px;}  
+}
+  #runloadercontainer{
+    display:none;
+    position:absolute;
+    background-color:#000;
+    z-index:9;
+  }
+  #runloader{
+    margin:auto;
+    border: 10px solid #333;
+    border-top: 10px solid #04AA6D;
+    border-radius: 50%;
+    max-width: 150px;
+    max-height: 150px;
+    animation: spin 2s linear infinite;
+    position:relative;
+  }
+  @keyframes spin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+  }
+#iframewrapper {
+}
+
+/*
+  .tabs-container {
+  height:100%;
+  overflow:auto;
+  }
+  .tabs {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    background-color:#E7E9EB;
+    
+  }
+  .tab {
+    padding: 5px 10px;
+    background: #ddd;
+    width: fit-content;
+    display: inline-block;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;            
+  
+    }
+  .tab.active {
+    background: #fff;
+  }
+  
+  .tab-pane {
+    display: none;
+  }
+  .tab-pane.active { 
+    display: block;
+  }
+*/
+
+.tabitem, #resttab {
+  position:absolute;
+  z-index:2;
+  font-family: Consolas, 'Source Code Pro', Menlo, Monaco, 'Andale Mono', 'Ubuntu Mono', monospace;
+  padding:4px 15px;  
+  width:70px;
+  cursor:pointer;
+}
+/*  
+#progqcstab {
+  width:120px;
+  left:0;
+}
+#prog2qcstab {
+  width:100px;
+  left:120px;
+}
+#childtemplatetab {
+  width:150px;
+  left:220px;
+}
+*/
+.tabitem {
+  background-color:lightgray;  
+  color:#000;
+  border-top-left-radius:5px;
+  border-top-right-radius:5px;
+  border: 1px solid #E7E9EB;
+  border-bottom:none;
+}
+#resttab {
+  cursor:default;
+  z-index:1;
+  background-color:#E7E9EB;
+  border-bottom: 1px solid #E7E9EB;
+  width:100%;
+  left:0px;
+}
+.tabitem.tabselected{
+  background-color:#ffffff;  
+  border: 1px solid #ffffff;
+}
+.tabitem:hover {
+  background-color:#bfbfbf;;
+}
+.tabitem.tabselected:hover {
+  background-color:#ffffff;;
+}
+
+.darktheme .tabitem {
+  background-color: #4b5b68;
+  color: #ffffff !important;
+  border: 1px solid #444;
+  border-bottom-color:rgb(21,32,43);
+}
+.darktheme .tabitem.tabselected{
+  background-color:rgb(21,32,43);  
+  border: 1px solid rgb(21,32,43);
+}
+.darktheme .tabitem:hover {
+  background-color: #404e59;
+}
+.darktheme .tabitem.tabselected:hover{
+  background-color:rgb(21,32,43);  
+}
+.darktheme #resttab {
+  background-color:#38444d;
+  border-bottom: 1px solid #38444d;  
+}
+
+
+/**/
+
+
+.fa {
+  padding: 10px 10px!important;
+}
+a.topnav-icons, a.topnav-icons.fa-home, a.topnav-icons.fa-menu, button.topnav-icons.fa-adjust {
+    font-size: 28px!important;
+}
+.darktheme #breadcrumb li {
+  color:#fff;
+}
+.darktheme #breadcrumb a {
+  background:#616161;
+  background-color:#38444d;  
+  color: #ddd;
+}	
+.darktheme #breadcrumb a:after {
+  border-left: 12px solid #616161;
+  border-left: 12px solid #38444d; 
+}
+.darktheme #breadcrumb a:before {
+  border-left: 12px solid rgb(40, 44, 52);
+  border-left: 12px solid #1d2a35;  
+}
+.darktheme .currentcrumb {
+  color:#ddd;
+}
+
+body.darktheme {
+  background-color:rgb(40, 44, 52);
+  background-color:#1d2a35;
+}
+body.darktheme #tryitLeaderboard{
+  background-color:rgb(40, 44, 52);
+  background-color:#1d2a35;  
+}
+body.darktheme .trytopnav{
+  background-color:#616161;
+  background-color:#38444d;
+  color:#dddddd;
+}
+body.darktheme #container {
+  background-color:#616161;
+  background-color:#38444d;
+}
+body.darktheme .trytopnav a {
+  color:#dddddd;
+}
+body.darktheme #textareaCode {
+  background-color:rgb(40, 44, 52);
+  color:#fff;
+}
+
+body.darktheme #textareawrapper {
+  background-color:rgb(21,32,43);
+}
+body.darktheme .tabs {
+    background-color:#38444d;
+  }
+body.darktheme .tab {
+    background: rgb(21,32,43);
+    color:#fff;
+    opacity:0.5;
+    }
+body.darktheme .tab.active {
+    background: rgb(21,32,43);
+    color:#fff;    
+    opacity:1;
+  }
+
+body.darktheme ::-webkit-scrollbar {width:12px;height:3px;}
+body.darktheme ::-webkit-scrollbar-track-piece {background-color:#000;}
+body.darktheme ::-webkit-scrollbar-thumb {height:50px;background-color: #616161; background-color:#38444d;}
+body.darktheme ::-webkit-scrollbar-thumb:hover {background-color: #aaaaaa;background-color: #4b5b68}
+
+/*
+#file1filetab, #resttab {
+  position:absolute;
+  z-index:2;
+  font-family:arial;
+  padding:4px 12px;
+}
+#file1filetab {
+  width:auto;
+  left:0;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;            
+}
+#resttab {
+  z-index:1;
+  background-color:#E7E9EB;
+  width:100%;
+  left:0px;
+}
+*/
+/*
+.tabitem {
+  background-color:#eaeaea;
+}
+
+.tabitem.tabselected{ 
+  background-color:#fff;
+.darktheme .tabitem {
+  background-color:#444;
+}
+.darktheme .tabitem.tabselected{
+  background-color:rgb(21,32,43);
+}
+.darktheme #resttab {
+  background-color:#38444d;
+}
+}*/
+.darktheme #file1filetab {
+  border-right:1px solid rgb(21,32,43);
+}
+.resultdiv {
+  display:none;
+}
+.resultheader {
+  display:none;
+  position:absolute;
+  top:-30px;
+  background:#000;
+  color:#ddd;
+  padding:5px 10px;
+  border-top-left-radius:10px;
+  border-top-right-radius:10px; 
+  font-family: Verdana, sans serif;
+}
+</style>
+<!--[if lt IE 8]>
+<style>
+#textareacontainer, #iframecontainer {width:48%;}
+#container {height:500px;}
+#textarea, #iframe {width:90%;height:450px;}
+#textareaCode, #textareaCode2, .iframeResult, .codewindow {height:450px;}
+.stack {display:none;}
+</style>
+<![endif]-->
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head><body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe height="0" src="https://www.googletagmanager.com/ns.html?id=GTM-KTCFC3S" style="display:none;visibility:hidden" width="0"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div id="tryitLeaderboard">
+<!-- TryitLeaderboard -->
+</div>
+<div class="trytopnav">
+<div class="w3-bar" style="overflow:auto">
+<a class="w3-button w3-bar-item topnav-icons fa fa-home ga-tryit" href="../index.html" id="tryhome" style="margin-top:-2px;" target="_blank" title="w3schools.com Home"></a>
+<a class="w3-dropdown-click w3-button w3-bar-item topnav-icons fa fa-menu ga-tryit" href="javascript:void(0);" id="menuButton" onclick="openMenu()" style="margin-top:-2px;" title="Open Menu"></a>
+<a class="w3-button w3-bar-item w3-hide-small topnav-icons fa fa-rotate ga-tryit" href="javascript:void(0);" onclick="restack(currentStack)" style="margin-top:-2px;" title="Change Orientation"></a>
+<a class="w3-button w3-bar-item topnav-icons fa fa-adjust ga-tryit" href="javascript:void(0);" onclick="retheme()" style="margin-top:-2px;" title="Change Theme"></a>
+<button class="w3-button w3-bar-item w3-hover-white w3-hover-text-green ga-tryit" id="runbtn" onclick="submitTryit(1);uic_prov_run();">تشغيل</button>
+<a class="w3-button w3-bar-item w3-hover-white w3-hover-text-green w3-hide-small ga-tryit" href="../spaces/index-2.html" id="getwebsitebtn" target="_blank">الحصول على الخاص بك<span class="w3-hide-medium"> الخاصة بك</span> الموقع الشبكي</a>
+<!--<span class="w3-right w3-hide-small xxw3-hide-medium" style="padding:8px 8px 8px 8px;display:block"></span>-->
+<span class="w3-right w3-hide-small" style="padding:8px 16px 8px 0;display:block;float:right;font-size:16px;margin-top:4px"><span id="framesize"></span></span>
+</div>
+</div>
+<div id="shield"></div>
+<a href="javascript:void(0)" id="dragbar"></a>
+<div id="container">
+<div class="w3-dropdown-content w3-bar-block w3-border" id="navbarDropMenu" style="z-index:5">
+<!--<span onclick="openMenu()" class="w3-button w3-display-topright w3-transparent ws-hover-black" title="Close Menu" style="font-weight:bold;padding-top:10px;padding-bottom:11px;">&times;</span>-->
+<div class="w3-bar-block">
+<a class="w3-bar-item w3-button ga-tryit" href="javascript:void(0);" onclick="openMenu();submitTryit(1);uic_prov_run();" title="Run Code"><span style="display:inline-block;font-size:26px;margin-left:15px;margin-right:22px">❯</span><span style="position:relative;top:-4px;left:2px;">رمز التشغيل <span style="float:right;font-size:10px;color:#333;margin-top:18px;">CtrlالبديلR</span></span></a>
+<a class="w3-bar-item w3-button ga-tryit" href="javascript:void(0);" onclick="openMenu();restack(currentStack)" title="Change Orientaton"><i class="fa fa-rotate" style="font-size:26px;margin-left:-4px;margin-right:8px"></i><span style="position:relative;top:-4px;left:2px;">تغيير التوجه  <span style="float:right;font-size:10px;color:#333;margin-top:18px;">CtrlالبديلO</span></span></a>
+<a class="w3-bar-item w3-button ga-tryit" href="javascript:void(0);" onclick="openMenu();retheme()" title="Change Theme"><i class="fa fa-adjust" style="font-size:26px;margin-right:8px"></i><span style="position:relative;top:-4px;left:2px;">غيّر السمة  <span style="float:right;font-size:10px;color:#333;margin-top:18px;">CtrlالبديلD</span></span></a>
+<a aria-expanded="false" aria-haspopup="true" class="w3-bar-item w3-button ga-tryit" href="javascript:void(0);" id="langMenuItem" onclick="w3TryitLangOpen();" style="display:none" title="Change Language"><span id="langMenuItemIcon"></span><span id="langMenuItemLabel">تغيير اللغة</span></a>
+<a class="w3-bar-item w3-button ga-tryit" href="https://spaces.w3schools.com/" style="height: 62px;padding-top: 18px;" target="_blank" title="Go to Spaces"><img loading="lazy" src="../images/spaces-icon-tryit.svg" style="margin-left:9px;margin-right:15px;margin-bottom: 8px;"/><span style="position:relative;top:-4px;left:2px;">الذهاب إلى الفضاء <span style="float:right;font-size:10px;color:#333;margin-top:8px;">Ctrl  Alt  P</span></span></a>
+</div>
+<footer class="w3-container w3-small ws-grey">
+<p><a class="w3-hover-none ws-hover-text-green ga-tryit" href="../about/about_privacy.html" onclick="openMenu();" style="display:inline;padding:0;" target="_blank">سياسة الخصوصية</a> و <a class="w3-hover-none ws-hover-text-green ga-tryit" href="../about/about_copyright.html" onclick="openMenu();" style="display:inline;padding:0;" target="_blank">حقوق الطبع والنشر 1999-2026</a></p>
+</footer>
+</div>
+<div class="w3-overlay w3-transparent" id="menuOverlay" style="cursor:pointer;z-index:4"></div>
+<div id="textareacontainer">
+<div id="textarea">
+<div id="textareawrapper">
+<textarea autocomplete="off" id="textareaCode" spellcheck="false" wrap="logical">git status --مساعدة</textarea>
+<form autocomplete="off" id="codeForm" style="margin:0px;display:none;">
+<input id="code" name="code" type="hidden"/>
+</form>
+</div>
+</div>
+</div>
+<div id="iframecontainer">
+<div id="iframe">
+<div id="runloadercontainer"><div id="runloader"></div></div>
+<div id="iframewrapper">
+<div class="iframeResult" id="resultdiv_0" style="position:relative;white-space:nowrap;overflow:auto;"><div>GIT-STATUS (1) Git دليل GIT-STATUS (1)<br/>
+<br/>
+الاسم<br/>
+       git-status - إظهار حالة شجرة العمل<br/>
+<br/>
+الملخصات:<br/>
+       حالة غيت [options&gt;] [--] [pathspec&gt;...]<br/>
+<br/>
+وصف: وصف:<br/>
+       يعرض المسارات التي لديها اختلافات بين ملف الفهرس و<br/>
+       التزام رئيس الحالي، والمسارات التي لديها اختلافات بين العمل<br/>
+       شجرة وملف الفهرس، ومسارات في شجرة العمل التي ليست<br/>
+       تتبعها Git (ولا يتم تجاهلها من قبل gitignore(5)). الأول هي<br/>
+       ما كنت تلتزم به من قبل تشغيل git الالتزام ؛ والثاني والثالث هما<br/>
+       ما يمكن أن تلتزم به عن طريق تشغيل غيت إضافة قبل تشغيل غيت ارتكاب.<br/>
+<br/>
+الخيارات المتاحة<br/>
+       -s, -قصيرة<br/>
+           إعطاء الإخراج في شكل قصير.<br/>
+<br/>
+       -b, --فرع<br/>
+           إظهار الفرع وتتبع المعلومات حتى في شكل قصير.<br/>
+<br/>
+       --شو-ستاش<br/>
+           إظهار عدد الإدخالات المخفية حاليًا.<br/>
+<br/>
+       --الخزف[version&gt;]<br/>
+           إعطاء الإخراج في شكل سهل لتحليل البرامج النصية. هذا هو<br/>
+           على غرار الإنتاج القصير ، لكنه سيبقى مستقرًا عبر Git<br/>
+           الإصدارات وبغض النظر عن تكوين المستخدم. انظر أدناه للحصول على<br/>
+           التفاصيل.<br/>
+<br/>
+           يتم استخدام معلمة الإصدار لتحديد إصدار التنسيق. هذا<br/>
+           اختياري وافتراضي إلى تنسيق الإصدار الأصلي v1.<br/>
+<br/>
+       --طويلة<br/>
+           أعط الناتج في الشكل الطويل. هذا هو الافتراضي.<br/>
+<br/>
+       -v، -verbose<br/>
+           بالإضافة إلى أسماء الملفات التي تم تغييرها، تظهر أيضا<br/>
+           التغييرات النصية التي يتم تنظيمها ليتم الالتزام بها (أي ، مثل<br/>
+           إخراج git diff --cached). إذا تم تحديد -v مرتين ، ثم أيضا<br/>
+           تظهر التغييرات في شجرة العمل التي لم يتم بعد على مراحل<br/>
+           (مثل إخراج git diff).<br/>
+<br/>
+       [mode&gt;], --untracked-files[mode&gt;] [ملفات غير متتبعة]<br/>
+           اعرض الملفات غير المتعقبة.<br/>
+<br/>
+           يتم استخدام معلمة الوضع لتحديد التعامل مع غير متتبع<br/>
+           الملفات. إنه اختياري: إنه افتراضي للجميع ، وإذا تم تحديده ، فإنه<br/>
+           يجب أن تكون عالقة في الخيار (على سبيل المثال -uno ، ولكن ليس -u لا).<br/>
+<br/>
+           والخيارات الممكنة هي:<br/>
+<br/>
+           لا - لا تظهر أي ملفات غير متعقبة.<br/>
+<br/>
+           عادي - يظهر الملفات غير المتعقبة والدلائل.<br/>
+<br/>
+           all - كما يظهر الملفات الفردية في الدلائل غير تعقبها.<br/>
+<br/>
+           عندما لا يتم استخدام خيار -u ، تكون الملفات والدلائل غير المتعقبة<br/>
+           كما هو موضح (أي نفس تحديد العادي) ، لمساعدتك على تجنب<br/>
+           نسيان إضافة الملفات التي تم إنشاؤها حديثا. لأنه يأخذ عملا إضافيا<br/>
+           للعثور على الملفات غير المتعقبة في نظام الملفات ، قد يستغرق هذا الوضع بعض الوقت<br/>
+           الوقت في شجرة عمل كبيرة. النظر في تمكين ذاكرة التخزين المؤقت غير المتعقبة و<br/>
+           مؤشر الانقسام إذا كان مدعومًا (انظر git update-index --untracked-cache<br/>
+           و git update-index - split-index) ، وإلا يمكنك استخدام لا ل<br/>
+           لديك حالة غيت العودة بسرعة أكبر دون إظهار غير تعقبها<br/>
+           الملفات.<br/>
+<br/>
+           يمكن تغيير الافتراضي باستخدام status.showUntrackedFiles<br/>
+           متغير التكوين موثق في git-config(1).<br/>
+<br/>
+       --تجاهل-الوحدات الفرعية[عندما&gt;]<br/>
+           تجاهل التغييرات على الوحدات الفرعية عند البحث عن التغييرات. متى&gt; يمكن<br/>
+           إما أن تكون "لا شيء" أو "غير متتبع" أو "قذر" أو "كل" ، وهو<br/>
+           الافتراضي. باستخدام "لا شيء" سوف تنظر في الوحدة الفرعية تعديل عندما<br/>
+           إما يحتوي على ملفات غير متتبعة أو معدلة أو يختلف رئيسها<br/>
+           من الالتزام المسجل في المشروع العملاق ويمكن استخدامه ل<br/>
+           تجاوز أي إعدادات لخيار تجاهل في git-config(1) أو<br/>
+           gitmodules(5). عندما "غير متعقبة" يستخدم الوحدات الفرعية ليست<br/>
+           لا يُعتبر قذرًا إلا عندما يحتوي على محتوى غير متتبع (ولكنهم<br/>
+           لا يزال يتم فحصها للمحتوى المعدل). استخدام "القذرة" يتجاهل كل<br/>
+           التغييرات على شجرة العمل من الوحدات الفرعية ، فقط التغييرات على الالتزامات<br/>
+           يظهر في المشروع العملاق (كان هذا هو السلوك من قبل<br/>
+           1.7.0). استخدام "الكل" يخفي جميع التغييرات على الوحدات الفرعية (وتقمع<br/>
+           إخراج ملخصات الوحدات الفرعية عند خيار التكوين<br/>
+           يتم تعيين status.submoduleملخص).<br/>
+<br/>
+       --تجاهل[mode&gt;]]<br/>
+           عرض الملفات المتجاهلة كذلك.<br/>
+<br/>
+           يتم استخدام معلمة الوضع لتحديد التعامل مع تجاهلها<br/>
+           الملفات. إنه اختياري: إنه افتراضي للتقليدية.<br/>
+<br/>
+           والخيارات الممكنة هي:<br/>
+<br/>
+           التقليدية - يظهر تجاهل الملفات والدلائل، إلا إذا<br/>
+               --untracked-filesيتم تحديد كل شيء، وفي هذه الحالة الفرد<br/>
+               يتم عرض الملفات في الدلائل المتجاهلة.<br/>
+<br/>
+           لا - لا تظهر الملفات التي تم تجاهلها.<br/>
+<br/>
+           مطابقة - يظهر تجاهل الملفات والأدلة مطابقة<br/>
+               تجاهل النمط.<br/>
+<br/>
+           عند تحديد وضع المطابقة، المسارات التي تتطابق صراحةً مع<br/>
+           يظهر نمط متجاهل. إذا كان الدليل يطابق تجاهل<br/>
+           ثم يظهر نمط ، ولكن ليس المسارات الواردة في تجاهلها<br/>
+           الدليل. إذا كان الدليل لا يتطابق مع نمط تجاهل، ولكن كل شيء<br/>
+           يتم تجاهل المحتويات ، ثم لا يتم عرض الدليل ، ولكن كل شيء<br/>
+           يتم عرض المحتويات.<br/>
+<br/>
+       زد<br/>
+           إنهاء الإدخالات مع NUL ، بدلا من LF. هذا يعني ضمنا<br/>
+           --porcelainv1 تنسيق الإخراج إذا لم يتم إعطاء أي تنسيق آخر.<br/>
+<br/>
+       --column[options&gt;], --no-column<br/>
+           عرض الملفات غير المتعقبة في الأعمدة. انظر متغير التكوين<br/>
+           العمود.حالة لصيغة الخيار. -العمود و - لا عمود دون<br/>
+           الخيارات تعادل دائما وأبدا على التوالي.<br/>
+<br/>
+       --ahead-behind, --لا-ahead-behind<br/>
+           عرض أو لا تعرض بالتفصيل أمام / وراء التهم ل<br/>
+           فرع بالنسبة لفرع المنبع. الافتراضي إلى صحيح.<br/>
+<br/>
+       --renames, --no-renames --لا إعادة تسمية<br/>
+           قم بتشغيل / إيقاف الكشف عن إعادة التسمية بغض النظر عن تكوين المستخدم. انظر<br/>
+           أيضا git-diff(1) --no-renames.<br/>
+<br/>
+       --find-renames [n&gt;]]<br/>
+           قم بتشغيل الكشف عن إعادة التسمية ، وتحديد التشابه اختياريًا<br/>
+           عتبة. انظر أيضا git-diff(1) --find-renames.<br/>
+<br/>
+       pathspec&gt;...<br/>
+           انظر إدخال pathspec في gitglossary(7).<br/>
+<br/>
+مخرجات<br/>
+       تم تصميم الإخراج من هذا الأمر ليتم استخدامه كالتزام<br/>
+       تعليق القالب. تم تصميم الشكل الافتراضي الطويل ليكون بشريًا<br/>
+       قابل للقراءة ، مطول ووصفي. محتوياته وشكله موضوع<br/>
+       التغيير في أي وقت.<br/>
+<br/>
+       المسارات المذكورة في الإخراج ، على عكس العديد من الأوامر الأخرى Git ، هي<br/>
+       مصنوعة بالنسبة إلى الدليل الحالي إذا كنت تعمل في<br/>
+       دليل فرعي (وهذا هو عن قصد ، للمساعدة في قطع ولصق). انظر<br/>
+       status.relativalPaths خيار التكوين أدناه.<br/>
+<br/>
+   تنسيق قصير<br/>
+       في الشكل القصير ، يتم عرض حالة كل مسار كواحد من هذه<br/>
+       أشكال<br/>
+<br/>
+           XY المسار<br/>
+           XY ORIG_PATH -&gt; المسار<br/>
+<br/>
+       حيث ORIG_PATH هو المكان الذي جاءت منه المحتويات المعاد تسميتها / نسخها.<br/>
+       يظهر ORIG_PATH فقط عند إعادة تسمية الإدخال أو نسخه. XY هو<br/>
+       رمز حالة مكون من حرفين.<br/>
+<br/>
+       يتم فصل الحقول (بما في ذلك -&gt;) عن بعضها البعض بواسطة واحد<br/>
+       مساحة. إذا كان اسم الملف يحتوي على مساحة بيضاء أو غير قابلة للطباعة<br/>
+       الأحرف، سيتم نقل هذا الحقل في طريقة سلسلة C<br/>
+       حرفيًا: محاطًا باقتباس مزدوج من ASCII (34) حرفًا ، ومع<br/>
+       شخصيات خاصة الداخلية backslash الهروب.<br/>
+<br/>
+       هناك ثلاثة أنواع مختلفة من الدول التي تظهر باستخدام هذا.<br/>
+       الشكل، وكل واحد يستخدم بناء الجملة XY بشكل مختلف:<br/>
+<br/>
+       عندما يحدث الدمج وكان الدمج ناجحًا أو خارجًا<br/>
+           من حالة دمج ، يظهر X حالة الفهرس ويظهر Y<br/>
+           حالة شجرة العمل.<br/>
+<br/>
+       عندما يحدث صراع دمج ولم يتم حله بعد ، X<br/>
+           و Y تظهر الدولة التي أدخلتها كل رئيس من الدمج ، النسبية<br/>
+           إلى السلف المشترك. ويقال أن هذه المسارات غير مندمجة.<br/>
+<br/>
+       عندما يكون المسار غير متتبع ، تكون X و Y دائمًا هي نفسها ، نظرًا لأنها<br/>
+           غير معروفة للفهرس. ؟؟؟ يستخدم للمسارات غير المتعقبة. تجاهل<br/>
+           لا يتم سرد الملفات ما لم يتم استخدام --تجاهل; إذا كان, تجاهلها<br/>
+           الملفات المشار إليها من قبل !!.<br/>
+<br/>
+       لاحظ أن مصطلح دمج هنا يتضمن أيضًا rebases باستخدام الافتراضي<br/>
+       --دمج استراتيجية، الكرز اللقطات، وأي شيء آخر باستخدام دمج<br/>
+       الآلات.<br/>
+<br/>
+       في الجدول التالي ، يتم عرض هذه الفئات الثلاثة في فصلين منفصلين.<br/>
+       وتستخدم هذه الأحرف لحقول X و Y لـ<br/>
+       القسمان الأولان اللذان يعرضان مسارات تتبع:<br/>
+<br/>
+       ' '  غير معدلة<br/>
+<br/>
+       M  معدلة<br/>
+<br/>
+       T  نوع الملف الذي تم تغييره (ملف عادي أو رابط رمزي أو وحدة فرعية)<br/>
+<br/>
+       أ  وأضاف<br/>
+<br/>
+       D  حذفت<br/>
+<br/>
+       R  إعادة تسمية<br/>
+<br/>
+       C  نسخها (إذا تم تعيين خيار تكوين status.renames إلى "نسخ")<br/>
+<br/>
+       U  تحديث ولكن غير مندمج<br/>
+<br/>
+           X Y المعنى<br/>
+           -------------------------------------------------<br/>
+                    [AMD] لم يتم تحديث<br/>
+           M [MTD] تحديث في فهرس<br/>
+           نوع T [MTD] تغير في الفهرس<br/>
+           A [MTD] يضاف إلى المؤشر<br/>
+           حذفت من الفهرس<br/>
+           R [MTD] أعيدت تسميته في الفهرس<br/>
+           C [MTD] نسخها في فهرس<br/>
+           [MTARC] مؤشر وشجرة العمل مباريات<br/>
+           [MTARC] M شجرة العمل تغيرت منذ مؤشر<br/>
+           [MTARC] نوع T تغير في شجرة العمل منذ الفهرس<br/>
+           [MTARC] حذف D في شجرة العمل<br/>
+                       إعادة تسمية R في شجرة العمل<br/>
+                       C نسخ في شجرة العمل<br/>
+           -------------------------------------------------<br/>
+           D unmerged ، كلاهما حذف<br/>
+           U unmerged, وأضاف من قبلنا<br/>
+           U D unmerged ، حذفت من قبلهم<br/>
+           U U unmerged, وأضاف من قبلهم<br/>
+           D U unmerged ، حذف من قبلنا<br/>
+           A غير مندمجة، وكلاهما المضافة<br/>
+           U U unmerged ، وكلاهما معدل<br/>
+           -------------------------------------------------<br/>
+           ? ? untracked غير متتبع<br/>
+           ! تجاهل!<br/>
+           -------------------------------------------------<br/>
+<br/>
+       الوحدات الفرعية لديها المزيد من الدولة وبدلا من ذلك تقرير<br/>
+<br/>
+       M  الوحدة الفرعية لها رأس مختلف عن المسجل في المؤشر<br/>
+<br/>
+       m  الوحدة الفرعية قد عدلت المحتوى<br/>
+<br/>
+       الوحدة الفرعية لديها ملفات غير متعقبة<br/>
+<br/>
+       هذا لأن المحتوى المعدل أو الملفات غير المتعقبة في وحدة فرعية لا يمكن<br/>
+       يتم إضافتها عن طريق إضافة git في المشروع العملاق لإعداد التزام.<br/>
+<br/>
+       يتم تطبيق m و  بشكل متكرر. على سبيل المثال إذا كانت الوحدة الفرعية المتداخلة في<br/>
+       تحتوي الوحدة الفرعية على ملف غير متتبع ، يتم الإبلاغ عن ذلك على أنه  أيضًا.<br/>
+<br/>
+       إذا تم استخدام -b ، فإن حالة التنسيق القصير يسبقها سطر<br/>
+<br/>
+           معلومات تتبع اسم الفرع<br/>
+<br/>
+   تنسيق الخزف الإصدار 1<br/>
+       يشبه تنسيق البورسلين في الإصدار 1 التنسيق القصير ، ولكنه<br/>
+       يضمن عدم التغيير بطريقة عكسية غير متوافقة بين Git<br/>
+       إصدارات أو بناء على تكوين المستخدم. هذا يجعلها مثالية ل<br/>
+       التحليل حسب البرامج النصية. وصف التنسيق القصير أعلاه أيضا<br/>
+       يصف شكل الخزف ، مع بعض الاستثناءات القليلة:<br/>
+<br/>
+        1. لا يتم احترام تكوين color.status المستخدم. اللون سوف<br/>
+           كن دائما خارج.<br/>
+<br/>
+        2. لا يتم احترام تكوين وضع المستخدم. relativePaths ؛<br/>
+           المسارات المعروضة ستكون دائماً نسبة إلى جذر المستودع.<br/>
+<br/>
+       هناك أيضًا تنسيق بديل -z موصى به لتحليل الماكينة.<br/>
+       في هذا التنسيق ، يكون حقل الحالة هو نفسه ، ولكن بعض الأشياء الأخرى<br/>
+       تغيير. أولاً ، تم حذف -&gt; من إدخالات إعادة التسمية والحقل<br/>
+       يتم عكس الترتيب (على سبيل المثال من -&gt; إلى من). ثانيا ، NUL<br/>
+       (ASCII 0) يتبع كل اسم ملف ، ليحل محل المساحة كفاصل حقل<br/>
+       و newline إنهاء (ولكن الفضاء لا يزال يفصل بين الحالة<br/>
+       الحقل من اسم الملف الأول). الثالث ، أسماء الملفات التي تحتوي على خاص<br/>
+       الأحرف ليست منسقة خصيصا؛ لا اقتباس أو<br/>
+       يتم تنفيذ backslash-هروب.<br/>
+<br/>
+       يتم الإبلاغ عن أي تغييرات في الوحدة الفرعية على أنها معدلة M بدلاً من m أو مفردة<br/>
+       ?.<br/>
+<br/>
+   تنسيق الخزف الإصدار 2<br/>
+       يضيف تنسيق الإصدار 2 معلومات أكثر تفصيلاً حول حالة<br/>
+       شجرة العمل والعناصر المتغيرة. الإصدار 2 يحدد أيضا مجموعة قابلة للتمديد من<br/>
+       سهلة لتحليل رؤوس اختيارية.<br/>
+<br/>
+       تبدأ الأسطر الرئيسية بحرف "" وتتم إضافتها استجابةً لخاصية محددة.<br/>
+       وسيطات سطر الأوامر. يجب أن تتجاهل المحللات الرؤوس التي لا تتجاهلها<br/>
+       إعترف<br/>
+<br/>
+       ترويسات الفروع<br/>
+<br/>
+           إذا تم إعطاء --فرع، يتم طباعة سلسلة من خطوط رأس مع<br/>
+           معلومات عن الفرع الحالي.<br/>
+<br/>
+               ملاحظات خط<br/>
+               ------------------------------------------------------------<br/>
+               branch.oid commit&gt;  (الأولي) ارتكاب الحالي.<br/>
+               branch.head branch&gt;  (مستقل) الفرع الحالي.<br/>
+               branch.upstream upstream_branch&gt; إذا تم تعيين المنبع.<br/>
+               branch.ab ahead&gt; -behind&gt; إذا تم تعيين المنبع و<br/>
+                                                        الالتزام موجود.<br/>
+               ------------------------------------------------------------<br/>
+<br/>
+       معلومات Stash<br/>
+<br/>
+           إذا تم إعطاء --show-stash ، يتم طباعة سطر واحد يوضح عدد<br/>
+           إدخالات خبأ إذا non-zero:<br/>
+<br/>
+               خبأ N&gt;<br/>
+<br/>
+       تم تغيير الإدخالات المتعقبة<br/>
+<br/>
+           بعد الرؤوس ، تتم طباعة سلسلة من الخطوط لتتبعها<br/>
+           إدخالات. واحد من ثلاثة تنسيقات خط مختلفة يمكن استخدامها ل<br/>
+           وصف إدخال اعتمادا على نوع التغيير. إدخالات تعقب<br/>
+           تتم طباعتها في ترتيب غير محدد ؛ يجب أن تسمح المحللات ل<br/>
+           خليط من أنواع خط 3 في أي أمر.<br/>
+<br/>
+           تحتوي الإدخالات المتغيرة العادية على التنسيق التالي:<br/>
+<br/>
+               1 XY&gt; sub&gt; mH&gt; mI&gt; mW&gt; hH&gt; hI&gt; path&gt; path&gt; mH&gt; mW&gt; hH&gt; hH&gt; hH&gt; hI&gt; مسار&gt;<br/>
+<br/>
+           تحتوي الإدخالات التي تمت إعادة تسميتها أو نسخها على التنسيق التالي:<br/>
+<br/>
+               2 XY&gt; sub&gt; mH&gt; mI&gt; mW&gt; hH&gt; hI&gt; X&gt;score&gt; pathseporigPath&gt;<br/>
+<br/>
+               معنى الحقل<br/>
+               --------------------------------------------------------<br/>
+               XY&gt; A 2 حقل حرف يحتوي على مراحل و<br/>
+                           قيم XY غير المُفصّلة الموصوفة في التنسيق القصير ،<br/>
+                           دون تغيير يشار إليها بـ "" بدلاً من<br/>
+                           مساحة.<br/>
+               sub&gt; حقل مكون من 4 أحرف يصف حالة الوحدة الفرعية.<br/>
+                           "N..." عندما يكون الإدخال ليس وحدة فرعية.<br/>
+                           "Scmu&gt;" عندما يكون الإدخال عبارة عن وحدة فرعية.<br/>
+                           c&gt; هو "C" إذا تغير الالتزام ؛ خلاف ذلك ".".<br/>
+                           m&gt; هو "M" إذا كان قد تتبع التغييرات ؛ خلاف ذلك ".".<br/>
+                           u&gt; هو "U" إذا كانت هناك تغييرات غير متتبعة ؛ خلاف ذلك ".".<br/>
+               mH&gt; وضع الملف الثماني في الرأس.<br/>
+               mI&gt; وضع ملف octal في الفهرس.<br/>
+               mW&gt; وضع الملف الثماني في شجرة العمل.<br/>
+               hH&gt; اسم الكائن في الرأس.<br/>
+               hI&gt; اسم الكائن في الفهرس.<br/>
+               Xscore&gt; إعادة تسمية أو نسخ النتيجة (مع الإشارة إلى النسبة المئوية<br/>
+                           التشابه بين المصدر والهدف من<br/>
+                           نقل أو نسخ). على سبيل المثال "R100" أو "C75".<br/>
+               path&gt; اسم المسار. في إدخال تمت إعادة تسميته / نسخه ، هذا<br/>
+                           هذا هو المسار المستهدف.<br/>
+               sep&gt; عند استخدام خيار `-z` ، يتم فصل أسماء المسارين<br/>
+                           مع NUL (ASCII 0x00) بايت ؛ خلاف ذلك ، علامة تبويب (ASCII 0x09)<br/>
+                           بايت يفصل بينهما.<br/>
+               origPath&gt; اسم المسار في الالتزام في HEAD أو في الفهرس.<br/>
+                           هذا موجود فقط في إدخال تمت إعادة تسميته / نسخه ، و<br/>
+                           يحكي من أين جاءت المحتويات المعاد تسميتها / نسخها.<br/>
+               --------------------------------------------------------<br/>
+<br/>
+           تحتوي الإدخالات غير المدمجة على التنسيق التالي ؛ الحرف الأول هو<br/>
+           أ "u" للتمييز عن الإدخالات المتغيرة العادية.<br/>
+<br/>
+               u XY&gt; sub&gt; m1&gt; m2&gt; m3&gt; mW&gt; h1&gt; h2&gt; h3&gt; path&gt;<br/>
+<br/>
+               معنى الحقل<br/>
+               --------------------------------------------------------<br/>
+               XY&gt; حقل مكون من حرفين يصف نوع الصراع<br/>
+                           كما هو موضح في الشكل القصير.<br/>
+               sub&gt; حقل مكون من 4 أحرف يصف حالة الوحدة الفرعية<br/>
+                           كما هو موضح أعلاه.<br/>
+               m1&gt; وضع الملف الثماني في المرحلة 1.<br/>
+               m2&gt; وضع الملف الثماني في المرحلة 2.<br/>
+               m3&gt; وضع الملف الثماني في المرحلة 3.<br/>
+               mW&gt; وضع الملف الثماني في شجرة العمل.<br/>
+               h1&gt; اسم الكائن في المرحلة 1.<br/>
+               h2&gt; اسم الكائن في المرحلة 2.<br/>
+               h3&gt; اسم الكائن في المرحلة 3.<br/>
+               path&gt; اسم المسار.<br/>
+               --------------------------------------------------------<br/>
+<br/>
+       بنود أخرى<br/>
+<br/>
+           بعد إدخالات تعقب (وإذا طلب)، سلسلة من خطوط<br/>
+           سيتم طباعتها لعدم تعقبها ثم تجاهل العناصر الموجودة في<br/>
+           شجرة العمل.<br/>
+<br/>
+           تحتوي العناصر غير المتعقبة على التنسيق التالي:<br/>
+<br/>
+               مسار&gt;<br/>
+<br/>
+           العناصر المتجاهلة لها التنسيق التالي:<br/>
+<br/>
+               ! مسار&gt;<br/>
+<br/>
+       تنسيق اسم المسار ملاحظات و -z<br/>
+<br/>
+           عندما يتم إعطاء الخيار -z ، تتم طباعة أسماء المسارات كما هي و<br/>
+           دون أي اقتباس ويتم إنهاء خطوط مع NUL (ASCII)<br/>
+           0x00 بايت.<br/>
+<br/>
+           بدون الخيار -z ، تكون أسماء المسارات ذات الأحرف "غير العادية" هي<br/>
+           كما هو موضح للتكوين المتغير core.quotePath<br/>
+           (انظر git-config (1)).<br/>
+<br/>
+التأهّل<br/>
+       الأمر يكرم color.status (أو status.color يعني نفسه<br/>
+       والشيء الأخير يتم الاحتفاظ به للتوافق مع الخلف) و<br/>
+       color.status.slot&gt; متغيرات التكوين لتلوين مخرجاتها.<br/>
+<br/>
+       إذا تم تعيين تكوين متغير status.relativalPaths إلى false ، فكل شيء<br/>
+       المسارات المعروضة هي نسبة إلى جذر مستودع، وليس إلى الحالي<br/>
+       الدليل.<br/>
+<br/>
+       إذا تم تعيين status.submoduleSummary إلى عدد غير صفري أو صحيح<br/>
+       (متطابقة مع -1 أو عدد غير محدود) ، سيكون ملخص الوحدة الفرعية<br/>
+       تم تمكين التنسيق الطويل وملخص للالتزامات المعدلة<br/>
+       سيتم عرض الوحدات الفرعية (انظر - خيار الحد الأقصى لـ git-<br/>
+       submodule (1)). يرجى ملاحظة أن الإخراج الموجز من الحالة<br/>
+       سيتم قمع الأمر لجميع الوحدات الفرعية عندما<br/>
+       يتم تعيين diff.ignoreSubmodules إلى كل أو فقط لتلك الوحدات الفرعية حيث<br/>
+       Submodule.name&gt;.ignoreall. لعرض الملخص أيضًا لتجاهله<br/>
+       الوحدات الفرعية يمكنك إما استخدام --تجاهل الوحدات الفرعية الأمر القذر<br/>
+       خيار الخط أو الأمر git submodule Summary ، مما يدل على أمر مماثل<br/>
+       الإخراج ولكن لا يكرم هذه الإعدادات.<br/>
+<br/>
+معلومات أساسية عن المرفأ<br/>
+       بشكل افتراضي ، سيتم تحديث حالة git تلقائيًا الفهرس وتحديثه<br/>
+       معلومات إحصائية مخبأة من شجرة العمل والكتابة بها<br/>
+       نتيجة. كتابة الفهرس المحدث هو التحسين الذي لا<br/>
+       الضرورة القصوى (يحسب الوضع القيم لنفسه ، ولكن الكتابة<br/>
+       هم فقط لإنقاذ البرامج اللاحقة من تكرار لدينا Meme it<br/>
+       حساب). عندما يتم تشغيل الحالة في الخلفية ، عقد القفل<br/>
+       أثناء الكتابة قد تتعارض مع العمليات المتزامنة الأخرى ،<br/>
+       مما تسبب لهم في الفشل. يجب أن البرامج النصية التي تعمل بحالة في الخلفية<br/>
+       النظر في استخدام git --no-optional-locks status (انظر git(1) لمزيد من التفاصيل).<br/>
+<br/>
+الملفات التي لم يُقبض عليها والأداء<br/>
+       يمكن أن تكون حالة git بطيئة للغاية في أشجار العمل الكبيرة إذا / عندما تحتاج إلى<br/>
+       البحث عن الملفات والدلائل غير المتعقبة. هناك العديد<br/>
+       خيارات التكوين المتاحة لتسريع هذا الأمر إما عن طريق تجنب<br/>
+       العمل أو الاستفادة من النتائج المخزنة مؤقتًا من أوامر Git السابقة. هناك<br/>
+       لا توجد مجموعة مثالية واحدة من الإعدادات المناسبة للجميع. سنقوم بإدراج<br/>
+       ملخص للخيارات ذات الصلة لمساعدتك ، ولكن قبل الدخول في<br/>
+       قائمة ، قد ترغب في تشغيل حالة git مرة أخرى ، لأن التكوين الخاص بك<br/>
+       قد يكون بالفعل نتائج حالة التخزين المؤقت ، لذلك يمكن أن يكون أسرع على<br/>
+       جولات لاحقة.<br/>
+<br/>
+       ال --untracked-filesلا علم أو<br/>
+           status.showUntrackedfilesfalse config (انظر أعلاه لكلا):<br/>
+           تشير إلى أن حالة git يجب ألا تبلغ عن الملفات غير المتعقبة. هذا هو<br/>
+           الخيار الأسرع. لن تسرد حالة git الملفات غير المتعقبة ،<br/>
+           لذلك عليك أن تكون حذرا أن نتذكر إذا قمت بإنشاء أي ملفات جديدة<br/>
+           و git يدويا إضافتها.<br/>
+<br/>
+       نصح.statusUoptionfalse (انظر git-config(1)): إعداد هذا<br/>
+           المتغير إلى خاطئ يعطل رسالة التحذير المعطاة عندما<br/>
+           تعداد الملفات غير المتعقبة يستغرق أكثر من 2 ثانية. في كبيرة<br/>
+           المشروع ، قد يستغرق وقتا أطول وربما يكون المستخدم قد قبل بالفعل<br/>
+           المقايضة (على سبيل المثال ، قد لا يكون استخدام "-uno" خيارًا مقبولًا<br/>
+           بالنسبة للمستخدم) ، في هذه الحالة ، لا يوجد أي نقطة لإصدار التحذير<br/>
+           وفي هذه الحالة، قد يكون تعطيل الإنذار هو الأفضل.<br/>
+<br/>
+       core.untrackedCachetrue (انظر git-update-index (1)): تمكين<br/>
+           ميزة ذاكرة التخزين المؤقت untracked وأدلة البحث فقط التي تم<br/>
+           تعديل منذ الأمر حالة غيت السابق. Git يتذكر<br/>
+           مجموعة من الملفات غير المتعقبة داخل كل دليل ويفترض أنه إذا كان<br/>
+           لم يتم تعديل الدليل ، ثم مجموعة الملفات غير المتعقبة<br/>
+           داخل لم يتغير. هذا أسرع بكثير من تعداد<br/>
+           محتويات كل دليل، ولكن لا يزال لا يخلو من التكلفة، لأن<br/>
+           لا يزال يتعين على Git البحث عن مجموعة الدلائل المعدلة. ال<br/>
+           يتم تخزين ذاكرة التخزين المؤقت غير المتعقبة في ملف .git / index. التكلفة المخفضة<br/>
+           البحث عن الملفات غير المتعقبة يقابله قليلاً<br/>
+           زيادة حجم المؤشر وتكلفة الحفاظ عليه ما يصل إلى التاريخ.<br/>
+           عادةً ما يستحق وقت البحث المخفض هذا الحجم الإضافي.<br/>
+<br/>
+       core.untrackedCachetrue و core.fsmonitortrue أو<br/>
+           core.fsmonitorhook_command_pathname&gt; (انظر git-update-index(1)):<br/>
+           تمكين كل من ذاكرة التخزين المؤقت غير المتعقبة وميزات FSMonitor وفقط<br/>
+           أدلة البحث التي تم تعديلها منذ git السابق<br/>
+           أمر الحالة. هذا أسرع من استخدام ذاكرة التخزين المؤقت غير المتعقبة فقط<br/>
+           لأن Git يمكن أيضا تجنب البحث عن تعديل<br/>
+           الدلائل. Git لديها فقط لسرد مجموعة دقيقة من الدلائل<br/>
+           التي تغيرت في الآونة الأخيرة. في حين أن ميزة FSMonitor يمكن أن يكون<br/>
+           تمكين دون ذاكرة التخزين المؤقت غير تعقبها، والفوائد هي إلى حد كبير<br/>
+           تخفيض في هذه الحالة.<br/>
+<br/>
+       لاحظ أنه بعد تشغيل ذاكرة التخزين المؤقت غير المتعقبة و / أو FSMonitor<br/>
+       ميزات قد يستغرق الأمر بضعة أوامر حالة غيت لمختلف المخابئ<br/>
+       للإحماء قبل أن ترى أوقات الأوامر المحسنة. هذا أمر طبيعي.<br/>
+<br/>
+انظر أيضا<br/>
+       جيتينور(5)<br/>
+<br/>
+جيت<br/>
+       جزء من جناح git(1)<br/>
+<br/>
+Git 2.43.0 05/20/2024 GIT-STATUS (1)</div></div>
+</div>
+</div>
+</div>
+</div>
+<script>
+var activetab = 0;
+function submitTryit(n) {
+  var actionpage = "";
+  var a = [], b = [], cc, j;
+      if (window.editor) {
+      window.editor.save();
+    }
+    var text = document.getElementById("textareaCode").value;
+  var ifr = document.createElement("iframe");
+  ifr.setAttribute("frameborder", "0");
+  ifr.setAttribute("class", "iframeResult");
+  ifr.setAttribute("name", "iframeResult_0");  
+  ifr.setAttribute("id", "iframeResult_0");    
+    document.getElementById("iframewrapper").innerHTML = "";
+    document.getElementById("iframewrapper").appendChild(ifr);
+    
+    
+actionpage = 'https://try.w3schools.com/try_bash.php';  document.getElementById("iframeResult_" + activetab).addEventListener("load", hideSpinner);
+  displaySpinner(activetab);
+  var t=text;
+  t=t.replace(/=/gi,"w3equalsign");
+  t=t.replace(/\+/gi,"w3plussign");    
+  var pos=t.search(/script/i);
+  while (pos > 0) {
+    t = t.substring(0,pos) + "w3" + t.substr(pos,3) + "w3" + t.substr(pos+3,3) + "tag" + t.substr(pos+6);
+    pos=t.search(/script/i);
+  }
+    
+  document.getElementById("code").value=t;
+      document.getElementById("codeForm").action = actionpage + "?x=" + Math.random();      
+    document.getElementById('codeForm').method = "post";
+  document.getElementById('codeForm').acceptCharset = "utf-8";
+  document.getElementById('codeForm').target = "iframeResult_" + activetab;
+  document.getElementById("codeForm").submit();
+    
+}
+
+function hideSpinner() {
+  document.getElementById("runloadercontainer").style.display = "none";
+}
+function displaySpinner(n) {
+  var i, c, w, h, r, top;
+  i = document.getElementById("iframeResult_" + n);
+  w = w3_getStyleValue(i, "width");
+  h = w3_getStyleValue(i, "height");
+  c = document.getElementById("runloadercontainer");
+  c.style.width = w;
+  c.style.height = h;
+  c.style.display = "block";
+  w = Number(w.replace("px", "")) / 5;
+  r = document.getElementById("runloader");
+  r.style.width = w + "px";
+  r.style.height = w + "px";
+  h = w3_getStyleValue(r, "height");
+  h = Number(h.replace("px", "")) / 2;
+  top = w3_getStyleValue(c, "height");
+  top = Number(top.replace("px", "")) / 2;
+  top = top - h
+  r.style.top = top + "px";
+}
+
+var currentStack=true;
+if ((window.screen.availWidth <= 768 && window.innerHeight > window.innerWidth) || "" == " horizontal") {restack(true);}
+function restack(horizontal) {
+    var tc, ic, t, i, c, f, sv, sh, d, b, height, flt, width;
+    tc = document.getElementById("textareacontainer");
+    ic = document.getElementById("iframecontainer");
+    t = document.getElementById("textarea");
+    i = document.getElementById("iframe");
+    c = document.getElementById("container");    
+    sv = document.getElementById("stackV");
+    sh = document.getElementById("stackH");
+    b = document.getElementsByClassName("localhostoutercontainer");
+    tc.className = tc.className.replace("horizontal", "");
+    ic.className = ic.className.replace("horizontal", "");        
+    t.className = t.className.replace("horizontal", "");        
+    i.className = i.className.replace("horizontal", "");        
+    c.className = c.className.replace("horizontal", "");                        
+    if (b[0]) {b[0].className = b[0].className.replace("horizontal", "")};
+    if (sv) {sv.className = sv.className.replace("horizontal", "")};
+    if (sv) {sh.className = sh.className.replace("horizontal", "")};
+    stack = "";
+    if (horizontal) {
+        tc.className = tc.className + " horizontal";
+        ic.className = ic.className + " horizontal";        
+        t.className = t.className + " horizontal";        
+        i.className = i.className + " horizontal";                
+        c.className = c.className + " horizontal";                
+        if (sv) {sv.className = sv.className + " horizontal"};
+        if (sv) {sh.className = sh.className + " horizontal"};
+        if (b[0]) {b[0].className = b[0].className + " horizontal"};        
+        stack = " horizontal";
+        document.getElementById("textareacontainer").style.height = "50%";
+        document.getElementById("iframecontainer").style.height = "50%";
+        document.getElementById("textareacontainer").style.width = "100%";
+        document.getElementById("iframecontainer").style.width = "100%";
+        currentStack=false;
+    } else {
+        document.getElementById("textareacontainer").style.height = "100%";
+        document.getElementById("iframecontainer").style.height = "100%";
+        document.getElementById("textareacontainer").style.width = "50%";
+        document.getElementById("iframecontainer").style.width = "50%";
+        currentStack=true;        
+    }
+    fixDragBtn();
+    showFrameSize();
+    
+}
+function showFrameSize() {
+  var t;
+  var width, height;
+  width = Number(w3_getStyleValue(document.getElementsByClassName("iframeResult")[activetab], "width").replace("px", "")).toFixed();
+  height = Number(w3_getStyleValue(document.getElementsByClassName("iframeResult")[activetab], "height").replace("px", "")).toFixed();
+  document.getElementById("framesize").innerHTML = "Result Size: <span>" + width + " x " + height + "</span>";
+}
+var dragging = false;
+var stack;
+var sidebarwidth = 0;
+function fixDragBtn() {
+  var textareawidth, leftpadding, dragleft, containertop, buttonwidth
+  var containertop = Number(w3_getStyleValue(document.getElementById("container"), "top").replace("px", ""));
+  if (stack != " horizontal") {
+    document.getElementById("dragbar").style.width = "5px";    
+    textareasize = Number(w3_getStyleValue(document.getElementById("textareawrapper"), "width").replace("px", ""));
+    leftpadding = Number(w3_getStyleValue(document.getElementById("textarea"), "padding-left").replace("px", ""));
+    buttonwidth = Number(w3_getStyleValue(document.getElementById("dragbar"), "width").replace("px", ""));
+    textareaheight = w3_getStyleValue(document.getElementById("textareawrapper"), "height");
+    dragleft = textareasize + leftpadding + (leftpadding / 2) - (buttonwidth / 2);
+    document.getElementById("dragbar").style.top = containertop + "px";
+    document.getElementById("dragbar").style.left = dragleft + "px";
+    document.getElementById("dragbar").style.height = textareaheight;
+    document.getElementById("dragbar").style.cursor = "col-resize";
+    
+  } else {
+    document.getElementById("dragbar").style.height = "5px";
+    if (window.getComputedStyle) {
+        textareawidth = window.getComputedStyle(document.getElementById("textareawrapper"),null).getPropertyValue("height");
+        textareaheight = window.getComputedStyle(document.getElementById("textareawrapper"),null).getPropertyValue("width");
+        leftpadding = window.getComputedStyle(document.getElementById("textarea"),null).getPropertyValue("padding-top");
+        buttonwidth = window.getComputedStyle(document.getElementById("dragbar"),null).getPropertyValue("height");
+    } else {
+        dragleft = document.getElementById("textareawrapper").currentStyle["width"];
+    }
+    textareawidth = Number(textareawidth.replace("px", ""));
+    leftpadding = Number(leftpadding .replace("px", ""));
+    buttonwidth = Number(buttonwidth .replace("px", ""));
+    dragleft = containertop + textareawidth + leftpadding + (leftpadding / 2);
+    document.getElementById("dragbar").style.top = dragleft + "px";
+    document.getElementById("dragbar").style.left = "5px";
+    document.getElementById("dragbar").style.width = textareaheight;
+    document.getElementById("dragbar").style.cursor = "row-resize";        
+  }
+
+  if (window.w3TryitLangSync) { w3TryitLangSync(); }
+}
+function dragstart(e) {
+  e.preventDefault();
+  dragging = true;
+  var main = document.getElementById("iframecontainer");
+}
+function dragmove(e) {
+  if (dragging) 
+  {
+    document.getElementById("shield").style.display = "block";        
+    if (stack != " horizontal") {
+      if (document.getElementById("sidebar")) {
+        sidebarwidth = Number(w3_getStyleValue(document.getElementById("sidebar"), "width").replace("px", ""));
+        if (!sidebarwidth) sidebarwidth = 0;
+      }
+      var percentage = (e.pageX / (window.innerWidth - (sidebarwidth + 15))) * 100;
+      if (percentage > 5 && percentage < 98) {
+        var mainPercentage = 100-percentage;
+        document.getElementById("textareacontainer").style.width = percentage + "%";
+        document.getElementById("iframecontainer").style.width = mainPercentage + "%";
+        fixDragBtn();
+      }
+    } else {
+      var containertop = Number(w3_getStyleValue(document.getElementById("container"), "top").replace("px", ""));
+      var percentage = ((e.pageY - containertop + 20) / (window.innerHeight - containertop + 20)) * 100;
+      if (percentage > 5 && percentage < 98) {
+        var mainPercentage = 100-percentage;
+        document.getElementById("textareacontainer").style.height = percentage + "%";
+        document.getElementById("iframecontainer").style.height = mainPercentage + "%";
+        fixDragBtn();
+      }
+    }
+    showFrameSize();    
+    
+  }
+}
+function dragend() {
+  document.getElementById("shield").style.display = "none";
+  dragging = false;
+  var vend = navigator.vendor;
+  if (window.editor && vend.indexOf("Apple") == -1) {
+      window.editor.refresh();
+  }
+}
+if (window.addEventListener) {              
+  document.getElementById("dragbar").addEventListener("mousedown", function(e) {dragstart(e);});
+  document.getElementById("dragbar").addEventListener("touchstart", function(e) {dragstart(e);});
+  window.addEventListener("mousemove", function(e) {dragmove(e);});
+  window.addEventListener("touchmove", function(e) {dragmove(e);});
+  window.addEventListener("mouseup", dragend);
+  window.addEventListener("touchend", dragend);
+  window.addEventListener("load", fixDragBtn);
+  window.addEventListener("load", showFrameSize);
+  window.addEventListener("load", addKeyboardShortcut);    
+  
+}
+
+function addKeyboardShortcut() {
+  window.addEventListener("keydown", addRunShortcut);
+}
+
+function addRunShortcut() {
+  if (event.ctrlKey && event.altKey && (event.key == "r" || event.key == "R")) {
+    document.getElementById("runbtn").click();
+  }
+
+  if (event.ctrlKey && event.altKey && (event.key == "o" || event.key == "O")) {
+    restack(currentStack);
+  }
+  if (event.ctrlKey && event.altKey && (event.key == "d" || event.key == "D")) {
+    retheme();
+  }
+  if (event.ctrlKey && event.altKey && (event.key == "a" || event.key == "A")) {
+    spaceIt.showDialog();
+  }
+  if (event.ctrlKey && event.altKey && (event.key == "p" || event.key == "P")) {
+    window.open("https://spaces.w3schools.com/");
+  }
+}
+
+
+function retheme() {
+  var cc = document.body.className;
+  if (cc.indexOf("darktheme") > -1) {
+    document.body.className = cc.replace("darktheme", "");
+    if (opener) {opener.document.body.className = cc.replace("darktheme", "");}
+    localStorage.setItem("preferredmode", "light");
+  } else {
+    document.body.className += " darktheme";
+    if (opener) {opener.document.body.className += " darktheme";}
+    localStorage.setItem("preferredmode", "dark");
+  }
+}
+(
+function setThemeMode() {
+  var x = localStorage.getItem("preferredmode");
+  if (x == "dark") {
+    document.body.className += " darktheme";
+  }
+})();
+function colorcoding() {
+  var ua = navigator.userAgent;
+  //Opera Mini refreshes the page when trying to edit the textarea.
+  if (ua && ua.toUpperCase().indexOf("OPERA MINI") > -1) { return false; }
+  window.editor = CodeMirror.fromTextArea(document.getElementById("textareaCode"), {
+  mode: "text/x-sh",
+  lineWrapping: true,
+  smartIndent: false,
+  htmlMode: true,
+  autocorrect: false,      
+  addModeClass: true,
+    });
+}
+colorcoding();
+function clickTab(x, n) {
+  var resultdivs = [];
+  activetab = n;
+    document.getElementById(x).style.display = "block";  
+  document.getElementById(x + "tab").className += " tabselected";
+}
+function w3_getStyleValue(elmnt,style) {
+    if (window.getComputedStyle) {
+        return window.getComputedStyle(elmnt,null).getPropertyValue(style);
+    } else {
+        return elmnt.currentStyle[style];
+    }
+}
+function openMenu() {
+    var x = document.getElementById("navbarDropMenu");
+    var y = document.getElementById("menuOverlay");
+    var z = document.getElementById("menuButton");
+    if (z.className.indexOf("w3-text-gray") == -1) {
+        z.className += " w3-text-gray";
+    } else { 
+        z.className = z.className.replace(" w3-text-gray", "");
+    }
+    if (z.className.indexOf("w3-gray") == -1) {
+        z.className += " w3-gray";
+    } else { 
+        z.className = z.className.replace(" w3-gray", "");
+    }
+    if (x.className.indexOf("w3-show") == -1) {
+        x.className += " w3-show";
+    } else { 
+        x.className = x.className.replace(" w3-show", "");
+    }
+    if (y.className.indexOf("w3-show") == -1) {
+        y.className += " w3-show";
+    } else { 
+        y.className = y.className.replace(" w3-show", "");
+    }
+
+}
+// When the user clicks anywhere outside of the modal, close it
+window.onclick = function(event) {
+    if (event.target == document.getElementById("menuOverlay")) {
+        openMenu();
+    }
+}
+function setCodewindowHeight() {
+  var i;
+  var txw = document.getElementById("textareawrapper");
+  var txwh = w3_getStyleValue(txw,"height");
+  var qwsa = document.getElementsByClassName("codewindow");
+  for (i = 0; i < qwsa.length; i++) {
+    qwsa[i].style.height = txwh;
+    qwsa[i].style.setProperty("overflow", "auto", "important");
+  }
+}
+function docReady(fn) {
+  document.addEventListener("DOMContentLoaded", fn);
+  if (document.readyState === "interactive" || document.readyState === "complete" ) {
+    fn();
+  }
+}
+w3TryitLangs.build({
+  mount: document.getElementsByClassName("trytopnav")[0],
+  track: document.getElementById("textareawrapper"),
+  current: w3TryitLangs.keyForPage("Git")
+});
+uic_prov_al();
+</script>
+</body>
+<!-- Mirrored from www.w3schools.com/git/trygit.php?filename=demo_git_help_status by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 12:13:40 GMT -->
+</html>

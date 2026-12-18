@@ -1,0 +1,20 @@
+<html dir="rtl" lang="ar"><body><div id="root">
+<div onclick="divClick()" style="padding: 20px; border: 2px solid black; margin: 20px;">
+<h2>عدد مرات النقر: <span id="divClickCount">0</span></h2>
+<h2>زر النقر: <span id="buttonClickCount">0</span></h2>
+<p>يتم تقديم الزر العائم خارج هذا المربع باستخدام بوابة ، ولكن النقرات لا تزال فقاعة تصل إلى هذا الأصل div!</p>
+<p>حاول النقر فوق العنصر div أيضًا ، لرؤية زيادة العد</p>
+</div>
+</div>
+<button onclick="buttonClick()" style="position: fixed; bottom: 20px; right: 20px; padding: 10px; background: blue; color: white;">زر عائم</button>
+<script>
+function divClick() {
+  document.getElementById('divClickCount').innerHTML = parseInt(document.getElementById('divClickCount').innerHTML) + 1;
+}
+
+function buttonClick() {
+  document.getElementById('buttonClickCount').innerHTML = parseInt(document.getElementById('buttonClickCount').innerHTML) + 1;
+  divClick();
+}
+</script>
+</body></html>

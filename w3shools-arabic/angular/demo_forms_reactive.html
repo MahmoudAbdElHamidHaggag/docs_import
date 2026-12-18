@@ -1,0 +1,51 @@
+<html dir="rtl" lang="ar"><body><h3>أشكال رد الفعل</h3>
+<p>FormGroup / FormControl مع التحقق من صحة باستخدام نماذج رد الفعل API.</p>
+<form id="form" style="display:grid;gap:10px;max-width:360px;">
+<label style="display:grid;gap:6px;">
+    الاسم
+    <input id="name" placeholder="إسمك"/>
+<small id="nameErr" style="color:crimson;display:none">الاسم مطلوب. الحد الأدنى 3 أحرف.</small>
+</label>
+<label style="display:grid;gap:6px;">
+    البريد الإلكتروني
+    <input id="email" placeholder="أنتexample.com"/>
+<small id="emailErr" style="color:crimson;display:none">يجب أن يكون البريد الإلكتروني صالحًا.</small>
+</label>
+<label style="align-items:center;grid-auto-flow:column;justify-content:start;display:grid;gap:6px;">
+<input id="sub" type="checkbox"/>
+    اشترك في النشرة الإخبارية
+  </label>
+<button disabled="" id="submitBtn" type="submit">إرسال</button>
+</form>
+<pre dir="ltr" id="out" lang="en" style="background:#0f172a;color:#e2e8f0;padding:10px;border-radius:6px;white-space:pre-wrap;min-height:42px;margin:0;"></pre>
+<script>
+  (function(){
+    var name = document.getElementById('name');
+    var email = document.getElementById('email');
+    var sub = document.getElementById('sub');
+    var nameErr = document.getElementById('nameErr');
+    var emailErr = document.getElementById('emailErr');
+    var submitBtn = document.getElementById('submitBtn');
+    var out = document.getElementById('out');
+    function validName(v){ return v && v.trim().length >= 3; }
+    function validEmail(v){ return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(String(v||'')); }
+    function validate(){
+      var vn = validName(name.value);
+      var ve = validEmail(email.value);
+      nameErr.style.display = vn ? 'none' : 'block';
+      emailErr.style.display = ve ? 'none' : 'block';
+      submitBtn.disabled = !(vn && ve);
+    }
+    name.addEventListener('input', validate);
+    email.addEventListener('input', validate);
+    document.getElementById('form').addEventListener('submit', function(e){
+      e.preventDefault();
+      validate();
+      if (submitBtn.disabled) return;
+      var payload = { name: name.value.trim(), email: email.value.trim(), subscribe: !!sub.checked };
+      out.textContent = JSON.stringify(payload, null, 2);
+    });
+    validate();
+  })();
+  </script>
+</body></html>

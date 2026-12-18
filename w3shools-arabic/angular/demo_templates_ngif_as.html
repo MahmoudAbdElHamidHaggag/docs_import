@@ -1,0 +1,15 @@
+<html dir="rtl" lang="ar"><body><h3>* إذا كان مع (مفهوم)</h3>
+<button id="toggle">رجح المستخدم</button>
+<p id="out">مرحباً آدا!</p>
+<script>
+(function(){
+  let user = { name: 'Ada' };
+  const out = document.getElementById('out');
+  function render(){
+    out.textContent = user ? `Hello ${user.name}!` : 'No user';
+  }
+  document.getElementById('toggle').addEventListener('click', ()=>{ user = user ? null : { name: 'Ada' }; render(); });
+  render();
+})();
+</script>
+</body></html>

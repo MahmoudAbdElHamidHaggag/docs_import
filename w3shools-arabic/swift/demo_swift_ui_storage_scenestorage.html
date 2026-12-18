@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_storage_scenestorage.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+<head>
+<meta charset="utf-8"/>
+<title>SwiftUI SceneStorage (النتيجة التجريبية)</title>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<style>
+  :root { --system-blue:#0a84ff; }
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; margin: 0; padding: 16px; }
+  textarea { width: 100%; min-height: 140px; padding: 8px; border:1px solid #ccc; border-radius:6px; }
+  .row { display:flex; gap:8px; margin-top:8px; }
+  button { appearance:none; background:transparent; border:none; color:var(--system-blue); font-size:17px; padding:8px 12px; border-radius:8px; cursor:pointer; }
+</style>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head>
+<body>
+<h2>مشروع لكل مشهد (محاكاة لكل علامة التبويب باستخدام sessionStorage)</h2>
+<textarea id="draft" placeholder="اكتب مسودة..."></textarea>
+<div class="row">
+<button id="clear">امسح</button>
+<button id="newtab" onclick="window.open(location.href,'_blank')">فتح لسان جديد (مشهد جديد)</button>
+</div>
+<script>
+(function(){
+  const KEY = 'demo_scenestorage_draft';
+  const ta = document.getElementById('draft');
+  function load(){ ta.value = sessionStorage.getItem(KEY) || ''; }
+  function save(){ sessionStorage.setItem(KEY, ta.value); }
+  ta.addEventListener('input', save);
+  document.getElementById('clear').addEventListener('click', ()=>{ sessionStorage.removeItem(KEY); ta.value=''; });
+  load();
+})();
+</script>
+</body>
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_storage_scenestorage.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+</html>

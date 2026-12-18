@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<!-- Mirrored from www.w3schools.com/asp/try_webpages_cs_007.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:43 GMT -->
+<head>
+<meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
+<link href="../oldtryitfiles/showrazor.html" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+<span class="marked">
+@{ <br/>
+var db = Database.Open("SmallBakery"); <br/> 
+var dbdata = db.Query("SELECT Name, Price FROM Product"); <br/>
+var myChart = new Chart(width: 600, height: 400) <br/>
+  .AddTitle("Product Sales") <br/>
+  .AddSeries(chartType: "Pie",<br/>
+     xValue: dbdata, xField: "Name", <br/>
+     yValues: dbdata, yFields: "Price") <br/>
+  .Write();<br/>
+}<br/>
+</span>
+</body>
+<!-- Mirrored from www.w3schools.com/asp/try_webpages_cs_007.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:43 GMT -->
+</html>

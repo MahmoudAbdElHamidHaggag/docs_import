@@ -1,0 +1,50 @@
+<html dir="rtl" lang="ar"><body><h3>خدمة مقدمة من المكون (Hierarchical DI)</h3>
+<p>توفر كل لوحة مثيل الخدمة الخاص بها. عدادات داخل نفس لوحة حصة مثيل. لوحات مختلفة لا.</p>
+<div class="grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;">
+<div>
+<h4 style="margin:0 0 8px;">الفريق ألف (المزود الخاص)</h4>
+<p>قيمة الخدمة <span id="aId1">#0000</span>: <span id="aVal1">0</span></p>
+<button id="aInc1" style="margin-top:6px;">+1</button>
+<p>قيمة الخدمة <span id="aId2">#0000</span>: <span id="aVal2">0</span></p>
+<button id="aInc2" style="margin-top:6px;">+1</button>
+</div>
+<div>
+<h4 style="margin:0 0 8px;">الفريق باء (المزود الخاص)</h4>
+<p>قيمة الخدمة <span id="bId1">#0000</span>: <span id="bVal1">0</span></p>
+<button id="bInc1" style="margin-top:6px;">+1</button>
+<p>قيمة الخدمة <span id="bId2">#0000</span>: <span id="bVal2">0</span></p>
+<button id="bInc2" style="margin-top:6px;">+1</button>
+</div>
+</div>
+<script>
+  (function(){
+    // Each panel lists the service in providers, so each panel gets its own instance
+    function createService(){
+      return { id: Math.floor(Math.random() * 10000), value: 0 };
+    }
+    const svcA = createService();
+    const svcB = createService();
+
+    // Both <counter-view> elements inside a panel are injected with that panel's instance
+    const views = [
+      { svc: svcA, idSpan: 'aId1', valSpan: 'aVal1', button: 'aInc1' },
+      { svc: svcA, idSpan: 'aId2', valSpan: 'aVal2', button: 'aInc2' },
+      { svc: svcB, idSpan: 'bId1', valSpan: 'bVal1', button: 'bInc1' },
+      { svc: svcB, idSpan: 'bId2', valSpan: 'bVal2', button: 'bInc2' }
+    ];
+
+    function render(){
+      views.forEach(v => {
+        document.getElementById(v.idSpan).textContent = `#${v.svc.id}`;
+        document.getElementById(v.valSpan).textContent = String(v.svc.value);
+      });
+    }
+
+    views.forEach(v => {
+      document.getElementById(v.button).addEventListener('click', ()=>{ v.svc.value++; render(); });
+    });
+
+    render();
+  })();
+</script>
+</body></html>

@@ -1,0 +1,52 @@
+<html dir="rtl" lang="ar"><body><h3>معقم HTML</h3>
+<div class="toolbar" style="margin:8px 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
+<label><input checked="" id="toggleSanitize" type="checkbox"/> معقم</label>
+<span style="color:#666">تبديل إلى رؤية تأثير من تعقيم</span>
+<button id="resetEx" style="margin-left:auto" type="button">مثال إعادة تعيين</button>
+<style>
+    .preview{border:1px solid #ddd;padding:8px;border-radius:4px;background:#fafafa;min-height:40px}
+    textarea{width:100%;min-height:70px}
+    .warn{color:#b45309}
+  </style>
+</div>
+<div style="margin:8px 0 4px;">
+<label for="srcHtml"><b>أدخل HTML:</b></label>
+</div>
+<textarea id="srcHtml">b&gt;مرحبا/b&gt; i&gt;العالم/i&gt; script&gt;console.log('blocked')/script&gt;</textarea>
+<p class="warn" style="margin:6px 0 4px;">ملاحظة: عند إيقاف تشغيل "Sanitize" ، يتم تجريد البرامج النصية للأمان في هذا العرض التوضيحي.</p>
+<div class="preview" id="out"></div>
+<script>
+  (function(){
+    const src = document.getElementById('srcHtml');
+    const out = document.getElementById('out');
+    const sanitizeToggle = document.getElementById('toggleSanitize');
+    const resetBtn = document.getElementById('resetEx');
+
+    function stripScripts(html){
+      // Very basic strip for demo safety (do not use as production sanitizer)
+      return html.replace(/<script[\s\S]*?>[\s\S]*?<\/script>/gi, '');
+    }
+
+    function escapeHtml(text){
+      const span = document.createElement('span');
+      span.textContent = text;
+      return span.innerHTML;
+    }
+
+    function render(){
+      const val = src.value;
+      if (sanitizeToggle.checked){
+        // Sanitized: render as text
+        out.innerHTML = escapeHtml(val);
+      } else {
+        // Unsafe render: scripts stripped for safety in this demo
+        out.innerHTML = stripScripts(val);
+      }
+    }
+
+    src.addEventListener('input', render);
+    sanitizeToggle.addEventListener('change', render);
+    resetBtn.addEventListener('click', () => {
+      src.value = "<b>Hello</b> <i>World</i> <script>console.log('blocked')</script>"; sanitizeToggle.checked  true; render(); ); render(); )();
+
+</body></html>

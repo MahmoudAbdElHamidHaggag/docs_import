@@ -1,0 +1,32 @@
+<html dir="rtl" lang="ar"><body><h3>ngIf مع ثم / else</h3>
+<p>استخدم <code dir="ltr" lang="en">ngIf</code> مع قوالب <code dir="ltr" lang="en">then</code> و <code dir="ltr" lang="en">else</code> للتعامل مع حالات التحميل والخطأ.</p>
+<div class="toolbar" style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+<button id="start">بدء التحميل</button>
+<button id="setErr">تعيين خطأ</button>
+<button id="reset">إعادة تعيين</button>
+<span id="state" style="margin-left:8px;color:#666">خطأ  خطأ  خطأ</span>
+<span style="color:#999">(إعادة تعيين مسح على حد سواء)</span>
+</div>
+<p id="view">تم تحميل المحتوى بنجاح.</p>
+<script>
+  (function(){
+    var loading = false, error = false;
+    var view = document.getElementById('view');
+    var state = document.getElementById('state');
+    function render(){
+      state.textContent = 'loading=' + loading + ' error=' + error;
+      if (loading) {
+        view.textContent = 'Loading...';
+      } else if (error) {
+        view.textContent = 'Something went wrong.';
+      } else {
+        view.textContent = 'Content loaded successfully.';
+      }
+    }
+    document.getElementById('start').addEventListener('click', function(){ loading = true; error = false; render(); });
+    document.getElementById('setErr').addEventListener('click', function(){ loading = false; error = true; render(); });
+    document.getElementById('reset').addEventListener('click', function(){ loading = false; error = false; render(); });
+    render();
+  })();
+  </script>
+</body></html>

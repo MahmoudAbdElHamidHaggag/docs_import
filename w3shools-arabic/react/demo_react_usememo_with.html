@@ -1,0 +1,28 @@
+<html dir="rtl" lang="ar"><body><h2>بلدي تودوس</h2>
+<div></div>
+<button onclick="addtodo()">إضافة تودو</button>
+<hr/>
+العد: <span>0</span><button onclick="mycount()">+</button>
+<h2>حساب مكلفة</h2>
+<span>1000000000</span>
+<p>ملاحظة: لا ينفذ هذا المثال الوظيفة المكلفة إلا عند النقر على زر الزيادة، وليس عند إضافة تودو.</p>
+<script>
+var a = 0;
+var b = 1000000000;
+function mycount() {
+  expensive();
+  a++
+  document.getElementsByTagName("span")[0].innerHTML = a;
+}
+function expensive() {
+  var c = 0;
+  for (let i = 0; i < 1000000000; i++) {
+    c += 1;
+  }
+  b++;
+  document.getElementsByTagName("span")[1].innerHTML = b;
+}
+function addtodo() {
+  document.getElementsByTagName("div")[0].innerHTML += "<p>New Todo</p>";
+}
+</script></body></html>

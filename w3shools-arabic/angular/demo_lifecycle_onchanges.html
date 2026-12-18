@@ -1,0 +1,23 @@
+<html dir="rtl" lang="ar"><body><h3>أونتشاينز</h3>
+<label>النص: <input id="inp" placeholder="نوع التغيير Input" value="Hello"/></label>
+<p>عدد الأطفال المستلمين: <strong id="child">مرحبا</strong></p>
+<p>آخر تحديث: <span id="delta">-&gt; مرحبا</span></p>
+<script>
+  (function(){
+    var inp = document.getElementById('inp');
+    var child = document.getElementById('child');
+    var delta = document.getElementById('delta');
+    var prev = '';
+    function render(){
+      var curr = (inp.value || '').trim();
+      child.textContent = curr || '∅';
+      var from = prev ? prev : '∅';
+      var to = curr ? curr : '∅';
+      delta.textContent = from + ' -> ' + to;
+      prev = curr;
+    }
+    inp.addEventListener('input', render);
+    render();
+  })();
+  </script>
+</body></html>

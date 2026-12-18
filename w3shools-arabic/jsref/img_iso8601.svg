@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 380">
+
+<rect x="0" y="0" width="1100" height="380" fill="#e7e9eb"/>
+
+<!-- Main date blocks -->
+<g filter="url(#softShadow)">
+  <rect x="20" y="120" width="500" height="133" rx="14" fill="#fff"/>
+  <rect x="540" y="120" width="89" height="133" rx="14" fill="#fff"/>
+  <rect x="650" y="120" width="420" height="133" rx="14" fill="#fff"/>
+</g>
+
+<text x="260" y="220" text-anchor="middle" fill="#111"
+font-family="Arial, Helvetica, sans-serif" font-size="80" font-weight="700">2026-05-17</text>
+<text x="590" y="220" text-anchor="middle" fill="#111"
+font-family="Arial, Helvetica, sans-serif" font-size="80" font-weight="700">T</text>
+<text x="860" y="220" text-anchor="middle" fill="#111"
+font-family="Arial, Helvetica, sans-serif" font-size="80" font-weight="700">14:30:00Z</text>
+
+<!-- Label lines -->
+<g stroke="#111" stroke-width="4" stroke-linecap="round">
+  <line x1="140" y1="080" x2="140" y2="110"/>
+  <line x1="430" y1="080" x2="430" y2="110"/>
+  <line x1="720" y1="080" x2="720" y2="110"/>
+  <line x1="945" y1="080" x2="945" y2="110"/>
+  <line x1="310" y1="265" x2="310" y2="300"/>
+  <line x1="590" y1="265" x2="590" y2="300"/>
+  <line x1="840" y1="265" x2="840" y2="300"/>
+  <line x1="1025" y1="265" x2="1025" y2="300"/>
+</g>
+
+<!-- Labels -->
+<g fill="#111" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="40px">
+  <text x="140" y="060" text-anchor="middle">Year</text>
+  <text x="430" y="060" text-anchor="middle">Day</text>
+  <text x="720" y="060" text-anchor="middle">Hour</text>
+  <text x="950" y="060" text-anchor="middle">Second</text>
+  <text x="310" y="340" text-anchor="middle">Month</text>
+  <text x="591" y="340" text-anchor="middle">Time</text>
+  <text x="840" y="340" text-anchor="middle">Minute</text>
+  <text x="1030" y="340" text-anchor="middle">Zone</text>
+</g>
+
+</svg>

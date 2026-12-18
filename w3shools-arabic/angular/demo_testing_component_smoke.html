@@ -1,0 +1,87 @@
+<html dir="rtl" lang="ar"><body><h3>اختبار الدخان</h3>
+<div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:6px 0;">
+<button id="runTests">تشغيل الاختبارات</button>
+<span id="testStatus" style="font-weight:600;color:#444;">(الخمول)</span>
+<style>
+    .pass{color:#065f46}
+    .fail{color:#b91c1c}
+    .muted{color:#6b7280}
+    .stack{white-space:pre-wrap;font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;}
+  </style>
+</div>
+<div class="calc" style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:6px 0;">
+<label for="a">(أ)</label>
+<input id="a" type="number" value="2"/>
+<label for="b">ب:</label>
+<input id="b" type="number" value="3"/>
+<button id="sumBtn">احسب</button>
+<span id="sumOut">2 + 3 = 5</span>
+</div>
+<details style="margin-top:6px;">
+<summary>سجلات سجلات</summary>
+<div class="stack muted" id="logs">(لا سجلات)</div>
+<ul id="results"></ul>
+<p class="muted">هذا يحاكي اختبارات الدخان مكون أساسي جدا دون أطر خارجية.</p>
+</details>
+<script>
+  (function(){
+    const add = (x,y)=> Number(x)+Number(y);
+
+    // calculator wiring
+    const a = document.getElementById('a');
+    const b = document.getElementById('b');
+    const out = document.getElementById('sumOut');
+    document.getElementById('sumBtn').addEventListener('click', ()=>{
+      out.textContent = `${a.value} + ${b.value} = ${add(a.value,b.value)}`;
+    });
+
+    // tiny test runner
+    const runBtn = document.getElementById('runTests');
+    const status = document.getElementById('testStatus');
+    const results = document.getElementById('results');
+    const logs = document.getElementById('logs');
+
+    function log(msg){
+      logs.textContent = (logs.textContent === '(no logs)' ? '' : logs.textContent + '\n') + msg;
+    }
+
+    function it(name, fn){
+      const li = document.createElement('li');
+      try{
+        fn();
+        li.textContent = `✓ ${name}`;
+        li.className = 'pass';
+      }catch(e){
+        li.textContent = `✗ ${name} -> ${e.message}`;
+        li.className = 'fail';
+        log(e.stack || String(e));
+      }
+      results.appendChild(li);
+    }
+
+    function expect(actual){
+      return {
+        toBe(expected){ if(actual !== expected) throw new Error(`expected ${expected}, got ${actual}`); }
+      };
+    }
+
+    runBtn.addEventListener('click', ()=>{
+      results.innerHTML = '';
+      logs.textContent = '(no logs)';
+      status.textContent = 'running...';
+      status.className = '';
+      // tests
+      it('adds 2 + 3 = 5', ()=>{ expect(add(2,3)).toBe(5); });
+      it('adds -1 + 1 = 0', ()=>{ expect(add(-1,1)).toBe(0); });
+      it('string numbers coerce: "4"+"6"=10', ()=>{ expect(add('4','6')).toBe(10); });
+
+      const anyFail = Array.from(results.children).some(li=> li.classList.contains('fail'));
+      status.textContent = anyFail ? 'tests failed' : 'all tests passed';
+      status.className = anyFail ? 'fail' : 'pass';
+    });
+
+    // initial compute
+    out.textContent = `${a.value} + ${b.value} = ${add(a.value,b.value)}`;
+  })();
+</script>
+</body></html>

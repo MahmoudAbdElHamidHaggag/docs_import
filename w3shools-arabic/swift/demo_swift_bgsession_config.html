@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_bgsession_config.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+<head>
+<meta charset="utf-8"/>
+<title>خلفية URLSession: تكوين (نتيجة العرض التوضيحي)</title>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<style>
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; margin: 0; padding: 16px; }
+  label { display:block; margin-bottom: 8px; }
+  input[type=text] { padding:8px; border:1px solid #ccc; border-radius:6px; width:100%; max-width:480px; }
+  .out { margin-top:12px; padding:12px; background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; white-space:pre-wrap; }
+  button { margin-top: 8px; padding:8px 12px; border:1px solid #ccc; background:#fff; cursor:pointer; border-radius:6px; }
+</style>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head>
+<body>
+<h2>تكوين جلسة خلفية (محاكاة)</h2>
+<label>معرّف <input id="ident" type="text" value="com.example.bg"/></label>
+<button id="create">إنشاء جلسة</button>
+<div aria-live="polite" class="out" id="out"></div>
+<script>
+(function(){
+  const out = document.getElementById('out');
+  document.getElementById('create').addEventListener('click', ()=>{
+    const id = document.getElementById('ident').value.trim() || '(none)';
+    out.textContent = 'Created background config with identifier: ' + id + '\nDelegate: URLSessionDownloadDelegate (simulated)';
+  });
+})();
+</script>
+</body>
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_bgsession_config.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+</html>

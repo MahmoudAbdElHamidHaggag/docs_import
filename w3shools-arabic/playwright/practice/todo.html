@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<!-- Mirrored from www.w3schools.com/playwright/practice/todo.html by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 12:36:53 GMT -->
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="noindex" name="robots"/>
+<title>Todo List  ممارسة الكاتب المسرحي</title>
+<link href="practice.css" rel="stylesheet"/>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head>
+<body>
+<header><nav><a href="index-2.html">الممارسة المنزلية</a><a href="login.html">تسجيل الدخول</a><a href="todo.html">تودو</a><a href="form.html">نموذج</a><a href="shop.html">متجر</a></nav></header>
+<main>
+<h1>قائمة تودو</h1>
+<form id="add-form">
+<label for="new-todo">تودو جديد</label>
+<input id="new-todo" placeholder="ما الذي يجب القيام به؟" type="text"/>
+<p><button type="submit">إضافة</button></p>
+</form>
+<div aria-label="Filter" class="filters" role="group">
+<button aria-pressed="true" class="secondary" data-filter="all" type="button">الكل</button>
+<button aria-pressed="false" class="secondary" data-filter="active" type="button">نشط</button>
+<button aria-pressed="false" class="secondary" data-filter="done" type="button">تم ذلك</button>
+</div>
+<ul aria-label="Todos" class="todo-list"></ul>
+<p data-testid="todo-count" id="count">0 العناصر المتبقية</p>
+</main>
+<script>
+(function () {
+  var todos = [];
+  var filter = 'all';
+  var list = document.querySelector('.todo-list');
+  function render() {
+    list.innerHTML = '';
+    todos.forEach(function (t, i) {
+      if (filter === 'active' && t.done) return;
+      if (filter === 'done' && !t.done) return;
+      var li = document.createElement('li');
+      if (t.done) li.className = 'done';
+      var box = document.createElement('input');
+      box.type = 'checkbox';
+      box.checked = t.done;
+      box.setAttribute('aria-label', 'Complete ' + t.text);
+      box.addEventListener('change', function () { t.done = box.checked; render(); });
+      var span = document.createElement('span');
+      span.textContent = t.text;
+      var del = document.createElement('button');
+      del.type = 'button';
+      del.className = 'danger';
+      del.textContent = 'Delete';
+      del.setAttribute('aria-label', 'Delete ' + t.text);
+      del.addEventListener('click', function () { todos.splice(i, 1); render(); });
+      li.appendChild(box);
+      li.appendChild(span);
+      li.appendChild(del);
+      list.appendChild(li);
+    });
+    var left = todos.filter(function (t) { return !t.done; }).length;
+    document.getElementById('count').textContent = left + (left === 1 ? ' item left' : ' items left');
+  }
+  document.getElementById('add-form').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var input = document.getElementById('new-todo');
+    var text = input.value.trim();
+    if (!text) return;
+    todos.push({ text: text, done: false });
+    input.value = '';
+    render();
+  });
+  document.querySelectorAll('.filters button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      filter = b.getAttribute('data-filter');
+      document.querySelectorAll('.filters button').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      render();
+    });
+  });
+  render();
+})();
+</script>
+</body>
+<!-- Mirrored from www.w3schools.com/playwright/practice/todo.html by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 12:36:53 GMT -->
+</html>

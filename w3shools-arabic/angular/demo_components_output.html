@@ -1,0 +1,19 @@
+<html dir="rtl" lang="ar"><body><h3>مخرجات المكون</h3>
+<div style="display:flex;gap:8px;align-items:center;">
+<button id="inc">نقرت 0 مرة</button>
+</div>
+<p>الأم المستلمة: <strong id="parentCount">0</strong></p>
+<script>
+  (function(){
+    var count = 0;
+    var incBtn = document.getElementById('inc');
+    var parentCount = document.getElementById('parentCount');
+    incBtn.addEventListener('click', function(){
+      count += 2; // mirrors [step]="2" in the Angular demo
+      incBtn.textContent = 'Clicked ' + count + ' times';
+      // emit to parent (simulated)
+      parentCount.textContent = String(count);
+    });
+  })();
+  </script>
+</body></html>

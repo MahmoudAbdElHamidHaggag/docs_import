@@ -1,0 +1,25 @@
+<html dir="rtl" lang="ar"><body><h3>المكون الرئيسي</h3>
+<div class="controls" style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+<label>اسم الطفل: <input id="name" placeholder="أدخل الاسم" type="text" value="Angular"/></label>
+<button id="reset">إعادة تعيين</button>
+<span style="color:#666">(يحاكي الضرب  تغييرات المدخلات)</span>
+</div>
+<div class="child" style="margin-top:10px;padding:12px;border:1px solid #ccc;border-radius:6px;">
+<strong>مكون الطفل:</strong>
+<p id="msg" style="margin:6px 0 0">مرحبا Angular من الطفل!</p>
+</div>
+<script>
+  (function(){
+    var input = document.getElementById('name');
+    var msg = document.getElementById('msg');
+    var reset = document.getElementById('reset');
+    function render(){
+      var v = (input.value || '').trim();
+      msg.textContent = 'Hello ' + (v || 'friend') + ' from child!';
+    }
+    input.addEventListener('input', render);
+    reset.addEventListener('click', function(){ input.value = 'Angular'; render(); });
+    render();
+  })();
+  </script>
+</body></html>

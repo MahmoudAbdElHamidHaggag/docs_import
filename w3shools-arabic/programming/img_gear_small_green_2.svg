@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" >
+<circle cx="60" cy="60" r="20" fill="#BED9A1" stroke="#BED9A1"></circle>
+<g fill="#BED9A1" stroke="black" stroke-width="1"><path d="
+                M 56.0 40 
+                L 56.0 37.3
+                Q 56.0 33.8
+                  59.6 33.8
+                L 60.4 33.8 
+                Q 63.9 33.8
+                  63.9 37.3
+                L 63.9 40
+            " transform="rotate(0 60 60)"></path><path d="
+                M 56.0 40 
+                L 56.0 37.3
+                Q 56.0 33.8
+                  59.6 33.8
+                L 60.4 33.8 
+                Q 63.9 33.8
+                  63.9 37.3
+                L 63.9 40
+            " transform="rotate(45 60 60)"></path><path d="
+                M 56.0 40 
+                L 56.0 37.3
+                Q 56.0 33.8
+                  59.6 33.8
+                L 60.4 33.8 
+                Q 63.9 33.8
+                  63.9 37.3
+                L 63.9 40
+            " transform="rotate(90 60 60)"></path><path d="
+                M 56.0 40 
+                L 56.0 37.3
+                Q 56.0 33.8
+                  59.6 33.8
+                L 60.4 33.8 
+                Q 63.9 33.8
+                  63.9 37.3
+                L 63.9 40
+            " transform="rotate(135 60 60)"></path><path d="
+                M 56.0 40 
+                L 56.0 37.3
+                Q 56.0 33.8
+                  59.6 33.8
+                L 60.4 33.8 
+                Q 63.9 33.8
+                  63.9 37.3
+                L 63.9 40
+            " transform="rotate(180 60 60)"></path><path d="
+                M 56.0 40 
+                L 56.0 37.3
+                Q 56.0 33.8
+                  59.6 33.8
+                L 60.4 33.8 
+                Q 63.9 33.8
+                  63.9 37.3
+                L 63.9 40
+            " transform="rotate(225 60 60)"></path><path d="
+                M 56.0 40 
+                L 56.0 37.3
+                Q 56.0 33.8
+                  59.6 33.8
+                L 60.4 33.8 
+                Q 63.9 33.8
+                  63.9 37.3
+                L 63.9 40
+            " transform="rotate(270 60 60)"></path><path d="
+                M 56.0 40 
+                L 56.0 37.3
+                Q 56.0 33.8
+                  59.6 33.8
+                L 60.4 33.8 
+                Q 63.9 33.8
+                  63.9 37.3
+                L 63.9 40
+            " transform="rotate(315 60 60)"></path><path d="
+                M 56.0 40 
+                L 63.9 40
+            " transform="rotate(22.5 60 60)"></path><path d="
+                M 56.0 40 
+                L 63.9 40
+            " transform="rotate(67.5 60 60)"></path><path d="
+                M 56.0 40 
+                L 63.9 40
+            " transform="rotate(112.5 60 60)"></path><path d="
+                M 56.0 40 
+                L 63.9 40
+            " transform="rotate(157.5 60 60)"></path><path d="
+                M 56.0 40 
+                L 63.9 40
+            " transform="rotate(202.5 60 60)"></path><path d="
+                M 56.0 40 
+                L 63.9 40
+            " transform="rotate(247.5 60 60)"></path><path d="
+                M 56.0 40 
+                L 63.9 40
+            " transform="rotate(292.5 60 60)"></path><path d="
+                M 56.0 40 
+                L 63.9 40
+            " transform="rotate(337.5 60 60)"></path></g>
+            <!--<text x="60" y="65" text-anchor="middle" font-family="monospace" fill="gray" font-size="14">code</text>-->
+            <circle cx="60" cy="60" r="2.5" fill="gray" stroke="black" stroke-width="1" />
+</svg>

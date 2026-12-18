@@ -1,0 +1,12 @@
+<html>
+<!-- Mirrored from www.w3schools.com/asp/showaspcode.asp?source=demo_items by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:47 GMT -->
+<head>
+<style>
+html,body {
+    font: 15px Consolas,'Courier New',Verdana, Arial, Helvetica;
+}
+</style>
+</head>
+<body>&lt;!DOCTYPE html&gt;<br/>&lt;html&gt;<br/>&lt;body&gt;<br/><br/><font color="#ff0000">&lt;%<br/>dim d,a,i,s<br/>set d=Server.CreateObject("Scripting.Dictionary")<br/>d.Add "n", "Norway"<br/>d.Add "i", "Italy"<br/><br/>Response.Write("&lt;p&gt;The values of the items are:&lt;/p&gt;")<br/>a=d.Items<br/>for i = 0 To d.Count -1<br/>      s = s &amp; a(i) &amp; "&lt;br&gt;"<br/>next<br/>Response.Write(s)<br/><br/>set d=nothing<br/>%&gt;</font><br/><br/>&lt;/body&gt;<br/>&lt;/html&gt;<br/>
+<!-- Mirrored from www.w3schools.com/asp/showaspcode.asp?source=demo_items by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:47 GMT -->
+</body></html>

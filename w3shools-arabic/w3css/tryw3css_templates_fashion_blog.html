@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head><title>قالب مدونة الموضة W3.CSS</title>
+<!-- Mirrored from www.w3schools.com/w3css/tryw3css_templates_fashion_blog.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 00:34:44 GMT -->
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="6/w3.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css?family=Oswald" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css?family=Open+Sans" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet"/>
+<style>
+h1,h2,h3,h4,h5,h6 {font-family:"Oswald",sans-serif}
+body {font-family:"Open Sans",sans-serif}
+
+.blog-grid {
+  display:grid;
+  grid-template-columns:1fr;
+}
+
+@media (min-width:993px) {
+  .blog-grid {
+    grid-template-columns:2fr 1fr;
+  }
+}
+</style>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head><body class="w3-light-grey">
+<!-- Social Navigation -->
+<nav class="w3-flex w3-black w3-hide-small">
+<a class="w3-button" href="#">
+<i class="fa fa-facebook-official"></i>
+</a>
+<a class="w3-button" href="#">
+<i class="fa fa-instagram"></i>
+</a>
+<a class="w3-button" href="#">
+<i class="fa fa-snapchat"></i>
+</a>
+<a class="w3-button" href="#">
+<i class="fa fa-flickr"></i>
+</a>
+<a class="w3-button" href="#">
+<i class="fa fa-twitter"></i>
+</a>
+<a class="w3-button" href="#">
+<i class="fa fa-linkedin"></i>
+</a>
+<a class="w3-button" href="#" style="margin-left:auto"> <i class="fa fa-search"></i> </a>
+</nav>
+<!-- Page Content -->
+<div class="w3-content" style="max-width:1600px">
+<!-- Header -->
+<header class="w3-container w3-center w3-padding-48 w3-white">
+<h1 class="w3-xxxlarge">
+<b>مدونة جين BLOGLIFE</b>
+</h1>
+<h6>
+مرحبا بكم في مدونة <span class="w3-tag">عالم جين.</span>
+</h6>
+</header>
+<!-- Image Header -->
+<header class="w3-display-container w3-wide" id="home">
+<img alt="Fashion Blog" src="../w3images/jane.jpg" style="width:100%"/>
+<div class="w3-display-left w3-padding-large">
+<h1 class="w3-text-white">جينز</h1>
+<h1 class="w3-jumbo w3-text-white w3-hide-small">
+<b>مدونة الموضة مدونة الموضة</b>
+</h1>
+<p>
+<button class="w3-button w3-white w3-padding-large w3-large w3-opacity w3-hover-opacity-off" onclick="document.getElementById('subscribe').style.display='block'">
+إشترك الآن
+</button>
+</p>
+</div>
+</header>
+<!-- Main Layout -->
+<div class="blog-grid w3-padding w3-border">
+<!-- Blog Entries -->
+<main>
+<!-- Blog Entry -->
+<article class="w3-container w3-white w3-margin w3-padding-large">
+<div class="w3-center">
+<h3>العنوان الرئيسي للعنوان</h3>
+<h5>
+وصف العنوان, <span class="w3-opacity">2 مايو 2016</span>
+</h5>
+</div>
+<div class="w3-justify">
+<img alt="Girl Hat" class="w3-padding-16" src="../w3images/girl_hat.jpg" style="width:100%"/>
+<p>
+<b>المزيد من القبعات!</b> أنا مجنون القبعات في هذه الأيام. بعض النص حول هذا بلوق دخول. أزياء الموضة و موريس نيق كوام ، فيرتروم أوت نيسل السيرة الذاتية ، convallis ماكسيموس نيسل.
+</p>
+<p>
+Sunt in culpa qui officia deserunt mollit anim id est laborum consectetur adipiscing elit, sed do eiusmod tempor incididont ut labore et dolore magna aliqua (باللغة الإنجليزية).
+</p>
+<div class="w3-flex" style="justify-content:space-between;align-items:center">
+<p>
+<button class="w3-button w3-white w3-border" onclick="likeFunction(this)">
+<b><i class="fa fa-thumbs-up"></i> أعجبني</b>
+</button>
+</p>
+<p>
+<button class="w3-button w3-black" id="myBtn" onclick="myFunction('demo1')">
+<b>الردود  </b>
+<span class="w3-tag w3-white">1</span>
+</button>
+</p>
+</div>
+<!-- Reply -->
+<div id="demo1" style="display:none">
+<hr/>
+<div class="w3-flex w3-margin-bottom" style="gap:16px">
+<img alt="George" src="../w3images/avatar_smoke.jpg" style="width:90px;height:90px"/>
+<div>
+<h4>
+جورج <span class="w3-opacity w3-medium">
+مايو 3, 2015, 6:32 م
+</span>
+</h4>
+<p>بلوق وظيفة كبيرة! التالية</p>
+</div>
+</div>
+</div>
+</div>
+</article>
+<hr/>
+<!-- Blog Entry -->
+<article class="w3-container w3-white w3-margin w3-padding-large">
+<div class="w3-center">
+<h3>العنوان الرئيسي للعنوان</h3>
+<h5>
+وصف العنوان, <span class="w3-opacity">23 أبريل 2016</span>
+</h5>
+</div>
+<div class="w3-justify">
+<img alt="Men in Hats" class="w3-padding-16" src="../w3images/man_hat.jpg" style="width:100%"/>
+<p>
+<b>قبعات!</b> الاتجاه هذا الصيف هو القبعات للرجال!
+</p>
+<p>
+بعض النصوص حول هذا الموضوع دخول بلوق. أزياء الموضة و موريس necke quam ، fermentum ut nisl vitae ، convallis maximus nisl.
+</p>
+<div class="w3-flex" style="justify-content:space-between;align-items:center">
+<p>
+<button class="w3-button w3-white w3-border" onclick="likeFunction(this)">
+<b><i class="fa fa-thumbs-up"></i> أعجبني</b>
+</button>
+</p>
+<p>
+<button class="w3-button w3-black" onclick="myFunction('demo2')">
+<b>الردود  </b>
+<span class="w3-tag w3-white">2</span>
+</button>
+</p>
+</div>
+<div id="demo2" style="display:none">
+<hr/>
+<div class="w3-flex" style="gap:16px">
+<img alt="Amber" src="../w3images/girl_train.jpg" style="width:90px;height:90px"/>
+<div>
+<h4>
+العنبر <span class="w3-opacity w3-medium">
+أبريل 26, 2015, 10:52 م
+</span>
+</h4>
+<p>
+أحب صفحة مدونتك! ببساطة الأفضل!
+</p>
+</div>
+</div>
+<div class="w3-flex w3-margin-bottom" style="gap:16px">
+<img alt="Angie" src="../w3images/girl.jpg" style="width:90px;height:90px"/>
+<div>
+<h4>
+انجي <span class="w3-opacity w3-medium">
+أبريل 23, 2015, 9:12 م
+</span>
+</h4>
+<p>قبعات الحب!!</p>
+</div>
+</div>
+</div>
+</div>
+</article>
+<!-- Blog Entry -->
+<article class="w3-container w3-white w3-margin w3-padding-large">
+<div class="w3-center">
+<h3>العنوان الرئيسي للعنوان</h3>
+<h5>
+وصف العنوان, <span class="w3-opacity">7 أبريل 2016</span>
+</h5>
+</div>
+<div class="w3-justify">
+<img alt="Runway" class="w3-padding-16" src="../w3images/runway.jpg" style="width:100%"/>
+<p>
+<b>لا تخطئ!</b> المدرج في مدينة نيويورك في نهاية هذا الأسبوع سيكون الأسطوري!
+</p>
+<p>
+بعض النصوص حول هذا الموضوع دخول بلوق. أزياء الموضة و موريس necke quam ، fermentum ut nisl vitae ، convallis maximus nisl.
+</p>
+<div class="w3-flex" style="justify-content:space-between;align-items:center">
+<p>
+<button class="w3-button w3-white w3-border" onclick="likeFunction(this)">
+<b><i class="fa fa-thumbs-up"></i> أعجبني</b>
+</button>
+</p>
+<p>
+<button class="w3-button w3-black" onclick="myFunction('demo3')">
+<b>الردود  </b>
+<span class="w3-tag w3-white">3</span>
+</button>
+</p>
+</div>
+<div id="demo3" style="display:none">
+<hr/>
+<div class="w3-flex w3-margin-bottom" style="gap:16px">
+<img alt="Jane" src="../w3images/girl_mountain.jpg" style="width:90px;height:90px"/>
+<div>
+<h4>
+جين <span class="w3-opacity w3-medium">
+أبريل 10, 2015, 7:22 م
+</span>
+</h4>
+<p>كان ذلك عرضاً رائعاً شكراً على كل شيء</p>
+</div>
+</div>
+<div class="w3-flex w3-margin-bottom" style="gap:16px">
+<img alt="John" src="../w3images/boy.jpg" style="width:90px;height:90px"/>
+<div>
+<h4>
+يوحنا <span class="w3-opacity w3-medium">
+أبريل 8, 2015, 10:32 م
+</span>
+</h4>
+<p>استمروا في العمل العظيم! أنا أهتف لك!!</p>
+</div>
+</div>
+<div class="w3-flex w3-margin-bottom" style="gap:16px">
+<img alt="Anja" src="../w3images/girl_hood.jpg" style="width:90px;height:90px"/>
+<div>
+<h4>
+أنجا <span class="w3-opacity w3-medium">
+أبريل 7, 2015, 9:12 م
+</span>
+</h4>
+<p>لا أستطيع الانتظار حتى يبدأ المدرج!</p>
+</div>
+</div>
+</div>
+</div>
+</article>
+</main>
+<!-- Sidebar -->
+<aside>
+<!-- About Card -->
+<div class="w3-white w3-margin">
+<img alt="Jane" class="w3-grayscale" src="../w3images/avatar_girl2.jpg" style="width:100%"/>
+<div class="w3-container w3-black">
+<h4>إسمي</h4>
+<p>
+فقط أنا ، نفسي وأنا ، نستكشف عالم المجهول. لدي قلب الحب والاهتمام في lorem ipsum و mauris necue quam blog.
+</p>
+</div>
+</div>
+<hr/>
+<!-- Popular Posts -->
+<div class="w3-white w3-margin">
+<div class="w3-container w3-padding w3-black">
+<h4>المشاركات الشعبية</h4>
+</div>
+<ul class="w3-ul w3-hoverable w3-white">
+<li class="w3-padding-16">
+<img alt="Denim" class="w3-left w3-margin-right" src="../w3images/avatar_smoke.jpg" style="width:50px"/>
+<span class="w3-large">الدنيم</span><br/> <span>سيد ماتيس nunc</span>
+</li>
+<li class="w3-padding-16">
+<img alt="Sweaters" class="w3-left w3-margin-right" src="../w3images/bandmember.jpg" style="width:50px"/>
+<span class="w3-large">البلوزات</span><br/> <span>برايس tinci sed</span>
+</li>
+<li class="w3-padding-16">
+<img alt="Workshop" class="w3-left w3-margin-right" src="../w3images/workshop.jpg" style="width:50px"/>
+<span class="w3-large">حلقة عمل</span><br/> <span>Ultricies congue أولتريسيس</span>
+</li>
+<li class="w3-padding-16">
+<img alt="Trends" class="w3-left w3-margin-right w3-sepia" src="../w3images/avatar_smoke.jpg" style="width:50px"/>
+<span class="w3-large">اتجاهات</span><br/> <span>لوريم إيبسوم ديبسوم</span>
+</li>
+</ul>
+</div>
+<hr/>
+<!-- Advertising -->
+<div class="w3-white w3-margin">
+<div class="w3-container w3-padding w3-black">
+<h4>الإعلان عن</h4>
+</div>
+<div class="w3-container">
+<div class="w3-container w3-display-container w3-light-grey w3-section" style="height:200px">
+<span class="w3-display-middle">إعلانك هنا</span>
+</div>
+</div>
+</div>
+<hr/>
+<!-- Tags -->
+<div class="w3-white w3-margin">
+<div class="w3-container w3-padding w3-black">
+<h4>الوسوم</h4>
+</div>
+<div class="w3-container">
+<p>
+<span class="w3-tag w3-black w3-margin-bottom">الموضة</span>
+<span class="w3-tag w3-light-grey w3-small w3-margin-bottom">نيويورك،</span>
+<span class="w3-tag w3-light-grey w3-small w3-margin-bottom">لندن</span>
+<span class="w3-tag w3-light-grey w3-small w3-margin-bottom">القبعات</span>
+<span class="w3-tag w3-light-grey w3-small w3-margin-bottom">النرويج</span>
+<span class="w3-tag w3-light-grey w3-small w3-margin-bottom">البلوزات</span>
+<span class="w3-tag w3-light-grey w3-small w3-margin-bottom">أفكار</span>
+<span class="w3-tag w3-light-grey w3-small w3-margin-bottom">عروضنا</span>
+<span class="w3-tag w3-light-grey w3-small w3-margin-bottom">الملحقات</span>
+<span class="w3-tag w3-light-grey w3-small w3-margin-bottom">اخبار</span>
+<span class="w3-tag w3-light-grey w3-small w3-margin-bottom">ملابس</span>
+<span class="w3-tag w3-light-grey w3-small w3-margin-bottom">التسوق</span>
+<span class="w3-tag w3-light-grey w3-small w3-margin-bottom">جينز</span>
+<span class="w3-tag w3-light-grey w3-small w3-margin-bottom">اتجاهات</span>
+</p>
+</div>
+</div>
+<hr/>
+<!-- Inspiration -->
+<div class="w3-white w3-margin">
+<div class="w3-container w3-padding w3-black">
+<h4>الإلهام</h4>
+</div>
+<div class="w3-grid w3-padding" style="grid-template-columns:1fr 1fr;gap:16px">
+<div>
+<img alt="Jeans" src="../w3images/jeans.jpg" style="width:100%"/>
+<img alt="Woman" src="../w3images/team1.jpg" style="width:100%;margin-top:16px"/>
+</div>
+<div>
+<img alt="Man in Hat" class="w3-grayscale" src="../w3images/avatar_hat.jpg" style="width:100%"/>
+<img alt="Man" src="../w3images/team4.jpg" style="width:100%;margin-top:16px"/>
+</div>
+</div>
+</div>
+<hr/>
+<!-- Follow -->
+<div class="w3-white w3-margin">
+<div class="w3-container w3-padding w3-black">
+<h4>تابعني</h4>
+</div>
+<div class="w3-container w3-xlarge w3-padding">
+<i class="fa fa-facebook-official w3-hover-opacity"></i>
+<i class="fa fa-instagram w3-hover-opacity"></i>
+<i class="fa fa-snapchat w3-hover-opacity"></i>
+<i class="fa fa-pinterest-p w3-hover-opacity"></i>
+<i class="fa fa-twitter w3-hover-opacity"></i>
+<i class="fa fa-linkedin w3-hover-opacity"></i>
+</div>
+</div>
+<hr/>
+<!-- Subscribe -->
+<div class="w3-white w3-margin">
+<div class="w3-container w3-padding w3-black">
+<h4>الاشتراك</h4>
+</div>
+<div class="w3-container">
+<p>
+أدخل بريدك الإلكتروني أدناه واحصل على إشعار حول أحدث مشاركات المدونة.
+</p>
+<p>
+<input class="w3-input w3-border" placeholder="أدخل البريد الإلكتروني" type="email"/>
+</p>
+<p>
+<button class="w3-button w3-block w3-red" onclick="document.getElementById('subscribe').style.display='block'" type="button">
+الاشتراك
+</button>
+</p>
+</div>
+</div>
+</aside>
+</div>
+</div>
+<!-- Subscribe Modal -->
+<div class="w3-modal w3-animate-opacity" id="subscribe">
+<div class="w3-modal-content" style="padding:32px">
+<div class="w3-container w3-white">
+<button class="w3-button w3-xlarge w3-right" onclick="document.getElementById('subscribe').style.display='none'">
+� </button>
+<h2 class="w3-wide">إشترك الآن</h2>
+<p>
+انضم إلى قائمتي البريدية لتلقي التحديثات على أحدث مشاركات المدونة.
+</p>
+<p>
+<input class="w3-input w3-border" placeholder="أدخل البريد الإلكتروني" type="email"/>
+</p>
+<button class="w3-button w3-block w3-padding-large w3-red w3-margin-bottom" onclick="document.getElementById('subscribe').style.display='none'" type="button">
+الاشتراك </button>
+</div>
+</div>
+</div>
+<!-- Footer -->
+<footer class="w3-container w3-dark-grey" style="padding:32px">
+<a class="w3-button w3-black w3-padding-large w3-margin-bottom" href="#">
+<i class="fa fa-arrow-up w3-margin-right"></i>
+إلى الأعلى
+
+</a>
+<p>
+مدعوم من <a href="default.html" target="_blank">w3.css, المملكة المتحدة</a>
+</p>
+</footer>
+<script>
+// Toggle replies
+document.getElementById("myBtn").click();
+
+function myFunction(id) {
+  var x = document.getElementById(id);
+
+  if (x.className.indexOf("w3-show") == -1) {
+    x.className += " w3-show";
+  } else {
+    x.className = x.className.replace(" w3-show","");
+  }
+}
+
+// Like button
+function likeFunction(x) {
+  x.style.fontWeight = "bold";
+  x.innerHTML = "&#10003; Liked";
+}
+</script>
+</body>
+<!-- Mirrored from www.w3schools.com/w3css/tryw3css_templates_fashion_blog.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 00:34:56 GMT -->
+</html>

@@ -1,0 +1,20 @@
+<html dir="rtl" lang="ar"><body><h3>التحكم في التدفق</h3>
+<button id="btn">بدّل</button>
+<p id="state">مرئيا</p>
+<ul>
+<li>واحد</li>
+<li>إثنان</li>
+<li>ثلاثة</li>
+</ul>
+<script>
+  (function(){
+    var btn = document.getElementById('btn');
+    var state = document.getElementById('state');
+    var show = true;
+    btn.addEventListener('click', function(){
+      show = !show;
+      state.textContent = show ? 'Visible' : 'Hidden';
+    });
+  })();
+  </script>
+</body></html>

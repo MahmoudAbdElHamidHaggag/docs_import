@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<!-- Mirrored from www.w3schools.com/appml/aspx_customers.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:02:37 GMT -->
+<head>
+<link href="../w3css/4/w3.css" rel="stylesheet"/>
+<script src="2.0.3/appml.js"></script>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head>
+<body>
+<div class="w3-container w3-content">
+<h1>العملاء</h1>
+<div appml-controller="myFormController" appml-data="appml.aspx?model=model_customersform" class="w3-container w3-light-grey w3-padding-large w3-margin-bottom" id="Form01" style="display:none;">
+<div appml-include-html="inc_formcommands.html"></div>
+<p>
+<label>اسم العميل:</label>
+<input class="w3-input w3-border" id="customername"/>
+</p>
+<p>
+<label>اسم جهة الاتصال:</label>
+<input class="w3-input w3-border" id="contactname"/>
+</p>
+<p>
+<label>العنوان:</label>
+<input class="w3-input w3-border" id="address"/>
+</p>
+<p>
+<label>المدينة:</label>
+<input class="w3-input w3-border" id="city"/>
+</p>
+<p>
+<label>الرمز البريدي:</label>
+<input class="w3-input w3-border" id="postalcode"/>
+</p>
+<p>
+<label>الدولة:</label>
+<input class="w3-input w3-border" id="country"/>
+</p>
+</div>
+<div appml-data="appml.aspx?model=model_customerslist">
+<div appml-include-html="inc_listcommands.html"></div>
+<div appml-include-html="inc_filter.html"></div>
+<table class="w3-table-all">
+<tr>
+<th></th>
+<th>العملاء</th>
+<th>المدينة</th>
+<th>البلد</th>
+</tr>
+<tr appml-repeat="records">
+<td onclick="appml('Form01').run({{CustomerID}});" style="cursor:pointer;width:40px;">✎</td>
+<td>العميلName</td>
+<td>المدينة</td>
+<td>البلد</td>
+</tr>
+</table>
+</div>
+</div>
+<script>
+function myFormController($appml) {
+    if ($appml.message == "ready") {return -1; }
+    if ($appml.message == "loaded") {
+        document.getElementById("Form01").style.display = "";
+    }
+}
+</script>
+</body>
+<!-- Mirrored from www.w3schools.com/appml/aspx_customers.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:02:40 GMT -->
+</html>

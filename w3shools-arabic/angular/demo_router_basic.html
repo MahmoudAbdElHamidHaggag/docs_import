@@ -1,0 +1,24 @@
+<html dir="rtl" lang="ar"><body><h3>راوتر</h3>
+<nav>
+<a class="active" href="#" id="linkHome">منزل</a> | <a href="#" id="linkAbout">حول</a>
+</nav>
+<p id="view">الأعمال المنزلية!</p>
+<style>
+  nav a { text-decoration: none; padding: 2px 6px; border-radius: 4px; }
+  nav a.active { color: #fff; background: #2563eb; }
+  </style>
+<script>
+  (function(){
+    var links = { home: document.getElementById('linkHome'), about: document.getElementById('linkAbout') };
+    var view = document.getElementById('view');
+    function go(route){
+      view.textContent = route === 'home' ? 'Home works!' : 'About works!';
+      links.home.classList.toggle('active', route === 'home');
+      links.about.classList.toggle('active', route === 'about');
+    }
+    links.home.addEventListener('click', function(e){ e.preventDefault(); go('home'); });
+    links.about.addEventListener('click', function(e){ e.preventDefault(); go('about'); });
+    go('home');
+  })();
+  </script>
+</body></html>

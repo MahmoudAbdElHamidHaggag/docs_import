@@ -1,0 +1,374 @@
+.ga {
+  --ga-bg: #ffffff;
+  --ga-panel: #f1f1f1;
+  --ga-line: #cccccc;
+  --ga-text: #000000;
+  --ga-muted: #757575;
+  --ga-l0: #04aa6d;
+  --ga-l1: #2196f3;
+  --ga-l2: #9c27b0;
+  --ga-good: #04aa6d;
+  --ga-bad: #f44336;
+  --ga-ref: #282a35;
+  --ga-ref-text: #ffffff;
+  --ga-head: #fff4a3;
+  --ga-head-text: #000000;
+  --ga-step-active: #2196f3;
+  clear: both;
+  margin: 24px 0;
+  padding: 20px;
+  border-radius: 12px;
+  background-color: var(--ga-panel);
+  color: var(--ga-text);
+}
+body.darkpagetheme .ga {
+  --ga-bg: #1d2a35;
+  --ga-panel: #38444d;
+  --ga-line: #616161;
+  --ga-text: #ffffff;
+  --ga-muted: #c0c0c0;
+  --ga-ref: #ddd;
+  --ga-ref-text: #000000;
+}
+.ga-stage {
+  padding: 8px;
+  border-radius: 8px;
+  background-color: var(--ga-bg);
+}
+.ga-svg {
+  display: block;
+  width: 100%;
+  max-width: 680px;
+  height: auto;
+  margin: 0 auto;
+  overflow: visible;
+  font-family: "Source Sans Pro", Verdana, sans-serif;
+}
+.ga-svg g,
+.ga-svg path {
+  transition: transform 0.6s ease, opacity 0.4s ease;
+}
+.ga-new,
+.ga-gone {
+  opacity: 0;
+}
+.ga-edge {
+  fill: none;
+  stroke-width: 4;
+}
+.ga-edge.ga-l0 { stroke: var(--ga-l0); }
+.ga-edge.ga-l1 { stroke: var(--ga-l1); }
+.ga-edge.ga-l2 { stroke: var(--ga-l2); }
+.ga-commit circle {
+  stroke-width: 3;
+  stroke: var(--ga-bg);
+}
+.ga-commit text {
+  fill: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+}
+.ga-commit.ga-l0 circle { fill: var(--ga-l0); }
+.ga-commit.ga-l1 circle { fill: var(--ga-l1); }
+.ga-commit.ga-l2 circle { fill: var(--ga-l2); }
+.ga-ghost,
+.ga-dim {
+  opacity: 0.3;
+}
+.ga-commit.ga-ghost circle {
+  stroke: var(--ga-muted);
+  stroke-dasharray: 4 3;
+}
+.ga-edge.ga-ghost {
+  stroke-dasharray: 6 5;
+}
+.ga-commit.ga-good circle {
+  stroke: var(--ga-good);
+  stroke-width: 5;
+}
+.ga-commit.ga-bad circle,
+.ga-commit.ga-found circle {
+  fill: var(--ga-bad);
+  stroke: var(--ga-bad);
+}
+.ga-commit.ga-found circle {
+  stroke: var(--ga-text);
+  stroke-width: 4;
+}
+.ga-label rect {
+  fill: var(--ga-ref);
+}
+.ga-label text {
+  fill: var(--ga-ref-text);
+  font-size: 13px;
+  font-weight: 700;
+}
+.ga-label.ga-current rect {
+  fill: var(--ga-l1);
+}
+.ga-label.ga-current text {
+  fill: #ffffff;
+}
+.ga-label.ga-head rect {
+  fill: var(--ga-head);
+  stroke: #000000;
+  stroke-width: 1;
+}
+.ga-label.ga-head text {
+  fill: var(--ga-head-text);
+}
+.ga-area {
+  fill: var(--ga-panel);
+  stroke: var(--ga-line);
+  stroke-width: 2;
+}
+.ga-area-title {
+  fill: var(--ga-text);
+  font-size: 15px;
+  font-weight: 700;
+}
+.ga-file rect {
+  stroke-width: 2;
+}
+.ga-file text {
+  font-size: 14px;
+  font-weight: 700;
+  font-family: Consolas, "Courier New", monospace;
+}
+.ga-file.ga-mod rect {
+  fill: #fff4a3;
+  stroke: #e0c200;
+}
+.ga-file.ga-ok rect {
+  fill: #d9eee1;
+  stroke: var(--ga-l0);
+}
+.ga-file text {
+  fill: #000000;
+}
+.ga-commit-note {
+  fill: var(--ga-l0);
+  font-size: 14px;
+  font-weight: 700;
+}
+.ga-text {
+  min-height: 48px;
+  margin: 16px 0;
+  font-size: 17px;
+  font-weight: 700;
+}
+.ga-steps {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.ga-steps li + li {
+  margin-top: 8px;
+}
+.ga-steps button {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: 48px;
+  padding: 0 16px 4px 8px;
+  border: 2px solid #dddddd;
+  border-radius: 16px;
+  background-color: #ffffff;
+  box-shadow: inset 0 -4px 0 #dddddd;
+  color: #000000;
+  font-size: 16px;
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+}
+.ga-steps button:hover {
+  background-color: #f1f1f1;
+}
+.ga-steps button:focus-visible,
+.ga-reset:focus-visible {
+  outline: 2px solid #04aa6d;
+  outline-offset: 2px;
+}
+.ga-steps button[aria-current] {
+  border-color: var(--ga-step-active);
+  box-shadow: inset 0 -4px 0 var(--ga-step-active);
+}
+.ga-steps code {
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 15px;
+  background: none;
+  color: inherit;
+}
+.ga-n {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  margin-right: 12px;
+  border-radius: 50%;
+  background-color: #eeeeee;
+}
+.ga-steps button.ga-done .ga-n {
+  background-color: #d9eee1;
+}
+.ga-steps button[aria-current] .ga-n {
+  background-color: var(--ga-step-active);
+  color: #ffffff;
+}
+.ga-reset {
+  margin-top: 12px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 5px;
+  background-color: #04aa6d;
+  color: #ffffff;
+  font-size: 15px;
+  cursor: pointer;
+}
+.ga-reset:hover {
+  background-color: #059862;
+}
+@media (prefers-reduced-motion: reduce) {
+  .ga-svg g,
+  .ga-svg path {
+    transition: none;
+  }
+}
+.ga-commit-box {
+  fill: none;
+  stroke: var(--ga-l0);
+  stroke-width: 2;
+  stroke-dasharray: 5 4;
+  transition: height 0.4s ease;
+}
+body.darkpagetheme .ga-steps button {
+  border-color: #616161;
+  background-color: #1d2a35;
+  box-shadow: inset 0 -4px 0 #616161;
+  color: #ffffff;
+}
+body.darkpagetheme .ga-steps button:hover {
+  background-color: #282a35;
+}
+body.darkpagetheme .ga-steps button[aria-current] {
+  border-color: var(--ga-step-active);
+  box-shadow: inset 0 -4px 0 var(--ga-step-active);
+}
+body.darkpagetheme .ga-n {
+  background-color: #38444d;
+}
+body.darkpagetheme .ga-steps button.ga-done .ga-n {
+  color: #000000;
+}
+.ga-label.ga-remote rect {
+  fill: var(--ga-bg);
+  stroke: var(--ga-ref);
+  stroke-width: 2;
+  stroke-dasharray: 4 3;
+}
+.ga-label.ga-remote text {
+  fill: var(--ga-text);
+}
+.ga-label.ga-tag rect {
+  fill: #ffc0c7;
+  stroke: #e91e63;
+  stroke-width: 1;
+}
+.ga-label.ga-tag text {
+  fill: #000000;
+}
+.ga-commit.ga-bad text {
+  fill: #ffffff;
+}
+.ga-file.ga-untracked rect {
+  fill: #ffffff;
+  stroke: #757575;
+  stroke-dasharray: 5 4;
+}
+.ga-file.ga-ign rect {
+  fill: #e7e9eb;
+  stroke: #cccccc;
+}
+.ga-file.ga-ign text {
+  fill: #757575;
+}
+.ga-file.ga-del rect {
+  fill: #ffdddd;
+  stroke: #f44336;
+}
+.ga-filebox {
+  max-width: 560px;
+  margin: 0 auto;
+  border: 2px solid var(--ga-line);
+  border-radius: 8px;
+  overflow: hidden;
+}
+.ga-filehead {
+  padding: 6px 12px;
+  background-color: var(--ga-panel);
+  font-weight: 700;
+  font-size: 15px;
+}
+.ga-filebody {
+  margin: 0;
+  padding: 10px 0;
+  background-color: var(--ga-bg);
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 15px;
+  line-height: 1.6;
+  white-space: pre;
+  overflow-x: auto;
+}
+.ga-line {
+  display: block;
+  padding: 0 12px;
+  animation: ga-in 0.4s ease;
+}
+.ga-line-add {
+  background-color: #ddffdd;
+  color: #000000;
+}
+.ga-line-del {
+  background-color: #ffdddd;
+  color: #000000;
+}
+.ga-line-mark {
+  background-color: #fff4a3;
+  color: #000000;
+  font-weight: 700;
+}
+.ga-line-ours {
+  background-color: #ddffff;
+  color: #000000;
+}
+.ga-line-theirs {
+  background-color: #f3e5f5;
+  color: #000000;
+}
+@keyframes ga-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.ga-file.ga-rule rect {
+  fill: #282a35;
+  stroke: #282a35;
+}
+.ga-file.ga-rule text {
+  fill: #ffffff;
+}
+.ga-file.ga-commitchip rect {
+  fill: var(--ga-l0);
+  stroke: var(--ga-l0);
+}
+.ga-file.ga-commitchip text {
+  fill: #ffffff;
+}
+.ga-file.ga-commitnew rect {
+  fill: var(--ga-l1);
+  stroke: var(--ga-l1);
+}
+.ga-file.ga-commitnew text {
+  fill: #ffffff;
+}

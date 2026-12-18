@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<!-- Mirrored from www.w3schools.com/cssref/trycss3_transform-origin_inuse.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 12:44:00 GMT -->
+<head>
+<style>
+#div1
+{
+position: relative;
+height: 200px;
+width: 200px;
+margin: 50px;
+padding:10px;
+border: 1px solid black;
+}
+
+#div2
+{
+padding:50px;
+position: absolute;
+border: 1px solid black;
+background-color: red;
+transform: rotate(45deg);
+transform-origin:20% 40%;
+}
+</style>
+<script>
+function changeRot(value)
+{
+document.getElementById('div2').style.transform="rotate(" + value + "deg)";
+document.getElementById('div2').style.msTransform="rotate(" + value + "deg)";
+document.getElementById('div2').style.webkitTransform="rotate(" + value + "deg)";
+document.getElementById('div2').style.MozTransform="rotate(" + value + "deg)";
+document.getElementById('div2').style.OTransform="rotate(" + value + "deg)";
+document.getElementById('persp').innerHTML=value + "deg";
+}
+
+function changeOrg()
+{
+var x=document.getElementById('ox').value;
+var y=document.getElementById('oy').value;
+document.getElementById('div2').style.transformOrigin=x + '% ' + y + '%';
+document.getElementById('div2').style.msTransformOrigin=x + '% ' + y + '%';
+document.getElementById('div2').style.webkitTransformOrigin=x + '% ' + y + '%';
+document.getElementById('div2').style.MozTransformOrigin=x + '% ' + y + '%';
+document.getElementById('div2').style.OTransformOrigin=x + '% ' + y + '%';
+document.getElementById('origin').innerHTML=x + "% " + y + "%";      
+}
+</script>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head>
+<body>
+<p>قم بتدوير عنصر div الأحمر ، حاول تغيير محوره X ومحوره Y:</p>
+<div id="div1">
+<div id="div2">مرحباً</div>
+</div>
+
+تدوير:
+<input max="360" min="-360" onchange="changeRot(this.value)" type="range" value="45"/>
+تحويل: rotableY: (<span id="persp">45 درجة</span>);
+<br/><br/>
+المحور X:<input id="ox" max="200" min="-100" onchange="changeOrg()" type="range" value="20"/><br/>
+المحور ص:<input id="oy" max="200" min="-100" onchange="changeOrg()" type="range" value="40"/>
+أصل التحويل: <span id="origin">20% 40%</span>;
+ 
+</body>
+<!-- Mirrored from www.w3schools.com/cssref/trycss3_transform-origin_inuse.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 12:44:00 GMT -->
+</html>

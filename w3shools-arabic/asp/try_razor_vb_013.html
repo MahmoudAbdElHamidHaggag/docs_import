@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<!-- Mirrored from www.w3schools.com/asp/try_razor_vb_013.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:45 GMT -->
+<head>
+<meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
+<link href="../oldtryitfiles/showrazor.html" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+<span class="marked">@Code<br/>Dim weekday=DateTime.Now.DayOfWeek<br/>Dim day=weekday.ToString()<br/>Dim message=""<br/>End Code<br/></span>
+&lt;html&gt;<br/>&lt;body&gt;<br/>
+<span class="marked">@Select Case day<br/>Case "Monday"<br/>    message="This is 
+the first weekday."<br/>Case "Thursday"<br/>    message="Only one day before 
+weekend."<br/>Case "Friday"<br/>    message="Tomorrow is weekend!"<br/>Case Else<br/>
+    message="Today is " &amp; day<br/>End Select<br/></span>&lt;p&gt;<span class="marked">@message</span>&lt;/p&gt;<br/>&lt;/body&gt;<br/>&lt;/html&gt;<br/>
+</body>
+<!-- Mirrored from www.w3schools.com/asp/try_razor_vb_013.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:45 GMT -->
+</html>

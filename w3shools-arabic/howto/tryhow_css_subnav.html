@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<!-- Mirrored from www.w3schools.com/howto/tryhow_css_subnav.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 11:25:43 GMT -->
+<head>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet"/>
+<style>
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+}
+
+.navbar {
+  overflow: hidden;
+  background-color: #333; 
+}
+
+.navbar a {
+  float: left;
+  font-size: 16px;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+.subnav {
+  float: left;
+  overflow: hidden;
+}
+
+.subnav .subnavbtn {
+  font-size: 16px;  
+  border: none;
+  outline: none;
+  color: white;
+  padding: 14px 16px;
+  background-color: inherit;
+  font-family: inherit;
+  margin: 0;
+}
+
+.navbar a:hover, .subnav:hover .subnavbtn {
+  background-color: red;
+}
+
+.subnav-content {
+  display: none;
+  position: absolute;
+  left: 0;
+  background-color: red;
+  width: 100%;
+  z-index: 1;
+}
+
+.subnav-content a {
+  float: left;
+  color: white;
+  text-decoration: none;
+}
+
+.subnav-content a:hover {
+  background-color: #eee;
+  color: black;
+}
+
+.subnav:hover .subnav-content {
+  display: block;
+}
+</style>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head>
+<body>
+<div class="navbar">
+<a href="#home">منزل</a>
+<div class="subnav">
+<button class="subnavbtn">حول <i class="fa fa-caret-down"></i></button>
+<div class="subnav-content">
+<a href="#company">الشركة</a>
+<a href="#team">فريق العمل</a>
+<a href="#careers">وظائف شاغرة</a>
+</div>
+</div>
+<div class="subnav">
+<button class="subnavbtn">الخدمات <i class="fa fa-caret-down"></i></button>
+<div class="subnav-content">
+<a href="#bring">أحضر</a>
+<a href="#deliver">التسليم</a>
+<a href="#package">حزمة حزمة</a>
+<a href="#express">اكسبرس</a>
+</div>
+</div>
+<div class="subnav">
+<button class="subnavbtn">الشركاء <i class="fa fa-caret-down"></i></button>
+<div class="subnav-content">
+<a href="#link1">الرابط 1</a>
+<a href="#link2">لينك 2</a>
+<a href="#link3">لينك 3</a>
+<a href="#link4">لينك 4</a>
+</div>
+</div>
+<a href="#contact">الاتصال</a>
+</div>
+<div style="padding:0 16px">
+<h3>Subnav / القائمة المنسدلة داخل شريط التنقل</h3>
+<p>مرر الماوس فوق رابط "حول" أو "الخدمات" أو "الشركاء" لمشاهدة قائمة التنقل الفرعية.</p>
+</div>
+</body>
+<!-- Mirrored from www.w3schools.com/howto/tryhow_css_subnav.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 11:25:43 GMT -->
+</html>

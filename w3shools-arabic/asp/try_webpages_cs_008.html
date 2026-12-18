@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<!-- Mirrored from www.w3schools.com/asp/try_webpages_cs_008.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:44 GMT -->
+<head>
+<meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
+<link href="../oldtryitfiles/showrazor.html" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+<span class="marked">
+@using System.Data;<br/>
+<br/>
+@{<br/>
+var dataSet = new DataSet();<br/>
+dataSet.ReadXmlSchema(Server.MapPath("data.xsd"));<br/>
+dataSet.ReadXml(Server.MapPath("data.xml"));<br/>
+var dataView = new DataView(dataSet.Tables[0]);<br/>
+var myChart = new Chart(width: 600, height: 400)<br/>
+  
+.AddTitle("Sales Per Employee")<br/>
+  
+.AddSeries("Default", chartType: "Pie",<br/>
+     
+xValue: dataView, xField: "Name",<br/>
+     
+yValues: dataView, yFields: "Sales")<br/>
+  
+.Write();<br/>
+}</span>
+</body>
+<!-- Mirrored from www.w3schools.com/asp/try_webpages_cs_008.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:44 GMT -->
+</html>

@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<!-- Mirrored from www.w3schools.com/sqlite/trysqlite.asp?filename=trysql_func_row_number2 by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 12:13:45 GMT -->
+<head>
+<title>SQLite Tryit محرر v1.0</title>
+<meta content="width=device-width" name="viewport"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script data-cfasync="false" data-no-optimize="1" data-wpmeteor-nooptimize="true" nowprocket="">window.FAST_CMP_OPTIONS={domainUid:"849c868d-5fd6-58f9-8963-b1468ae3b279",countryCode:"NO",jurisdiction:"tcfeuv2",customOpener: true,policyUrl:"https://www.w3schools.com/about/about_privacy.asp",displaySynchronous:!1,publisherName:"W3Schools",publisherLogo:function(r){return r.createElement("img",{src:"https://www.w3schools.com/images/w3schools_logo_500_04AA6D.webp",height:"40"})},bootstrap:{excludedIABVendors:[],excludedGoogleVendors:[]},custom:{vendors:[]},},function(){var o={484:function(r){window.FAST_CMP_T0=Date.now(),window.FAST_CMP_QUEUE={},window.FAST_CMP_QUEUE_ID=0,r.exports={name:"light",handler:function(){var r=Array.prototype.slice.call(arguments);if(!r.length)return Object.values(window.FAST_CMP_QUEUE);"ping"===r[0]?"function"==typeof r[2]&&r[2]({cmpLoaded:!1,cmpStatus:"stub",apiVersion:"2.0",cmpId:parseInt("388",10)}):window.FAST_CMP_QUEUE[window.FAST_CMP_QUEUE_ID++]=r}}}},n={};function e(r){return(e="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(r){return typeof r}:function(r){return r&&"function"==typeof Symbol&&r.constructor===Symbol&&r!==Symbol.prototype?"symbol":typeof r})(r)}var r,a=function r(e){var a=n[e];if(void 0!==a)return a.exports;var t=n[e]={exports:{}};return o[e](t,t.exports,r),t.exports}(484),i="__tcfapiLocator",c=window,t=c;for(;t;){try{if(t.frames[i]){r=t;break}}catch(o){}if(t===c.top)break;t=t.parent}if("custom"!==c.FAST_CMP_HANDLER)for(var s in r?(c.__tcfapi=a.handler,c.FAST_CMP_HANDLER=a.name):(function r(){var e=c.document,a=!!c.frames[i];if(!a)if(e.body){var t=e.createElement("iframe");t.style.cssText="display:none",t.name=i,e.body.appendChild(t)}else setTimeout(r,5);return!a}(),c.__tcfapi=a.handler,c.FAST_CMP_HANDLER=a.name,c.addEventListener("message",function(t){var o="string"==typeof t.data,r={};if(o)try{r=JSON.parse(t.data)}catch(t){}else r=t.data;var n="object"===e(r)?r.__tcfapiCall:null;n&&window.__tcfapi(n.command,n.version,function(r,e){var a={__tcfapiReturn:{returnValue:r,success:e,callId:n.callId}};t&&t.source&&t.source.postMessage&&t.source.postMessage(o?JSON.stringify(a):a,"*")},n.parameter)},!1)),window.FAST_CMP_QUEUE||{})c.__tcfapi.apply(null,window.FAST_CMP_QUEUE[s])}()</script>
+<script async="" charset="UTF-8" data-cfasync="false" data-no-optimize="1" data-wpmeteor-nooptimize="true" nowprocket="" src="https://static.fastcmp.com/fast-cmp-stub.js"></script>
+<script src="../lib/uic6421.js?v=1.0.12"></script>
+<script data-cfasync="false" type="text/javascript">
+var subjectFolder = location.pathname;
+subjectFolder = subjectFolder.replace("../index.html", "");
+if (subjectFolder.startsWith("python/index.html") == true ) {
+  if (subjectFolder.includes("../numpy/index.html") == true ) {
+    subjectFolder = "numpy/index.html"
+  } else if (subjectFolder.includes("../pandas/index.html") == true ) {
+      subjectFolder = "pandas/index.html"
+  } else if (subjectFolder.includes("../scipy/index.html") == true ) {
+      subjectFolder = "scipy/index.html"
+  }
+}
+subjectFolder = subjectFolder.substr(0, subjectFolder.indexOf("../index.html"));
+</script>
+<script src="../lib/uic_prov.v1.5.6.js"></script>
+<script data-cfasync="false" type="text/javascript">
+uic_prov_pre("tryitdb","",subjectFolder);
+if (_uic_u_ok()) { document.documentElement.classList.add("w3s-adfree"); }
+</script>
+<link as="font" crossorigin="" href="../lib/fonts/fontawesome8deb.woff2?14663396" rel="preload" type="font/woff2"/>
+<link as="font" crossorigin="" href="../lib/fonts/source-code-pro-v14-latin-regular.woff2" media="(max-device-width: 480px)" rel="preload" type="font/woff2"/>
+<link href="../lib/w3css/w3css.v6.0.5.css" rel="stylesheet"/>
+<link href="../lib/w3schools/main.v1.0.8.css" rel="stylesheet"/>
+<link href="../lib/tryit_langs4358.css?v=1.4.2" rel="stylesheet"/>
+<script src="../lib/tryit_langs4358.js?v=1.4.2"></script>
+<link href="../lib/codemirror.css" rel="stylesheet"/>
+<script src="../lib/codemirror.js"></script>
+<script src="../lib/codemirror_sql.js"></script>
+<script src="northwinde209.js?v=1.0.0"></script>
+<script>
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KTCFC3S');
+</script>
+<script data-cfasync="false" type="text/javascript">
+if (window.addEventListener) {              
+    window.addEventListener("resize", browserResize);
+} else if (window.attachEvent) {                 
+    window.attachEvent("onresize", browserResize);
+}
+var xbeforeResize = window.innerWidth;
+
+function browserResize() {
+    var afterResize = window.innerWidth;
+    if ((xbeforeResize < (970) && afterResize >= (970)) || (xbeforeResize >= (970) && afterResize < (970)) ||
+        (xbeforeResize < (728) && afterResize >= (728)) || (xbeforeResize >= (728) && afterResize < (728)) ||
+        (xbeforeResize < (468) && afterResize >= (468)) ||(xbeforeResize >= (468) && afterResize < (468))) {
+        xbeforeResize = afterResize;
+        uic_prov_run();
+    }
+}
+</script>
+<style>
+.w3s-adfree #tryitLeaderboard, .w3s-adfree #sqlstickyadcontainer {display:none !important;}
+#tryitLeaderboard {
+    margin-top:5px;
+    margin-bottom:5px;    
+    text-align:center;
+    height:90px;
+}
+
+#resultSQL {
+    font-size:14px;
+    font-family:Verdana, Geneva, Tahoma, Arial, Helvetica, sans-serif;
+    background-color:#E7E9EB;
+    height:auto;
+    width:auto;
+}
+#textareaCodeSQL {
+    font-size:15px;
+    font-family:Consolas,"courier new";
+    height:140px;
+    width:100%;
+    border:1px solid #d3d3d3;
+    resize: none;
+}
+.CodeMirror.cm-s-default {
+  height:140px;
+}
+#footerSQL {
+    height:20px;
+    font-family:verdana;
+}
+#dbInfo {
+    height:auto;
+    font-family:verdana;
+    font-size:12px;
+    text-align:center;
+    max-width:300px;
+    margin:auto;
+}
+
+
+#divResultSQL {
+  background-color:#ffffff;
+  overflow:auto;
+}
+.w3sq-msg {
+  margin:10px;
+}
+.w3sq-result {
+  padding:10px;
+}
+.w3sq-result table {
+  margin-top:10px;
+}
+.w3sq-error {
+  color:#c0392b;
+}
+.w3sq-null {
+  color:#888888;
+  font-style:italic;
+}
+#yourDB table td {
+  padding:2px 4px;
+}
+#yourDB .w3sq-table {
+  cursor:pointer;
+  text-decoration:underline;
+}
+</style>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head>
+<body>
+<noscript><iframe height="0" src="https://www.googletagmanager.com/ns.html?id=GTM-KTCFC3S" style="display:none;visibility:hidden" width="0"></iframe></noscript>
+<script>
+(
+function setThemeMode() {
+  var x = localStorage.getItem("preferredmode");
+  if (x == "dark") {
+    document.body.className += " darktheme darkpagetheme";
+  }
+})();
+</script>
+<div class="w3-white" id="tryitLeaderboard">
+</div>
+<div class="w3-container">
+<div class="w3-row">
+<div class="w3-col l10">
+<div class="ws-grey" style="padding:15px;padding-bottom:40px;margin-bottom:40px;box-shadow: 0 1px 3px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.24);">
+<h3>بيان SQL:</h3>
+<textarea id="textareaCodeSQL" wrap="logical">
+اختر الفئة ID، ProductName، ROW_NUMBER() OVER (الجزء حسب الفئة ترتيب حسب السعر DESC) كمكان من المنتجات ؛
+</textarea>
+<p>قم بتحرير بيان SQL، وانقر على "تشغيل SQL" لرؤية النتيجة.</p>
+<button class="ws-btn" onclick="w3sqRun();uic_prov_run();" type="button">تشغيل SQL »</button>
+<h3>النتيجة:</h3>
+<div id="resultSQL">
+<div class="w3-white" id="divResultSQL">
+<div class="w3sq-msg" style="margin-bottom:30px;">انقر فوق <b>"تشغيل SQL"</b> لتنفيذ بيان SQL أعلاه.</div>
+</div>
+</div>
+</div>
+<h3 style="text-align:center;font-size:16px;">
+        The Try-SQLite Editor  at  محاولة SQLite المحرر <br/> at <a href="../index.html">w3schools.com (العربية)</a>
+</h3>
+<div style="text-align:center;max-width:600px;margin:auto;">
+<p>يعمل هذا المحرر على تشغيل SQLite في متصفحك ، مع نسخة من قاعدة بيانات Northwind.</p>
+<p>يمكنك تغيير قاعدة البيانات بقدر ما تريد. انقر فوق "استعادة قاعدة البيانات" للحصول على البيانات الأصلية مرة أخرى.</p>
+</div>
+</div>
+<div class="w3-col l2 w3-padding">
+<div id="dbInfo">
+<div style="font-size:16px;">قاعدة البيانات الخاصة بك:</div>
+<div id="yourDB" style="margin-top:10px;margin-bottom:20px;">جاري التحميل...</div>
+<button class="w3-btn w3-dark-gray" id="restoreDBBtn" onclick="w3sqRestore()" title="Restore the database back to its original content" type="button">قاعدة بيانات الاستعادة</button>
+</div>
+</div>
+</div>
+</div>
+<script>
+var w3sq = {worker: null, seq: 0, pending: {}, ready: null, tables: [], key: "w3s_sqlite_db", timeout: 8000, maxRows: 1000};
+
+function w3sqEsc(s) {
+  return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+}
+
+function w3sqMsg(txt, cls) {
+  return "<div class='w3sq-msg" + (cls ? " " + cls : "") + "'>" + txt + "</div>";
+}
+
+function w3sqB64(bytes) {
+  var s = "", i, step = 32768;
+  for (i = 0; i < bytes.length; i += step) {
+    s += String.fromCharCode.apply(null, bytes.subarray(i, i + step));
+  }
+  return btoa(s);
+}
+
+function w3sqBytes(b64) {
+  var s = atob(b64), a = new Uint8Array(s.length), i;
+  for (i = 0; i < s.length; i++) {
+    a[i] = s.charCodeAt(i);
+  }
+  return a;
+}
+
+function w3sqIdent(name) {
+  return '"' + String(name).split('"').join('""') + '"';
+}
+
+function w3sqLiteral(txt) {
+  return "'" + String(txt).split("'").join("''") + "'";
+}
+
+function w3sqPost(msg, ms) {
+  return new Promise(function (resolve, reject) {
+    var id = ++w3sq.seq, timer = null;
+    msg.id = id;
+    if (ms) {
+      timer = setTimeout(function () {
+        delete w3sq.pending[id];
+        reject(new Error("w3sq_timeout"));
+      }, ms);
+    }
+    w3sq.pending[id] = {
+      resolve: function (d) { if (timer) { clearTimeout(timer); } resolve(d); },
+      reject: function (e) { if (timer) { clearTimeout(timer); } reject(e); }
+    };
+    w3sq.worker.postMessage(msg);
+  });
+}
+
+function w3sqForget() {
+  try { localStorage.removeItem(w3sq.key); } catch (err) {}
+}
+
+function w3sqSave() {
+  return w3sqPost({action: "export"}).then(function (d) {
+    try { localStorage.setItem(w3sq.key, w3sqB64(new Uint8Array(d.buffer))); } catch (err) {}
+  });
+}
+
+function w3sqFresh() {
+  return w3sqPost({action: "open"}).then(function () {
+    return w3sqPost({action: "exec", sql: w3NorthwindSQL});
+  });
+}
+
+function w3sqStart() {
+  var saved = null, opening;
+  w3sq.pending = {};
+  w3sq.worker = new Worker("../lib/sqljs/1.15.2/w3sqlite_worker.js");
+  w3sq.worker.onmessage = function (e) {
+    var d = e.data, p = w3sq.pending[d.id];
+    if (!p) { return; }
+    delete w3sq.pending[d.id];
+    if (d.error) { p.reject(new Error(d.error)); } else { p.resolve(d); }
+  };
+  try { saved = localStorage.getItem(w3sq.key); } catch (err) { saved = null; }
+  if (saved) {
+    opening = w3sqPost({action: "open", buffer: w3sqBytes(saved)}).then(function () {
+      return w3sqPost({action: "exec", sql: "SELECT COUNT(*) FROM sqlite_master"});
+    });
+  } else {
+    opening = w3sqFresh();
+  }
+  w3sq.ready = opening.catch(function () {
+    w3sqForget();
+    return w3sqFresh();
+  }).then(w3sqInfo);
+  return w3sq.ready;
+}
+
+function w3sqInfo() {
+  var sql = "SELECT name, type FROM sqlite_master WHERE type IN ('table', 'view') AND name NOT LIKE 'sqlite_%' ORDER BY type, name";
+  return w3sqPost({action: "exec", sql: sql}).then(function (d) {
+    var rows = d.results.length ? d.results[0].values : [], views = [], q;
+    w3sq.tables = [];
+    rows.forEach(function (r) {
+      if (r[1] == "table") { w3sq.tables.push(r[0]); } else { views.push(r[0]); }
+    });
+    if (!w3sq.tables.length) {
+      w3sqShowInfo([], views);
+      return;
+    }
+    q = w3sq.tables.map(function (t) {
+      return "SELECT " + w3sqLiteral(t) + ", COUNT(*) FROM " + w3sqIdent(t);
+    }).join(" UNION ALL ");
+    return w3sqPost({action: "exec", sql: q}).then(function (d2) {
+      w3sqShowInfo(d2.results[0].values, views);
+    });
+  });
+}
+
+function w3sqShowInfo(counts, views) {
+  var h = "", i;
+  if (counts.length) {
+    h += "<table style='width:100%;' class='notranslate'><tr><th style='text-align:left;'>Tablenames</th><th style='text-align:right;'>Records</th></tr>";
+    for (i = 0; i < counts.length; i++) {
+      h += "<tr><td style='text-align:left;' class='w3sq-table' onclick='w3sqSelectStar(" + w3sq.tables.indexOf(counts[i][0]) + ")'>" + w3sqEsc(counts[i][0]) + "</td>";
+      h += "<td style='text-align:right;'>" + counts[i][1] + "</td></tr>";
+    }
+    h += "</table>";
+  } else {
+    h += "<p>There are no tables in the database.</p>";
+  }
+  if (views.length) {
+    h += "<table style='width:100%;margin-top:10px;' class='notranslate'><tr><th style='text-align:left;'>Views</th></tr>";
+    for (i = 0; i < views.length; i++) {
+      h += "<tr><td style='text-align:left;'>" + w3sqEsc(views[i]) + "</td></tr>";
+    }
+    h += "</table>";
+  }
+  document.getElementById("yourDB").innerHTML = h;
+}
+
+function w3sqSelectStar(i) {
+  var sql = "SELECT * FROM " + w3sq.tables[i] + ";";
+  document.getElementById("textareaCodeSQL").value = sql;
+  if (window.editor) { window.editor.getDoc().setValue(sql); }
+  w3sqRun();
+}
+
+function w3sqValue(v) {
+  var hex = "", i;
+  if (v === null) { return "<span class='w3sq-null'>NULL</span>"; }
+  if (typeof v === "number") {
+    if (Number.isInteger(v)) { return String(v); }
+    return String(parseFloat(v.toPrecision(15)));
+  }
+  if (v instanceof Uint8Array) {
+    for (i = 0; i < v.length; i++) { hex += ("0" + v[i].toString(16).toUpperCase()).slice(-2); }
+    return "X'" + hex + "'";
+  }
+  return w3sqEsc(v);
+}
+
+function w3sqTable(r) {
+  var n = r.values.length, max = Math.min(n, w3sq.maxRows), h, i, j;
+  h = "<div>Number of Records: " + n + "</div>";
+  h += "<table class='ws-table-all notranslate'><tr>";
+  for (j = 0; j < r.columns.length; j++) { h += "<th>" + w3sqEsc(r.columns[j]) + "</th>"; }
+  h += "</tr>";
+  for (i = 0; i < max; i++) {
+    h += "<tr>";
+    for (j = 0; j < r.values[i].length; j++) { h += "<td>" + w3sqValue(r.values[i][j]) + "</td>"; }
+    h += "</tr>";
+  }
+  h += "</table>";
+  if (n > max) { h += "<p>Only the first " + max + " records are shown.</p>"; }
+  return "<div class='w3sq-result'>" + h + "</div>";
+}
+
+function w3sqState() {
+  return w3sqPost({action: "exec", sql: "PRAGMA schema_version; SELECT total_changes();"}).then(function (d) {
+    return {schema: d.results[0].values[0][0], changes: d.results[1].values[0][0]};
+  });
+}
+
+function w3sqChangeMsg(before, after) {
+  if (after.changes != before.changes) {
+    return "You have made changes to the database. Rows affected: " + (after.changes - before.changes);
+  }
+  if (after.schema != before.schema) {
+    return "You have made changes to the database.";
+  }
+  return "";
+}
+
+function w3sqAfterChange(before, after) {
+  if (after.changes == before.changes && after.schema == before.schema) { return Promise.resolve(); }
+  return w3sqSave().then(w3sqInfo);
+}
+
+function w3sqRun() {
+  var sql, out = document.getElementById("divResultSQL"), before;
+  if (window.editor) { window.editor.save(); }
+  sql = document.getElementById("textareaCodeSQL").value;
+  if (!sql.trim()) {
+    out.innerHTML = w3sqMsg("Write an SQL statement, and click \"Run SQL\".");
+    return;
+  }
+  out.innerHTML = w3sqMsg("Running...");
+  w3sq.ready.then(w3sqState).then(function (b) {
+    before = b;
+    return w3sqPost({action: "exec", sql: sql}, w3sq.timeout);
+  }).then(function (d) {
+    return w3sqState().then(function (after) {
+      var change = w3sqChangeMsg(before, after), h = "";
+      if (change) { h += w3sqMsg(change); }
+      if (d.results.length) {
+        h += w3sqTable(d.results[d.results.length - 1]);
+      } else if (!change) {
+        h += w3sqMsg("No result.");
+      }
+      out.innerHTML = h;
+      return w3sqAfterChange(before, after);
+    });
+  }).catch(function (err) {
+    if (err.message == "w3sq_timeout") {
+      w3sq.worker.terminate();
+      out.innerHTML = w3sqMsg("The SQL statement took too long, and was stopped.", "w3sq-error");
+      w3sqStart();
+      return;
+    }
+    out.innerHTML = w3sqMsg("Error: " + w3sqEsc(err.message), "w3sq-error");
+    if (before) {
+      w3sqState().then(function (after) {
+        return w3sqAfterChange(before, after);
+      });
+    }
+  });
+}
+
+function w3sqRestore() {
+  var out = document.getElementById("divResultSQL");
+  w3sqForget();
+  w3sq.ready = w3sq.ready.catch(function () {}).then(w3sqFresh).then(w3sqInfo);
+  w3sq.ready.then(function () {
+    out.innerHTML = w3sqMsg("The database is restored to its original content.");
+  });
+}
+
+function colorcoding() {
+  var ua = navigator.userAgent;
+  if (ua && ua.toUpperCase().indexOf("OPERA MINI") > -1) { return false; }
+  window.editor = CodeMirror.fromTextArea(document.getElementById("textareaCodeSQL"), {
+    mode: "text/x-sql",
+    htmlMode: true,
+    lineWrapping: true,
+    smartIndent: false,
+    addModeClass: true,
+    extraKeys: {
+      "Ctrl-Enter": function () { w3sqRun(); },
+      "Cmd-Enter": function () { w3sqRun(); }
+    }
+  });
+}
+function docReady(fn) {
+  document.addEventListener("DOMContentLoaded", fn);
+  if (document.readyState === "interactive" || document.readyState === "complete" ) {
+    fn();
+  }
+}
+colorcoding();
+w3sqStart();
+uic_prov_al();
+</script>
+</body>
+<!-- Mirrored from www.w3schools.com/sqlite/trysqlite.asp?filename=trysql_func_row_number2 by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 12:13:45 GMT -->
+</html>

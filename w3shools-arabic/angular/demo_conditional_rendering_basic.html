@@ -1,0 +1,17 @@
+<html dir="rtl" lang="ar"><body><h3>تقديم مشروطة</h3>
+<button id="btn">بدّل</button>
+<p id="visible">الآن تراني!</p>
+<p id="hidden" style="display:none">الآن أنا مختبئة</p>
+<script>
+  (function(){
+    var btn = document.getElementById('btn');
+    var vis = document.getElementById('visible');
+    var hid = document.getElementById('hidden');
+    btn.addEventListener('click', function(){
+      var isVisible = vis.style.display !== 'none';
+      vis.style.display = isVisible ? 'none' : '';
+      hid.style.display = isVisible ? '' : 'none';
+    });
+  })();
+  </script>
+</body></html>

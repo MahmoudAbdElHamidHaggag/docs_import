@@ -1,0 +1,40 @@
+<html dir="rtl" lang="ar"><body><h3>مكون محملة كسول (تحميلمكون)</h3>
+<nav>
+<a class="active" href="#" id="home">منزل</a>
+<a href="#" id="about">حول (كسول)</a>
+</nav>
+<p id="view">الأعمال المنزلية!</p>
+<style>
+  nav a { text-decoration:none; padding:2px 6px; border-radius:4px; }
+  nav a.active { color:#fff; background:#1d4ed8; }
+  .muted { color:#6b7280; }
+  </style>
+<script>
+  (function(){
+    var view = document.getElementById('view');
+    var links = { home: document.getElementById('home'), about: document.getElementById('about') };
+    var route = 'home';
+    var aboutLoaded = false;
+    function setActive(){
+      links.home.classList.toggle('active', route==='home');
+      links.about.classList.toggle('active', route==='about');
+    }
+    function go(r){
+      route = r; setActive();
+      if (route==='home'){
+        view.textContent = 'Home works!';
+      } else {
+        if (!aboutLoaded){
+          view.innerHTML = '<span class="muted">Loading About module...</span>';
+          setTimeout(function(){ aboutLoaded = true; view.textContent = 'About works! (lazy)'; }, 500);
+        } else {
+          view.textContent = 'About works! (lazy)';
+        }
+      }
+    }
+    links.home.addEventListener('click', function(e){ e.preventDefault(); go('home'); });
+    links.about.addEventListener('click', function(e){ e.preventDefault(); go('about'); });
+    go('home');
+  })();
+  </script>
+</body></html>

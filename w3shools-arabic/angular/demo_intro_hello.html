@@ -1,0 +1,19 @@
+<html dir="rtl" lang="ar"><body><h2>مرحبا بكم في Angular!</h2>
+<div style="display:flex;gap:8px;align-items:center;margin:8px 0;">
+<label>الاسم: <input id="name" placeholder="Angular"/></label>
+<button id="greet">تحية</button>
+</div>
+<p id="msg">مرحبا بكم في Angular!</p>
+<script>
+  (function(){
+    var input = document.getElementById('name');
+    var msg = document.getElementById('msg');
+    function greet(){
+      var v = (input.value||'').trim() || 'Angular';
+      msg.textContent = 'Welcome, ' + v + '!';
+    }
+    document.getElementById('greet').addEventListener('click', function(e){ e.preventDefault(); greet(); });
+    input.addEventListener('keydown', function(e){ if (e.key === 'Enter') { e.preventDefault(); greet(); }});
+  })();
+  </script>
+</body></html>

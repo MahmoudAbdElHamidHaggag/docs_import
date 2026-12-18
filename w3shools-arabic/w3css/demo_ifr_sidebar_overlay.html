@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head><title>W3.CSS</title>
+<!-- Mirrored from www.w3schools.com/w3css/demo_ifr_sidebar_overlay.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 11:25:23 GMT -->
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="6/w3.css" rel="stylesheet"/>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head><body class="w3-white">
+<div class="w3-sidebar w3-bar-block" id="mySidebar" style="display:none;z-index:5">
+<a class="w3-button w3-bar-item w3-xlarge" href="javascript:void(0)" onclick="w3_close()">إغلاق</a>
+<a class="w3-button w3-bar-item" href="#">الرابط 1</a>
+<a class="w3-button w3-bar-item" href="#">لينك 2</a>
+<a class="w3-button w3-bar-item" href="#">لينك 3</a>
+</div>
+<div class="w3-overlay" id="myOverlay" onclick="w3_close()" style="cursor:pointer"></div>
+<div>
+<button class="w3-button w3-xxlarge" onclick="w3_open()">☰</button>
+<div class="w3-container">
+<h2>تراكب الشريط الجانبي</h2>
+<p>يمكن استخدام فئة w3-overlay لإنشاء تأثير تراكب ، عند فتح الشريط الجانبي. تضيف فئة w3-overlay خلفية سوداء مع عتامة بنسبة 50٪ إلى "محتوى الصفحة" - سيؤدي هذا التأثير إلى "تسليط الضوء" على التنقل الجانبي</p>
+<p>انقر على "قائمة الهامبرغر" لرؤية التأثير.</p>
+</div>
+</div>
+<script>
+function w3_open() {
+    document.getElementById("mySidebar").style.display = "block";
+    document.getElementById("myOverlay").style.display = "block";
+}
+function w3_close() {
+    document.getElementById("mySidebar").style.display = "none";
+    document.getElementById("myOverlay").style.display = "none";
+}
+</script>
+</body>
+<!-- Mirrored from www.w3schools.com/w3css/demo_ifr_sidebar_overlay.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 11:25:23 GMT -->
+</html>

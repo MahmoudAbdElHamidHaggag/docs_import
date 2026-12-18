@@ -1,0 +1,47 @@
+<html dir="rtl" lang="ar"><body><div id="root">
+<div>
+<h1>تطبيقي</h1>
+<button onclick="handleOpenModal()">فتح مشروط</button>
+</div>
+</div>
+<div id="modalcontainer">
+<div id="modal">
+<h2>محتوى مشروط</h2>
+<p>يتم تقديم هذا المحتوى خارج مكون التطبيق!</p>
+<button onclick="handleCloseModal()">أغلق</button>
+</div>
+</div>
+<style>
+
+  #modalcontainer {
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: none;
+    align-items: center;
+    justify-content: center;
+  }
+
+  #modal {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+  }
+  
+  
+  
+</style>
+<script>
+function handleOpenModal() {
+  document.getElementById('modalcontainer').style.display = 'flex';
+}
+
+function handleCloseModal() {
+  document.getElementById('modalcontainer').style.display = 'none';
+}
+</script>
+</body></html>

@@ -1,0 +1,48 @@
+<html dir="rtl" lang="ar"><body><span id="myspan">جاري التحميل...</span>
+<div id="root">
+<div>
+<header style="background: rgb(0, 123, 255); color: white; padding: 20px; text-align: center; margin-bottom: 20px;">
+<h1>موقع الويب الخاص بي</h1>
+<nav style="margin-top: 10px;">
+<a href="#" style="color: white; margin-right: 20px;">منزل</a>
+<a href="#" style="color: white; margin-right: 20px;">حول</a>
+<a href="#" style="color: white;">الاتصال</a>
+</nav>
+</header>
+<div style="display: flex;">
+<aside style="width: 200px; background: rgb(248, 249, 250); padding: 20px; border-radius: 8px;">
+<h2>الفئات</h2>
+<ul style="list-style: none; padding: 0px; margin: 0px;">
+<li style="margin-bottom: 10px;"><a href="#" style="color: rgb(51, 51, 51); text-decoration: none;">التكنولوجيا</a></li>
+<li style="margin-bottom: 10px;"><a href="#" style="color: rgb(51, 51, 51); text-decoration: none;">العلوم</a></li>
+<li style="margin-bottom: 10px;"><a href="#" style="color: rgb(51, 51, 51); text-decoration: none;">الرياضة</a></li>
+<li><a href="#" style="color: rgb(51, 51, 51); text-decoration: none;">الترفيه</a></li>
+</ul>
+</aside>
+<main style="flex: 1 1 0%; padding: 20px; background: white; border-radius: 8px; margin-left: 20px;">
+<h2>مرحبا بكم في موقعنا</h2>
+<article style="margin-bottom: 20px;">
+<h3>آخر الأخبار</h3>
+<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. سيد دو eiusmod مؤقت incididont ut labore et dolore magna aliqua.</p>
+</article>
+<article>
+<h3>المحتوى المميز</h3>
+<p>u200f"أوت إنيم أد مينيم فينيام"، u200f"كويس نوسترود إكستراكتيون أولامكو لابوريس نيسي أوت أليكيوب إكس إي كومودو كونسيكويت".</p>
+</article>
+</main>
+</div>
+</div>
+</div>
+<script>
+  const span = document.getElementById('myspan');
+  const div = document.getElementById('root');
+
+  span.style.display = 'block';
+  div.style.display = 'none';
+
+  setTimeout(() => {
+    span.style.display = 'none';
+    div.style.display = 'block';
+  }, 300);
+</script>
+</body></html>

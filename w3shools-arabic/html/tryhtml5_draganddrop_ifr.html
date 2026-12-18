@@ -1,0 +1,38 @@
+<!DOCTYPE HTML>
+<html>
+<!-- Mirrored from www.w3schools.com/html/tryhtml5_draganddrop_ifr.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 11:31:10 GMT -->
+<head>
+<style>
+#div1, #div2 {
+  float: left;
+  width: 100px;
+  height: 35px;
+  margin: 10px;
+  padding: 10px;
+  border: 1px solid black;
+}
+</style>
+<script>
+function dragstartHandler(ev) {
+  ev.dataTransfer.setData("text", ev.target.id);
+}
+
+function dragoverHandler(ev) {
+  ev.preventDefault();
+}
+
+function dropHandler(ev) {
+  ev.preventDefault();
+  const data = ev.dataTransfer.getData("text");
+  ev.target.appendChild(document.getElementById(data));
+}
+</script>
+</head>
+<body>
+<div id="div1" ondragover="dragoverHandler(event)" ondrop="dropHandler(event)">
+<img draggable="true" height="31" id="img1" ondragstart="dragstartHandler(event)" src="img_w3slogo.gif" width="88"/>
+</div>
+<div id="div2" ondragover="dragoverHandler(event)" ondrop="dropHandler(event)"></div>
+</body>
+<!-- Mirrored from www.w3schools.com/html/tryhtml5_draganddrop_ifr.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 11:31:10 GMT -->
+</html>

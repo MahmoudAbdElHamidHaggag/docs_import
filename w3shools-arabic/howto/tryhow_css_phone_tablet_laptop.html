@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<!-- Mirrored from www.w3schools.com/howto/tryhow_css_phone_tablet_laptop.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 11:25:59 GMT -->
+<head>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<style>
+body {
+  background: #f1f1f1;
+}
+
+.center {
+  position: absolute;
+  margin: auto;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  width: 606px;
+  height: 200px;
+}
+
+
+/* smartphone */
+.smartphone {
+  float: left;
+  width: 80px;
+  height: 120px;
+  margin: 40px 0 0 0;
+  border: 5px black solid;
+  border-top-width: 15px;
+  border-bottom-width: 20px;
+  border-radius: 10px;
+}
+
+.smartphone:before {
+  content: '';
+  display: block;
+  width: 15px;
+  height: 3px;
+  margin: -9px auto;
+  background: white;
+  border-radius: 4px;
+}
+
+.smartphone:after {
+  content: '';
+  display: block;
+  width: 12px;
+  height: 12px;
+  margin: 4px auto;
+  background: white;
+  border-radius: 10px;
+}
+
+.smartphone .content {
+  width: 60px;
+  height: 100px;
+  margin: 15px 0 0 0;
+  padding: 10px;
+  background: white;
+}
+
+/* tablet */
+.tablet {
+  float: left;
+  width: 120px;
+  height: 160px;
+  margin: 0 80px;
+  border: 5px black solid;
+  border-top-width: 15px;
+  border-bottom-width: 20px;
+  border-radius: 10px;
+}
+
+.tablet:before {
+  content: '';
+  display: block;
+  width: 15px;
+  height: 3px;
+  margin: -9px auto;
+  background: white;
+  border-radius: 4px;
+}
+
+.tablet:after {
+  content: '';
+  display: block;
+  width: 12px;
+  height: 12px;
+  margin: 4px auto;
+  background: white;
+  border-radius: 10px;
+}
+
+.tablet .content {
+  width: 120px;
+  height: 160px;
+  margin: 15px 0 0 0;
+  background: white;
+  overflow: hidden;
+  z-index: 1000;
+}
+
+/* laptop */
+.laptop {
+  float: left;
+  width: 200px;
+  height: 120px;
+  margin: 56px 0 0 0;
+  border: 5px black solid;
+  border-radius: 2px;
+}
+
+.laptop:before {
+  content: '';
+  display: block;
+  position: absolute;
+  width: 40px;
+  height: 3px;
+  margin: 126px 0 0 80px;
+  background: white;
+  z-index: 1;
+}
+
+.laptop:after {
+  content: '';
+  display: block;
+  position: absolute;
+  width: 240px;
+  height: 8px;
+  margin: 6px 0 0 -20px;
+  background: black;
+  border-radius: 2px;
+}
+
+.laptop .content {
+  width: 180px;
+  height: 100px;
+  margin: 0px 0 0 0;
+  padding: 10px;
+  background: white;
+  overflow: hidden;
+}
+</style>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head>
+<body>
+<div class="center">
+<div class="smartphone">
+<div class="content">
+<p style="font-size:10px">بعض المحتوى...</p>
+</div>
+</div>
+<div class="tablet">
+<div class="content">
+<p style="font-size:10px;padding-left:10px">بعض المحتوى...</p>
+</div>
+</div>
+<div class="laptop">
+<div class="content">
+<p style="font-size:10px">بعض المحتوى...</p>
+</div>
+</div>
+</div>
+</body>
+<!-- Mirrored from www.w3schools.com/howto/tryhow_css_phone_tablet_laptop.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 11:25:59 GMT -->
+</html>

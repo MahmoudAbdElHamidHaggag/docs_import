@@ -1,0 +1,141 @@
+<html dir="rtl" lang="ar">
+<!-- Mirrored from www.w3schools.com/xml/tryxslt_result.asp?xmlfile=cdcatalog&xsltfile=cdcatalog by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:17:12 GMT -->
+<head><meta content="width=device-width" name="viewport"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script>
+function transformxml()
+{
+if (window.ActiveXObject)
+ {
+ // IE
+
+ // XML:
+ var xmltxt
+ xmltxt=document.getElementById("xmlcode").value
+ if (xmltxt=="")
+  {
+  alert("The XML is empty")
+  return false;
+  }
+ xml=new ActiveXObject("MSXML2.DOMDocument");
+ xml.async=false
+ xml.loadXML(xmltxt)
+ if (xml.parseError.errorCode!=0)
+  {
+  document.write("Error in XML<br><br>Line " + xml.parseError.line + ": " + xml.parseError.reason);   
+  alert("Error in XML\n\nLine " + xml.parseError.line + ": " + xml.parseError.reason);
+  return false
+  }
+ // XSL:
+ var xsltxt
+ xsltxt=document.getElementById("xsltcode").value
+ if (xsltxt=="")
+  {
+  alert("The XSLT is empty")
+  return false
+  }
+ xsl=new ActiveXObject("Microsoft.XMLDOM")
+ xsl.async=false
+ xsl.loadXML(xsltxt)
+ if (xsl.parseError.errorCode!=0)
+  {
+  document.write("Error in XSLT<br><br>Line " + xsl.parseError.line + ": " + xsl.parseError.reason);     
+  alert("Error in XSLT\n\nLine " + xsl.parseError.line + ": " + xsl.parseError.reason);
+  return false
+  }
+
+ // Transform:
+ document.write(xml.transformNode(xsl));     
+ }
+else if (document.implementation && document.implementation.createDocument)
+ {
+ // Mozilla
+ // XML:
+ var xmltxt
+ xmltxt=document.getElementById("xmlcode").value
+ if (xmltxt=="")
+  {
+  alert("The XML is empty")
+  return false
+  }
+ var doc=new DOMParser();
+ var xml=doc.parseFromString(xmltxt,"text/xml");
+ if (xml.documentElement.nodeName=="parsererror")
+  {
+  document.write("Error in XML<br><br>" + xml.documentElement.childNodes[0].nodeValue);
+  alert("Error in XML\n\n" + xml.documentElement.childNodes[0].nodeValue);
+  return false;
+  }
+ // XSL:
+ var xsltPrs=new XSLTProcessor();
+ var xsltxt
+ xsltxt=document.getElementById("xsltcode").value
+ if (xsltxt=="")
+  {
+  alert("The XSLT is empty")
+  return false
+  }
+ xsl=doc.parseFromString(xsltxt,"text/xml");
+ if (xsl.documentElement.nodeName=="parsererror")
+  {
+  document.write("Error in XSLT<br><br>" + xsl.documentElement.childNodes[0].nodeValue);  
+  alert("Error in XSLT\n\n" + xsl.documentElement.childNodes[0].nodeValue);
+  return false;
+  }
+
+ xsltPrs.importStylesheet(xsl);
+  
+ // Transform:
+ var result=xsltPrs.transformToFragment(xml,document);
+   document.getElementById("result_output").appendChild(result);
+// document.replaceChild(result,window.document.childNodes[0])
+ }
+else
+ {
+ // No Browser support:
+ alert("Your browser does not support this example.");
+ }
+}
+</script>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head>
+<body onload="transformxml()">
+<div id="result_output"></div>
+<textarea id="xmlcode" style="display:none">؟xml version"1.0" coding&gt;"UTF-8"؟&gt; catalog&gt;&gt;&gt;&gt;عنوان &gt;بلد&gt;&gt;عنوان &gt;&gt;/&gt;شركة&gt;&gt;&gt;/&gt;بلد&gt;&gt;&gt;/&gt;بلد&gt;&gt;&gt;&gt;&gt;/&gt;بلد&gt;&gt;&gt;/&gt;بلد&gt;&gt;&gt;&gt;شركتك&gt;&gt;&gt;&gt;&gt;&gt;/بلد&gt;&gt;&gt;&gt;شركة&gt;&gt;&gt;&gt;&gt;&gt;شركتك&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;فنا&gt;فنا&gt;فنا&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;
+</textarea>
+<textarea id="xsltcode" style="display:none">xml version"1.0" coding"UTF-8"؟&gt; eachsl:stylesheet version"1.0"xmls:xsl"http://www.w3.org/1999/XSL/Transform"&gt; xsl:template match"&gt; html&gt; body&gt; h2&gt; /h2&gt; tableborderbal"&gt;&gt;&gt;&gt;&gt;&gt;&gt;tableball&gt;"&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;
+</textarea>
+</body>
+</html>

@@ -1,0 +1,128 @@
+<html dir="rtl" lang="ar">
+<!-- Mirrored from www.w3schools.com/xml/tryxslt.asp?xmlfile=cdcatalog&xsltfile=cdcatalog_sort by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 12:06:53 GMT -->
+<head>
+<title>XSLT Tryit محرر v1.2</title>
+<meta content="width=device-width" name="viewport"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="../w3css/4/w3.css" rel="stylesheet"/>
+<!--
+<link rel="stylesheet" type="text/css" href="/trystyle.css" />-->
+<!-- Google Tag Manager -->
+<script>
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KTCFC3S');
+</script>
+<!-- End Google Tag Manager -->
+<script async="async" src="http://static.h-bid.com/w3schools.com/20190110/snhb-w3schools.min.js" type="text/javascript"></script>
+<script>
+var snhb = snhb || {}; snhb.queue = snhb.queue || [];
+snhb.options = { autoStartAuction: false };
+snhb.queue.push(function(){ snhb.startAuction(["try_it_leaderboard"]); });
+</script>
+<script>
+if (window.addEventListener) {              
+    window.addEventListener("resize", browserResize);
+} else if (window.attachEvent) {                 
+    window.attachEvent("onresize", browserResize);
+}
+var xbeforeResize = window.innerWidth;
+
+function browserResize() {
+    var afterResize = window.innerWidth;
+    if ((xbeforeResize < (970) && afterResize >= (970)) || (xbeforeResize >= (970) && afterResize < (970)) ||
+        (xbeforeResize < (728) && afterResize >= (728)) || (xbeforeResize >= (728) && afterResize < (728)) ||
+        (xbeforeResize < (468) && afterResize >= (468)) ||(xbeforeResize >= (468) && afterResize < (468))) {
+        xbeforeResize = afterResize;
+        snhb.queue.push(function(){  snhb.startAuction(["try_it_leaderboard"]); });
+    }
+}
+</script>
+<script type="text/javascript">
+function submitReady()
+{
+var t=document.getElementById("pre_xslt_input").value;
+t = t.replace("&", "&amp;");
+document.getElementById("xslt_input").value=t;
+document.forms["codeform"]["submitOK"].value="OK"
+}
+</script>
+<style>
+#tryitLeaderboard {
+  overflow:hidden;
+  text-align:center;
+  margin-top:5px;
+  height:90px;
+}
+</style>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe height="0" src="https://www.googletagmanager.com/ns.html?id=GTM-KTCFC3S" style="display:none;visibility:hidden" width="0"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div id="tryitLeaderboard" style="text-align:center;">
+<!-- TryitLeaderboard -->
+<div id="snhb-try_it_leaderboard-0"></div>
+<!-- adspace tryit-->
+</div>
+<form action="https://www.w3schools.com/xml/tryxslt_result.asp" class="xw3-light-grey w3-margin-top" id="codeform" method="post" name="codeform" target="view">
+<div class="w3-row-padding">
+<div class="w3-col l6">
+كود XML:
+<textarea class="w3-code" id="xml_input" name="xml_input" style="width:100%;height:350px" wrap="logical">
+؟xml version"1.0" coding&gt;"UTF-8"؟&gt; catalog&gt;&gt;&gt;&gt;عنوان &gt;بلد&gt;&gt;عنوان &gt;&gt;/&gt;شركة&gt;&gt;&gt;/&gt;بلد&gt;&gt;&gt;/&gt;بلد&gt;&gt;&gt;&gt;&gt;/&gt;بلد&gt;&gt;&gt;/&gt;بلد&gt;&gt;&gt;&gt;شركتك&gt;&gt;&gt;&gt;&gt;&gt;/بلد&gt;&gt;&gt;&gt;شركة&gt;&gt;&gt;&gt;&gt;&gt;شركتك&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;فنا&gt;فنا&gt;فنا&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;
+
+</textarea>
+</div>
+<div class="w3-col l6">
+كود XSLT:  
+<textarea class="w3-code" id="pre_xslt_input" name="pre_xslt_input" style="width:100%;height:350px" wrap="logical">
+xml version"1.0" coding"UTF-8"؟&gt; xsl:stylesheet version"1.0"xmlns:xsl&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;xsl:template match"/"&gt; html&gt; h2&gt;مجموعة أسطواناتي/h2&gt;table border"&gt;&gt;t1.org/XSL&gt;&gt;&gt;&gt;"&gt;xl&gt;"&gt;&gt;&gt;xl&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;
+
+</textarea>
+<textarea id="xslt_input" name="xslt_input" style="display:none" wrap="logical"></textarea>
+<input id="submitOK" name="submitOK" type="hidden" value=""/>
+</div>
+</div>
+<div class="w3-container">
+<input class="w3-btn w3-green w3-margin-bottom" onclick="submitReady()" type="submit" value="Edit the XML or XSLT code above and Click Me »"/>
+<iframe class="result_output" frameborder="0" name="view" src="tryxslt_result09a5.html?xmlfile=cdcatalog&amp;xsltfile=cdcatalog_sort" style="width:100%;height:100%;background-color:#ffffff;border:1px solid rgb(169, 169, 169);"></iframe>
+</div>
+</form>
+</body>
+</html>

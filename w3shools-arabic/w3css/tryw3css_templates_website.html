@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<!-- Mirrored from www.w3schools.com/w3css/tryw3css_templates_website.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 00:35:53 GMT -->
+<head>
+<title>قالب W3.CSS</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="6/w3.css" rel="stylesheet"/>
+<link href="../lib/w3-theme-black.css" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet"/>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head>
+<body id="myPage">
+<!-- Sidebar on click -->
+<nav class="w3-sidebar w3-bar-block w3-white w3-card w3-animate-left w3-xxlarge" id="mySidebar" style="display:none;z-index:2">
+<a class="w3-bar-item w3-button w3-display-topright w3-text-teal" href="javascript:void(0)" onclick="w3_close()">أغلق
+    <i class="fa fa-remove"></i>
+</a>
+<a class="w3-bar-item w3-button" href="#">الرابط 1</a>
+<a class="w3-bar-item w3-button" href="#">لينك 2</a>
+<a class="w3-bar-item w3-button" href="#">لينك 3</a>
+<a class="w3-bar-item w3-button" href="#">لينك 4</a>
+<a class="w3-bar-item w3-button" href="#">لينك 5</a>
+</nav>
+<!-- Navbar -->
+<div class="w3-top">
+<div class="w3-bar w3-theme-d2 w3-left-align">
+<a class="w3-bar-item w3-button w3-hide-medium w3-hide-large w3-right w3-hover-white w3-theme-d2" href="javascript:void(0);" onclick="openNav()"><i class="fa fa-bars"></i></a>
+<a class="w3-bar-item w3-button w3-teal" href="#"><i class="fa fa-home w3-margin-right"></i>الشعار</a>
+<a class="w3-bar-item w3-button w3-hide-small w3-hover-white" href="#team">فريق العمل</a>
+<a class="w3-bar-item w3-button w3-hide-small w3-hover-white" href="#work">العمل</a>
+<a class="w3-bar-item w3-button w3-hide-small w3-hover-white" href="#pricing">السعر</a>
+<a class="w3-bar-item w3-button w3-hide-small w3-hover-white" href="#contact">الاتصال</a>
+<div class="w3-dropdown-hover w3-hide-small">
+<button class="w3-button" title="Notifications">إسقاط أسفل <i class="fa fa-caret-down"></i></button>
+<div class="w3-dropdown-content w3-card-4 w3-bar-block">
+<a class="w3-bar-item w3-button" href="#">وصلة</a>
+<a class="w3-bar-item w3-button" href="#">وصلة</a>
+<a class="w3-bar-item w3-button" href="#">وصلة</a>
+</div>
+</div>
+<a class="w3-bar-item w3-button w3-hide-small w3-right w3-hover-teal" href="#" title="Search"><i class="fa fa-search"></i></a>
+</div>
+<!-- Navbar on small screens -->
+<div class="w3-bar-block w3-theme-d2 w3-hide w3-hide-large w3-hide-medium" id="navDemo">
+<a class="w3-bar-item w3-button" href="#team">فريق العمل</a>
+<a class="w3-bar-item w3-button" href="#work">العمل</a>
+<a class="w3-bar-item w3-button" href="#pricing">السعر</a>
+<a class="w3-bar-item w3-button" href="#contact">الاتصال</a>
+<a class="w3-bar-item w3-button" href="#">بحث</a>
+</div>
+</div>
+<!-- Image Header -->
+<div class="w3-display-container w3-animate-opacity">
+<img alt="boat" src="../w3images/sailboat.jpg" style="width:100%;min-height:350px;max-height:600px;"/>
+<div class="w3-container w3-display-bottomleft w3-margin-bottom">
+<button class="w3-button w3-xlarge w3-theme w3-hover-teal" onclick="document.getElementById('id01').style.display='block'" title="Go To W3.CSS">تعلم W3.CSS</button>
+</div>
+</div>
+<!-- Modal -->
+<div class="w3-modal" id="id01">
+<div class="w3-modal-content w3-card-4 w3-animate-top">
+<header class="w3-container w3-teal w3-display-container">
+<span class="w3-button w3-teal w3-display-topright" onclick="document.getElementById('id01').style.display='none'"><i class="fa fa-remove"></i></span>
+<h4>لقد أريناكِ للتو شكلاً...</h4>
+<h5>لأننا نستطيع <i class="fa fa-smile-o"></i></h5>
+</header>
+<div class="w3-container">
+<p>حسناً، كفانا إغاظة</p>
+<p>اذهب إلى <a class="w3-text-teal" href="default.html">W3.CSS تعليمي</a> لمعرفة المزيد!</p>
+</div>
+<footer class="w3-container w3-teal">
+<p>تذييل مشروط</p>
+</footer>
+</div>
+</div>
+<!-- Team Container -->
+<div class="w3-container w3-padding-64 w3-center" id="team">
+<h2>فريق العمل لدينا</h2>
+<p>تلبية فريق - الفئران مكتبنا:</p>
+<div class="w3-row"><br/>
+<div class="w3-quarter">
+<img alt="Boss" class="w3-circle w3-hover-opacity" src="../w3images/avatar.jpg" style="width:45%"/>
+<h3>جوني ووكر</h3>
+<p>مصمم ويب</p>
+</div>
+<div class="w3-quarter">
+<img alt="Boss" class="w3-circle w3-hover-opacity" src="../w3images/avatar.jpg" style="width:45%"/>
+<h3>ريبيكا فليكس</h3>
+<p>الدعم الفني</p>
+</div>
+<div class="w3-quarter">
+<img alt="Boss" class="w3-circle w3-hover-opacity" src="../w3images/avatar.jpg" style="width:45%"/>
+<h3>جان رينغو</h3>
+<p>بوس رجل</p>
+</div>
+<div class="w3-quarter">
+<img alt="Boss" class="w3-circle w3-hover-opacity" src="../w3images/avatar.jpg" style="width:45%"/>
+<h3>كاي رينغو</h3>
+<p>المثبت</p>
+</div>
+</div>
+</div>
+<!-- Work Row -->
+<div class="w3-row-padding w3-padding-64 w3-theme-l1" id="work">
+<div class="w3-quarter">
+<h2>عملنا:</h2>
+<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididont ut labore et dolore magna aliqua (باللغة الإنجليزية). u200f"أوت إنيم أد مينيم فينيام"، u200f"كويس نوسترود إكستراكتيون أولامكو لابوريس" u200f"أوتيس أوت أليكيوب إكس إي كومودو كونسيكويت". Duis aute irure dolor in rerehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. (باللغة الإنجليزية). باستثناء سينت occaecat cupidatat غير proident ، sunt في culpa qui officia deserunt mollit anim id est laborum.</p>
+</div>
+<div class="w3-quarter">
+<div class="w3-card w3-white">
+<img alt="Snow" src="../w3images/snow.jpg" style="width:100%"/>
+<div class="w3-container">
+<h3>العميل 1</h3>
+<h4>التجارة</h4>
+<p>بلبلة</p>
+<p>بلبلة</p>
+<p>بلبلة</p>
+<p>بلبلة</p>
+</div>
+</div>
+</div>
+<div class="w3-quarter">
+<div class="w3-card w3-white">
+<img alt="Lights" src="../w3images/lights.jpg" style="width:100%"/>
+<div class="w3-container">
+<h3>العميل 2</h3>
+<h4>التجارة</h4>
+<p>بلبلة</p>
+<p>بلبلة</p>
+<p>بلبلة</p>
+<p>بلبلة</p>
+</div>
+</div>
+</div>
+<div class="w3-quarter">
+<div class="w3-card w3-white">
+<img alt="Mountains" src="../w3images/mountains.jpg" style="width:100%"/>
+<div class="w3-container">
+<h3>العميل 3</h3>
+<h4>التجارة</h4>
+<p>بلبلة</p>
+<p>بلبلة</p>
+<p>بلبلة</p>
+<p>بلبلة</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Container -->
+<div class="w3-container" style="position:relative">
+<a class="w3-button w3-xlarge w3-circle w3-teal" onclick="w3_open()" style="position:absolute;top:-28px;right:24px">+</a>
+</div>
+<!-- Pricing Row -->
+<div class="w3-row-padding w3-center w3-padding-64" id="pricing">
+<h2>التسعير.</h2>
+<p>اختر خطة تسعير تناسب احتياجاتك.</p><br/>
+<div class="w3-third w3-margin-bottom">
+<ul class="w3-ul w3-border w3-hover-shadow">
+<li class="w3-theme">
+<p class="w3-xlarge">الأساسي</p>
+</li>
+<li class="w3-padding-16"><b>10 جيجابايت</b> التخزين</li>
+<li class="w3-padding-16"><b>10</b> رسائل البريد الإلكتروني</li>
+<li class="w3-padding-16">نطاقات <b>10</b></li>
+<li class="w3-padding-16"><b>لا نهاية لها</b> الدعم</li>
+<li class="w3-padding-16">
+<h2 class="w3-wide"><i class="fa fa-usd"></i> 10</h2>
+<span class="w3-opacity">per month</span>
+</li>
+<li class="w3-theme-l5 w3-padding-24">
+<button class="w3-button w3-teal w3-padding-large"><i class="fa fa-check"></i> تسجيل الدخول</button>
+</li>
+</ul>
+</div>
+<div class="w3-third w3-margin-bottom">
+<ul class="w3-ul w3-border w3-hover-shadow">
+<li class="w3-theme-l2">
+<p class="w3-xlarge">برو</p>
+</li>
+<li class="w3-padding-16"><b>25 جيجابايت</b> التخزين</li>
+<li class="w3-padding-16"><b>25</b> رسائل البريد الإلكتروني</li>
+<li class="w3-padding-16">نطاقات <b>25</b></li>
+<li class="w3-padding-16"><b>لا نهاية لها</b> الدعم</li>
+<li class="w3-padding-16">
+<h2 class="w3-wide"><i class="fa fa-usd"></i> 25</h2>
+<span class="w3-opacity">per month</span>
+</li>
+<li class="w3-theme-l5 w3-padding-24">
+<button class="w3-button w3-teal w3-padding-large"><i class="fa fa-check"></i> تسجيل الدخول</button>
+</li>
+</ul>
+</div>
+<div class="w3-third w3-margin-bottom">
+<ul class="w3-ul w3-border w3-hover-shadow">
+<li class="w3-theme">
+<p class="w3-xlarge">بريميوم</p>
+</li>
+<li class="w3-padding-16"><b>50 جيجابايت</b> التخزين</li>
+<li class="w3-padding-16"><b>50</b> رسائل البريد الإلكتروني</li>
+<li class="w3-padding-16">نطاقات <b>50</b></li>
+<li class="w3-padding-16"><b>لا نهاية لها</b> الدعم</li>
+<li class="w3-padding-16">
+<h2 class="w3-wide"><i class="fa fa-usd"></i> 50</h2>
+<span class="w3-opacity">per month</span>
+</li>
+<li class="w3-theme-l5 w3-padding-24">
+<button class="w3-button w3-teal w3-padding-large"><i class="fa fa-check"></i> تسجيل الدخول</button>
+</li>
+</ul>
+</div>
+</div>
+<!-- Contact Container -->
+<div class="w3-container w3-padding-64 w3-theme-l5" id="contact">
+<div class="w3-row">
+<div class="w3-col m5">
+<div class="w3-padding-16"><span class="w3-xlarge w3-border-teal w3-bottombar">اتصل بنا</span></div>
+<h3>العنوان</h3>
+<p>اذهب لتناول فنجان من القهوة أو أيا كان.</p>
+<p><i class="fa fa-map-marker w3-text-teal w3-xlarge"></i> شيكاغو, الولايات المتحدة الأمريكية</p>
+<p><i class="fa fa-phone w3-text-teal w3-xlarge"></i>  +00 1515151515</p>
+<p><i class="fa fa-envelope-o w3-text-teal w3-xlarge"></i> اختبارtest.com</p>
+</div>
+<div class="w3-col m7">
+<form action="https://www.w3schools.com/action_page.php" class="w3-container w3-card-4 w3-padding-16 w3-white" target="_blank">
+<div class="w3-section">
+<label>الاسم</label>
+<input class="w3-input" name="Name" required="" type="text"/>
+</div>
+<div class="w3-section">
+<label>البريد الإلكتروني</label>
+<input class="w3-input" name="Email" required="" type="text"/>
+</div>
+<div class="w3-section">
+<label>الرسالة</label>
+<input class="w3-input" name="Message" required="" type="text"/>
+</div>
+<input checked="" class="w3-check" name="Like" type="checkbox"/>
+<label>أحب ذلك!</label>
+<button class="w3-button w3-right w3-theme" type="submit">ارسال</button>
+</form>
+</div>
+</div>
+</div>
+<!-- Image of location/map -->
+<img class="w3-image w3-greyscale-min" src="../w3images/map.jpg" style="width:100%;"/>
+<!-- Footer -->
+<footer class="w3-container w3-padding-32 w3-theme-d1 w3-center">
+<h4>تابعونا</h4>
+<a class="w3-button w3-large w3-teal" href="javascript:void(0)" title="Facebook"><i class="fa fa-facebook"></i></a>
+<a class="w3-button w3-large w3-teal" href="javascript:void(0)" title="Twitter"><i class="fa fa-twitter"></i></a>
+<a class="w3-button w3-large w3-teal" href="javascript:void(0)" title="Google +"><i class="fa fa-google-plus"></i></a>
+<a class="w3-button w3-large w3-teal" href="javascript:void(0)" title="Google +"><i class="fa fa-instagram"></i></a>
+<a class="w3-button w3-large w3-teal w3-hide-small" href="javascript:void(0)" title="Linkedin"><i class="fa fa-linkedin"></i></a>
+<p>مدعوم من <a href="default.html" target="_blank">w3.css, المملكة المتحدة</a></p>
+<div class="w3-tooltip w3-right" style="position:relative;bottom:100px;z-index:1;">
+<span class="w3-text w3-padding w3-teal w3-hide-small">الذهاب إلى الأعلى</span>
+<a class="w3-button w3-theme" href="#myPage"><span class="w3-xlarge">
+<i class="fa fa-chevron-circle-up"></i></span></a>
+</div>
+</footer>
+<script>
+// Script for side navigation
+function w3_open() {
+  var x = document.getElementById("mySidebar");
+  x.style.width = "300px";
+  x.style.paddingTop = "10%";
+  x.style.display = "block";
+}
+
+// Close side navigation
+function w3_close() {
+  document.getElementById("mySidebar").style.display = "none";
+}
+
+// Used to toggle the menu on smaller screens when clicking on the menu button
+function openNav() {
+  var x = document.getElementById("navDemo");
+  if (x.className.indexOf("w3-show") == -1) {
+    x.className += " w3-show";
+  } else { 
+    x.className = x.className.replace(" w3-show", "");
+  }
+}
+</script>
+</body>
+<!-- Mirrored from www.w3schools.com/w3css/tryw3css_templates_website.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 00:35:55 GMT -->
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head><title>W3.CSS</title>
+<!-- Mirrored from www.w3schools.com/w3css/tryw3css_examples_modal_login.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 11:25:31 GMT -->
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="6/w3.css" rel="stylesheet"/>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head><body>
+<div class="w3-container">
+<h2>W3.CSS دخول مشروط</h2>
+<button class="w3-button w3-green w3-large" onclick="document.getElementById('id01').style.display='block'">تسجيل الدخول</button>
+<div class="w3-modal" id="id01">
+<div class="w3-modal-content w3-card-4 w3-animate-zoom" style="max-width:600px">
+<div class="w3-center"><br/>
+<span class="w3-button w3-xlarge w3-transparent w3-display-topright" onclick="document.getElementById('id01').style.display='none'" title="Close Modal">×</span>
+<img alt="Avatar" class="w3-circle w3-margin-top" src="img_avatar4.png" style="width:30%"/>
+</div>
+<form action="https://www.w3schools.com/action_page.php" class="w3-container">
+<div class="w3-section">
+<label><b>اسم المستخدم</b></label>
+<input class="w3-input w3-border w3-margin-bottom" name="usrname" placeholder="أدخل اسم المستخدم" required="" type="text"/>
+<label><b>كلمة المرور</b></label>
+<input class="w3-input w3-border" name="psw" placeholder="أدخل كلمة المرور" required="" type="text"/>
+<button class="w3-button w3-block w3-green w3-section w3-padding" type="submit">تسجيل الدخول</button>
+<input checked="checked" class="w3-check w3-margin-top" type="checkbox"/> تذكرني
+        </div>
+</form>
+<div class="w3-container w3-border-top w3-padding-16 w3-light-grey">
+<button class="w3-button w3-red" onclick="document.getElementById('id01').style.display='none'" type="button">إلغاء</button>
+<span class="w3-right w3-padding w3-hide-small">نسيت <a href="#">كلمة السر؟</a></span>
+</div>
+</div>
+</div>
+</div>
+</body>
+<!-- Mirrored from www.w3schools.com/w3css/tryw3css_examples_modal_login.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 11:25:31 GMT -->
+</html>

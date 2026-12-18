@@ -1,0 +1,31 @@
+<html dir="rtl" lang="ar"><body><div style="display:flex;gap:8px;margin-bottom:8px;">
+<button id="mount">جبل التطبيق</button>
+<button id="unmount">تطبيق Unmount</button>
+</div>
+<div id="root" style="min-height:40px;border:1px dashed #94a3b8;padding:10px;border-radius:6px;background:#f8fafc"></div>
+<script>
+  (function(){
+    var root = document.getElementById('root');
+    var mounted = false;
+    function mount(){
+      if (mounted) return;
+      var app = document.createElement('div');
+      var h = document.createElement('h3'); h.textContent = 'AppComponent';
+      var p = document.createElement('p'); p.textContent = 'Home works!';
+      var row = document.createElement('div'); row.style.display='flex'; row.style.gap='8px'; row.style.alignItems='center';
+      var btn = document.createElement('button'); btn.textContent = 'Click';
+      var span = document.createElement('span'); span.textContent = '0';
+      var c = 0; btn.addEventListener('click', function(){ c++; span.textContent = String(c); });
+      row.appendChild(btn); row.appendChild(span);
+      app.appendChild(h); app.appendChild(p); app.appendChild(row);
+      root.replaceChildren(app);
+      mounted = true;
+    }
+    function unmount(){ root.innerHTML = ''; mounted = false; }
+    document.getElementById('mount').addEventListener('click', function(e){ e.preventDefault(); mount(); });
+    document.getElementById('unmount').addEventListener('click', function(e){ e.preventDefault(); unmount(); });
+    // Start mounted like typical bootstrap
+    mount();
+  })();
+  </script>
+</body></html>

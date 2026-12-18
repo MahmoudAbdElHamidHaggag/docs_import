@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_forms.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+<head>
+<meta charset="utf-8"/>
+<title>نماذج SwiftUI (النتيجة التجريبية)</title>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<style>
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; margin: 0; padding: 16px; }
+  form { display: grid; gap: 10px; max-width: 420px; }
+  fieldset { border:1px solid #ddd; border-radius:8px; padding:12px; }
+  legend { font-weight: 600; }
+  input[type=text] { padding:8px; border:1px solid #ccc; border-radius:6px; width:100%; }
+  label { display:flex; align-items:center; gap:8px; }
+  .out { margin-top:12px; }
+</style>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head>
+<body>
+<form id="f">
+<fieldset>
+<legend>الملف الشخصي</legend>
+<label>الاسم <input id="name" placeholder="الاسم" type="text"/></label>
+</fieldset>
+<fieldset>
+<legend>التفضيلات</legend>
+<label><input checked="" id="notif" type="checkbox"/> الإشعارات</label>
+<label>العد <input id="count" max="10" min="1" type="range" value="1"/> <span id="countVal">1</span></label>
+</fieldset>
+</form>
+<div class="out" id="out"></div>
+<script>
+(function(){
+  const name = document.getElementById('name');
+  const notif = document.getElementById('notif');
+  const count = document.getElementById('count');
+  const countVal = document.getElementById('countVal');
+  const out = document.getElementById('out');
+  function render(){
+    countVal.textContent = count.value;
+    out.textContent = `Name: ${name.value || '(empty)'} | Notifications: ${notif.checked} | Count: ${count.value}`;
+  }
+  name.addEventListener('input', render);
+  notif.addEventListener('change', render);
+  count.addEventListener('input', render);
+  render();
+})();
+</script>
+</body>
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_forms.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+</html>

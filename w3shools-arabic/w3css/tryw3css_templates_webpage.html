@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head><title>قالب صفحة ويب W3.CSS</title>
+<!-- Mirrored from www.w3schools.com/w3css/tryw3css_templates_webpage.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 00:35:59 GMT -->
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="6/w3.css" rel="stylesheet"/>
+<link href="../lib/w3-theme-black.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css?family=Roboto" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet"/>
+<style>
+html,body,h1,h2,h3,h4,h5,h6 {font-family:"Roboto",sans-serif}
+
+.w3-sidebar {
+  z-index:3;
+  width:250px;
+  top:43px;
+  bottom:0;
+  height:inherit;
+}
+
+.content-grid {
+  display:grid;
+  grid-template-columns:minmax(0,2fr) minmax(220px,1fr);
+  gap:24px;
+}
+
+@media (max-width:600px) {
+  .content-grid {
+    grid-template-columns:1fr;
+  }
+}
+</style>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head><body>
+<!-- Navbar -->
+<div class="w3-top">
+<nav class="w3-flex w3-theme w3-large">
+<a class="w3-button w3-theme-l1" href="#">الشعار</a>
+<div class="w3-flex w3-hide-small">
+<a class="w3-button w3-hover-white" href="#">حول</a>
+<a class="w3-button w3-hover-white" href="#">القيم</a>
+<a class="w3-button w3-hover-white" href="#">اخبار</a>
+<a class="w3-button w3-hover-white" href="#">الاتصال</a>
+<a class="w3-button w3-hide-medium w3-hover-white" href="#">العملاء</a>
+<a class="w3-button w3-hide-medium w3-hover-white" href="#">الشركاء</a>
+</div>
+<button class="w3-button w3-hide-large w3-theme-l1" onclick="w3_open()" style="margin-left:auto" title="Open Menu">
+<i class="fa fa-bars"></i>
+</button>
+</nav>
+</div>
+<!-- Sidebar -->
+<nav class="w3-sidebar w3-bar-block w3-collapse w3-large w3-theme-l5 w3-animate-left" id="mySidebar">
+<button class="w3-button w3-hide-large w3-display-topright w3-xlarge" onclick="w3_close()" title="Close Menu">
+  ×
+  </button>
+<h4 class="w3-bar-item"><b>القائمة</b></h4>
+<a class="w3-bar-item w3-button w3-hover-black" href="#">وصلة</a>
+<a class="w3-bar-item w3-button w3-hover-black" href="#">وصلة</a>
+<a class="w3-bar-item w3-button w3-hover-black" href="#">وصلة</a>
+<a class="w3-bar-item w3-button w3-hover-black" href="#">وصلة</a>
+</nav>
+<!-- Overlay -->
+<div class="w3-overlay w3-hide-large" id="myOverlay" onclick="w3_close()" style="cursor:pointer" title="Close side menu"></div>
+<!-- Main Content -->
+<main class="w3-main" style="margin-left:250px">
+<section class="w3-container w3-padding-64">
+<div class="content-grid">
+<div>
+<h1 class="w3-text-teal">العنوان:</h1>
+<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididont ut labore et dolore magna aliqua (باللغة الإنجليزية). u200f"أوت إنيم أد مينيم فينيام"، u200f"كويس نوسترود إكستراكتيون أولامكو لابوريس" u200f"أوتيس أوت أليكيوب إكس إي كومودو كونسيكويت". Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididont ut labore et dolore magna aliqua (باللغة الإنجليزية).</p>
+</div>
+<aside>
+<p class="w3-border w3-padding-large w3-padding-32 w3-center">إعلانية</p>
+<p class="w3-border w3-padding-large w3-padding-64 w3-center">إعلانية</p>
+</aside>
+</div>
+</section>
+<section class="w3-container">
+<div class="content-grid">
+<div>
+<h1 class="w3-text-teal">العنوان:</h1>
+<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididont ut labore et dolore magna aliqua (باللغة الإنجليزية). u200f"أوت إنيم أد مينيم فينيام"، u200f"كويس نوسترود إكستراكتيون أولامكو لابوريس" u200f"أوتيس أوت أليكيوب إكس إي كومودو كونسيكويت". Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididont ut labore et dolore magna aliqua (باللغة الإنجليزية).</p>
+</div>
+<aside>
+<p class="w3-border w3-padding-large w3-padding-32 w3-center">إعلانية</p>
+<p class="w3-border w3-padding-large w3-padding-64 w3-center">إعلانية</p>
+</aside>
+</div>
+</section>
+<section class="w3-container w3-padding-64">
+<div class="content-grid">
+<div>
+<h1 class="w3-text-teal">العنوان:</h1>
+<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididont ut labore et dolore magna aliqua (باللغة الإنجليزية). u200f"أوت إنيم أد مينيم فينيام"، u200f"كويس نوسترود إكستراكتيون أولامكو لابوريس" u200f"أوتيس أوت أليكيوب إكس إي كومودو كونسيكويت". Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididont ut labore et dolore magna aliqua (باللغة الإنجليزية).</p>
+</div>
+<aside>
+<p class="w3-border w3-padding-large w3-padding-32 w3-center">إعلانية</p>
+<p class="w3-border w3-padding-large w3-padding-64 w3-center">إعلانية</p>
+</aside>
+</div>
+</section>
+<!-- Pagination -->
+<div class="w3-center w3-padding-32">
+<div class="w3-bar">
+<a class="w3-button w3-black" href="#">1</a>
+<a class="w3-button w3-hover-black" href="#">2</a>
+<a class="w3-button w3-hover-black" href="#">3</a>
+<a class="w3-button w3-hover-black" href="#">4</a>
+<a class="w3-button w3-hover-black" href="#">5</a>
+<a class="w3-button w3-hover-black" href="#">»</a>
+</div>
+</div>
+<!-- Footer -->
+<footer id="myFooter">
+<div class="w3-container w3-theme-l2 w3-padding-32">
+<h4>التذييلات</h4>
+</div>
+<div class="w3-container w3-theme-l1">
+<p>مدعوم من <a href="default.html" target="_blank">w3.css, المملكة المتحدة</a>
+</p>
+</div>
+</footer>
+</main>
+<script>
+const sidebar = document.getElementById("mySidebar");
+const overlay = document.getElementById("myOverlay");
+
+function w3_open() {
+  sidebar.style.display = "block";
+  overlay.style.display = "block";
+}
+
+function w3_close() {
+  sidebar.style.display = "none";
+  overlay.style.display = "none";
+}
+</script>
+</body>
+<!-- Mirrored from www.w3schools.com/w3css/tryw3css_templates_webpage.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 00:35:59 GMT -->
+</html>

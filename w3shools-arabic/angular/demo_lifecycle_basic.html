@@ -1,0 +1,18 @@
+<html dir="rtl" lang="ar"><body><h3>دورة حياة Hooks</h3>
+<button id="toggle">Toggle الطفل</button>
+<div id="mount"></div>
+<p id="status" style="margin-top:8px;">طفل نشط</p>
+<script>
+  (function(){
+    var mount = document.getElementById('mount');
+    var status = document.getElementById('status');
+    var active = true;
+    function render(){
+      mount.innerHTML = active ? '<div style="padding:10px;border:1px solid #ccc;border-radius:6px;">Child component content</div>' : '';
+      status.textContent = active ? 'Child active' : 'Child destroyed';
+    }
+    document.getElementById('toggle').addEventListener('click', function(){ active = !active; render(); });
+    render();
+  })();
+  </script>
+</body></html>

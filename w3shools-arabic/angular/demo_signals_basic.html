@@ -1,0 +1,18 @@
+<html dir="rtl" lang="ar"><body><h3>إشارات الإشارات</h3>
+<p id="sigCount">عدد: 0</p>
+<p id="sigDouble">مزدوج: 0</p>
+<button id="sigInc">الزيادة التزايدي</button>
+<script>
+  (function(){
+    let count = 0;
+    const outC = document.getElementById('sigCount');
+    const outD = document.getElementById('sigDouble');
+    function render(){
+      outC.textContent = `Count: ${count}`;
+      outD.textContent = `Double: ${count * 2}`;
+    }
+    document.getElementById('sigInc').addEventListener('click', ()=>{ count++; render(); });
+    render();
+  })();
+</script>
+</body></html>

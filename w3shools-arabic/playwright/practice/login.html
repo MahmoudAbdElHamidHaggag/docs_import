@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<!-- Mirrored from www.w3schools.com/playwright/practice/login.html by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 12:36:53 GMT -->
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="noindex" name="robots"/>
+<title>تسجيل الدخول  Playwright Practice</title>
+<link href="practice.css" rel="stylesheet"/>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head>
+<body>
+<header><nav><a href="index-2.html">الممارسة المنزلية</a><a href="login.html">تسجيل الدخول</a><a href="todo.html">تودو</a><a href="form.html">نموذج</a><a href="shop.html">متجر</a></nav></header>
+<main>
+<h1>تسجيل الدخول</h1>
+<div id="logged-out">
+<form id="login-form">
+<label for="username">اسم المستخدم</label>
+<input autocomplete="username" id="username" name="username" placeholder="أدخل اسم المستخدم الخاص بك" type="text"/>
+<label for="password">كلمة المرور</label>
+<input autocomplete="current-password" id="password" name="password" placeholder="أدخل كلمة المرور الخاصة بك" type="password"/>
+<p><button type="submit">تسجيل الدخول</button></p>
+</form>
+<div class="msg error" hidden="" id="error" role="alert"></div>
+</div>
+<div hidden="" id="logged-in">
+<p class="msg ok" data-testid="welcome">مرحباً <strong id="who"></strong></p>
+<p><a href="shop.html">اذهب إلى المتجر</a></p>
+<p><button class="secondary" id="logout" type="button">تسجيل الخروج</button></p>
+</div>
+</main>
+<script>
+(function () {
+  var form = document.getElementById('login-form');
+  var error = document.getElementById('error');
+  function show() {
+    var user = null;
+    try { user = localStorage.getItem('pw-user'); } catch (e) {}
+    document.getElementById('logged-out').hidden = !!user;
+    document.getElementById('logged-in').hidden = !user;
+    document.getElementById('who').textContent = user || '';
+    document.querySelector('h1').textContent = user ? 'My account' : 'Log in';
+  }
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var u = document.getElementById('username').value.trim();
+    var p = document.getElementById('password').value;
+    if (!u || !p) {
+      error.textContent = 'Please enter username and password.';
+      error.hidden = false;
+      return;
+    }
+    setTimeout(function () {
+      if (u === 'student' && p === 'w3schools') {
+        try { localStorage.setItem('pw-user', u); } catch (e) {}
+        error.hidden = true;
+        show();
+      } else {
+        error.textContent = 'Wrong username or password.';
+        error.hidden = false;
+      }
+    }, 600);
+  });
+  document.getElementById('logout').addEventListener('click', function () {
+    try { localStorage.removeItem('pw-user'); } catch (e) {}
+    show();
+  });
+  show();
+})();
+</script>
+</body>
+<!-- Mirrored from www.w3schools.com/playwright/practice/login.html by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 12:36:53 GMT -->
+</html>

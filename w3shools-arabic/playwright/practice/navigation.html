@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- Mirrored from www.w3schools.com/playwright/practice/navigation.html by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 12:36:53 GMT -->
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="noindex" name="robots"/>
+<title>Navigation | Playwright Practice</title>
+<link href="practice.css" rel="stylesheet"/>
+</head>
+<body>
+<header><nav><a href="index-2.html">Practice Home</a><a href="login.html">Login</a><a href="todo.html">Todo</a><a href="form.html">Form</a><a href="shop.html">Shop</a></nav></header>
+<main>
+<h1>Navigation</h1>
+<p><a href="todo.html">Go to the todo list</a></p>
+<p><a href="shop.html" target="_blank">Open the shop in a new tab</a></p>
+<p><button id="help" type="button">Open help window</button></p>
+</main>
+<script>
+document.getElementById('help').addEventListener('click', function () {
+  window.open('login.html', 'help', 'width=500,height=400');
+});
+</script>
+</body>
+<!-- Mirrored from www.w3schools.com/playwright/practice/navigation.html by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 12:36:53 GMT -->
+</html>

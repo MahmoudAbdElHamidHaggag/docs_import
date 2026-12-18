@@ -1,0 +1,39 @@
+<html dir="rtl" lang="ar"><body><h3>الإسقاط المحتوى (نغ المحتوى)</h3>
+<div class="controls" style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:10px;">
+<label>العنوان (البطاقة 1): <input id="hdr1" type="text" value="Welcome"/></label>
+<button id="addItem">إضافة عنصر القائمة إلى بطاقة 2</button>
+<span style="color:#666">(محاكاة عرض محتوى مختلف)</span>
+</div>
+<div class="card" id="c1">
+<div class="card-header">مرحبا بكم</div>
+<div class="card-body">مشروع أي ترميز في مكون قذيفة قابلة لإعادة الاستخدام.</div>
+</div>
+<br/>
+<div class="card" id="c2">
+<div class="card-header">بطاقة أخرى</div>
+<div class="card-body">
+<ul id="list2">
+<li>يعمل مع القوائم</li>
+<li>الصور والأزرار وما إلى ذلك</li>
+</ul>
+</div>
+</div>
+<style>
+  .card { border: 1px solid #ccc; border-radius: 8px; overflow: hidden; }
+  .card-header { background: #f7f7f7; padding: 10px 12px; font-weight: 600; }
+  .card-body { padding: 12px; }
+  </style>
+<script>
+  (function(){
+    var hdr1 = document.getElementById('hdr1');
+    var headerEl = document.querySelector('#c1 .card-header');
+    var list2 = document.getElementById('list2');
+    hdr1.addEventListener('input', function(e){ headerEl.textContent = e.target.value || 'Untitled'; });
+    document.getElementById('addItem').addEventListener('click', function(){
+      var li = document.createElement('li');
+      li.textContent = 'Item ' + (list2.children.length + 1);
+      list2.appendChild(li);
+    });
+  })();
+  </script>
+</body></html>

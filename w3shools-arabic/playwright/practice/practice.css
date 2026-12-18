@@ -1,0 +1,29 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",Arial,sans-serif;font-size:16px;line-height:1.5;color:#282a35;background:#f5f6f7}
+header{background:#282a35;color:#fff;padding:12px 24px}
+header a{color:#fff;text-decoration:none;font-weight:600}
+header nav a{margin-right:16px}
+main{max-width:720px;margin:32px auto;padding:24px;background:#fff;border-radius:8px;box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{margin-top:0;font-size:28px}
+label{display:block;margin:12px 0 4px;font-weight:600}
+input[type=text],input[type=email],input[type=password],input[type=number],input[type=date],select,textarea{width:100%;padding:8px 10px;border:1px solid #ccc;border-radius:5px;font:inherit}
+.inline label{display:inline;font-weight:400;margin:0 12px 0 4px}
+button{padding:8px 18px;border:0;border-radius:5px;background:#04aa6d;color:#fff;font:inherit;font-weight:600;cursor:pointer}
+button:hover{background:#059862}
+button.secondary{background:#e7e9eb;color:#282a35}
+button.danger{background:#f44336}
+.msg{margin-top:16px;padding:10px 14px;border-radius:5px}
+.msg.ok{background:#d9eee1;color:#0d5733}
+.msg.error{background:#ffdddd;color:#8b0000}
+.todo-list{list-style:none;padding:0;margin:16px 0}
+.todo-list li{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid #eee}
+.todo-list li.done span{text-decoration:line-through;color:#757575}
+.todo-list li span{flex:1}
+.filters button{margin-right:6px}
+.filters button[aria-pressed=true]{background:#282a35;color:#fff}
+.products{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:16px;margin-top:16px}
+.product{border:1px solid #ddd;border-radius:8px;padding:14px}
+.product h2{font-size:18px;margin:0 0 6px}
+.price{font-weight:700;color:#04aa6d}
+.cart{margin-top:20px;padding:12px;background:#f5f6f7;border-radius:5px}
+.hub a{display:block;padding:12px 0;border-bottom:1px solid #eee;font-size:18px;color:#04aa6d}

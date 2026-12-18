@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<!-- Mirrored from www.w3schools.com/bootstrap/trybs_theme_band_full.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:02:06 GMT -->
+<head>
+<!-- Theme Made By www.w3schools.com - No Copyright -->
+<title>Bootstrap موضوع الفرقة</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css?family=Lato" rel="stylesheet" type="text/css"/>
+<link href="https://fonts.googleapis.com/css?family=Montserrat" rel="stylesheet" type="text/css"/>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+<style>
+  body {
+    font: 400 15px/1.8 Lato, sans-serif;
+    color: #777;
+  }
+  h3, h4 {
+    margin: 10px 0 30px 0;
+    letter-spacing: 10px;      
+    font-size: 20px;
+    color: #111;
+  }
+  .container {
+    padding: 80px 120px;
+  }
+  .person {
+    border: 10px solid transparent;
+    margin-bottom: 25px;
+    width: 80%;
+    height: 80%;
+    opacity: 0.7;
+  }
+  .person:hover {
+    border-color: #f1f1f1;
+  }
+  .carousel-inner img {
+    -webkit-filter: grayscale(90%);
+    filter: grayscale(90%); /* make all photos black and white */ 
+    width: 100%; /* Set width to 100% */
+    margin: auto;
+  }
+  .carousel-caption h3 {
+    color: #fff !important;
+  }
+  @media (max-width: 600px) {
+    .carousel-caption {
+      display: none; /* Hide the carousel text when the screen is less than 600 pixels wide */
+    }
+  }
+  .bg-1 {
+    background: #2d2d30;
+    color: #bdbdbd;
+  }
+  .bg-1 h3 {color: #fff;}
+  .bg-1 p {font-style: italic;}
+  .list-group-item:first-child {
+    border-top-right-radius: 0;
+    border-top-left-radius: 0;
+  }
+  .list-group-item:last-child {
+    border-bottom-right-radius: 0;
+    border-bottom-left-radius: 0;
+  }
+  .thumbnail {
+    padding: 0 0 15px 0;
+    border: none;
+    border-radius: 0;
+  }
+  .thumbnail p {
+    margin-top: 15px;
+    color: #555;
+  }
+  .btn {
+    padding: 10px 20px;
+    background-color: #333;
+    color: #f1f1f1;
+    border-radius: 0;
+    transition: .2s;
+  }
+  .btn:hover, .btn:focus {
+    border: 1px solid #333;
+    background-color: #fff;
+    color: #000;
+  }
+  .modal-header, h4, .close {
+    background-color: #333;
+    color: #fff !important;
+    text-align: center;
+    font-size: 30px;
+  }
+  .modal-header, .modal-body {
+    padding: 40px 50px;
+  }
+  .nav-tabs li a {
+    color: #777;
+  }
+  #googleMap {
+    width: 100%;
+    height: 400px;
+    -webkit-filter: grayscale(100%);
+    filter: grayscale(100%);
+  }  
+  .navbar {
+    font-family: Montserrat, sans-serif;
+    margin-bottom: 0;
+    background-color: #2d2d30;
+    border: 0;
+    font-size: 11px !important;
+    letter-spacing: 4px;
+    opacity: 0.9;
+  }
+  .navbar li a, .navbar .navbar-brand { 
+    color: #d5d5d5 !important;
+  }
+  .navbar-nav li a:hover {
+    color: #fff !important;
+  }
+  .navbar-nav li.active a {
+    color: #fff !important;
+    background-color: #29292c !important;
+  }
+  .navbar-default .navbar-toggle {
+    border-color: transparent;
+  }
+  .open .dropdown-toggle {
+    color: #fff;
+    background-color: #555 !important;
+  }
+  .dropdown-menu li a {
+    color: #000 !important;
+  }
+  .dropdown-menu li a:hover {
+    background-color: red !important;
+  }
+  footer {
+    background-color: #2d2d30;
+    color: #f5f5f5;
+    padding: 32px;
+  }
+  footer a {
+    color: #f5f5f5;
+  }
+  footer a:hover {
+    color: #777;
+    text-decoration: none;
+  }  
+  .form-control {
+    border-radius: 0;
+  }
+  textarea {
+    resize: none;
+  }
+  </style>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head>
+<body data-offset="50" data-spy="scroll" data-target=".navbar" id="myPage">
+<nav class="navbar navbar-default navbar-fixed-top">
+<div class="container-fluid">
+<div class="navbar-header">
+<button class="navbar-toggle" data-target="#myNavbar" data-toggle="collapse" type="button">
+<span class="icon-bar"></span>
+<span class="icon-bar"></span>
+<span class="icon-bar"></span>
+</button>
+<a class="navbar-brand" href="#myPage">الشعار</a>
+</div>
+<div class="collapse navbar-collapse" id="myNavbar">
+<ul class="nav navbar-nav navbar-right">
+<li><a href="#myPage">منزل</a></li>
+<li><a href="#band">باند باند</a></li>
+<li><a href="#tour">جولة سياحية</a></li>
+<li><a href="#contact">الاتصال</a></li>
+<li class="dropdown">
+<a class="dropdown-toggle" data-toggle="dropdown" href="#">المزيد <span class="caret"></span></a>
+<ul class="dropdown-menu">
+<li><a href="#">السلعية</a></li>
+<li><a href="#">إضافات إضافية</a></li>
+<li><a href="#">وسائط الإعلام</a></li>
+</ul>
+</li>
+<li><a href="#"><span class="glyphicon glyphicon-search"></span></a></li>
+</ul>
+</div>
+</div>
+</nav>
+<div class="carousel slide" data-ride="carousel" id="myCarousel">
+<!-- Indicators -->
+<ol class="carousel-indicators">
+<li class="active" data-slide-to="0" data-target="#myCarousel"></li>
+<li data-slide-to="1" data-target="#myCarousel"></li>
+<li data-slide-to="2" data-target="#myCarousel"></li>
+</ol>
+<!-- Wrapper for slides -->
+<div class="carousel-inner" role="listbox">
+<div class="item active">
+<img alt="New York" height="700" src="ny.jpg" width="1200"/>
+<div class="carousel-caption">
+<h3>نيويورك،</h3>
+<p>الغلاف الجوي في نيويورك هو لورم إيبسوم.</p>
+</div>
+</div>
+<div class="item">
+<img alt="Chicago" height="700" src="chicago.jpg" width="1200"/>
+<div class="carousel-caption">
+<h3>شيكاغو</h3>
+<p>شكرا لك شيكاغو ليلة لن ننسى.</p>
+</div>
+</div>
+<div class="item">
+<img alt="Los Angeles" height="700" src="la.jpg" width="1200"/>
+<div class="carousel-caption">
+<h3>لوس أنجلوس</h3>
+<p>على الرغم من أن حركة المرور كانت في حالة من الفوضى ، إلا أننا قضينا أفضل وقت في اللعب على شاطئ فينيسيا!</p>
+</div>
+</div>
+</div>
+<!-- Left and right controls -->
+<a class="left carousel-control" data-slide="prev" href="#myCarousel" role="button">
+<span aria-hidden="true" class="glyphicon glyphicon-chevron-left"></span>
+<span class="sr-only">السابق</span>
+</a>
+<a class="right carousel-control" data-slide="next" href="#myCarousel" role="button">
+<span aria-hidden="true" class="glyphicon glyphicon-chevron-right"></span>
+<span class="sr-only">التالي</span>
+</a>
+</div>
+<!-- Container (The Band Section) -->
+<div class="container text-center" id="band">
+<h3>ذا باند</h3>
+<p><em>نحن نحب الموسيقى!</em></p>
+<p>لقد أنشأنا موقع ويب خيالي للفرقة. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididont ut labore et dolore magna aliqua (باللغة الإنجليزية). u200f"أوت إنيم أد مينيم فينيام"، u200f"كويس نوسترود إكستراكتيون أولامكو لابوريس" u200f"أوتيس أوت أليكيوب إكس إي كومودو كونسيكويت". Duis aute irure dolor in rerehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. (باللغة الإنجليزية). باستثناء سينت سينت occaecat cupidatat غير proident, sunt in culpa qui officia deserunt mollit anim id est laborum consectetur adipiscing elit, sed do eiusmod tempor inciidunt ut labore et dolore magna aliqua. u200f"أوت إنيم أد مينيم فينيام"، u200f"كويس نوسترود إكستراكتيون أولامكو لابوريس" u200f"أوتيس أوت أليكيوب إكس إي كومودو كونسيكويت".</p>
+<br/>
+<div class="row">
+<div class="col-sm-4">
+<p class="text-center"><strong>الاسم</strong></p><br/>
+<a data-toggle="collapse" href="#demo">
+<img alt="Random Name" class="img-circle person" height="255" src="bandmember.jpg" width="255"/>
+</a>
+<div class="collapse" id="demo">
+<p>عازف جيتار وقائد صوت</p>
+<p>يحب المشي لمسافات طويلة على الشاطئ</p>
+<p>عضو منذ 1988</p>
+</div>
+</div>
+<div class="col-sm-4">
+<p class="text-center"><strong>الاسم</strong></p><br/>
+<a data-toggle="collapse" href="#demo2">
+<img alt="Random Name" class="img-circle person" height="255" src="bandmember.jpg" width="255"/>
+</a>
+<div class="collapse" id="demo2">
+<p>الطبال</p>
+<p>يحب الطبل</p>
+<p>عضو منذ 1988</p>
+</div>
+</div>
+<div class="col-sm-4">
+<p class="text-center"><strong>الاسم</strong></p><br/>
+<a data-toggle="collapse" href="#demo3">
+<img alt="Random Name" class="img-circle person" height="255" src="bandmember.jpg" width="255"/>
+</a>
+<div class="collapse" id="demo3">
+<p>لاعب باس</p>
+<p>يحب الرياضيات</p>
+<p>عضو منذ 2005</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Container (TOUR Section) -->
+<div class="bg-1" id="tour">
+<div class="container">
+<h3 class="text-center">تواريخ الجولة</h3>
+<p class="text-center">Lorem ipsum سنقوم بتشغيل بعض الموسيقى لك.<br/> تذكر أن تحجز تذاكرك!<br/><br/></p>
+<ul class="list-group">
+<li class="list-group-item">سبتمبر <span class="label label-danger">بيعت!</span></li>
+<li class="list-group-item">أكتوبر <span class="label label-danger">بيعت!</span></li>
+<li class="list-group-item">نوفمبر <span class="badge">3</span></li>
+</ul>
+<div class="row text-center">
+<div class="col-sm-4">
+<div class="thumbnail">
+<img alt="Paris" height="300" src="paris.jpg" width="400"/>
+<p><strong>باريس</strong></p>
+<p>الجمعة 27 نوفمبر 2015</p>
+<button class="btn" data-target="#myModal" data-toggle="modal">شراء التذاكر</button>
+</div>
+</div>
+<div class="col-sm-4">
+<div class="thumbnail">
+<img alt="New York" height="300" src="newyork.jpg" width="400"/>
+<p><strong>نيويورك،</strong></p>
+<p>السبت 28 نوفمبر 2015</p>
+<button class="btn" data-target="#myModal" data-toggle="modal">شراء التذاكر</button>
+</div>
+</div>
+<div class="col-sm-4">
+<div class="thumbnail">
+<img alt="San Francisco" height="300" src="sanfran.jpg" width="400"/>
+<p><strong>سان فرانسيسكو</strong></p>
+<p>الأحد 29 نوفمبر 2015</p>
+<button class="btn" data-target="#myModal" data-toggle="modal">شراء التذاكر</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Modal -->
+<div class="modal fade" id="myModal" role="dialog">
+<div class="modal-dialog">
+<!-- Modal content-->
+<div class="modal-content">
+<div class="modal-header">
+<button class="close" data-dismiss="modal" type="button">×</button>
+<h4><span class="glyphicon glyphicon-lock"></span> تذاكر</h4>
+</div>
+<div class="modal-body">
+<form role="form">
+<div class="form-group">
+<label for="psw"><span class="glyphicon glyphicon-shopping-cart"></span> تذاكر، 23 دولارا للشخص الواحد</label>
+<input class="form-control" id="psw" placeholder="كم عددهم؟" type="number"/>
+</div>
+<div class="form-group">
+<label for="usrname"><span class="glyphicon glyphicon-user"></span> إرسال إلى</label>
+<input class="form-control" id="usrname" placeholder="أدخل البريد الإلكتروني" type="text"/>
+</div>
+<button class="btn btn-block" type="submit">ادفع 
+                <span class="glyphicon glyphicon-ok"></span>
+</button>
+</form>
+</div>
+<div class="modal-footer">
+<button class="btn btn-danger btn-default pull-left" data-dismiss="modal" type="submit">
+<span class="glyphicon glyphicon-remove"></span> إلغاء
+          </button>
+<p>تحتاج <a href="#">مساعدة؟</a></p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Container (Contact Section) -->
+<div class="container" id="contact">
+<h3 class="text-center">الاتصال</h3>
+<p class="text-center"><em>نحن نحب معجبينا!</em></p>
+<div class="row">
+<div class="col-md-4">
+<p>المروحة ؟</p>
+<p><span class="glyphicon glyphicon-map-marker"></span>شيكاغو, الولايات المتحدة</p>
+<p><span class="glyphicon glyphicon-phone"></span>فاكس: 00 1515151515</p>
+<p><span class="glyphicon glyphicon-envelope"></span>البريد الإلكتروني: mailmail.com</p>
+</div>
+<div class="col-md-8">
+<div class="row">
+<div class="col-sm-6 form-group">
+<input class="form-control" id="name" name="name" placeholder="الاسم" required="" type="text"/>
+</div>
+<div class="col-sm-6 form-group">
+<input class="form-control" id="email" name="email" placeholder="البريد الإلكتروني" required="" type="email"/>
+</div>
+</div>
+<textarea class="form-control" id="comments" name="comments" placeholder="التعليق" rows="5"></textarea>
+<br/>
+<div class="row">
+<div class="col-md-12 form-group">
+<button class="btn pull-right" type="submit">ارسال</button>
+</div>
+</div>
+</div>
+</div>
+<br/>
+<h3 class="text-center">من المدونة</h3>
+<ul class="nav nav-tabs">
+<li class="active"><a data-toggle="tab" href="#home">مايك</a></li>
+<li><a data-toggle="tab" href="#menu1">تشاندلر</a></li>
+<li><a data-toggle="tab" href="#menu2">بيتر</a></li>
+</ul>
+<div class="tab-content">
+<div class="tab-pane fade in active" id="home">
+<h2>مايك روس، مدير</h2>
+<p>لقد كنا على الطريق لبعض الوقت الآن نتطلع إلى لوريم إيبسوم</p>
+</div>
+<div class="tab-pane fade" id="menu1">
+<h2>تشاندلر بنج ، عازف الجيتار</h2>
+<p>دائما من دواعي سروري الناس! آمل أن تستمتع بها بقدر ما فعلت. هل يمكنني أن أكون أكثر سعادة؟</p>
+</div>
+<div class="tab-pane fade" id="menu2">
+<h2>بيتر غريفين، لاعب باس</h2>
+<p>أعني، أحياناً أستمتع بالعرض لكن أحياناً أخرى أستمتع بأشياء أخرى</p>
+</div>
+</div>
+</div>
+<!-- Image of location/map -->
+<img class="img-responsive" src="map.jpg" style="width:100%"/>
+<!-- Footer -->
+<footer class="text-center">
+<a class="up-arrow" data-toggle="tooltip" href="#myPage" title="TO TOP">
+<span class="glyphicon glyphicon-chevron-up"></span>
+</a><br/><br/>
+<p>Bootstrap الموضوع الذي أدلى به <a data-toggle="tooltip" href="../index.html" title="Visit w3schools">www.w3schools.com</a></p>
+</footer>
+<script>
+$(document).ready(function(){
+  // Initialize Tooltip
+  $('[data-toggle="tooltip"]').tooltip(); 
+  
+  // Add smooth scrolling to all links in navbar + footer link
+  $(".navbar a, footer a[href='#myPage']").on('click', function(event) {
+
+    // Prevent default anchor click behavior
+    event.preventDefault();
+
+    // Store hash
+    var hash = this.hash;
+
+    // Using jQuery's animate() method to add smooth page scroll
+    // The optional number (900) specifies the number of milliseconds it takes to scroll to the specified area
+    $('html, body').animate({
+      scrollTop: $(hash).offset().top
+    }, 900, function(){
+   
+      // Add hash (#) to URL when done scrolling (default click behavior)
+      window.location.hash = hash;
+    });
+  });
+})
+</script>
+</body>
+<!-- Mirrored from www.w3schools.com/bootstrap/trybs_theme_band_full.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:02:06 GMT -->
+</html>

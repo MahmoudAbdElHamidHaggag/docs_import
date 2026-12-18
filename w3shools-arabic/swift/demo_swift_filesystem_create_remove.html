@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_filesystem_create_remove.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+<head>
+<meta charset="utf-8"/>
+<title>نظام الملفات: إنشاء / إزالة (النتيجة)</title>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<style>
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; margin: 0; padding: 16px; }
+  .row { display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+  input[type=text] { padding:8px; border:1px solid #ccc; border-radius:6px; min-width:220px; }
+  button { padding:8px 12px; border:1px solid #ccc; background:#fff; cursor:pointer; border-radius:6px; }
+  ul { list-style:none; padding:0; }
+  li { padding:8px 10px; border:1px solid #eee; border-radius:6px; margin-top:6px; display:flex; justify-content:space-between; align-items:center; }
+</style>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head>
+<body>
+<h2>إنشاء وإزالة المجلدات (محاكاة)</h2>
+<div class="row">
+<label>اسم المجلد <input id="fname" type="text" value="Temp"/></label>
+<button id="create">إنشاء</button>
+<button id="remove">احذف</button>
+</div>
+<h3>المجلدات</h3>
+<ul id="list"></ul>
+<script>
+(function(){
+  const PREFIX = 'fsdir:'; // simulate folder entries
+  const list = document.getElementById('list');
+  function render(){
+    list.innerHTML = '';
+    const keys = Object.keys(localStorage).filter(k=>k.startsWith(PREFIX)).sort();
+    keys.forEach(k=>{
+      const li = document.createElement('li');
+      const name = k.substring(PREFIX.length);
+      li.textContent = name;
+      const del = document.createElement('button');
+      del.textContent = 'Delete';
+      del.addEventListener('click', ()=>{ localStorage.removeItem(k); render(); });
+      li.appendChild(del);
+      list.appendChild(li);
+    });
+  }
+  document.getElementById('create').addEventListener('click', ()=>{
+    const n = document.getElementById('fname').value.trim() || 'NewFolder';
+    localStorage.setItem(PREFIX + n, '1');
+    render();
+  });
+  document.getElementById('remove').addEventListener('click', ()=>{
+    const n = document.getElementById('fname').value.trim();
+    if (!n) return;
+    localStorage.removeItem(PREFIX + n);
+    render();
+  });
+  render();
+})();
+</script>
+</body>
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_filesystem_create_remove.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+</html>

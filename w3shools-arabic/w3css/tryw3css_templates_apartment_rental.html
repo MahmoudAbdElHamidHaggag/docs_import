@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head><title>W3.CSS شقة قالب تأجير</title>
+<!-- Mirrored from www.w3schools.com/w3css/tryw3css_templates_apartment_rental.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 00:36:06 GMT -->
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="6/w3.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css?family=Raleway" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet"/>
+<style>
+body,h1,h2,h3,h4,h5,h6 {font-family:"Raleway",Arial,Helvetica,sans-serif}
+.mySlides {display:none}
+dialog {
+  border:0;
+  padding:0;
+  width:min(700px,90%);
+}
+dialog::backdrop {
+  background:rgba(0,0,0,0.7);
+}
+</style>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head><body class="w3-content w3-border-left w3-border-right">
+<!-- Sidebar / Menu -->
+<nav class="w3-sidebar w3-light-grey w3-collapse w3-top" id="mySidebar" style="z-index:3;width:260px">
+<div class="w3-container w3-display-container w3-padding-16">
+<button class="w3-button w3-transparent w3-display-topright w3-hide-large" onclick="w3_close()" title="Close Menu">
+      ×
+    </button>
+<h3>إيجار</h3>
+<h3>من $99</h3>
+<h6>لليلة الواحدة</h6>
+<hr/>
+<form action="https://www.w3schools.com/action_page.php" target="_blank">
+<p>
+<label>
+<i class="fa fa-calendar-check-o"></i> تحقق في
+        </label>
+</p>
+<input class="w3-input w3-border" name="CheckIn" required="" type="date"/>
+<p>
+<label>
+<i class="fa fa-calendar-o"></i> تحقق من
+        </label>
+</p>
+<input class="w3-input w3-border" name="CheckOut" required="" type="date"/>
+<p>
+<label>
+<i class="fa fa-male"></i> البالغون
+        </label>
+</p>
+<input class="w3-input w3-border" max="6" min="1" name="Adults" type="number" value="1"/>
+<p>
+<label>
+<i class="fa fa-child"></i> الأطفال
+        </label>
+</p>
+<input class="w3-input w3-border" max="6" min="0" name="Kids" type="number" value="0"/>
+<p>
+<button class="w3-button w3-block w3-green w3-left-align" type="submit">
+<i class="fa fa-search w3-margin-right"></i>
+          توافر البحث
+        </button>
+</p>
+</form>
+</div>
+<div class="w3-bar-block">
+<a class="w3-bar-item w3-button w3-padding-16" href="#apartment">
+<i class="fa fa-building"></i> شقة
+    </a>
+<button class="w3-bar-item w3-button w3-padding-16 w3-left-align" command="show-modal" commandfor="subscribe">
+<i class="fa fa-rss"></i> الاشتراك
+    </button>
+<a class="w3-bar-item w3-button w3-padding-16" href="#contact">
+<i class="fa fa-envelope"></i> الاتصال
+    </a>
+</div>
+</nav>
+<!-- Top Menu on Small Screens -->
+<header class="w3-flex w3-top w3-hide-large w3-black w3-xlarge">
+<span class="w3-padding">إيجار</span>
+<button class="w3-button" onclick="w3_open()" style="margin-left:auto" title="Open Menu">
+<i class="fa fa-bars"></i>
+</button>
+</header>
+<!-- Overlay -->
+<div class="w3-overlay w3-hide-large" id="myOverlay" onclick="w3_close()" style="cursor:pointer" title="Close side menu"></div>
+<!-- Page Content -->
+<main class="w3-main w3-white" style="margin-left:260px">
+<!-- Push Down Content on Small Screens -->
+<div class="w3-hide-large" style="margin-top:80px"></div>
+<!-- Slideshow -->
+<div class="w3-container" id="apartment">
+<h2 class="w3-text-green">الشقة هي</h2>
+<div class="w3-display-container mySlides">
+<img alt="Living Room" src="../w3images/livingroom.jpg" style="width:100%;margin-bottom:-6px"/>
+<div class="w3-display-bottomleft w3-container w3-black">
+<p>غرفة المعيشة</p>
+</div>
+</div>
+<div class="w3-display-container mySlides">
+<img alt="Dining Room" src="../w3images/diningroom.jpg" style="width:100%;margin-bottom:-6px"/>
+<div class="w3-display-bottomleft w3-container w3-black">
+<p>غرفة الطعام</p>
+</div>
+</div>
+<div class="w3-display-container mySlides">
+<img alt="Bedroom" src="../w3images/bedroom.jpg" style="width:100%;margin-bottom:-6px"/>
+<div class="w3-display-bottomleft w3-container w3-black">
+<p>غرفة نوم</p>
+</div>
+</div>
+<div class="w3-display-container mySlides">
+<img alt="Living Room II" src="../w3images/livingroom2.jpg" style="width:100%;margin-bottom:-6px"/>
+<div class="w3-display-bottomleft w3-container w3-black">
+<p>غرفة المعيشة II</p>
+</div>
+</div>
+</div>
+<!-- Slideshow Thumbnails -->
+<div class="w3-grid w3-padding" style="grid-template-columns:repeat(4,1fr);gap:16px">
+<img alt="Living Room" class="demo w3-opacity w3-hover-opacity-off" onclick="currentDiv(1)" src="../w3images/livingroom.jpg" style="width:100%;cursor:pointer" title="Living Room"/>
+<img alt="Dining Room" class="demo w3-opacity w3-hover-opacity-off" onclick="currentDiv(2)" src="../w3images/diningroom.jpg" style="width:100%;cursor:pointer" title="Dining Room"/>
+<img alt="Bedroom" class="demo w3-opacity w3-hover-opacity-off" onclick="currentDiv(3)" src="../w3images/bedroom.jpg" style="width:100%;cursor:pointer" title="Bedroom"/>
+<img alt="Living Room II" class="demo w3-opacity w3-hover-opacity-off" onclick="currentDiv(4)" src="../w3images/livingroom2.jpg" style="width:100%;cursor:pointer" title="Living Room II"/>
+</div>
+<div class="w3-container">
+<h4><b>ذا سبيس</b></h4>
+<div class="w3-grid w3-large" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr))">
+<div>
+<p><i class="fa fa-fw fa-male"></i> ماكس الناس: 4</p>
+<p><i class="fa fa-fw fa-bath"></i> الحمامات: 2</p>
+<p><i class="fa fa-fw fa-bed"></i> غرف نوم: 1</p>
+</div>
+<div>
+<p><i class="fa fa-fw fa-clock-o"></i> تحقق في: بعد 3PM</p>
+<p><i class="fa fa-fw fa-clock-o"></i> تحقق من: 12PM</p>
+</div>
+</div>
+<hr/>
+<h4><b>وسائل الراحة</b></h4>
+<div class="w3-grid w3-large" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr))">
+<div>
+<p>حمام <i class="fa fa-fw fa-shower"></i></p>
+<p><i class="fa fa-fw fa-wifi"></i> واي فاي</p>
+<p><i class="fa fa-fw fa-tv"></i> التلفزيون</p>
+</div>
+<div>
+<p><i class="fa fa-fw fa-cutlery"></i> مطبخ</p>
+<p><i class="fa fa-fw fa-thermometer"></i> التدفئة</p>
+<p><i class="fa fa-fw fa-wheelchair"></i> يمكن الوصول إليها</p>
+</div>
+</div>
+<hr/>
+<h4><b>معلومات اضافية</b></h4>
+<p>شقتنا نظيفة حقًا ونحب أن نحافظ عليها بهذه الطريقة. استمتع بـ lorem ipsum dolor sit amet ، consectetur adipiscing elit ، sed do eiusmod tempor incididont ut labore et dolore magna aliqua. Ut enim ad minim veniam ، quis nostrud exercitation ullaco labor laboris nisiut a</p>
+<p>
+      نحن نقبل: <i class="fa fa-credit-card w3-large"></i> <i class="fa fa-cc-mastercard w3-large"></i> <i class="fa fa-cc-amex w3-large"></i> <i class="fa fa-cc-visa w3-large"></i> <i class="fa fa-cc-paypal w3-large"></i>
+</p>
+<hr/>
+<h4><b>النظام الداخلي</b></h4>
+<p>Lorem ipsum dolor sit amet, consectetur adispiscing elit, sed do eiusmod tempor incididont ut labore et dolore magna aliqua. ut enim ad minim veniam, quis nostrud exercitation ullamco laboris latis ut ut nisi ut ut ut a aliquip exa co como consequat. com com com com com com com eni en en et et et.</p>
+<p>اشترك لتلقي التحديثات على التواريخ المتاحة والعروض الخاصة.</p>
+<p>
+<button class="w3-button w3-green" command="show-modal" commandfor="subscribe">
+      الاشتراك
+      </button>
+</p>
+</div>
+<hr/>
+<!-- Contact -->
+<div class="w3-container" id="contact">
+<h2>الاتصال</h2>
+<p><i class="fa fa-map-marker w3-margin-right"></i>شيكاغو, الولايات المتحدة</p>
+<p><i class="fa fa-phone w3-margin-right"></i>هاتف: 00 151515</p>
+<p><i class="fa fa-envelope w3-margin-right"></i>البريد الإلكتروني: mailmail.com</p>
+<p>هل لديك أسئلة؟ تفضل، اسألهم:</p>
+<form action="https://www.w3schools.com/action_page.php" target="_blank">
+<p>
+<input class="w3-input w3-border" name="Name" placeholder="الاسم" required="" type="text"/>
+</p>
+<p>
+<input class="w3-input w3-border" name="Email" placeholder="البريد الإلكتروني" required="" type="email"/>
+</p>
+<p>
+<input class="w3-input w3-border" name="Message" placeholder="الرسالة" required="" type="text"/>
+</p>
+<button class="w3-button w3-green" type="submit">
+      إرسال رسالة
+      </button>
+</form>
+</div>
+<footer class="w3-container w3-padding-16" style="margin-top:32px">
+
+    مدعوم من
+    <a class="w3-hover-text-green" href="default.html" target="_blank" title="W3.CSS">w3.css, المملكة المتحدة</a>
+</footer>
+</main>
+<!-- Subscribe Dialog -->
+<dialog class="w3-animate-zoom" id="subscribe">
+<div class="w3-container w3-white w3-center w3-padding-large">
+<button class="w3-button w3-transparent w3-right w3-xlarge" command="close" commandfor="subscribe">
+    ×
+    </button>
+<h2 class="w3-wide">إشترك الآن</h2>
+<p>انضم إلى قائمتنا البريدية لتلقي التحديثات حول التواريخ المتاحة والعروض الخاصة.</p>
+<p>
+<input class="w3-input w3-border" placeholder="أدخل البريد الإلكتروني" type="email"/>
+</p>
+<button class="w3-button w3-padding-large w3-green w3-margin-bottom" command="close" commandfor="subscribe" type="button">
+    الاشتراك
+    </button>
+</div>
+</dialog>
+<script>
+const sidebar = document.getElementById("mySidebar");
+const overlay = document.getElementById("myOverlay");
+const slides = document.querySelectorAll(".mySlides");
+const thumbnails = document.querySelectorAll(".demo");
+
+let slideIndex = 1;
+showDivs(slideIndex);
+
+function w3_open() {
+  sidebar.style.display = "block";
+  overlay.style.display = "block";
+}
+
+function w3_close() {
+  sidebar.style.display = "none";
+  overlay.style.display = "none";
+}
+
+function currentDiv(index) {
+  slideIndex = index;
+  showDivs(slideIndex);
+}
+
+function showDivs(index) {
+  if (index > slides.length) {
+    slideIndex = 1;
+  }
+
+  if (index < 1) {
+    slideIndex = slides.length;
+  }
+
+  slides.forEach(slide => {
+    slide.style.display = "none";
+  });
+
+  thumbnails.forEach(thumbnail => {
+    thumbnail.classList.remove("w3-opacity-off");
+  });
+
+  slides[slideIndex - 1].style.display = "block";
+  thumbnails[slideIndex - 1].classList.add("w3-opacity-off");
+}
+</script>
+</body>
+<!-- Mirrored from www.w3schools.com/w3css/tryw3css_templates_apartment_rental.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 00:36:06 GMT -->
+</html>

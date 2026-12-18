@@ -1,0 +1,12 @@
+<html dir="rtl" lang="ar"><body><h3 id="title">مرحبا العالم</h3>
+<button id="reset" type="button">إعادة تعيين</button>
+<script>
+  (function(){
+    var title = document.getElementById('title');
+    var btn = document.getElementById('reset');
+    btn.addEventListener('click', function(){
+      title.textContent = 'Hello Angular';
+    });
+  })();
+</script>
+</body></html>

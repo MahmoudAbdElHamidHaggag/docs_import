@@ -1,0 +1,19 @@
+<html dir="rtl" lang="ar"><body><h3>مفهوم الملاحة الآمنة (؟.)</h3>
+<button id="toggle">رجح المستخدم</button>
+<p id="email">البريد الإلكتروني: (لا شيء)</p>
+<script>
+(function(){
+  let user = undefined;
+  const email = document.getElementById('email');
+  function render(){
+    const value = user && user.profile && user.profile.email ? user.profile.email : '(none)';
+    email.textContent = `Email: ${value}`;
+  }
+  document.getElementById('toggle').addEventListener('click', ()=>{
+    user = user ? undefined : { profile: { email: 'a@example.com' } };
+    render();
+  });
+  render();
+})();
+</script>
+</body></html>

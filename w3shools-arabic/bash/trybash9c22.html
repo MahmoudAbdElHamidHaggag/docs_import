@@ -1,0 +1,1827 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<!-- Mirrored from www.w3schools.com/bash/trybash.php?filename=demo_bash_man_grep by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 12:34:19 GMT -->
+<!-- Added by HTTrack --><head><meta content="text/html;charset=utf-8" http-equiv="content-type"/><!-- /Added by HTTrack -->
+<title>W3Schools Tryit محرر</title>
+<meta content="width=device-width" name="viewport"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script data-cfasync="false" data-no-optimize="1" data-wpmeteor-nooptimize="true" nowprocket="">window.FAST_CMP_OPTIONS={domainUid:"849c868d-5fd6-58f9-8963-b1468ae3b279",countryCode:"NO",jurisdiction:"tcfeuv2",customOpener: true,policyUrl:"https://www.w3schools.com/about/about_privacy.asp",displaySynchronous:!1,publisherName:"W3Schools",publisherLogo:function(r){return r.createElement("img",{src:"https://www.w3schools.com/images/w3schools_logo_500_04AA6D.webp",height:"40"})},bootstrap:{excludedIABVendors:[],excludedGoogleVendors:[]},custom:{vendors:[]},},function(){var o={484:function(r){window.FAST_CMP_T0=Date.now(),window.FAST_CMP_QUEUE={},window.FAST_CMP_QUEUE_ID=0,r.exports={name:"light",handler:function(){var r=Array.prototype.slice.call(arguments);if(!r.length)return Object.values(window.FAST_CMP_QUEUE);"ping"===r[0]?"function"==typeof r[2]&&r[2]({cmpLoaded:!1,cmpStatus:"stub",apiVersion:"2.0",cmpId:parseInt("388",10)}):window.FAST_CMP_QUEUE[window.FAST_CMP_QUEUE_ID++]=r}}}},n={};function e(r){return(e="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(r){return typeof r}:function(r){return r&&"function"==typeof Symbol&&r.constructor===Symbol&&r!==Symbol.prototype?"symbol":typeof r})(r)}var r,a=function r(e){var a=n[e];if(void 0!==a)return a.exports;var t=n[e]={exports:{}};return o[e](t,t.exports,r),t.exports}(484),i="__tcfapiLocator",c=window,t=c;for(;t;){try{if(t.frames[i]){r=t;break}}catch(o){}if(t===c.top)break;t=t.parent}if("custom"!==c.FAST_CMP_HANDLER)for(var s in r?(c.__tcfapi=a.handler,c.FAST_CMP_HANDLER=a.name):(function r(){var e=c.document,a=!!c.frames[i];if(!a)if(e.body){var t=e.createElement("iframe");t.style.cssText="display:none",t.name=i,e.body.appendChild(t)}else setTimeout(r,5);return!a}(),c.__tcfapi=a.handler,c.FAST_CMP_HANDLER=a.name,c.addEventListener("message",function(t){var o="string"==typeof t.data,r={};if(o)try{r=JSON.parse(t.data)}catch(t){}else r=t.data;var n="object"===e(r)?r.__tcfapiCall:null;n&&window.__tcfapi(n.command,n.version,function(r,e){var a={__tcfapiReturn:{returnValue:r,success:e,callId:n.callId}};t&&t.source&&t.source.postMessage&&t.source.postMessage(o?JSON.stringify(a):a,"*")},n.parameter)},!1)),window.FAST_CMP_QUEUE||{})c.__tcfapi.apply(null,window.FAST_CMP_QUEUE[s])}()</script>
+<script async="" charset="UTF-8" data-cfasync="false" data-no-optimize="1" data-wpmeteor-nooptimize="true" nowprocket="" src="https://static.fastcmp.com/fast-cmp-stub.js"></script><script src="../lib/uic6421.js?v=1.0.12"></script>
+<script data-cfasync="false" type="text/javascript">
+var subjectFolder = location.pathname;
+subjectFolder = subjectFolder.replace("../index.html", "");
+if (subjectFolder.startsWith("python/index.html") == true ) {
+  if (subjectFolder.includes("../numpy/index.html") == true ) {
+    subjectFolder = "numpy/index.html"
+  } else if (subjectFolder.includes("../pandas/index.html") == true ) {
+      subjectFolder = "pandas/index.html"
+  } else if (subjectFolder.includes("../scipy/index.html") == true ) {
+      subjectFolder = "scipy/index.html"
+  }
+}
+subjectFolder = subjectFolder.substr(0, subjectFolder.indexOf("../index.html"));
+</script>
+<script src="../lib/uic_prov.v1.5.6.js"></script>
+<script data-cfasync="false" type="text/javascript">
+uic_prov_pre("tryit","",subjectFolder);
+</script>
+<meta content="https://www.w3schools.com/images/w3schools_logo_436_2.png" property="og:image"/>
+<meta content="image/png" property="og:image:type"/>
+<meta content="436" property="og:image:width"/>
+<meta content="228" property="og:image:height"/>
+<meta content="W3Schools محرر باش على الانترنت" property="og:title"/>
+<meta content="W3Schools محرر التعليمات البرمجية على الانترنت يسمح لك لتحرير التعليمات البرمجية وعرض النتيجة في المتصفح الخاص بك" property="og:description"/>
+<link href="../favicon.ico" rel="icon"/>
+<link href="../apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+<link href="../favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="../favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+<link crossorigin="use-credentials" href="../site.webmanifest" rel="manifest"/>
+<link color="#04aa6d" href="../safari-pinned-tab.svg" rel="mask-icon"/>
+<meta content="#00a300" name="msapplication-TileColor"/>
+<meta content="#ffffff" name="theme-color"/>
+<link href="../lib/w3css/w3css.v6.0.5.css" rel="stylesheet"/>
+<link href="../lib/w3schools/main.v1.0.8.css" rel="stylesheet"/>
+<link href="../lib/tryit_langs4358.css?v=1.4.2" rel="stylesheet"/>
+<script src="../lib/tryit_langs62b4.js?v=1.4.3"></script>
+<link href="../lib/codemirror_multi.css" rel="stylesheet"/><script src="../lib/codemirror_multi.js"></script><script src="../lib/codemirror_shell.js"></script><link href="../lib/sparteoc924.css?v=1.0.6" rel="stylesheet"/>
+<!-- Google Tag Manager -->
+<script>
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KTCFC3S');
+</script>
+<!-- End Google Tag Manager -->
+<script data-cfasync="false" type="text/javascript">
+if (window.addEventListener) {              
+    window.addEventListener("resize", browserResize);
+} else if (window.attachEvent) {                 
+    window.attachEvent("onresize", browserResize);
+}
+var xbeforeResize = window.innerWidth;
+
+function browserResize() {
+    var afterResize = window.innerWidth;
+    if ((xbeforeResize < (970) && afterResize >= (970)) || (xbeforeResize >= (970) && afterResize < (970)) ||
+        (xbeforeResize < (728) && afterResize >= (728)) || (xbeforeResize >= (728) && afterResize < (728)) ||
+        (xbeforeResize < (468) && afterResize >= (468)) ||(xbeforeResize >= (468) && afterResize < (468))) {
+        xbeforeResize = afterResize;
+        uic_prov_run();
+    }
+    if (window.screen.availWidth <= 768) {
+      restack(window.innerHeight > window.innerWidth);
+    }
+    fixDragBtn();
+    showFrameSize();    
+    
+}
+var fileID = "";
+</script>
+<style>
+* {
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+}
+body {
+  color:#000000;
+  margin:0px;
+  font-size:100%;
+}
+.trytopnav {
+  height:48px;
+  overflow:hidden;
+  min-width:380px;
+  position:absolute;
+  width:100%;
+  top:99px;
+  background-color:#E7E9EB;
+}
+.topnav-icons {
+  margin-right:8px;
+}
+.trytopnav a,.trytopnav button {
+  color:#999999;
+}
+.w3-bar .w3-bar-item:hover {
+  color:#757575 !important;
+}
+a.w3schoolslink {
+  padding:0 !important;
+  display:inline !important;
+}
+a.w3schoolslink:hover,a.w3schoolslink:active {
+  text-decoration:underline !important;
+  background-color:transparent !important;
+}
+#dragbar{
+  position:absolute;
+  cursor: col-resize;
+  z-index:3;
+  padding:5px;
+}
+#shield {
+  display:none;
+  top:0;
+  left:0;
+  width:100%;
+  position:absolute;
+  height:100%;
+  z-index:4;
+}
+#framesize {
+  font-family: 'Montserrat', 'Source Sans Pro', sans-serif;
+  font-size: 14px;
+}
+#container {
+  background-color:#E7E9EB;
+  width:100%;
+  overflow:auto;
+  position:absolute;
+  top:144px;
+  bottom:0;
+  height:auto;
+}
+#textareacontainer, #iframecontainer {
+  float:left;
+  height:100%;
+  width:50%;
+}
+#textarea, #textarea2, #iframe {
+  height:100%;
+  width:100%;
+  padding-bottom:10px;
+  padding-top:1px;
+}
+#textarea {
+  padding-left:10px;
+  padding-right:5px;  
+}
+#iframe {
+  padding-left:5px;
+  padding-right:10px;  
+  position:relative;
+    
+    color:#ffffff;
+    font-family: consolas,"courier new",monospace;    
+  }
+#textareawrapper {
+  width:100%;
+  height:100%;
+  overflow:auto;
+    background-color: #ffffff;
+  position:relative;
+        box-shadow:0 1px 3px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.24);
+      
+}
+#iframewrapper {
+  width:100%;
+  height:100%;
+  -webkit-overflow-scrolling: touch;
+  background-color: #ffffff;
+      box-shadow:0 1px 3px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.24);
+        color:#ffffff;
+    font-family: consolas,"courier new",monospace;  
+  <? }
+  if ($tryit_type == "PHP") {?>
+    color:#ffffff;
+    font-family: "Times New Roman";
+    font-size: 16px;
+  }
+#textareaCode, #textareaCode2 {
+  background-color: #ffffff;
+  font-family: consolas,Menlo,"courier new",monospace;
+  font-size:15px;
+  height:100%;
+  width:100%;
+  padding:8px;
+  resize: none;
+  border:none;
+  line-height:normal;    
+}
+/*
+  .localhostcontainer {
+    position:absolute;
+    width:auto;
+    right:0;
+    left:0;
+    z-index:2;
+    padding:4px 12px;
+    border-bottom:1px solid #d9d9d9;
+    background-color:#E7E9EB;
+  }
+  .localhostdiv {
+    overflow:hidden;
+    font-family:arial;
+    border:1px solid #d9d9d9;
+    background-color:#fff;
+    font-size:14px;
+    padding-left:10px;
+  }
+*/
+.localhostoutercontainer {
+  position: absolute;
+  width: auto;
+  left:5px;
+  right:10px;
+  background-color: #E7E9EB;
+  height: 30px;
+  z-index: 9;
+}
+.localhostoutercontainer.horizontal {
+  left:10px;
+}
+.localhostcontainer {
+  position:relative;
+  width:auto;
+  right:0;
+  left:0;
+  z-index:2;
+  xpadding:6px 12px;
+  xxborder-bottom:1px solid #d9d9d9;
+  background-color:#F1F1F1;
+  background-color:#38444d;
+  border-top-right-radius:10px;
+  border-top-left-radius:10px;
+  overflow:hidden;
+  padding-top:4px;
+}
+.localhostdiv {
+  overflow:hidden;
+  font-family:arial;
+  color:#000;
+  background-color:#fff;
+  font-size:15px;
+  padding-left:10px;
+  border-radius:20px;
+  width:60%;
+  float:left;
+  font-family: consolas,Menlo,"courier new",monospace;  
+}
+.localhostbuttoncontainer {
+  width:20%;
+  min-width:100px;
+  color:#ffc107;
+  float:left;  
+  font-size:16px;
+  overflow:auto;
+}
+div.localhostbuttoncontainer span{
+  display:inline-block;
+  color:#ffc107;
+  position:relative;
+  padding-bottom:4px;
+  padding-left:2px;  
+}
+
+div.localhostbuttoncontainer span:first-child{
+  color:#dc3545;
+  padding-left:12px;
+
+}
+div.localhostbuttoncontainer span:last-child{
+  color:#04AA6D;
+  padding-left:2px;    
+}
+
+body.darktheme .localhostoutercontainer {
+  background-color: #38444d;
+}
+body.darktheme .localhostcontainer {
+  background-color:rgb(21,32,43)
+}
+
+body.darktheme .localhostdiv {
+  border:1px solid #595959;
+  background-color:#ffffff;
+}
+
+/**/
+
+
+
+
+
+  #filenamecontainer {
+    position:absolute;
+    text-align:center;
+    z-index:4;
+    width:100%;
+  }
+  #filenamecontainer span {
+    opacity:0.9;
+    padding:1px 6px;
+    font-family:Consolas;
+    background-color:#E7E9EB;
+    font-size:16px;
+  }
+  body.darktheme #filenamecontainer span {
+    background-color:#555555;
+    color:#E7E9EB;
+  }
+.CodeMirror.cm-s-default {
+  line-height:normal;
+  padding: 4px;
+    height:100%;
+  width:100%;
+}
+.iframeResult, #iframeSource {
+  background-color: #ffffff;
+      background-color: #000000;
+    color:#ffffff;
+    font-family: consolas,"courier new",monospace!important;      
+        height:100%;
+  width:100%;  
+}
+  iframe.iframeResult {
+    padding:0!important;
+  }
+  div.iframeResult {
+    padding:8px;
+  }
+  .iframeResult * {
+    font-family: consolas,"courier new",monospace!important;  
+  }
+#stackV {background-color:#999999;}
+#stackV:hover {background-color:#BBBBBB !important;}
+#stackV.horizontal {background-color:transparent;}
+#stackV.horizontal:hover {background-color:#BBBBBB !important;}
+#stackH.horizontal {background-color:#999999;}
+#stackH.horizontal:hover {background-color:#999999 !important;}
+#textareacontainer.horizontal,#iframecontainer.horizontal{
+  height:50%;
+  float:none;
+  width:100%;
+}
+
+#textarea.horizontal{
+  height:100%;
+  padding-left:10px;
+  padding-right:10px;
+}
+#iframe.horizontal{
+  height:100%;
+  padding-right:10px;
+  padding-bottom:10px;
+  padding-left:10px;  
+}
+#container.horizontal{
+  min-height:200px;
+  margin-left:0;
+}
+#tryitLeaderboard {
+  overflow:hidden;
+  text-align:center;
+  margin-top:5px;
+  height:90px;
+}
+.w3-dropdown-content {width:350px}
+
+#breadcrumb ul {
+  font-family:'Montserrat', 'Source Sans Pro', sans-serif;
+  list-style: none;
+  display: inline-table;
+  padding-inline-start: 1px;
+  font-size: 12px;
+  margin-block-start: 6px;
+  margin-block-end: 6px;	
+}
+#breadcrumb li {
+  display: inline;
+}
+#breadcrumb a {
+  float: left;
+  background: #E7E9EB;
+  padding: 3px 10px 3px 20px;
+  position: relative;
+  margin: 0 5px 0 0; 
+  text-decoration: none;
+  color: #555;
+}
+#breadcrumb a:after {
+  content: "";  
+  border-top: 12px solid transparent;
+  border-bottom: 12px solid transparent;
+  border-left: 12px solid #E7E9EB;
+  position: absolute; 
+  right: -12px;
+  top: 0;
+  z-index: 1;
+}
+#breadcrumb a:before {
+  content: "";  
+  border-top: 12px solid transparent;
+  border-bottom: 12px solid transparent;
+  border-left: 12px solid #fff;
+  position: absolute; 
+  left: 0; 
+  top: 0;
+}
+#breadcrumb ul li:first-child a:before {
+  display: none; 
+}
+#breadcrumb ul:last-child li{
+  padding-right: 5px;
+}
+#breadcrumb ul li a:hover {
+  background: #04AA6D;
+  color:#fff;
+}
+#breadcrumb ul li a:hover:after {
+  border-left-color: #04AA6D;
+  color:#fff;
+}
+#breadcrumb li:last-child {
+  display: inline-block!important;
+  margin-top: 3px!important;
+}
+#runbtn {
+  background-color:#04AA6D;
+  color:white;
+  font-family: 'Source Sans Pro', sans-serif;
+  font-size:18px;
+  padding:6px 25px;
+  margin-top:3px;
+  border-radius:5px;
+  word-spacing:10px;
+}
+#runbtn:hover {
+  background-color: #059862 !important;
+  color:white!important;
+}
+#getwebsitebtn {
+  background-color:#04AA6D;
+  font-family: 'Source Sans Pro', sans-serif;  
+  color: white;
+  font-size: 18px;
+  padding:6px 15px;
+  margin-top:3px;
+  margin-right: 10px;
+  display: block;
+  float: right;
+  border-radius: 5px;
+}
+#getwebsitebtn:hover {
+  background-color: #059862 !important;
+  color:white!important;
+}
+@media screen and (max-width: 727px) {
+  .trytopnav {top:70px;}
+  #container {top:116px;}
+  #breadcrumb {display:none;}
+  #tryhome  {display:block;}
+}
+@media screen and (max-width: 467px) {
+  .trytopnav {top:60px;}
+  #container {top:106px;}
+  .w3-dropdown-content {width:100%}
+}
+@media only screen and (max-device-width: 768px) {
+  #iframewrapper {overflow: auto;}
+  #container     {min-width:310px;}
+  .stack         {display:none;}
+  #tryhome       {display:block;}
+  .trytopnav     {min-width:310px;}  
+}
+  #runloadercontainer{
+    display:none;
+    position:absolute;
+    background-color:#000;
+    z-index:9;
+  }
+  #runloader{
+    margin:auto;
+    border: 10px solid #333;
+    border-top: 10px solid #04AA6D;
+    border-radius: 50%;
+    max-width: 150px;
+    max-height: 150px;
+    animation: spin 2s linear infinite;
+    position:relative;
+  }
+  @keyframes spin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+  }
+#iframewrapper {
+}
+
+/*
+  .tabs-container {
+  height:100%;
+  overflow:auto;
+  }
+  .tabs {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    background-color:#E7E9EB;
+    
+  }
+  .tab {
+    padding: 5px 10px;
+    background: #ddd;
+    width: fit-content;
+    display: inline-block;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;            
+  
+    }
+  .tab.active {
+    background: #fff;
+  }
+  
+  .tab-pane {
+    display: none;
+  }
+  .tab-pane.active { 
+    display: block;
+  }
+*/
+
+.tabitem, #resttab {
+  position:absolute;
+  z-index:2;
+  font-family: Consolas, 'Source Code Pro', Menlo, Monaco, 'Andale Mono', 'Ubuntu Mono', monospace;
+  padding:4px 15px;  
+  width:70px;
+  cursor:pointer;
+}
+/*  
+#progqcstab {
+  width:120px;
+  left:0;
+}
+#prog2qcstab {
+  width:100px;
+  left:120px;
+}
+#childtemplatetab {
+  width:150px;
+  left:220px;
+}
+*/
+.tabitem {
+  background-color:lightgray;  
+  color:#000;
+  border-top-left-radius:5px;
+  border-top-right-radius:5px;
+  border: 1px solid #E7E9EB;
+  border-bottom:none;
+}
+#resttab {
+  cursor:default;
+  z-index:1;
+  background-color:#E7E9EB;
+  border-bottom: 1px solid #E7E9EB;
+  width:100%;
+  left:0px;
+}
+.tabitem.tabselected{
+  background-color:#ffffff;  
+  border: 1px solid #ffffff;
+}
+.tabitem:hover {
+  background-color:#bfbfbf;;
+}
+.tabitem.tabselected:hover {
+  background-color:#ffffff;;
+}
+
+.darktheme .tabitem {
+  background-color: #4b5b68;
+  color: #ffffff !important;
+  border: 1px solid #444;
+  border-bottom-color:rgb(21,32,43);
+}
+.darktheme .tabitem.tabselected{
+  background-color:rgb(21,32,43);  
+  border: 1px solid rgb(21,32,43);
+}
+.darktheme .tabitem:hover {
+  background-color: #404e59;
+}
+.darktheme .tabitem.tabselected:hover{
+  background-color:rgb(21,32,43);  
+}
+.darktheme #resttab {
+  background-color:#38444d;
+  border-bottom: 1px solid #38444d;  
+}
+
+
+/**/
+
+
+.fa {
+  padding: 10px 10px!important;
+}
+a.topnav-icons, a.topnav-icons.fa-home, a.topnav-icons.fa-menu, button.topnav-icons.fa-adjust {
+    font-size: 28px!important;
+}
+.darktheme #breadcrumb li {
+  color:#fff;
+}
+.darktheme #breadcrumb a {
+  background:#616161;
+  background-color:#38444d;  
+  color: #ddd;
+}	
+.darktheme #breadcrumb a:after {
+  border-left: 12px solid #616161;
+  border-left: 12px solid #38444d; 
+}
+.darktheme #breadcrumb a:before {
+  border-left: 12px solid rgb(40, 44, 52);
+  border-left: 12px solid #1d2a35;  
+}
+.darktheme .currentcrumb {
+  color:#ddd;
+}
+
+body.darktheme {
+  background-color:rgb(40, 44, 52);
+  background-color:#1d2a35;
+}
+body.darktheme #tryitLeaderboard{
+  background-color:rgb(40, 44, 52);
+  background-color:#1d2a35;  
+}
+body.darktheme .trytopnav{
+  background-color:#616161;
+  background-color:#38444d;
+  color:#dddddd;
+}
+body.darktheme #container {
+  background-color:#616161;
+  background-color:#38444d;
+}
+body.darktheme .trytopnav a {
+  color:#dddddd;
+}
+body.darktheme #textareaCode {
+  background-color:rgb(40, 44, 52);
+  color:#fff;
+}
+
+body.darktheme #textareawrapper {
+  background-color:rgb(21,32,43);
+}
+body.darktheme .tabs {
+    background-color:#38444d;
+  }
+body.darktheme .tab {
+    background: rgb(21,32,43);
+    color:#fff;
+    opacity:0.5;
+    }
+body.darktheme .tab.active {
+    background: rgb(21,32,43);
+    color:#fff;    
+    opacity:1;
+  }
+
+body.darktheme ::-webkit-scrollbar {width:12px;height:3px;}
+body.darktheme ::-webkit-scrollbar-track-piece {background-color:#000;}
+body.darktheme ::-webkit-scrollbar-thumb {height:50px;background-color: #616161; background-color:#38444d;}
+body.darktheme ::-webkit-scrollbar-thumb:hover {background-color: #aaaaaa;background-color: #4b5b68}
+
+/*
+#file1filetab, #resttab {
+  position:absolute;
+  z-index:2;
+  font-family:arial;
+  padding:4px 12px;
+}
+#file1filetab {
+  width:auto;
+  left:0;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;            
+}
+#resttab {
+  z-index:1;
+  background-color:#E7E9EB;
+  width:100%;
+  left:0px;
+}
+*/
+/*
+.tabitem {
+  background-color:#eaeaea;
+}
+
+.tabitem.tabselected{ 
+  background-color:#fff;
+.darktheme .tabitem {
+  background-color:#444;
+}
+.darktheme .tabitem.tabselected{
+  background-color:rgb(21,32,43);
+}
+.darktheme #resttab {
+  background-color:#38444d;
+}
+}*/
+.darktheme #file1filetab {
+  border-right:1px solid rgb(21,32,43);
+}
+.resultdiv {
+  display:none;
+}
+.resultheader {
+  display:none;
+  position:absolute;
+  top:-30px;
+  background:#000;
+  color:#ddd;
+  padding:5px 10px;
+  border-top-left-radius:10px;
+  border-top-right-radius:10px; 
+  font-family: Verdana, sans serif;
+}
+</style>
+<!--[if lt IE 8]>
+<style>
+#textareacontainer, #iframecontainer {width:48%;}
+#container {height:500px;}
+#textarea, #iframe {width:90%;height:450px;}
+#textareaCode, #textareaCode2, .iframeResult, .codewindow {height:450px;}
+.stack {display:none;}
+</style>
+<![endif]-->
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head><body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe height="0" src="https://www.googletagmanager.com/ns.html?id=GTM-KTCFC3S" style="display:none;visibility:hidden" width="0"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div id="tryitLeaderboard">
+<!-- TryitLeaderboard -->
+</div>
+<div class="trytopnav">
+<div class="w3-bar" style="overflow:auto">
+<a class="w3-button w3-bar-item topnav-icons fa fa-home ga-tryit" href="../index.html" id="tryhome" style="margin-top:-2px;" target="_blank" title="w3schools.com Home"></a>
+<a class="w3-dropdown-click w3-button w3-bar-item topnav-icons fa fa-menu ga-tryit" href="javascript:void(0);" id="menuButton" onclick="openMenu()" style="margin-top:-2px;" title="Open Menu"></a>
+<a class="w3-button w3-bar-item w3-hide-small topnav-icons fa fa-rotate ga-tryit" href="javascript:void(0);" onclick="restack(currentStack)" style="margin-top:-2px;" title="Change Orientation"></a>
+<a class="w3-button w3-bar-item topnav-icons fa fa-adjust ga-tryit" href="javascript:void(0);" onclick="retheme()" style="margin-top:-2px;" title="Change Theme"></a>
+<button class="w3-button w3-bar-item w3-hover-white w3-hover-text-green ga-tryit" id="runbtn" onclick="submitTryit(1);uic_prov_run();">تشغيل</button>
+<a class="w3-button w3-bar-item w3-hover-white w3-hover-text-green w3-hide-small ga-tryit" href="../spaces/index-2.html" id="getwebsitebtn" target="_blank">الحصول على الخاص بك<span class="w3-hide-medium"> الخاصة بك</span> الموقع الشبكي</a>
+<!--<span class="w3-right w3-hide-small xxw3-hide-medium" style="padding:8px 8px 8px 8px;display:block"></span>-->
+<span class="w3-right w3-hide-small" style="padding:8px 16px 8px 0;display:block;float:right;font-size:16px;margin-top:4px"><span id="framesize"></span></span>
+</div>
+</div>
+<div id="shield"></div>
+<a href="javascript:void(0)" id="dragbar"></a>
+<div id="container">
+<div class="w3-dropdown-content w3-bar-block w3-border" id="navbarDropMenu" style="z-index:5">
+<!--<span onclick="openMenu()" class="w3-button w3-display-topright w3-transparent ws-hover-black" title="Close Menu" style="font-weight:bold;padding-top:10px;padding-bottom:11px;">&times;</span>-->
+<div class="w3-bar-block">
+<a class="w3-bar-item w3-button ga-tryit" href="javascript:void(0);" onclick="openMenu();submitTryit(1);uic_prov_run();" title="Run Code"><span style="display:inline-block;font-size:26px;margin-left:15px;margin-right:22px">❯</span><span style="position:relative;top:-4px;left:2px;">رمز التشغيل <span style="float:right;font-size:10px;color:#333;margin-top:18px;">CtrlالبديلR</span></span></a>
+<a class="w3-bar-item w3-button ga-tryit" href="javascript:void(0);" onclick="openMenu();restack(currentStack)" title="Change Orientaton"><i class="fa fa-rotate" style="font-size:26px;margin-left:-4px;margin-right:8px"></i><span style="position:relative;top:-4px;left:2px;">تغيير التوجه  <span style="float:right;font-size:10px;color:#333;margin-top:18px;">CtrlالبديلO</span></span></a>
+<a class="w3-bar-item w3-button ga-tryit" href="javascript:void(0);" onclick="openMenu();retheme()" title="Change Theme"><i class="fa fa-adjust" style="font-size:26px;margin-right:8px"></i><span style="position:relative;top:-4px;left:2px;">غيّر السمة  <span style="float:right;font-size:10px;color:#333;margin-top:18px;">CtrlالبديلD</span></span></a>
+<a aria-expanded="false" aria-haspopup="true" class="w3-bar-item w3-button ga-tryit" href="javascript:void(0);" id="langMenuItem" onclick="w3TryitLangOpen();" style="display:none" title="Change Language"><span id="langMenuItemIcon"></span><span id="langMenuItemLabel">تغيير اللغة</span></a>
+<a class="w3-bar-item w3-button ga-tryit" href="https://spaces.w3schools.com/" style="height: 62px;padding-top: 18px;" target="_blank" title="Go to Spaces"><img loading="lazy" src="../images/spaces-icon-tryit.svg" style="margin-left:9px;margin-right:15px;margin-bottom: 8px;"/><span style="position:relative;top:-4px;left:2px;">الذهاب إلى الفضاء <span style="float:right;font-size:10px;color:#333;margin-top:8px;">Ctrl  Alt  P</span></span></a>
+</div>
+<footer class="w3-container w3-small ws-grey">
+<p><a class="w3-hover-none ws-hover-text-green ga-tryit" href="../about/about_privacy.html" onclick="openMenu();" style="display:inline;padding:0;" target="_blank">سياسة الخصوصية</a> و <a class="w3-hover-none ws-hover-text-green ga-tryit" href="../about/about_copyright.html" onclick="openMenu();" style="display:inline;padding:0;" target="_blank">حقوق الطبع والنشر 1999-2026</a></p>
+</footer>
+</div>
+<div class="w3-overlay w3-transparent" id="menuOverlay" style="cursor:pointer;z-index:4"></div>
+<div id="textareacontainer">
+<div id="textarea">
+<div id="textareawrapper">
+<textarea autocomplete="off" id="textareaCode" spellcheck="false" wrap="logical">رجل grep</textarea>
+<form autocomplete="off" id="codeForm" style="margin:0px;display:none;">
+<input id="code" name="code" type="hidden"/>
+</form>
+</div>
+</div>
+</div>
+<div id="iframecontainer">
+<div id="iframe">
+<div id="runloadercontainer"><div id="runloader"></div></div>
+<div id="iframewrapper">
+<div class="iframeResult" id="resultdiv_0" style="position:relative;white-space:nowrap;overflow:auto;"><div>GREP (1) أوامر المستخدم GREP (1)<br/>
+<br/>
+الاسم<br/>
+       grep ، egrep ، fgrep ، rgrep - خطوط الطباعة التي تتطابق مع الأنماط<br/>
+<br/>
+الملخصات:<br/>
+       grep [الخيار ...] أنماط [ملف ...]<br/>
+       grep [الخيار ...] -e أنماط ... [ملف ...]<br/>
+       grep [الخيار ...] -f نمط _ ملف ... [ملف ...]<br/>
+<br/>
+وصف: وصف:<br/>
+       يبحث grep عن الأنماط في كل ملف. الأنماط هي واحد أو أكثر<br/>
+       أنماط مفصولة بأحرف newline ، وطباعة grep لكل سطر<br/>
+       التي تتطابق مع نمط. عادة ينبغي أن نقلت أنماط عندما grep<br/>
+       يستخدم في أمر قذيفة.<br/>
+<br/>
+       ملف من "-" لتقف على المدخلات القياسية. إذا لم يتم إعطاء أي ملف ،<br/>
+       عمليات البحث المتكررة تفحص دليل العمل ، وغير المتكررة<br/>
+       عمليات البحث قراءة المدخلات القياسية.<br/>
+<br/>
+       Debian يشمل أيضا برامج البديل egrep ، fgrep و rgrep.<br/>
+       هذه البرامج هي نفسها مثل grep -E ، grep -F ، و grep -r ،<br/>
+       على التوالي. يتم إهمال هذه المتغيرات المنبع ، ولكن Debian<br/>
+       يوفر التوافق إلى الوراء. لأسباب قابلية ، هو<br/>
+       يوصى بتجنب البرامج المختلفة ، واستخدام grep مع<br/>
+       الخيار ذات الصلة بدلا من ذلك.<br/>
+<br/>
+الخيارات المتاحة<br/>
+   معلومات عامة عن البرنامج<br/>
+       --help إخراج رسالة الاستخدام والخروج.<br/>
+<br/>
+       -V، -الإصدار<br/>
+              إخراج رقم الإصدار من grep والخروج.<br/>
+<br/>
+   نمط بناء الجملة<br/>
+       -E، - - extended-regexp<br/>
+              تفسير الأنماط كتعبيرات منتظمة ممتدة (EREs ، انظر<br/>
+              أدناه).<br/>
+<br/>
+       -F, --fixed-strings (أوتار ثابتة)<br/>
+              تفسير الأنماط على أنها سلاسل ثابتة ، وليس تعبيرات منتظمة.<br/>
+<br/>
+       -G، --basic-regexp<br/>
+              تفسير الأنماط كتعبيرات عادية أساسية (BREs ، انظر<br/>
+              أدناه). هذا هو الافتراضي.<br/>
+<br/>
+       -P، --perl-regexp<br/>
+              تفسير الأنماط كتعبيرات عادية متوافقة مع بيرل<br/>
+              (PCREs). هذا الخيار تجريبي عند دمجه مع -z<br/>
+              (--عدم وجود بيانات) الخيار، وgrep -P قد يحذر من عدم تنفيذها<br/>
+              الميزات.<br/>
+<br/>
+   التحكم المطابقة<br/>
+       -e أنماط, --regexpنماذج<br/>
+              استخدم الأنماط كنماذج. إذا تم استخدام هذا الخيار متعددة<br/>
+              مرات أو يتم دمجها مع الخيار -f (- ملف) ، ابحث عن الكل<br/>
+              أنماط معينة. يمكن استخدام هذا الخيار لحماية نمط<br/>
+              تبدأ بـ "-".<br/>
+<br/>
+       -f ملف ، --ملفملف<br/>
+              الحصول على أنماط من ملف ، واحد لكل سطر. إذا تم استخدام هذا الخيار<br/>
+              مرات متعددة أو يتم دمجها مع خيار -e (---regexp) ،<br/>
+              ابحث عن كل الأنماط المعطاة. الملف الفارغ يحتوي على صفر<br/>
+              أنماط ، وبالتالي لا يطابق شيئا. إذا كان الملف - ، اقرأ<br/>
+              أنماط من المدخلات القياسية.<br/>
+<br/>
+       - ط، --تجاهل القضية<br/>
+              تجاهل فروق الحالة في الأنماط وإدخال البيانات ، بحيث<br/>
+              الشخصيات التي تختلف فقط في حالة تطابق بعضها البعض.<br/>
+<br/>
+       --لا-تجاهل-حالة<br/>
+              لا تتجاهل فروق الحالات في الأنماط وإدخال البيانات.<br/>
+              هذا هو الافتراضي. هذا الخيار مفيد للمرور إلى shell<br/>
+              البرامج النصية التي تستخدم بالفعل -i، لإلغاء آثاره لأن<br/>
+              هناك خياران يتجاوزان بعضهما البعض.<br/>
+<br/>
+       -v, --عكس المباراة<br/>
+              عكس معنى المطابقة ، لتحديد خطوط غير مطابقة.<br/>
+<br/>
+       -w, --كلمة-regexp<br/>
+              حدد فقط تلك الخطوط التي تحتوي على مباريات تشكل كاملة<br/>
+              الكلمات. الاختبار هو أن السلسلة الفرعية المطابقة يجب أن تكون إما<br/>
+              في بداية السطر، أو يسبقه كلمة غير<br/>
+              الطابع التأسيسي. وبالمثل ، يجب أن يكون إما في النهاية<br/>
+              الخط أو يتبعه حرف مكون غير كلمة.<br/>
+              الأحرف المكونة للكلمات هي الحروف والأرقام و<br/>
+              التأكيد. ليس لهذا الخيار أي تأثير إذا تم تحديد -x أيضًا.<br/>
+<br/>
+       -x، --line-regexp<br/>
+              حدد فقط تلك المباريات التي تتطابق بالضبط مع السطر بأكمله.<br/>
+              بالنسبة لنمط تعبير عادي ، يكون هذا مثل الأقواس<br/>
+              النمط ثم تحيط به مع  و $.<br/>
+<br/>
+   التحكم العام في الإخراج<br/>
+       -c, -count<br/>
+              قمع الانتاج العادي؛ بدلا من ذلك طباعة عدد من خطوط مطابقة<br/>
+              لكل ملف الإدخال. مع -v ، - خيار عكس المباراة (انظر<br/>
+              أعلاه) ، عد خطوط غير مطابقة.<br/>
+<br/>
+       --color[WHEN], --color[WHEN]<br/>
+              تحيط السلاسل المتطابقة (غير الفارغة) ، خطوط مطابقة ،<br/>
+              خطوط السياق وأسماء الملفات وأرقام الأسطر وتعويضات البايت و<br/>
+              فواصل (لالحقول ومجموعات خطوط السياق) مع الهروب<br/>
+              تسلسل لعرضها في اللون على المحطة الطرفية. الألوان<br/>
+              يتم تعريفها من قبل متغير البيئة GREP_COLORS. متى<br/>
+              أبدا، دائما، أو السيارات.<br/>
+<br/>
+       -L، --ملفات بدون تطابق<br/>
+              قمع الإخراج العادي ؛ بدلاً من ذلك طباعة اسم كل إدخال<br/>
+              الملف الذي لا يوجد إخراج عادة قد طبعت.<br/>
+<br/>
+       -l, --files-with-مباريات<br/>
+              قمع الإخراج العادي ؛ بدلاً من ذلك طباعة اسم كل إدخال<br/>
+              الملف الذي عادة ما يتم طباعة الإخراج منه.<br/>
+              مسح كل ملف الإدخال يتوقف عند المباراة الأولى.<br/>
+<br/>
+       -m عدد, --max-countNUM<br/>
+              توقف عن قراءة ملف بعد خطوط مطابقة NUM. إذا كان NUM صفرًا ،<br/>
+              توقف grep على الفور دون قراءة المدخلات. عدد من -1 هو<br/>
+              تعامل كما لا نهاية وgrep لا يتوقف ؛ هذا هو الافتراضي.<br/>
+              إذا كان الإدخال هو الإدخال القياسي من ملف عادي ، و NUM<br/>
+              خطوط مطابقة هي الإخراج ، grep يضمن أن المدخلات القياسية<br/>
+              يتم وضع فقط بعد خط مطابقة الماضي قبل<br/>
+              الخروج، بغض النظر عن وجود خطوط السياق زائدة.<br/>
+              هذا يتيح عملية استدعاء لاستئناف البحث. عندما grep<br/>
+              يتوقف بعد خطوط مطابقة NUM ، فإنه يخرج أي سياق زائدة<br/>
+              خطوط. عندما يتم استخدام خيار -c أو -count أيضًا ، يقوم grep بذلك<br/>
+              لا ينتج عددًا أكبر من NUM. عندما -v أو<br/>
+              --invert-match الخيار يستخدم أيضا ، توقف grep بعد الإخراج<br/>
+              خطوط NUM غير مطابقة.<br/>
+<br/>
+       -o, --فقط مطابقة<br/>
+              اطبع فقط الأجزاء المتطابقة (غير الفارغة) من خط المطابقة ،<br/>
+              مع كل جزء من هذا القبيل على خط إنتاج منفصل.<br/>
+<br/>
+       -q، --هادئ، --صامت<br/>
+              هادئة. لا تكتب أي شيء إلى الإخراج القياسي. خروج<br/>
+              على الفور مع حالة الصفر إذا تم العثور على أي مباراة، حتى لو كان<br/>
+              تم الكشف عن خطأ. انظر أيضا خيار -s أو -no-messages.<br/>
+<br/>
+       -s, --no-رسائل<br/>
+              قمع رسائل الخطأ حول الملفات غير موجودة أو غير قابلة للقراءة.<br/>
+<br/>
+   خط الانتاج التحكم البادئة<br/>
+       -b, --byte-offset أوفست<br/>
+              اطبع إزاحة البايت المستندة إلى 0 داخل ملف الإدخال قبل كل<br/>
+              خط الانتاج. إذا تم تحديد -o (---مطابقة فقط) ، فاطبع<br/>
+              إزاحة الجزء المطابق نفسه.<br/>
+<br/>
+       -H, --with-filename<br/>
+              اطبع اسم الملف لكل تطابق. هذا هو الافتراضي عندما<br/>
+              هناك أكثر من ملف للبحث. هذا امتداد جنو.<br/>
+<br/>
+       -h, --no-filename<br/>
+              قمع بادئة أسماء الملفات على الإخراج. هذا هو<br/>
+              افتراضي عندما يكون هناك ملف واحد فقط (أو إدخال قياسي فقط) إلى<br/>
+              البحث.<br/>
+<br/>
+       --labelلابيل<br/>
+              عرض المدخلات القادمة فعلا من المدخلات القياسية كمدخلات<br/>
+              القادمة من ملف لابيل. هذا يمكن أن يكون مفيدا للأوامر التي<br/>
+              تحويل محتويات ملف قبل البحث، على سبيل المثال، gzip -cd<br/>
+              foo.gz  grep --labelfoo -H 'بعض الأنماط'. انظر أيضا -H<br/>
+              الخيار.<br/>
+<br/>
+       -n, --line-number عدد الخط<br/>
+              بادئة كل سطر من الإخراج مع رقم سطر واحد في الداخل<br/>
+              ملف الإدخال الخاص به.<br/>
+<br/>
+       -T, --أولي-tab<br/>
+              تأكد من أن الحرف الأول من محتوى السطر الفعلي يكمن<br/>
+              على توقف علامة التبويب ، بحيث تبدو محاذاة علامات التبويب طبيعية. هذا<br/>
+              مفيد مع الخيارات التي تسبق إنتاجها إلى الفعلي.<br/>
+              المحتوى: -H،-n، و-b. من أجل تحسين الاحتمال<br/>
+              تبدأ جميع الخطوط من ملف واحد في نفس العمود ،<br/>
+              وهذا يؤدي أيضا إلى رقم الخط وتعويض البايت (إن وجدت) ل<br/>
+              يتم طباعتها في الحد الأدنى لحجم عرض الحقل.<br/>
+<br/>
+       -Z، --لا شيء<br/>
+              إخراج صفر بايت (حرف ASCII NUL) بدلاً من<br/>
+              الحرف الذي يتبع عادة اسم ملف. على سبيل المثال ، grep<br/>
+              -lZ مخرجات صفر بايت بعد كل اسم الملف بدلا من<br/>
+              newline المعتاد. هذا الخيار يجعل الإخراج لا لبس فيه ، حتى<br/>
+              في وجود أسماء الملفات التي تحتوي على أحرف غير عادية مثل<br/>
+              خطوط جديدة. يمكن استخدام هذا الخيار مع أوامر مثل البحث<br/>
+              -print0 ، perl -0 ، فرز -z ، و xargs -0 لمعالجة تعسفية<br/>
+              أسماء الملفات ، حتى تلك التي تحتوي على أحرف جديدة.<br/>
+<br/>
+   التحكم في خط السياق<br/>
+       -NUM, --بعد-السياقNUM<br/>
+              طباعة خطوط NUM من السياق زائدة بعد خطوط مطابقة.<br/>
+              وضع خط يحتوي على فاصل مجموعة (---) بين<br/>
+              مجموعات متجاورة من المباريات. مع -o أو - فقط مطابقة<br/>
+              الخيار ، هذا ليس له أي تأثير ويتم إعطاء تحذير.<br/>
+<br/>
+       -B NUM, --قبل السياقNUM<br/>
+              طباعة خطوط NUM من السياق الرئيسي قبل مطابقة الخطوط.<br/>
+              وضع خط يحتوي على فاصل مجموعة (---) بين<br/>
+              مجموعات متجاورة من المباريات. مع -o أو - فقط مطابقة<br/>
+              الخيار ، هذا ليس له أي تأثير ويتم إعطاء تحذير.<br/>
+<br/>
+       -C NUM، -NUM، --السياقNUM<br/>
+              اطبع خطوط NUM لسياق الإخراج. ضع خطًا يحتوي على<br/>
+              فاصل مجموعة (---) بين مجموعات متجاورة من المباريات. مع<br/>
+              خيار المطابقة -o أو - فقط ، هذا ليس له أي تأثير و<br/>
+              يتم إعطاء تحذير.<br/>
+<br/>
+       --group-separatorSEP --مجموعة فاصلة<br/>
+              عندما تكون -A أو -B أو -C قيد الاستخدام ، اطبع SEP بدلاً من - بين<br/>
+              مجموعات من الخطوط.<br/>
+<br/>
+       --لا-مجموعة-فاصل<br/>
+              عندما تكون -A أو -B أو -C قيد الاستخدام ، لا تقم بطباعة فاصل بين<br/>
+              مجموعات من الخطوط.<br/>
+<br/>
+   اختيار الملف والدليل<br/>
+       -a, --نص<br/>
+              معالجة ملف ثنائي كما لو كان نصًا ؛ هذا يعادل<br/>
+              خيار --binary-filestext.<br/>
+<br/>
+       --binary-filesنوع<br/>
+              إذا كانت بيانات الملف أو بياناته الوصفية تشير إلى أن الملف يحتوي على<br/>
+              البيانات الثنائية ، افترض أن الملف من النوع TYPE. غير النص<br/>
+              البايتات تشير إلى البيانات الثنائية ؛ هذه إما بايتات الإخراج التي<br/>
+              يتم ترميزها بشكل غير صحيح للغة الحالية ، أو إدخال null<br/>
+              البايتات عندما لا يتم إعطاء الخيار -z.<br/>
+<br/>
+              افتراضيا، TYPE هو ثنائي، وgrep يقمع الإخراج بعد<br/>
+              يتم اكتشاف البيانات الثنائية مدخلات فارغة، وقمع الإخراج<br/>
+              خطوط تحتوي على بيانات مشفرة بشكل غير صحيح. عندما يكون بعض الإخراج<br/>
+              قمعها ، grep يتبع أي إخراج مع رسالة إلى المعيار<br/>
+              خطأ في قول أن ملف ثنائي يطابق.<br/>
+<br/>
+              إذا كان النوع بدون تطابق ، عندما يكتشف grep null input binary<br/>
+              البيانات يفترض أن بقية الملف لا تتطابق; هذا<br/>
+              وهو ما يعادل الخيار -I.<br/>
+<br/>
+              إذا كان النوع نصًا ، يعالج grep ملفًا ثنائيًا كما لو كان<br/>
+              النص؛ وهذا هو ما يعادل الخيار -a.<br/>
+<br/>
+              عندما يكون النوع ثنائيًا ، قد يعامل grep البايتات غير النصية كخط<br/>
+              الإنهاء حتى بدون خيار -z. هذا يعني اختيار<br/>
+              يمكن أن يؤثر النص الثنائي مقابل النص على ما إذا كان النمط يطابق ملفًا.<br/>
+              على سبيل المثال ، عندما يكون النوع ثنائيًا ، قد يتطابق النمط q $ مع q<br/>
+              يتبعه مباشرة بايت فارغ ، على الرغم من أن هذا ليس<br/>
+              مطابقة عندما يكون النوع نص. على العكس من ذلك ، عندما يكون النوع ثنائي<br/>
+              قد لا يتطابق النمط . (الفترة) مع بايت فارغ.<br/>
+<br/>
+              تحذير: قد ينتج الخيار -a قمامة ثنائية ، والتي يمكن<br/>
+              لها آثار جانبية سيئة إذا كان الإخراج هو محطة وإذا كان<br/>
+              سائق المحطة الطرفية يفسر بعض منه كأوامر. من ناحية أخرى<br/>
+              اليد ، عند قراءة الملفات التي ترميز النص غير معروف ، فإنه<br/>
+              يمكن أن تكون مفيدة للاستخدام -a أو لتعيين LC_ALL  'C' في<br/>
+              البيئة ، من أجل العثور على المزيد من المباريات حتى لو كانت المباريات<br/>
+              غير آمنة للعرض المباشر.<br/>
+<br/>
+       -D العمل ، --الأجهزةالحركة<br/>
+              إذا كان ملف الإدخال جهازًا أو FIFO أو مقبسًا ، فاستخدم الإجراء لـ<br/>
+              معالجتها. افتراضيا ، يتم قراءة الإجراء ، مما يعني أن<br/>
+              تتم قراءة الأجهزة تماما كما لو كانت الملفات العادية. إذا عمل<br/>
+              هو تخطي، يتم تخطي الأجهزة بصمت.<br/>
+<br/>
+       -d العمل ، - الدلائل  التمثيل<br/>
+              إذا كان ملف الإدخال هو دليل ، استخدم ACTION لمعالجته. بواسطة<br/>
+              يتم قراءة الإجراء ، أي قراءة الدلائل كما لو كانت<br/>
+              كانت ملفات عادية. إذا كان ACTION هو تخطي ، تخطي بصمت<br/>
+              الدلائل. إذا تكرر الإجراء ، فاقرأ جميع الملفات تحت كل ملف<br/>
+              الدليل ، بشكل متكرر ، باتباع الروابط الرمزية فقط إذا كانت<br/>
+              موجود على سطر الأوامر. هذا يعادل خيار -r.<br/>
+<br/>
+       --باستثناءGLOB<br/>
+              تخطي أي ملف سطر الأوامر مع لاحقة الاسم الذي يطابق<br/>
+              نمط GLOB ، باستخدام مطابقة البدل ؛ لاحقة الاسم إما<br/>
+              الاسم كله ، أو جزء لاحق يبدأ مع عدم القطع<br/>
+              الحرف مباشرة بعد القطع (/) في الاسم. عندما<br/>
+              البحث بشكل متكرر ، تخطي أي ملف فرعي يتطابق اسمه الأساسي<br/>
+              GLOB. الاسم الأساسي هو الجزء بعد آخر مائل. نمط<br/>
+              يمكن استخدام * ،  ، و [...] كبطاقات wildcards ، و  لاقتباس بطاقة wildcard<br/>
+              أو حرف backslash حرفيًا.<br/>
+<br/>
+       --exclud-fromملف<br/>
+              تخطي الملفات التي يتطابق اسمها الأساسي مع أي من رموز اسم الملف<br/>
+              قراءة من ملف (باستخدام مطابقة البدل كما هو موضح أدناه<br/>
+              --استبعاد).<br/>
+<br/>
+       --باستثناء-ديرغلوب<br/>
+              تخطي أي دليل سطر الأوامر مع لاحقة اسم يطابق<br/>
+              نمط GLOB. عند البحث بشكل متكرر ، تخطي أي<br/>
+              دليل فرعي يطابق اسمه الأساسي GLOB. تجاهل أي زائدة<br/>
+              مائلات زائدة في GLOB.<br/>
+<br/>
+       -I معالجة ملف ثنائي كما لو أنه لا يحتوي على بيانات مطابقة.<br/>
+              وهذا يعادل خيار --ملفات ثنائيةبدون تطابق.<br/>
+<br/>
+       --includeغلوب<br/>
+              ابحث فقط في الملفات التي يتطابق اسمها الأساسي مع GLOB (باستخدام البطاقة البرية)<br/>
+              مطابقة كما هو موضح تحت --استبعاد). إذا كانت متناقضة<br/>
+              --include و --exclude يتم إعطاء خيارات، ومطابقة الماضي واحد<br/>
+              يفوز. إذا لم يكن هناك --include أو --exclude خيارات المباراة ، ملف هو<br/>
+              بما في ذلك ما لم يكن الخيار الأول من هذا القبيل هو - تشمل.<br/>
+<br/>
+       -r، -مكرر<br/>
+              قراءة جميع الملفات تحت كل دليل ، بشكل متكرر ، بعد<br/>
+              الروابط الرمزية فقط إذا كانت على سطر الأوامر. لاحظ أن<br/>
+              إذا لم يتم إعطاء أي ملف التشغيل، grep يبحث في العمل<br/>
+              الدليل. هذا يعادل خيار -d recurse.<br/>
+<br/>
+       -R، - -dereference-recursive.<br/>
+              قراءة جميع الملفات تحت كل دليل، بشكل متكرر. اتبع جميع<br/>
+              الروابط الرمزية، على عكس -R.<br/>
+<br/>
+   خيارات أخرى<br/>
+       --خط العازلة<br/>
+              استخدام خط التخزين المؤقت على الإخراج. هذا يمكن أن يسبب الأداء<br/>
+              عقوبة.<br/>
+<br/>
+       -U، -ثنائي<br/>
+              تعامل مع الملف (الملفات) على أنه ثنائي. افتراضيًا ، تحت MS-DOS و MS-<br/>
+              ويندوز ، تخمينات grep ما إذا كان الملف هو نص أو ثنائي كما<br/>
+              وصف لخيار الملفات الثنائية. إذا قرر grep<br/>
+              ملف نصي ، فإنه يجرد أحرف CR من<br/>
+              محتويات الملف الأصلي (لجعل التعبيرات العادية مع  و $<br/>
+              العمل بشكل صحيح). تحديد -U يلغي هذا التخمين ،<br/>
+              مما تسبب في قراءة جميع الملفات وتمريرها إلى المطابقة<br/>
+              آلية حرفيا؛ إذا كان الملف ملف نصي مع أزواج CR / LF<br/>
+              في نهاية كل سطر ، سيؤدي ذلك إلى بعض الحالات العادية.<br/>
+              فشل التعبيرات. هذا الخيار ليس له أي تأثير على المنصات<br/>
+              بخلاف MS-DOS و MS-Windows.<br/>
+<br/>
+       -z, --null-البيانات<br/>
+              تعامل مع بيانات المدخلات والمخرجات كتسلسل للخطوط ، كل منها<br/>
+              تم إنهاؤها بواسطة صفر بايت (حرف ASCII NUL) بدلاً من<br/>
+              newline. مثل خيار -Z أو --null ، يمكن استخدام هذا الخيار<br/>
+              باستخدام أوامر مثل sart -z لمعالجة أسماء الملفات التعسفية.<br/>
+<br/>
+التعبيرات الاعتيادية<br/>
+       التعبير العادي هو نمط يصف مجموعة من السلاسل.<br/>
+       التعبيرات العادية مبنية بالقياس على الحساب<br/>
+       التعبيرات، وذلك باستخدام مختلف المشغلين للجمع بين التعبيرات الصغيرة.<br/>
+<br/>
+       يفهم grep ثلاثة إصدارات مختلفة من بناء الجملة التعبير العادي:<br/>
+       "أساسي" (BRE) و"موسع" (ERE) و"perl" (PCRE). في GNU grep، أساسي<br/>
+       التعبيرات العادية الموسعة هي مجرد رموز مختلفة لل<br/>
+       نفس وظيفة مطابقة الأنماط. في تطبيقات أخرى ، الأساسية<br/>
+       التعبيرات العادية عادة ما تكون أقل قوة من الموسعة ، على الرغم من<br/>
+       في بعض الأحيان هو العكس. الوصف التالي<br/>
+       تنطبق على التعبيرات العادية الموسعة ؛ الاختلافات عن العادية الأساسية<br/>
+       يتم تلخيص التعبيرات بعد ذلك. Perl-compatible منتظم<br/>
+       التعبيرات لها وظائف مختلفة ، ويتم توثيقها في<br/>
+       pcre2syntax(3) و pcre2pattern(3) ، ولكن يعمل فقط إذا كان دعم PCRE هو<br/>
+       مكّن.<br/>
+<br/>
+       اللبنات الأساسية هي التعبيرات العادية التي تتطابق<br/>
+       حرف واحد. معظم الأحرف ، بما في ذلك جميع الحروف والأرقام ،<br/>
+       هي تعبيرات منتظمة تتطابق مع نفسها. أي حرف ميتا مع<br/>
+       ويمكن اقتباس معنى خاص من قبل أن تسبقه مع backslash.<br/>
+<br/>
+       الفترة . يطابق أي حرف واحد. غير محدد ما إذا كان<br/>
+       يطابق خطأ ترميز.<br/>
+<br/>
+   فئات الشخصيات والتعبيرات بين قوسين<br/>
+       التعبير بين قوسين عبارة عن قائمة من الأحرف المرفقة بـ [ و ]. إنه<br/>
+       يطابق أي حرف واحد في تلك القائمة. إذا كان الحرف الأول من<br/>
+       القائمة هي caret  ثم يطابق أي حرف غير موجود في القائمة ؛<br/>
+       غير محدد ما إذا كان يطابق خطأ ترميز. على سبيل المثال ،<br/>
+       التعبير العادي [0123456789] يطابق أي رقم واحد.<br/>
+<br/>
+       ضمن تعبير قوس ، يتكون تعبير النطاق من اثنين<br/>
+       الأحرف مفصولة بواصلة. يتطابق مع أي حرف واحد<br/>
+       أنواع بين حرفين، بما في ذلك، وذلك باستخدام لغة<br/>
+       تجميع التسلسل ومجموعة الأحرف. على سبيل المثال ، في الافتراضي C<br/>
+       [أ-د] يعادل [abcd]. العديد من اللغات فرز الأحرف في<br/>
+       ترتيب القاموس ، وفي هذه اللغات [a-d] عادة لا<br/>
+       [b]ويمكن أن يكون مساوياً ل[aBbCcDd]، على سبيل المثال.<br/>
+       للحصول على التفسير التقليدي لتعبيرات القوس ، أنت<br/>
+       يمكن استخدام لغة C عن طريق تعيين متغير بيئة LC_ALL إلى<br/>
+       القيمة C.<br/>
+<br/>
+       وأخيرًا ، يتم تعريف فئات معينة من الأحرف المحددة مسبقًا داخل<br/>
+       تعبيرات قوس ، على النحو التالي. أسمائهم هي تفسيرية الذاتي ، و<br/>
+       هم [:alnum:], [:alpha:], [:blank:], [:cntrl:], [:digit:],<br/>
+       [:graph:], [:lower:], [:print:], [:punct:], [:space:], [:upper:], و<br/>
+       [:xdigit:]. على سبيل المثال، [[:alnum:]] يعني فئة الأحرف من<br/>
+       الأرقام والحروف في اللغة الحالية. في لغة C و ASCII<br/>
+       ترميز مجموعة الأحرف ، وهذا هو نفس [0-9-A-Za-z]. (لاحظ أن<br/>
+       الأقواس في هذه الأسماء فئة هي جزء من الأسماء الرمزية، و<br/>
+       يجب أن تدرج بالإضافة إلى الأقواس التي تحدد قوس<br/>
+       التعبير.) معظم الأحرف الفوقية تفقد معناها الخاص في الداخل<br/>
+       تعبيرات قوس. لتضمين حرفي ] ضعه أولاً في<br/>
+       قائمة. وبالمثل ، لتشمل حرفي  وضعه في أي مكان ولكن أولا.<br/>
+       وأخيرا، لتشمل حرفي - وضعه الماضي.<br/>
+<br/>
+   الإرساء<br/>
+       و caret  وعلامة الدولار $ هي الأحرف الفوقية التي على التوالي<br/>
+       تطابق السلسلة الفارغة في بداية ونهاية السطر.<br/>
+<br/>
+   شخصية Backslash والتعبيرات الخاصة<br/>
+       الرموز  و  على التوالي تطابق السلسلة الفارغة في<br/>
+       بداية ونهاية الكلمة. الرمز b يطابق السلسلة الفارغة في<br/>
+       حافة الكلمة ، و  B يطابق السلسلة الفارغة بشرط ألا تكون<br/>
+       على حافة كلمة. الرمز w هو مرادف لـ [_] [:alnum:]] و<br/>
+       [] [] [] [] []<br/>
+<br/>
+   التكرار:<br/>
+       يمكن أن يتبع التعبير المنتظم تكرار واحد من عدة تكرارات.<br/>
+       المشغلون:<br/>
+       ? البند السابق هو اختياري ومطابق في معظم مرة واحدة.<br/>
+       * سيتم مطابقة البند السابق صفر أو أكثر مرات.<br/>
+       ستتم مطابقة العنصر السابق مرة واحدة أو أكثر.<br/>
+       n يتم مطابقة العنصر السابق بالضبط n مرات.<br/>
+       n, العنصر السابق مطابق لـ n أو أكثر.<br/>
+       يتم مطابقة العنصر السابق في معظم الأوقات m. هذا هو غنو<br/>
+              تمديد.<br/>
+       n,m تتم مطابقة العنصر السابق على الأقل n مرات ، ولكن ليس أكثر<br/>
+              أكثر من m مرات.<br/>
+<br/>
+   الفرز<br/>
+       يمكن أن تكون متسلسلة تعبيرين العادية؛ العادية الناتجة<br/>
+       التعبير يطابق أي سلسلة تشكلت عن طريق تسلسل اثنين من سلاسل فرعية<br/>
+       وهذا يتطابق مع التعبيرات المتسلسلة.<br/>
+<br/>
+   التناوب<br/>
+       قد يتم ضم تعبيرين منتظمين بواسطة مشغل infix  ؛ ال<br/>
+       التعبير العادي الناتج يطابق أي سلسلة مطابقة إما<br/>
+       تعبير بديل.<br/>
+<br/>
+   الأسبقية<br/>
+       فالتكرار له الأسبقية على التسلسل، الذي يأخذ بدوره<br/>
+       قد تكون محاطة تعبير كامل في<br/>
+       الأقواس لتجاوز قواعد الأسبقية هذه وتشكيل<br/>
+       التعبير الفرعي.<br/>
+<br/>
+   المراجع الخلفية والتعبيرات الفرعية<br/>
+       المرجع الخلفي n، حيث n عبارة عن رقم واحد، يطابق السلسلة الفرعية<br/>
+       وسابقًا، كان يُقال: إنّه يُقال: إنّه يُقال: إنّه يُقال: إنّه يُقال.<br/>
+       التعبير العادي.<br/>
+<br/>
+   التعبيرات الأساسية مقابل التعبيرات العادية الموسعة<br/>
+       في التعبيرات العادية الأساسية ، الأحرف التعريفية ? و  و  و  و (و)<br/>
+       تفقد معناها الخاص; بدلا من استخدام الإصدارات backslashed ?,<br/>
+       , , , (, و ).<br/>
+<br/>
+حالة الخروج من الخدمة<br/>
+       عادة ما تكون حالة الخروج هي 0 إذا تم تحديد خط ، 1 إذا لم تكن هناك خطوط<br/>
+       حدد ، و 2 إذا حدث خطأ. ومع ذلك ، إذا كان -q أو - quiet أو<br/>
+       - يتم استخدام الصمت ويتم تحديد خط ، وحالة الخروج هي 0 حتى لو<br/>
+       حدث خطأ.<br/>
+<br/>
+البيئه<br/>
+       يتأثر سلوك grep بالبيئة التالية<br/>
+       المتغيرات.<br/>
+<br/>
+       يتم تحديد لغة الفئة LC_foo من خلال فحص الثلاثة<br/>
+       متغيرات البيئة LC_ALL ، LC_foo ، LANG ، بهذا الترتيب. الأول<br/>
+       من هذه المتغيرات التي تم تعيينها يحدد الموقع. على سبيل المثال ، إذا<br/>
+       لم يتم تعيين LC_ALL ، ولكن تم تعيين LC_MESSAGES إلى pt_BR ، ثم البرازيلي<br/>
+       يتم استخدام اللغة البرتغالية لفئة LC_MESSAGES. لغة C<br/>
+       إذا لم يتم تعيين أي من متغيرات البيئة هذه ، إذا كانت اللغة<br/>
+       لم يتم تثبيت كتالوج، أو إذا لم يتم تجميع grep مع الوطنية<br/>
+       دعم اللغة (NLS). الأمر shell locale -a يسرد اللغات التي<br/>
+       وهي متاحة حاليا.<br/>
+<br/>
+       غرابس_ألوان<br/>
+              يتحكم في كيفية إبراز خيار --color الإخراج. قيمته هي<br/>
+              قائمة منفصلة من القدرات التي افتراضيا ل<br/>
+              ms01;31:mc01;31:sl:cx:fn35:ln32:bn32:se36 مع rv<br/>
+              وحذف قدرات ne المنطقية (أي كاذبة). معتمد<br/>
+              القدرات هي على النحو التالي.<br/>
+<br/>
+              sl SGR substring للخطوط المحددة بالكامل (أي المطابقة<br/>
+                     خطوط عندما يتم حذف خيار سطر الأوامر -v ، أو غير<br/>
+                     مطابقة خطوط عندما -v هو محدد). إذا كان ومع ذلك<br/>
+                     القدرة rv منطقية وخيار سطر الأوامر -v هي<br/>
+                     كلاهما محدد ، ينطبق على خطوط مطابقة السياق<br/>
+                     بدلا من ذلك. الافتراضي فارغ (أي ، المحطة الطرفية<br/>
+                     زوج الألوان الافتراضي).<br/>
+<br/>
+              SGR substring لخطوط السياق بأكملها (أي عدم المطابقة)<br/>
+                     خطوط عند حذف خيار سطر الأوامر -v ، أو<br/>
+                     مطابقة خطوط عندما -v هو محدد). إذا كان ومع ذلك<br/>
+                     القدرة rv منطقية وخيار سطر الأوامر -v هي<br/>
+                     كلاهما محدد ، ينطبق على خطوط غير مطابقة محددة<br/>
+                     بدلا من ذلك. الافتراضي فارغ (أي ، المحطة الطرفية<br/>
+                     زوج الألوان الافتراضي).<br/>
+<br/>
+              القيمة المنطقية التي تعكس (مبادلة) معاني<br/>
+                     قدرات sl و cx عند خيار سطر الأوامر -v<br/>
+                     يتم تحديد. الافتراضي هو خاطئ (أي القدرة<br/>
+                     تم حذفها).<br/>
+<br/>
+              mt01;31 مت01;31<br/>
+                     SGR substring لمطابقة نص غير فارغ في أي مطابقة<br/>
+                     خط (على سبيل المثال، سطر محدد عندما -v سطر الأوامر<br/>
+                     يتم حذف الخيار، أو خط السياق عندما -v هو<br/>
+                     محدد). وضع هذا يعادل وضع كلاهما<br/>
+                     ms و mc في وقت واحد لنفس القيمة. الافتراضي هو a<br/>
+                     النص الأحمر الغامق في المقدمة على الخط الحالي<br/>
+                     الخلفية.<br/>
+<br/>
+              ms01;31 متواجد<br/>
+                     سلسلة فرعية SGR لمطابقة نص غير فارغ في محدد<br/>
+                     (يستخدم هذا فقط عند خيار سطر الأوامر -v<br/>
+                     تم حذف.) تأثير sl (أو cx إذا rv)<br/>
+                     القدرة لا تزال نشطة عندما يبدأ هذا. ال<br/>
+                     الافتراضي هو النص الأحمر الغامق المقدمة على الحالي<br/>
+                     خط الخلفية.<br/>
+<br/>
+              mc01;31 متواجد<br/>
+                     SGR substring لمطابقة النص غير الفارغ في سياق<br/>
+                     (يستخدم هذا فقط عند خيار سطر الأوامر -v<br/>
+                     يتم تحديد.) تأثير cx (أو sl إذا rv)<br/>
+                     القدرة لا تزال نشطة عندما يبدأ هذا. ال<br/>
+                     الافتراضي هو النص الأحمر الغامق المقدمة على الحالي<br/>
+                     خط الخلفية.<br/>
+<br/>
+              fn35 SGR substring لأسماء الملفات التي تُسبق أي سطر محتوى.<br/>
+                     الافتراضي هو النص الأرجواني الأمامي فوق<br/>
+                     الخلفية الافتراضية للمحطة الطرفية.<br/>
+<br/>
+              ln  32 SGR substring لأرقام الأسطر السابقة لأي محتوى<br/>
+                     الخط الافتراضي هو مقدمة النص الأخضر على<br/>
+                     الخلفية الافتراضية للمحطة الطرفية.<br/>
+<br/>
+              bn  32 SGR substring لإزاحة البايت بادئة أي محتوى<br/>
+                     الخط الافتراضي هو مقدمة النص الأخضر على<br/>
+                     الخلفية الافتراضية للمحطة الطرفية.<br/>
+<br/>
+              se36 SGR substring للفواصل التي يتم إدراجها بين<br/>
+                     حقول الأسطر المحددة (:)، بين حقول خطوط السياق،<br/>
+                     (-)، وبين مجموعات من الخطوط المجاورة عندما nonzero<br/>
+                     يتم تحديد السياق (---). الافتراضي هو نص سماوي<br/>
+                     المقدمة فوق الخلفية الافتراضية للمحطة.<br/>
+<br/>
+              قيمة منطقية تمنع المقاصة إلى نهاية السطر<br/>
+                     باستخدام محو في الخط (EL) إلى اليمين (33[K) في كل مرة<br/>
+                     ينتهي العنصر الملون. هناك حاجة إلى هذا على المحطات على<br/>
+                     التي EL غير معتمد. ومن المفيد خلاف ذلك على<br/>
+                     محطات الطرفية التي back_color_erase (bce) منطقية<br/>
+                     terminfo القدرة لا ينطبق ، عندما يتم اختيار<br/>
+                     ألوان تسليط الضوء لا تؤثر على الخلفية، أو عندما EL<br/>
+                     بطيء جدا أو يسبب وميض الكثير. الافتراضي هو<br/>
+                     خطأ (أي يتم حذف القدرة).<br/>
+<br/>
+              لاحظ أن القدرات المنطقية ليس لها  ... جزء. هم<br/>
+              حذف (أي كاذبة) افتراضيا وتصبح صحيحة عند تحديدها.<br/>
+<br/>
+              انظر قسم تحديد تسليم الرسومات (SGR) في<br/>
+              وثائق محطة النص التي يتم استخدامها المسموح بها<br/>
+              القيم ومعانيها كصفات شخصية. هذه<br/>
+              قيم السلسلة الفرعية هي أعداد صحيحة في التمثيل العشري ويمكن<br/>
+              تكون متسلسلة مع الفاصلة المنقوطة. grep يعتني تجميع<br/>
+              النتيجة إلى تسلسل SGR كامل (33 [... م). مشترك<br/>
+              القيم المتسلسلة تشمل 1 للجريئة ، 4 للتأكيد ، 5 لـ<br/>
+              وميض ، 7 لعكس ، 39 للون الأمامي الافتراضي ، 30 إلى 37<br/>
+              الألوان الأمامية الأمامية ، 90 إلى 97 لوضع 16 لون المقدمة<br/>
+              الألوان، 38؛ 5؛ 0 إلى 38؛ 5؛ 255 ل 88-لون وسائط و 256-لون<br/>
+              الألوان الأمامية، 49 للون الخلفية الافتراضي، 40 إلى 47 ل<br/>
+              ألوان الخلفية ، من 100 إلى 107 لخلفية وضع 16 لونًا<br/>
+              الألوان، و 48؛ 5؛ 0 إلى 48؛ 5؛ 255 ل 88 لون و 256 لون وسائط<br/>
+              ألوان الخلفية.<br/>
+<br/>
+       LC_ALL, LC_COLLATE, لانغ<br/>
+              تحدد هذه المتغيرات اللغة لفئة LC_COLLATE ،<br/>
+              الذي يحدد تسلسل التجميع المستخدم لتفسير النطاق<br/>
+              تعبيرات مثل [a-z].<br/>
+<br/>
+       LC_ALL، LC_CTYPE، LANG<br/>
+              تحدد هذه المتغيرات لغة فئة LC_CTYPE ،<br/>
+              الذي يحدد نوع الأحرف، على سبيل المثال، ما هي الأحرف<br/>
+              هي مساحة بيضاء. تحدد هذه الفئة أيضًا الحرف<br/>
+              الترميز ، أي ما إذا كان النص مشفرًا في UTF-8 أو ASCII أو<br/>
+              ترميز آخر. في لغة C أو POSIX ، جميع الأحرف<br/>
+              يتم ترميزها كبايت واحد وكل بايت هو صالح<br/>
+              شخصية.<br/>
+<br/>
+       LC_ALL, LC_رسائل, LANG<br/>
+              تحدد هذه المتغيرات اللغة لفئة LC_MESSAGES ،<br/>
+              الذي يحدد اللغة التي يستخدمها grep للرسائل. ال<br/>
+              تستخدم لغة C الافتراضية الرسائل الإنجليزية الأمريكية.<br/>
+<br/>
+       possixly_ تصحيح<br/>
+              إذا تم ضبطه ، يتصرف grep كما يتطلب POSIX ؛ خلاف ذلك ، يتصرف grep<br/>
+              أكثر مثل برامج جنو الأخرى. يتطلب POSIX أن الخيارات التي<br/>
+              يجب التعامل مع أسماء الملفات التالية كأسماء ملفات ؛ بشكل افتراضي ،<br/>
+              يتم تبديل هذه الخيارات إلى الجزء الأمامي من قائمة التشغيل و.<br/>
+              يتم التعامل معها كخيارات. أيضا ، يتطلب POSIX أن غير معترف بها<br/>
+              يتم تشخيص الخيارات على أنها "غير قانونية" ، ولكن لأنها ليست حقا.<br/>
+              ضد القانون الافتراضي هو تشخيصها بأنها "غير صالحة".<br/>
+<br/>
+ملاحظات:<br/>
+       يتم الحفاظ على صفحة الرجل هذه بشكل متقطع فقط ؛ الوثائق الكاملة هي<br/>
+       في كثير من الأحيان أكثر ما يصل إلى التاريخ.<br/>
+<br/>
+حقوق الطبع والنشر<br/>
+       حقوق الطبع والنشر 1998-2000، 2002، 2005-2023 مؤسسة البرمجيات الحرة، وشركة.<br/>
+<br/>
+       هذا هو البرمجيات الحرة. انظر المصدر لشروط النسخ. هناك<br/>
+       لا يوجد ضمان ؛ ولا حتى بالنسبة للتاجرة أو اللياقة البدنية لجزء معين<br/>
+       الغرض.<br/>
+<br/>
+بوغز<br/>
+   الإبلاغ عن الأخطاء<br/>
+       تقارير علة البريد الإلكتروني إلى عنوان الإبلاغ عن علة bug-grepgnu.org. An<br/>
+       أرشيف البريد الإلكتروني https://lists.gnu.org/mailman/listinfo/bug-grep و a<br/>
+       تعقب علة https://debbugs.gnu.org/cgi/pkgreport.cgi?packagegrep<br/>
+       متوفرة.<br/>
+<br/>
+   البق المعروفة<br/>
+       التكرار الكبير في n,m قد يتسبب في استخدام grep<br/>
+       الكثير من الذاكرة. بالإضافة إلى ذلك ، بعض التعبيرات العادية الغامضة الأخرى<br/>
+       تتطلب الوقت الأسي والفضاء ، وقد تسبب grep لنفاد<br/>
+       الذاكرة.<br/>
+<br/>
+       المراجع الخلفية بطيئة للغاية ، وقد تتطلب وقتًا أسيًا.<br/>
+<br/>
+مثال:<br/>
+       المثال التالي مخرجات موقع ومحتويات أي سطر<br/>
+       تحتوي على "f" وتنتهي بـ ".c" ، ضمن جميع الملفات الموجودة في di الحالي<br/>
+       rectory تحتوي أسماءها على "g" وتنتهي بـ ".h". مخرجات الخيار -n<br/>
+       أرقام الأسطر، الوسيطة -- تعالج توسعات بداية "*g*.h"<br/>
+       مع "-" كاسماء الملفات لا الخيارات، والملف الفارغ /ديف / null الأسباب<br/>
+       أسماء الملفات المراد إخراجها حتى لو كان اسم ملف واحد فقط يحدث ليكون من<br/>
+       نموذج "*g*.h".<br/>
+<br/>
+         $ grep -n -- 'f..c$' *g*.h /dev/null<br/>
+         argmatch.h:1:/* التعاريف والنماذج الأولية ل argmatch.c<br/>
+<br/>
+       السطر الوحيد الذي يتطابق هو السطر 1 من argmatch.h. لاحظ أن ريج<br/>
+       التعبير ular التعبير بناء الجملة المستخدمة في نمط يختلف عن غلوببينغ<br/>
+       بناء الجملة الذي تستخدمه القشرة لمطابقة أسماء الملفات.<br/>
+<br/>
+انظر أيضا<br/>
+   الصفحات اليدوية العادية<br/>
+       awk(1), cmp(1), diff(1), find(1), perl(1), sed(1), sort(1), xargs(1),<br/>
+       قراءة (2), pcre2(3), pcre2syntax(3), pcre2pattern(3), terminfo(5),<br/>
+       glob(7), ريجيكس(7)<br/>
+<br/>
+   الوثائق الكاملة<br/>
+       دليل كامل https://www.gnu.org/software/grep/manual/ متاح<br/>
+       قادرة. إذا تم تثبيت المعلومات والبرامج grep بشكل صحيح في الخاص بك<br/>
+       الموقع, الأمر<br/>
+<br/>
+              معلومات grep<br/>
+<br/>
+       يجب أن توفر لك الوصول إلى الدليل الكامل.<br/>
+<br/>
+جنو جريب 3.11 2019-12-29 GREP(1)</div></div>
+</div>
+</div>
+</div>
+</div>
+<script>
+var activetab = 0;
+function submitTryit(n) {
+  var actionpage = "";
+  var a = [], b = [], cc, j;
+      if (window.editor) {
+      window.editor.save();
+    }
+    var text = document.getElementById("textareaCode").value;
+  var ifr = document.createElement("iframe");
+  ifr.setAttribute("frameborder", "0");
+  ifr.setAttribute("class", "iframeResult");
+  ifr.setAttribute("name", "iframeResult_0");  
+  ifr.setAttribute("id", "iframeResult_0");    
+    document.getElementById("iframewrapper").innerHTML = "";
+    document.getElementById("iframewrapper").appendChild(ifr);
+    
+    
+actionpage = 'https://try.w3schools.com/try_bash.php';  document.getElementById("iframeResult_" + activetab).addEventListener("load", hideSpinner);
+  displaySpinner(activetab);
+  var t=text;
+  t=t.replace(/=/gi,"w3equalsign");
+  t=t.replace(/\+/gi,"w3plussign");    
+  var pos=t.search(/script/i);
+  while (pos > 0) {
+    t = t.substring(0,pos) + "w3" + t.substr(pos,3) + "w3" + t.substr(pos+3,3) + "tag" + t.substr(pos+6);
+    pos=t.search(/script/i);
+  }
+    
+  document.getElementById("code").value=t;
+      document.getElementById("codeForm").action = actionpage + "?x=" + Math.random();      
+    document.getElementById('codeForm').method = "post";
+  document.getElementById('codeForm').acceptCharset = "utf-8";
+  document.getElementById('codeForm').target = "iframeResult_" + activetab;
+  document.getElementById("codeForm").submit();
+    
+}
+
+function hideSpinner() {
+  document.getElementById("runloadercontainer").style.display = "none";
+}
+function displaySpinner(n) {
+  var i, c, w, h, r, top;
+  i = document.getElementById("iframeResult_" + n);
+  w = w3_getStyleValue(i, "width");
+  h = w3_getStyleValue(i, "height");
+  c = document.getElementById("runloadercontainer");
+  c.style.width = w;
+  c.style.height = h;
+  c.style.display = "block";
+  w = Number(w.replace("px", "")) / 5;
+  r = document.getElementById("runloader");
+  r.style.width = w + "px";
+  r.style.height = w + "px";
+  h = w3_getStyleValue(r, "height");
+  h = Number(h.replace("px", "")) / 2;
+  top = w3_getStyleValue(c, "height");
+  top = Number(top.replace("px", "")) / 2;
+  top = top - h
+  r.style.top = top + "px";
+}
+
+var currentStack=true;
+if ((window.screen.availWidth <= 768 && window.innerHeight > window.innerWidth) || "" == " horizontal") {restack(true);}
+function restack(horizontal) {
+    var tc, ic, t, i, c, f, sv, sh, d, b, height, flt, width;
+    tc = document.getElementById("textareacontainer");
+    ic = document.getElementById("iframecontainer");
+    t = document.getElementById("textarea");
+    i = document.getElementById("iframe");
+    c = document.getElementById("container");    
+    sv = document.getElementById("stackV");
+    sh = document.getElementById("stackH");
+    b = document.getElementsByClassName("localhostoutercontainer");
+    tc.className = tc.className.replace("horizontal", "");
+    ic.className = ic.className.replace("horizontal", "");        
+    t.className = t.className.replace("horizontal", "");        
+    i.className = i.className.replace("horizontal", "");        
+    c.className = c.className.replace("horizontal", "");                        
+    if (b[0]) {b[0].className = b[0].className.replace("horizontal", "")};
+    if (sv) {sv.className = sv.className.replace("horizontal", "")};
+    if (sv) {sh.className = sh.className.replace("horizontal", "")};
+    stack = "";
+    if (horizontal) {
+        tc.className = tc.className + " horizontal";
+        ic.className = ic.className + " horizontal";        
+        t.className = t.className + " horizontal";        
+        i.className = i.className + " horizontal";                
+        c.className = c.className + " horizontal";                
+        if (sv) {sv.className = sv.className + " horizontal"};
+        if (sv) {sh.className = sh.className + " horizontal"};
+        if (b[0]) {b[0].className = b[0].className + " horizontal"};        
+        stack = " horizontal";
+        document.getElementById("textareacontainer").style.height = "50%";
+        document.getElementById("iframecontainer").style.height = "50%";
+        document.getElementById("textareacontainer").style.width = "100%";
+        document.getElementById("iframecontainer").style.width = "100%";
+        currentStack=false;
+    } else {
+        document.getElementById("textareacontainer").style.height = "100%";
+        document.getElementById("iframecontainer").style.height = "100%";
+        document.getElementById("textareacontainer").style.width = "50%";
+        document.getElementById("iframecontainer").style.width = "50%";
+        currentStack=true;        
+    }
+    fixDragBtn();
+    showFrameSize();
+    
+}
+function showFrameSize() {
+  var t;
+  var width, height;
+  width = Number(w3_getStyleValue(document.getElementsByClassName("iframeResult")[activetab], "width").replace("px", "")).toFixed();
+  height = Number(w3_getStyleValue(document.getElementsByClassName("iframeResult")[activetab], "height").replace("px", "")).toFixed();
+  document.getElementById("framesize").innerHTML = "Result Size: <span>" + width + " x " + height + "</span>";
+}
+var dragging = false;
+var stack;
+var sidebarwidth = 0;
+function fixDragBtn() {
+  var textareawidth, leftpadding, dragleft, containertop, buttonwidth
+  var containertop = Number(w3_getStyleValue(document.getElementById("container"), "top").replace("px", ""));
+  if (stack != " horizontal") {
+    document.getElementById("dragbar").style.width = "5px";    
+    textareasize = Number(w3_getStyleValue(document.getElementById("textareawrapper"), "width").replace("px", ""));
+    leftpadding = Number(w3_getStyleValue(document.getElementById("textarea"), "padding-left").replace("px", ""));
+    buttonwidth = Number(w3_getStyleValue(document.getElementById("dragbar"), "width").replace("px", ""));
+    textareaheight = w3_getStyleValue(document.getElementById("textareawrapper"), "height");
+    dragleft = textareasize + leftpadding + (leftpadding / 2) - (buttonwidth / 2);
+    document.getElementById("dragbar").style.top = containertop + "px";
+    document.getElementById("dragbar").style.left = dragleft + "px";
+    document.getElementById("dragbar").style.height = textareaheight;
+    document.getElementById("dragbar").style.cursor = "col-resize";
+    
+  } else {
+    document.getElementById("dragbar").style.height = "5px";
+    if (window.getComputedStyle) {
+        textareawidth = window.getComputedStyle(document.getElementById("textareawrapper"),null).getPropertyValue("height");
+        textareaheight = window.getComputedStyle(document.getElementById("textareawrapper"),null).getPropertyValue("width");
+        leftpadding = window.getComputedStyle(document.getElementById("textarea"),null).getPropertyValue("padding-top");
+        buttonwidth = window.getComputedStyle(document.getElementById("dragbar"),null).getPropertyValue("height");
+    } else {
+        dragleft = document.getElementById("textareawrapper").currentStyle["width"];
+    }
+    textareawidth = Number(textareawidth.replace("px", ""));
+    leftpadding = Number(leftpadding .replace("px", ""));
+    buttonwidth = Number(buttonwidth .replace("px", ""));
+    dragleft = containertop + textareawidth + leftpadding + (leftpadding / 2);
+    document.getElementById("dragbar").style.top = dragleft + "px";
+    document.getElementById("dragbar").style.left = "5px";
+    document.getElementById("dragbar").style.width = textareaheight;
+    document.getElementById("dragbar").style.cursor = "row-resize";        
+  }
+
+  if (window.w3TryitLangSync) { w3TryitLangSync(); }
+}
+function dragstart(e) {
+  e.preventDefault();
+  dragging = true;
+  var main = document.getElementById("iframecontainer");
+}
+function dragmove(e) {
+  if (dragging) 
+  {
+    document.getElementById("shield").style.display = "block";        
+    if (stack != " horizontal") {
+      if (document.getElementById("sidebar")) {
+        sidebarwidth = Number(w3_getStyleValue(document.getElementById("sidebar"), "width").replace("px", ""));
+        if (!sidebarwidth) sidebarwidth = 0;
+      }
+      var percentage = (e.pageX / (window.innerWidth - (sidebarwidth + 15))) * 100;
+      if (percentage > 5 && percentage < 98) {
+        var mainPercentage = 100-percentage;
+        document.getElementById("textareacontainer").style.width = percentage + "%";
+        document.getElementById("iframecontainer").style.width = mainPercentage + "%";
+        fixDragBtn();
+      }
+    } else {
+      var containertop = Number(w3_getStyleValue(document.getElementById("container"), "top").replace("px", ""));
+      var percentage = ((e.pageY - containertop + 20) / (window.innerHeight - containertop + 20)) * 100;
+      if (percentage > 5 && percentage < 98) {
+        var mainPercentage = 100-percentage;
+        document.getElementById("textareacontainer").style.height = percentage + "%";
+        document.getElementById("iframecontainer").style.height = mainPercentage + "%";
+        fixDragBtn();
+      }
+    }
+    showFrameSize();    
+    
+  }
+}
+function dragend() {
+  document.getElementById("shield").style.display = "none";
+  dragging = false;
+  var vend = navigator.vendor;
+  if (window.editor && vend.indexOf("Apple") == -1) {
+      window.editor.refresh();
+  }
+}
+if (window.addEventListener) {              
+  document.getElementById("dragbar").addEventListener("mousedown", function(e) {dragstart(e);});
+  document.getElementById("dragbar").addEventListener("touchstart", function(e) {dragstart(e);});
+  window.addEventListener("mousemove", function(e) {dragmove(e);});
+  window.addEventListener("touchmove", function(e) {dragmove(e);});
+  window.addEventListener("mouseup", dragend);
+  window.addEventListener("touchend", dragend);
+  window.addEventListener("load", fixDragBtn);
+  window.addEventListener("load", showFrameSize);
+  window.addEventListener("load", addKeyboardShortcut);    
+  
+}
+
+function addKeyboardShortcut() {
+  window.addEventListener("keydown", addRunShortcut);
+}
+
+function addRunShortcut() {
+  if (event.ctrlKey && event.altKey && (event.key == "r" || event.key == "R")) {
+    document.getElementById("runbtn").click();
+  }
+
+  if (event.ctrlKey && event.altKey && (event.key == "o" || event.key == "O")) {
+    restack(currentStack);
+  }
+  if (event.ctrlKey && event.altKey && (event.key == "d" || event.key == "D")) {
+    retheme();
+  }
+  if (event.ctrlKey && event.altKey && (event.key == "a" || event.key == "A")) {
+    spaceIt.showDialog();
+  }
+  if (event.ctrlKey && event.altKey && (event.key == "p" || event.key == "P")) {
+    window.open("https://spaces.w3schools.com/");
+  }
+}
+
+
+function retheme() {
+  var cc = document.body.className;
+  if (cc.indexOf("darktheme") > -1) {
+    document.body.className = cc.replace("darktheme", "");
+    if (opener) {opener.document.body.className = cc.replace("darktheme", "");}
+    localStorage.setItem("preferredmode", "light");
+  } else {
+    document.body.className += " darktheme";
+    if (opener) {opener.document.body.className += " darktheme";}
+    localStorage.setItem("preferredmode", "dark");
+  }
+}
+(
+function setThemeMode() {
+  var x = localStorage.getItem("preferredmode");
+  if (x == "dark") {
+    document.body.className += " darktheme";
+  }
+})();
+function colorcoding() {
+  var ua = navigator.userAgent;
+  //Opera Mini refreshes the page when trying to edit the textarea.
+  if (ua && ua.toUpperCase().indexOf("OPERA MINI") > -1) { return false; }
+  window.editor = CodeMirror.fromTextArea(document.getElementById("textareaCode"), {
+  mode: "text/x-sh",
+  lineWrapping: true,
+  smartIndent: false,
+  htmlMode: true,
+  autocorrect: false,      
+  addModeClass: true,
+    });
+}
+colorcoding();
+function clickTab(x, n) {
+  var resultdivs = [];
+  activetab = n;
+    document.getElementById(x).style.display = "block";  
+  document.getElementById(x + "tab").className += " tabselected";
+}
+function w3_getStyleValue(elmnt,style) {
+    if (window.getComputedStyle) {
+        return window.getComputedStyle(elmnt,null).getPropertyValue(style);
+    } else {
+        return elmnt.currentStyle[style];
+    }
+}
+function openMenu() {
+    var x = document.getElementById("navbarDropMenu");
+    var y = document.getElementById("menuOverlay");
+    var z = document.getElementById("menuButton");
+    if (z.className.indexOf("w3-text-gray") == -1) {
+        z.className += " w3-text-gray";
+    } else { 
+        z.className = z.className.replace(" w3-text-gray", "");
+    }
+    if (z.className.indexOf("w3-gray") == -1) {
+        z.className += " w3-gray";
+    } else { 
+        z.className = z.className.replace(" w3-gray", "");
+    }
+    if (x.className.indexOf("w3-show") == -1) {
+        x.className += " w3-show";
+    } else { 
+        x.className = x.className.replace(" w3-show", "");
+    }
+    if (y.className.indexOf("w3-show") == -1) {
+        y.className += " w3-show";
+    } else { 
+        y.className = y.className.replace(" w3-show", "");
+    }
+
+}
+// When the user clicks anywhere outside of the modal, close it
+window.onclick = function(event) {
+    if (event.target == document.getElementById("menuOverlay")) {
+        openMenu();
+    }
+}
+function setCodewindowHeight() {
+  var i;
+  var txw = document.getElementById("textareawrapper");
+  var txwh = w3_getStyleValue(txw,"height");
+  var qwsa = document.getElementsByClassName("codewindow");
+  for (i = 0; i < qwsa.length; i++) {
+    qwsa[i].style.height = txwh;
+    qwsa[i].style.setProperty("overflow", "auto", "important");
+  }
+}
+function docReady(fn) {
+  document.addEventListener("DOMContentLoaded", fn);
+  if (document.readyState === "interactive" || document.readyState === "complete" ) {
+    fn();
+  }
+}
+w3TryitLangs.build({
+  mount: document.getElementsByClassName("trytopnav")[0],
+  track: document.getElementById("textareawrapper"),
+  current: w3TryitLangs.keyForPage("Bash")
+});
+uic_prov_al();
+</script>
+</body>
+<!-- Mirrored from www.w3schools.com/bash/trybash.php?filename=demo_bash_man_grep by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 12:34:19 GMT -->
+</html>

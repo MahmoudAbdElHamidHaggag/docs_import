@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head><title>W3.CSS قالب محفظة الصور</title>
+<!-- Mirrored from www.w3schools.com/w3css/tryw3css_templates_photo.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 00:35:08 GMT -->
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="6/w3.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css?family=Montserrat" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet"/>
+<style>
+body,h1 {
+  font-family:"Montserrat",sans-serif
+}
+
+.gallery {
+  column-count:3;
+  column-gap:0;
+}
+
+.gallery img {
+  display:block;
+  width:100%;
+}
+
+.gallery-padding {
+  column-gap:12px;
+}
+
+.gallery-padding img {
+  margin-bottom:12px;
+}
+
+@media (max-width:600px) {
+  .gallery {
+    column-count:1;
+  }
+}
+</style>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head><body>
+<!-- Sidebar -->
+<nav class="w3-sidebar w3-black w3-animate-top w3-xxlarge" id="mySidebar" style="display:none;padding-top:150px">
+<button class="w3-button w3-black w3-xxlarge w3-padding w3-display-topright" onclick="w3_close()" style="padding:6px 24px">
+� </button>
+<div class="w3-bar-block w3-center">
+<a class="w3-bar-item w3-button w3-text-grey w3-hover-black" href="#">حول</a>
+<a class="w3-bar-item w3-button w3-text-grey w3-hover-black" href="#">الصور</a>
+<a class="w3-bar-item w3-button w3-text-grey w3-hover-black" href="#">متجر</a>
+<a class="w3-bar-item w3-button w3-text-grey w3-hover-black" href="#">الاتصال</a>
+</div>
+</nav>
+<!-- Page Content -->
+<main class="w3-content" style="max-width:1500px">
+<!-- Header -->
+<div class="w3-opacity">
+<div class="w3-flex" style="justify-content:flex-end">
+<button class="w3-button w3-xxlarge w3-white" onclick="w3_open()">
+<i class="fa fa-bars"></i>
+</button>
+</div>
+<header class="w3-center w3-margin-bottom">
+
+```
+<h1><b>الصور الفوتوغرافية (صور)</b></h1>
+<p>
+<b>قالب مصنوع من قبل w3.css للمصورين.</b>
+</p>
+<p class="w3-padding-16">
+<button class="w3-button w3-black" onclick="togglePadding()">
+  تبديل الشبكة الحشو
+  </button>
+</p>
+```
+
+  </header>
+</div>
+<!-- Photo Gallery -->
+<div class="gallery" id="myGallery" style="margin-bottom:128px">
+<img alt="Rocks" height="850" src="../w3images/rocks.jpg" width="500"/>
+<img alt="Sound" height="500" src="../w3images/sound.jpg" width="1100"/>
+<img alt="Woods" height="220" src="../w3images/woods.jpg" width="700"/>
+<img alt="Rock" height="300" src="../w3images/rock.jpg" width="300"/>
+<img alt="Nature" height="400" src="../w3images/nature.jpg" width="600"/>
+<img alt="Mist" height="380" src="../w3images/mist.jpg" width="1500"/>
+<img alt="Coffee" height="500" src="../w3images/coffee.jpg" width="1100"/>
+<img alt="Bridge" height="220" src="../w3images/bridge.jpg" width="700"/>
+<img alt="Notebook" height="365" src="../w3images/notebook.jpg" width="548"/>
+<img alt="London" height="260" src="../w3images/london.jpg" width="382"/>
+<img alt="Rocks" height="850" src="../w3images/rocks.jpg" width="500"/>
+<img alt="Portrait" height="250" src="../w3images/avatar_g.jpg" width="400"/>
+<img alt="Mist" height="380" src="../w3images/mist.jpg" width="1500"/>
+<img alt="Workbench" height="500" src="../w3images/workbench.jpg" width="1100"/>
+<img alt="Gondola" height="300" src="../w3images/gondol.jpg" width="300"/>
+<img alt="Sky" height="300" src="../w3images/skies.jpg" width="300"/>
+<img alt="Lights" height="400" src="../w3images/lights.jpg" width="600"/>
+<img alt="Workshop" height="300" src="../w3images/workshop.jpg" width="300"/>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w3-container w3-padding-64 w3-light-grey w3-center w3-opacity w3-xlarge" style="margin-top:128px">
+<i class="fa fa-facebook-official w3-hover-opacity"></i> <i class="fa fa-instagram w3-hover-opacity"></i> <i class="fa fa-snapchat w3-hover-opacity"></i> <i class="fa fa-pinterest-p w3-hover-opacity"></i> <i class="fa fa-twitter w3-hover-opacity"></i> <i class="fa fa-linkedin w3-hover-opacity"></i>
+<p class="w3-medium">
+    مدعوم من <a class="w3-hover-text-green" href="default.html" target="_blank">w3.css, المملكة المتحدة</a>
+</p>
+</footer>
+<script>
+// Toggle gallery padding
+function togglePadding() {
+  document.getElementById("myGallery").classList.toggle("gallery-padding");
+}
+
+// Open sidebar
+function w3_open() {
+  document.getElementById("mySidebar").style.width = "100%";
+  document.getElementById("mySidebar").style.display = "block";
+}
+
+// Close sidebar
+function w3_close() {
+  document.getElementById("mySidebar").style.display = "none";
+}
+</script>
+</body>
+<!-- Mirrored from www.w3schools.com/w3css/tryw3css_templates_photo.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 00:35:14 GMT -->
+</html>

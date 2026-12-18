@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head><title>W3.CSS</title>
+<!-- Mirrored from www.w3schools.com/w3css/tryw3css_examples_mail.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 11:25:31 GMT -->
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="6/w3.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css?family=RobotoDraft" rel="stylesheet" type="text/css"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet"/><style>
+html,body,h1,h2,h3,h4,h5 {font-family: "RobotoDraft", "Roboto", sans-serif;}
+.w3-bar-block .w3-bar-item{padding:16px}
+</style>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head><body>
+<!-- Side Navigation -->
+<nav class="w3-sidebar w3-bar-block w3-collapse w3-white w3-animate-left w3-card" id="mySidebar" style="z-index:3;width:320px;">
+<a class="w3-bar-item w3-button w3-border-bottom w3-large" href="javascript:void(0)"><img src="../images/w3schools.png" style="width:60%;"/></a>
+<a class="w3-bar-item w3-button w3-hide-large w3-large" href="javascript:void(0)" onclick="w3_close()" title="Close Sidemenu">أغلق <i class="fa fa-remove"></i></a>
+<a class="w3-bar-item w3-button w3-dark-grey w3-button w3-hover-black w3-left-align" href="javascript:void(0)" onclick="document.getElementById('id01').style.display='block'">رسالة جديدة <i class="w3-padding fa fa-pencil"></i></a>
+<a class="w3-bar-item w3-button" href="javascript:void(0)" id="myBtn" onclick="myFunc('Demo1')"><i class="fa fa-inbox w3-margin-right"></i>صندوق الوارد (3)<i class="w3-margin-left fa fa-caret-down"></i></a>
+<div class="w3-hide w3-animate-left" id="Demo1">
+<a class="w3-bar-item w3-button w3-border-bottom test w3-hover-light-grey" href="javascript:void(0)" id="firstTab" onclick="openMail('Borge');w3_close();">
+<div class="w3-container">
+<img class="w3-round w3-margin-right" src="../w3images/avatar3.png" style="width:15%;"/><span class="w3-opacity w3-large">بورج رفسنس</span>
+<h6>الموضوع: تذكرني</h6>
+<p>مرحباً، أردت فقط أن أعلمك أنني سأكون في المنزل في...</p>
+</div>
+</a>
+<a class="w3-bar-item w3-button w3-border-bottom test w3-hover-light-grey" href="javascript:void(0)" onclick="openMail('Jane');w3_close();">
+<div class="w3-container">
+<img class="w3-round w3-margin-right" src="../w3images/avatar5.png" style="width:15%;"/><span class="w3-opacity w3-large">جين دو</span>
+<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit...</p>
+</div>
+</a>
+<a class="w3-bar-item w3-button w3-border-bottom test w3-hover-light-grey" href="javascript:void(0)" onclick="openMail('John');w3_close();">
+<div class="w3-container">
+<img class="w3-round w3-margin-right" src="../w3images/avatar2.png" style="width:15%;"/><span class="w3-opacity w3-large">جون دو</span>
+<p>مرحباً!</p>
+</div>
+</a>
+</div>
+<a class="w3-bar-item w3-button" href="#"><i class="fa fa-paper-plane w3-margin-right"></i>مرسل</a>
+<a class="w3-bar-item w3-button" href="#"><i class="fa fa-hourglass-end w3-margin-right"></i>مسودات</a>
+<a class="w3-bar-item w3-button" href="#"><i class="fa fa-trash w3-marghin-right"></i>قمامة</a>
+</nav>
+<!-- Modal that pops up when you click on "New Message" -->
+<div class="w3-modal" id="id01" style="z-index:4">
+<div class="w3-modal-content w3-animate-zoom">
+<div class="w3-container w3-padding w3-red">
+<span class="w3-button w3-right w3-xxlarge" onclick="document.getElementById('id01').style.display='none'"><i class="fa fa-remove"></i></span>
+<h2>إرسال البريد</h2>
+</div>
+<div class="w3-panel">
+<label>إلى</label>
+<input class="w3-input w3-border w3-margin-bottom" type="text"/>
+<label>من</label>
+<input class="w3-input w3-border w3-margin-bottom" type="text"/>
+<label>الموضوع</label>
+<input class="w3-input w3-border w3-margin-bottom" type="text"/>
+<input class="w3-input w3-border w3-margin-bottom" placeholder="ما الذي يدور في ذهنك؟" style="height:150px"/>
+<div class="w3-section">
+<a class="w3-button w3-red" onclick="document.getElementById('id01').style.display='none'">إلغاء  <i class="fa fa-remove"></i></a>
+<a class="w3-button w3-right" onclick="document.getElementById('id01').style.display='none'">ارسال  <i class="fa fa-paper-plane"></i></a>
+</div>
+</div>
+</div>
+</div>
+<!-- Overlay effect when opening the side navigation on small screens -->
+<div class="w3-overlay w3-hide-large w3-animate-opacity" id="myOverlay" onclick="w3_close()" style="cursor:pointer" title="Close Sidemenu"></div>
+<!-- Page content -->
+<div class="w3-main" style="margin-left:320px;">
+<i class="fa fa-bars w3-button w3-white w3-hide-large w3-xlarge w3-margin-top" onclick="w3_open()"></i>
+<a class="w3-hide-large w3-red w3-button w3-right w3-margin-top w3-margin-right" href="javascript:void(0)" onclick="document.getElementById('id01').style.display='block'"><i class="fa fa-pencil"></i></a>
+<div class="w3-container person" id="Borge">
+<br/>
+<img class="w3-round w3-animate-top" src="../w3images/avatar3.png" style="width:20%;"/>
+<h5 class="w3-opacity">الموضوع: تذكرني</h5>
+<h4><i class="fa fa-clock-o"></i> من بورج رفسن، 27 سبتمبر 2015.</h4>
+<a class="w3-button" href="#">الرد<i class="w3-padding fa fa-mail-reply"></i></a>
+<a class="w3-button" href="#">إلى الأمام<i class="w3-padding fa fa-arrow-right"></i></a>
+<hr/>
+<p>مرحبا، أردت فقط أن أخبركم أنني سأكون في المنزل في لورم إيبسوم دولور الجلوس amet، consectetur adipiscing elit، sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. u200f"أوت إنيم أد مينيم فينيام"، u200f"كويس نوسترود إكستراكتيون أولامكو لابوريس" u200f"أوتيس أوت أليكيوب إكس إي كومودو كونسيكويت". باستثناء سينت occaecat cupidatat غير proident, sunt in culpa qui officia deserunt mollit anim id est laborum consectetur adipiscing elit, sed do eiusmod tempor inciidunt ut labore et dolore magna aliqua. u200f"أوت إنيم أد مينيم فينيام"، u200f"كويس نوسترود إكستراكتيون أولامكو لابوريس" u200f"أوتيس أوت أليكيوب إكس إي كومودو كونسيكويت".</p>
+<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididont ut labore et dolore magna aliqua (باللغة الإنجليزية). u200f"أوت إنيم أد مينيم فينيام"، u200f"كويس نوسترود إكستراكتيون أولامكو لابوريس" u200f"أوتيس أوت أليكيوب إكس إي كومودو كونسيكويت". باستثناء سينت سينت occaecat cupidatat غير proident, sunt in culpa qui officia deserunt mollit anim id est laborum consectetur adipiscing elit, sed do eiusmod tempor inciidunt ut labore et dolore magna aliqua. u200f"أوت إنيم أد مينيم فينيام"، u200f"كويس نوسترود إكستراكتيون أولامكو لابوريس" u200f"أوتيس أوت أليكيوب إكس إي كومودو كونسيكويت".</p>
+<p>Borge Refsnes - <br/>Borge ريفسنز</p>
+</div>
+<div class="w3-container person" id="Jane">
+<br/>
+<img class="w3-round w3-animate-top" src="../w3images/avatar5.png" style="width:20%;"/>
+<h5 class="w3-opacity">الموضوع: لا يوجد</h5>
+<h4><i class="fa fa-clock-o"></i> من Jane Doe، 25 سبتمبر 2015.</h4>
+<a class="w3-button">الرد<i class="w3-padding fa fa-mail-reply"></i></a>
+<a class="w3-button">إلى الأمام<i class="w3-padding fa fa-arrow-right"></i></a>
+<hr/>
+<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididont ut labore et dolore magna aliqua (باللغة الإنجليزية). u200f"أوت إنيم أد مينيم فينيام"، u200f"كويس نوسترود إكستراكتيون أولامكو لابوريس" u200f"أوتيس أوت أليكيوب إكس إي كومودو كونسيكويت". باستثناء سينت سينت occaecat cupidatat غير proident, sunt in culpa qui officia deserunt mollit anim id est laborum consectetur adipiscing elit, sed do eiusmod tempor inciidunt ut labore et dolore magna aliqua. u200f"أوت إنيم أد مينيم فينيام"، u200f"كويس نوسترود إكستراكتيون أولامكو لابوريس" u200f"أوتيس أوت أليكيوب إكس إي كومودو كونسيكويت".</p>
+<p>إلى الأبد لك,<br/>جين</p>
+</div>
+<div class="w3-container person" id="John">
+<br/>
+<img class="w3-round w3-animate-top" src="../w3images/avatar2.png" style="width:20%;"/>
+<h5 class="w3-opacity">الموضوع: لا يوجد</h5>
+<h4><i class="fa fa-clock-o"></i> من جون دو، 23 سبتمبر 2015.</h4>
+<a class="w3-button">الرد<i class="w3-padding fa fa-mail-reply"></i></a>
+<a class="w3-button">إلى الأمام<i class="w3-padding fa fa-arrow-right"></i></a>
+<hr/>
+<p>مرحباً</p>
+<p>هذا هو!</p>
+</div>
+</div>
+<script>
+var openInbox = document.getElementById("myBtn");
+openInbox.click();
+
+function w3_open() {
+  document.getElementById("mySidebar").style.display = "block";
+  document.getElementById("myOverlay").style.display = "block";
+}
+
+function w3_close() {
+  document.getElementById("mySidebar").style.display = "none";
+  document.getElementById("myOverlay").style.display = "none";
+}
+
+function myFunc(id) {
+  var x = document.getElementById(id);
+  if (x.className.indexOf("w3-show") == -1) {
+    x.className += " w3-show"; 
+    x.previousElementSibling.className += " w3-red";
+  } else { 
+    x.className = x.className.replace(" w3-show", "");
+    x.previousElementSibling.className = 
+    x.previousElementSibling.className.replace(" w3-red", "");
+  }
+}
+
+openMail("Borge")
+function openMail(personName) {
+  var i;
+  var x = document.getElementsByClassName("person");
+  for (i = 0; i < x.length; i++) {
+    x[i].style.display = "none";
+  }
+  x = document.getElementsByClassName("test");
+  for (i = 0; i < x.length; i++) {
+    x[i].className = x[i].className.replace(" w3-light-grey", "");
+  }
+  document.getElementById(personName).style.display = "block";
+  event.currentTarget.className += " w3-light-grey";
+}
+</script>
+<script>
+var openTab = document.getElementById("firstTab");
+openTab.click();
+</script>
+</body>
+<!-- Mirrored from www.w3schools.com/w3css/tryw3css_examples_mail.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 11:25:31 GMT -->
+</html> 

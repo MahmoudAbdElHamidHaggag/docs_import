@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<!-- Mirrored from www.w3schools.com/cssref/trycss_scale_inuse.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 12:43:38 GMT -->
+<head>
+<style>
+#div1
+{
+position: relative;
+height: 200px;
+width: 200px;
+margin: 30px;
+padding:30px;
+border: 1px solid black;
+}
+
+#div2
+{
+padding:50px;
+position: absolute;
+border: 1px solid black;
+background-color: red;
+}
+</style>
+<script>
+
+function changeOrg()
+{
+var x=document.getElementById('ox').value;
+var y=document.getElementById('oy').value;
+document.getElementById('div2').style.scale=x + ' ' + y;
+document.getElementById('origin').innerHTML=x + ' ' + y;     
+}
+</script>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head>
+<body>
+<p>قم بقياس عنصر div الأحمر ، حاول تغيير محوره X ومحور Y.</p>
+<div id="div1">
+<div id="div2">مرحباً</div>
+</div>
+<p>مقياس</p>
+<p>
+  المحور X: <input id="ox" max="2" min="-2" oninput="changeOrg()" step="0.1" type="range" value="1"/>
+</p>
+<p>
+  Y-المحور: <input id="oy" max="2" min="-2" oninput="changeOrg()" step="0.1" type="range" value="1"/>
+</p>
+<p>
+  مقياس: <span id="origin">1 1</span>؛
+</p>
+</body>
+<!-- Mirrored from www.w3schools.com/cssref/trycss_scale_inuse.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 12:43:38 GMT -->
+</html>

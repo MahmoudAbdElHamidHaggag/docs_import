@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<!-- Mirrored from www.w3schools.com/playwright/practice/actions.html by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 12:36:53 GMT -->
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="noindex" name="robots"/>
+<title>إجراءات  ممارسة الكاتب المسرحي</title>
+<link href="practice.css" rel="stylesheet"/>
+<style>
+.board{display:flex;gap:16px;margin-top:8px}
+.column{flex:1;min-height:120px;border:2px dashed #ccc;border-radius:8px;padding:10px}
+.column h3{margin:0 0 8px;font-size:16px}
+.card{padding:8px 10px;margin-bottom:8px;background:#e7e9eb;border-radius:5px;cursor:grab}
+.tip{border-bottom:1px dotted #282a35;cursor:help}
+section{margin-bottom:28px}
+section h2{font-size:20px;margin-bottom:8px}
+</style>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head>
+<body>
+<header><nav><a href="index-2.html">الممارسة المنزلية</a><a href="login.html">تسجيل الدخول</a><a href="todo.html">تودو</a><a href="form.html">نموذج</a><a href="shop.html">متجر</a></nav></header>
+<main>
+<h1>الإجراءات المتخذة</h1>
+<section>
+<h2>النقرات</h2>
+<p><button id="clicker" type="button">انقر فوق لي</button></p>
+<p data-testid="click-result">لم ينقر بعد</p>
+</section>
+<section>
+<h2>تحوم</h2>
+<p><span class="tip" id="tip-target" tabindex="0">تحوم فوقي</span></p>
+<p class="msg ok" hidden="" id="tooltip" role="tooltip">تظهر تلميحات الأدوات عندما تحوم.</p>
+</section>
+<section>
+<h2>الحواشي</h2>
+<label for="notes">الحواشي</label>
+<textarea id="notes" rows="3"></textarea>
+<p><button disabled="" id="save" type="button">احفظ ملاحظة</button></p>
+<p data-testid="note-status" role="status">لا توجد ملاحظة محفوظة</p>
+</section>
+<section>
+<h2>السحب والإفلات</h2>
+<div class="board">
+<div aria-label="To do" class="column" id="todo-col"><h3>للقيام به</h3><div class="card" draggable="true" id="card-1">كتابة الاختبارات</div><div class="card" draggable="true" id="card-2">تشغيل الاختبارات</div></div>
+<div aria-label="Done" class="column" id="done-col"><h3>تم ذلك</h3></div>
+</div>
+<p data-testid="done-count">0 بطاقات القيام به</p>
+</section>
+<section>
+<h2>الصور والرموز</h2>
+<p><img alt="Green circle" height="48" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48'%3E%3Ccircle cx='24' cy='24' r='22' fill='%2304aa6d'/%3E%3C/svg%3E" width="48"/></p>
+<p><span data-testid="saved-total" title="Notes saved today">0</span> ملاحظات حفظت اليوم</p>
+</section>
+</main>
+<script>
+(function () {
+  var clicker = document.getElementById('clicker');
+  var result = document.querySelector('[data-testid=click-result]');
+  clicker.addEventListener('click', function () { result.textContent = 'Clicked'; });
+  clicker.addEventListener('dblclick', function () { result.textContent = 'Double-clicked'; });
+  clicker.addEventListener('contextmenu', function (e) { e.preventDefault(); result.textContent = 'Right-clicked'; });
+
+  var tipTarget = document.getElementById('tip-target');
+  var tooltip = document.getElementById('tooltip');
+  tipTarget.addEventListener('mouseenter', function () { tooltip.hidden = false; });
+  tipTarget.addEventListener('mouseleave', function () { tooltip.hidden = true; });
+  tipTarget.addEventListener('focus', function () { tooltip.hidden = false; });
+  tipTarget.addEventListener('blur', function () { tooltip.hidden = true; });
+
+  var notes = document.getElementById('notes');
+  var save = document.getElementById('save');
+  var status = document.querySelector('[data-testid=note-status]');
+  var total = document.querySelector('[data-testid=saved-total]');
+  var saved = 0;
+  function saveNote() {
+    var text = notes.value.trim();
+    if (!text) return;
+    saved++;
+    total.textContent = saved;
+    status.textContent = 'Note saved: ' + text;
+    notes.value = '';
+    save.disabled = true;
+  }
+  notes.addEventListener('input', function () { save.disabled = !notes.value.trim(); });
+  notes.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) { e.preventDefault(); saveNote(); }
+  });
+  save.addEventListener('click', saveNote);
+
+  var done = document.getElementById('done-col');
+  var doneCount = document.querySelector('[data-testid=done-count]');
+  document.querySelectorAll('.card').forEach(function (card) {
+    card.addEventListener('dragstart', function (e) { e.dataTransfer.setData('text/plain', card.id); });
+  });
+  done.addEventListener('dragover', function (e) { e.preventDefault(); });
+  done.addEventListener('drop', function (e) {
+    e.preventDefault();
+    var card = document.getElementById(e.dataTransfer.getData('text/plain'));
+    if (!card) return;
+    done.appendChild(card);
+    var n = done.querySelectorAll('.card').length;
+    doneCount.textContent = n + (n === 1 ? ' card done' : ' cards done');
+  });
+})();
+</script>
+</body>
+<!-- Mirrored from www.w3schools.com/playwright/practice/actions.html by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 12:36:53 GMT -->
+</html>

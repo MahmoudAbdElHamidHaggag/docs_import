@@ -1,0 +1,14 @@
+<html dir="rtl" lang="ar"><body><div id="root">
+<input id="input" oninput="updateValue()" type="text" value=""/>
+<h2>القيمة الحالية: <span id="currentValue"></span></h2>
+<h2>القيمة السابقة: <span id="previousValue"></span></h2>
+</div>
+<script>
+let previousValue = "";
+function updateValue() {
+  const inputValue = document.getElementById("input").value;
+  document.getElementById("currentValue").innerHTML = inputValue;
+  document.getElementById("previousValue").innerHTML = previousValue;
+  previousValue = inputValue;
+}
+</script></body></html>

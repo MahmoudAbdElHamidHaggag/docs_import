@@ -1,0 +1,43 @@
+<html dir="rtl" lang="ar"><body><h3>CSS متغيرات</h3>
+<p>تبديل بين الضوء والظلام موضوع وتغيير لون لهجة باستخدام CSS خصائص مخصصة.</p>
+<div class="toolbar" style="display:flex;gap:8px;align-items:center;">
+<button id="toggle">بدّل الظلام</button>
+<button id="pink">وردي</button>
+<button id="green">الأخضر</button>
+<button id="orange">البرتقال</button>
+<span class="swatch" id="swatch" style="width:18px;height:18px;border-radius:50%;border:1px solid #ccc;display:inline-block;background:#4169e1;"></span>
+</div>
+<div class="box" id="box" style="margin-top:10px;padding:14px;border-radius:8px;border:2px solid var(--accent);background:var(--bg);color:var(--fg);">
+  هذا المربع يتبع الموضوع الحالي ولون لهجة.
+</div>
+<style>
+  body { --bg: #ffffff; --fg: #222; --accent: #4169e1; transition: background .15s ease-in-out, color .15s ease-in-out; }
+  body.theme-dark { --bg: #121212; --fg: #eaeaea; }
+  .box { transition: all .15s ease-in-out; }
+  button { padding: 6px 10px; }
+  .swatch { vertical-align: middle; }
+  </style>
+<script>
+  (function(){
+    var isDark = false;
+    var swatch = document.getElementById('swatch');
+    function setAccent(c){
+      document.documentElement.style.setProperty('--accent', c);
+      swatch.style.background = c;
+      // also update border for older browsers that don't support custom props in inline style recalculation
+      var box = document.getElementById('box');
+      box.style.borderColor = getComputedStyle(document.documentElement).getPropertyValue('--accent').trim() || c;
+    }
+    document.getElementById('toggle').addEventListener('click', function(){
+      isDark = !isDark;
+      document.body.classList.toggle('theme-dark', isDark);
+      this.textContent = isDark ? 'Toggle Light' : 'Toggle Dark';
+    });
+    document.getElementById('pink').addEventListener('click', function(){ setAccent('#e91e63'); });
+    document.getElementById('green').addEventListener('click', function(){ setAccent('#00b894'); });
+    document.getElementById('orange').addEventListener('click', function(){ setAccent('#ff9800'); });
+    // init
+    setAccent(getComputedStyle(document.documentElement).getPropertyValue('--accent').trim() || '#4169e1');
+  })();
+  </script>
+</body></html>

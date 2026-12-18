@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_gesture_longpress_basic.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+<head>
+<meta charset="utf-8"/>
+<title>الصحافة الطويلة (النتيجة)</title>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<style>
+  :root { --blue:#0a84ff; }
+  body { font-family: -apple-system, system-ui, Segoe UI, Roboto, Arial, sans-serif; margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center; }
+  .btn { padding:12px; background:rgba(10,132,255,.1); border-radius:8px; cursor:pointer; user-select:none; }
+  .hint { margin-top:8px; color:#555; font-size:14px; text-align:center; }
+</style>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head>
+<body>
+<div style="text-align:center">
+<div aria-pressed="false" class="btn" id="label" role="button">امسكني</div>
+<div class="hint">اضغط مع الاستمرار على  0.5s</div>
+</div>
+<script>
+(function(){
+  const el = document.getElementById('label');
+  let timer = null;
+  function start(){
+    clearTimeout(timer);
+    timer = setTimeout(()=>{
+      const pressed = el.textContent === 'Hold me';
+      el.textContent = pressed ? 'Pressed' : 'Hold me';
+      el.setAttribute('aria-pressed', String(pressed));
+    }, 500);
+  }
+  function cancel(){ clearTimeout(timer); }
+  el.addEventListener('mousedown', start);
+  el.addEventListener('mouseup', cancel);
+  el.addEventListener('mouseleave', cancel);
+  el.addEventListener('touchstart', (e)=>{ e.preventDefault(); start(); }, {passive:false});
+  el.addEventListener('touchend', cancel);
+})();
+</script>
+</body>
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_gesture_longpress_basic.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+</html>

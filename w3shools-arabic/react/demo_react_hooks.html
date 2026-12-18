@@ -1,0 +1,12 @@
+<html dir="rtl" lang="ar"><body><div id="root">
+<h1>لوني المفضل هو <span id="color">أحمر</span>.</h1>
+<button onclick="changeColor('blue')" type="button">الأزرق</button>
+<button onclick="changeColor('red')" type="button">أحمر</button>
+<button onclick="changeColor('pink')" type="button">وردي</button>
+<button onclick="changeColor('green')" type="button">الأخضر</button>
+</div>
+<script>
+function changeColor(color) {
+  document.getElementById('color').innerHTML = color;
+}
+</script></body></html>

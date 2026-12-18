@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<!-- Mirrored from www.w3schools.com/cssref/trycss3_perspective-origin_inuse.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 12:43:30 GMT -->
+<head>
+<style>
+#div1
+{
+position: relative;
+height: 200px;
+width: 200px;
+margin: 50px;
+padding:10px;
+border: 1px solid black;
+}
+
+#div2
+{
+padding:50px;
+position: absolute;
+border: 1px solid black;
+background-color: red;
+-webkit-transform: rotateX(45deg); /* Safari 3-8 */
+transform: rotateX(45deg);
+}
+</style>
+<script>
+function changePersp(value)
+{
+document.getElementById('div1').style.perspective=value + "px";
+document.getElementById('div1').style.webkitPerspective=value + "px";
+document.getElementById('persp').innerHTML=value;
+}
+
+function changeOrgPersp()
+{
+var x=document.getElementById('operspx').value;
+var y=document.getElementById('operspy').value;
+document.getElementById('div1').style.perspectiveOrigin=x + '% ' + y + '%';
+document.getElementById('div1').style.webkitPerspectiveOrigin=x + '% ' + y + '%';
+document.getElementById('opersp').innerHTML=x + "% " + y + "%";      
+}
+</script>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head>
+<body onload="changePersp(200);">
+<div id="div1">
+<div id="div2">مرحباً</div>
+</div>
+
+تغيير المنظور:<br/>
+<input max="5000" min="45" onchange="changePersp(this.value)" type="range" value="200"/><br/>
+منظور: <span id="persp"></span>;<br/>
+<br/>
+تغيير الأصل:<br/>
+المحور X:<input id="operspx" max="200" min="-100" onchange="changeOrgPersp()" type="range" value="50"/><br/>
+المحور ص:<input id="operspy" max="200" min="-100" onchange="changeOrgPersp()" type="range" value="50"/><br/>
+منظور المنشأ: <span id="opersp">50% 50%</span>;
+
+<p>يدعم Safari 4-8 بديلاً ، خاصية -webkit-perspecitve-origin.</p>
+</body>
+<!-- Mirrored from www.w3schools.com/cssref/trycss3_perspective-origin_inuse.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 12:43:30 GMT -->
+</html>

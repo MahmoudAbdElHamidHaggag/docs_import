@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_gesture_tap_basic.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+<head>
+<meta charset="utf-8"/>
+<title>إيماءة الحنفية (النتيجة)</title>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<style>
+  :root { --system-green:#34c759; --system-gray:#8e8e93; --system-blue:#0a84ff; }
+  body { font-family: -apple-system, system-ui, Segoe UI, Roboto, Arial, sans-serif; margin:0; min-height:100vh; background:#fff; color:#000; display:flex; align-items:center; justify-content:center; }
+  .stack { display:flex; flex-direction:column; align-items:center; gap:12px; }
+  .dot { width:80px; height:80px; border-radius:50%; background:var(--system-gray); transition: background .25s ease; }
+  .dot.on { background:var(--system-green); }
+  .label { font-size:15px; color:#111; }
+  .hint { color:var(--system-blue); font-size:13px; }
+</style>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head>
+<body>
+<div class="stack">
+<div aria-pressed="false" class="dot" id="dot" role="button" tabindex="0"></div>
+<div class="label" id="status">معطلة</div>
+<div class="hint">اضغط على الدائرة</div>
+</div>
+<script>
+(function(){
+  const dot = document.getElementById('dot');
+  const status = document.getElementById('status');
+  let on = false;
+  function update(){
+    dot.classList.toggle('on', on);
+    dot.setAttribute('aria-pressed', String(on));
+    status.textContent = on ? 'On' : 'Off';
+  }
+  function toggle(){ on = !on; update(); }
+  dot.addEventListener('click', toggle);
+  dot.addEventListener('keydown', (e)=>{ if(e.key==='Enter' || e.key===' ') { e.preventDefault(); toggle(); } });
+  update();
+})();
+</script>
+</body>
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_gesture_tap_basic.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+</html>

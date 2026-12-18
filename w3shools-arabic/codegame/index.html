@@ -1,0 +1,199 @@
+<html dir="rtl" lang="ar" style="height: 100%;">
+<!-- Mirrored from www.w3schools.com/codegame/index.html by HTTrack Website Copier/3.x [XR&CO'2014], Sat, 28 Nov 2026 18:37:56 GMT -->
+<head>
+<title>W3Schools رمز Game</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="CodeGame,Code Game,Code,Game,coding for kids,coding for beginners,learn to code,programming,development,training,learning" name="Keywords"/>
+<link href="../favicon.ico" rel="icon" type="image/x-icon"/>
+<style>
+    html{box-sizing:border-box}*,*:before,*:after{box-sizing:inherit}
+  </style>
+<!-- Google Tag Manager -->
+<script>
+  (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-KTCFC3S');
+    var subjectFolder = location.pathname;
+    subjectFolder = subjectFolder.replace("../index.html", "");
+    subjectFolder = subjectFolder.substr(0, subjectFolder.indexOf("../index.html"));
+  </script>
+<!-- End Google Tag Manager -->
+<link href="css/codeGameUI.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Freckle+Face&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<script data-cfasync="false" type="text/javascript">
+    window.snigelPubConf = {
+    "adengine": {
+      "activeAdUnits": []
+  }
+}
+</script>
+<script async="" data-cfasync="false" src="https://cdn.snigelweb.com/adengine/w3schools.com/loader.js" type="text/javascript"></script>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head><body style="margin:0;">
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe height="0" src="https://www.googletagmanager.com/ns.html?id=GTM-KTCFC3S" style="display:none;visibility:hidden" width="0"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div style="background-color:#fff;height:80px;">
+<style>
+      .mainheader {
+      position:absolute;
+      width:100%;
+      text-align:center;
+      font-family: var(--codeGame-font-family-freckle-face);
+      font-style: var(--codeGame-font-style-normal);
+      font-weight: var(--codeGame-font-weight-normal);
+      font-size: var(--codeGame-font-size-32);
+      line-height: var(--codeGame-line-spacing-50);
+      letter-spacing: var(--codeGame-character-spacing-0);
+      color: var(--maincolour);
+      text-shadow: 1px 1px 0px var(--white);
+  }
+  
+#codeGameAd { position: relative; top: 100px; text-align: center; margin: auto; }
+@media(max-width:1024px)
+{
+#codeGameAd { margin-top: 200px; }
+.mainheader {display:none;}
+}
+
+    </style>
+<h1 class="mainheader">رمز اللعبة: مساعدة الوشق جمع الصنوبر المخاريط!</h1>
+<a href="../index.html" style="z-index:9;position:absolute;">
+<img src="images/w3logo.png" style="width:50px;margin:16px;"/>
+</a>
+</div>
+<!-- CODEGAME START -->
+<div class="codeGame-main" id="codeGame-main">
+<div class="codeGame-render" id="codeGame-render">
+</div>
+<div class="codeGame-control">
+<div class="codeGame-control-sidebar codeGame-messagebox-container" id="codeGame-messagebox" style="display: none;">
+<div class="codeGame-messagebox">
+<div class="codeGame-messagebox-section success" id="codeGame-messagebox-section">
+<div class="codeGame-messagebox-header">
+<pre dir="ltr" id="codeGame-messagebox-title" lang="en">Success</pre>
+<div class="circle"></div>
+<div class="circle" style="right: 40px;"></div>
+</div>
+<div class="codeGame-messagebox-cover">
+<img src="assets/pinecones.svg"/>
+</div>
+<div class="codeGame-messagebox-content">
+<h1 class="maintitle" id="codeGame-messagebox-text"><br/>عمل رائع</h1>
+</div>
+<div class="codeGame codeGame-messagebox-actions">
+<button class="nextLevel" id="codeGame-nextLevel">لعب المستوى التالي</button>
+<button class="retryLevel" id="codeGame-retryLevel"><p><img src="assets/restart.svg"/><span>أعد المحاولة</span></p></button>
+</div>
+</div>
+</div>
+</div>
+<div class="codeGame-control-sidebar codeGame-levelselector" id="codeGame-levelselector" style="display: none;">
+<div class="codeGame-levelselector-section">
+<div class="codeGame-levelselector-header">
+<pre dir="ltr" id="codeGame-levelselector-title" lang="en">Levels</pre>
+<div class="circle"></div>
+<div class="circle" style="right: 28px;"></div>
+</div>
+<div class="codeGame-levelselector-scrollcontainer" id="codeGame-levelselector-scrollcontainer">
+</div>
+<div class="codeGame-levelselector-footer">
+<div class="codeGame">
+<button class="levelselector close" id="codeGame-levelselector-close">أغلق</button>
+</div>
+</div>
+</div>
+</div>
+<div class="codeGame-control-sidebar codeGame-control-container" id="codeGame-gamebox" style="display: block;">
+<div class="codeGame-control-upper">
+<h4 class="level" id="codeGame-levelTitle">المستوى 1</h4>
+<h1 class="maintitle" id="codeGame-mainTitle">مساعدة الوشق جمع المخاريط <br/>pine!</h1>
+<h3 class="subtitle" id="codeGame-subTitle">الرجاء الانتظار...</h3>
+</div>
+<div class="codeGame-control-lower" id="codeGame-control-lower">
+<div class="codeGame-control-code-container">
+<div class="codeGame-control-code-header" style="position: relative">
+<pre dir="ltr" lang="en">Code Panel</pre>
+<div class="trash" id="codeGame-button-clear"></div>
+<div class="trashnote">امسح الكود</div>
+<div class="circle"></div>
+</div>
+<div class="codeGame codeGame-control-code-sequence" id="codeGame-control-code-sequence">
+</div>
+<div class="codeGame-control-code-actions" id="codeGame-control-actions">
+<div class="codeGame codeGame-control-buttons">
+<div class="button forward" id="codeGame-button-forward" style="display: none;"></div>
+<div class="button left" id="codeGame-button-left" style="display: none;"></div>
+<div class="button right" id="codeGame-button-right" style="display: none;"></div>
+<div class="button use" id="codeGame-button-use" style="display: none;"></div>
+<div class="button loop" id="codeGame-button-loop" style="display: none;"></div>
+</div>
+<div class="codeGame codeGame-control-execute">
+<button class="execute" id="codeGame-button-runsequence"></button>
+</div>
+</div>
+</div>
+<div class="codeGame codeGame-control-levelselector">
+<button class="levelselector open" id="codeGame-levelselector-open">اختر المستوى</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script src="bundle.js"></script>
+<!-- CODEGAME END -->
+<style>
+  .bottomtext {
+    text-align:center;
+    position:relative;
+    padding:0 20px;
+    font: normal normal normal 12px Source Sans Pro;
+    margin-top:240px;
+  }
+  .bottomtext a:link, .bottomtext a:visited {
+    color:#000!important;
+  }
+  </style>
+<p class="bottomtext">
+    W3Schools هو الأمثل للتعلم والاختبار والتدريب. يمكن تبسيط الأمثلة لتحسين القراءة والفهم الأساسي. تتم مراجعة البرامج التعليمية والمراجع والأمثلة باستمرار لتجنب الأخطاء ، ولكن لا يمكننا ضمان صحة جميع المحتويات. أثناء استخدامك لهذا الموقع، فإنك توافق على قراءة وقبول <a href="../about/about_copyright.html">شروط الاستخدام</a>، <a href="../about/about_privacy.html">كوكي وسياسة الخصوصية</a>.<br/> <a href="../about/about_copyright.html">حقوق الطبع والنشر 1999-2026</a> من قبل W3Schools. جميع الحقوق محفوظة.<br/><br/>
+</p>
+</body>
+<!-- Mirrored from www.w3schools.com/codegame/index.html by HTTrack Website Copier/3.x [XR&CO'2014], Sat, 28 Nov 2026 18:38:01 GMT -->
+</html>

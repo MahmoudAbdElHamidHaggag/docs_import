@@ -1,0 +1,26 @@
+<html dir="rtl" lang="ar"><body><h3>التوجيهات والتوجيهات</h3>
+<p id="count"></p>
+<ul id="list"></ul>
+<button id="btn">بدّل العناصر</button>
+<script>
+  (function(){
+    var btn = document.getElementById('btn');
+    var count = document.getElementById('count');
+    var list = document.getElementById('list');
+    var show = true;
+    function items(){ return show ? ['Angular','Components','Directives'] : []; }
+    function render(){
+      var arr = items();
+      count.textContent = arr.length > 0 ? 'We have ' + arr.length + ' items' : '';
+      list.innerHTML = '';
+      arr.forEach(function(it){
+        var li = document.createElement('li');
+        li.textContent = it;
+        list.appendChild(li);
+      });
+    }
+    btn.addEventListener('click', function(){ show = !show; render(); });
+    render();
+  })();
+  </script>
+</body></html>

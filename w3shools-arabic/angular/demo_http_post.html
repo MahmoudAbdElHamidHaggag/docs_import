@@ -1,0 +1,33 @@
+<html dir="rtl" lang="ar"><body><h3>POST HTTPClient آخر</h3>
+<button id="btn">إنشاء مشاركة</button>
+<p hidden="" id="status">جاري الإرسال...</p>
+<div hidden="" id="result">
+<p>تم إنشاء معرف المشاركة: <span id="postId">101</span></p>
+<p>العنوان: <span id="postTitle">فوو</span></p>
+</div>
+<p hidden="" id="error" style="color:crimson">فشل في إنشاء وظيفة</p>
+<script>
+  (function() {
+    var btn = document.getElementById('btn');
+    var statusEl = document.getElementById('status');
+    var res = document.getElementById('result');
+    var err = document.getElementById('error');
+    var postId = document.getElementById('postId');
+    var postTitle = document.getElementById('postTitle');
+    btn.addEventListener('click', function() {
+      btn.disabled = true;
+      res.hidden = true;
+      err.hidden = true;
+      statusEl.hidden = false;
+      // Simulate network delay and success response
+      setTimeout(function() {
+        statusEl.hidden = true;
+        postId.textContent = '101';
+        postTitle.textContent = 'foo';
+        res.hidden = false;
+        btn.disabled = false;
+      }, 500);
+    });
+  })();
+  </script>
+</body></html>

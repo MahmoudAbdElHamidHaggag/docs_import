@@ -1,0 +1,18 @@
+<html dir="rtl" lang="ar"><body><div id="root">
+<nav>
+<a data-discover="true" href="#" onclick="navigate('Emil')">إميل</a> |
+    <a data-discover="true" href="#" onclick="navigate('Tobias')">توبياس</a> |
+    <a data-discover="true" href="#" onclick="navigate('Linus')">لينوس</a>
+</nav>
+<div id="content">
+</div>
+</div>
+<script>
+  function navigate(page) {
+    const content = document.getElementById('content');
+    content.innerHTML = '<h1>Hello, ' + page + '</h1>';
+    const url = parent.document.getElementById('test92');
+    url.innerHTML = "/" + page;
+  }
+</script>
+</body></html>

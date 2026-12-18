@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<!-- Mirrored from www.w3schools.com/w3css/tryw3css_templates_black.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 00:36:22 GMT -->
+<head>
+<title>قالب W3.CSS</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="6/w3.css" rel="stylesheet"/>
+<link href="../lib/w3-theme-black.css" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.3.0/css/font-awesome.min.css" rel="stylesheet"/>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head>
+<body>
+<!-- Side Navigation -->
+<nav class="w3-sidebar w3-bar-block w3-card w3-animate-left w3-center" id="mySidebar" style="display:none">
+<h1 class="w3-xxxlarge w3-text-theme">الملاحة الجانبية</h1>
+<button class="w3-bar-item w3-button" onclick="w3_close()">أغلق <i class="fa fa-remove"></i></button>
+<a class="w3-bar-item w3-button" href="#">الرابط 1</a>
+<a class="w3-bar-item w3-button" href="#">لينك 2</a>
+<a class="w3-bar-item w3-button" href="#">لينك 3</a>
+<a class="w3-bar-item w3-button" href="#">لينك 4</a>
+</nav>
+<!-- Header -->
+<header class="w3-container w3-theme w3-padding" id="myHeader">
+<i class="fa fa-bars w3-xlarge w3-button w3-theme" onclick="w3_open()"></i>
+<div class="w3-center">
+<h4>مواقع الويب المستجيبة الجميلة</h4>
+<h1 class="w3-xxxlarge w3-animate-bottom">بنيت مع W3.CSS</h1>
+<div class="w3-padding-32">
+<button class="w3-btn w3-xlarge w3-dark-grey w3-hover-light-grey" onclick="document.getElementById('id01').style.display='block'" style="font-weight:900;">تعلم W3.CSS</button>
+</div>
+</div>
+</header>
+<!-- Modal -->
+<div class="w3-modal" id="id01">
+<div class="w3-modal-content w3-card-4 w3-animate-top">
+<header class="w3-container w3-theme-l1">
+<span class="w3-button w3-display-topright" onclick="document.getElementById('id01').style.display='none'">×</span>
+<h4>لقد أريناكِ للتو شكلاً...</h4>
+<h5>لأننا نستطيع <i class="fa fa-smile-o"></i></h5>
+</header>
+<div class="w3-padding">
+<p>حسناً، كفانا إغاظة</p>
+<p>اذهب إلى <a class="w3-btn" href="default.html">W3.CSS تعليمي</a> لمعرفة المزيد!</p>
+</div>
+<footer class="w3-container w3-theme-l1">
+<p>تذييل مشروط</p>
+</footer>
+</div>
+</div>
+<div class="w3-grid w3-center w3-margin-top w3-padding" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px">
+<div>
+<div class="w3-card w3-container" style="min-height:460px">
+<h3>مستجيبة</h3><br/>
+<i class="fa fa-desktop w3-margin-bottom w3-text-theme" style="font-size:120px"></i>
+<p>المدمج في الاستجابة</p>
+<p>أول شبكة مائع متنقلة</p>
+<p>يناسب أي أحجام الشاشة</p>
+<p>الكمبيوتر اللوحي والمحمول</p>
+</div>
+</div>
+<div>
+<div class="w3-card w3-container" style="min-height:460px">
+<h3>معيار CSS</h3><br/>
+<i class="fa fa-css3 w3-margin-bottom w3-text-theme" style="font-size:120px"></i>
+<p>معيار CSS فقط</p>
+<p>سهلة التعلم</p>
+<p>لا حاجة إلى jQuery</p>
+<p>No JavaScript المكتبة</p>
+</div>
+</div>
+<div>
+<div class="w3-card w3-container" style="min-height:460px">
+<h3>التصميم</h3><br/>
+<i class="fa fa-diamond w3-margin-bottom w3-text-theme" style="font-size:120px"></i>
+<p>ورقة مثل التصميم</p>
+<p>الألوان والظلال الجريئة</p>
+<p>المساواة عبر المنصات</p>
+<p>المساواة عبر الأجهزة</p>
+</div>
+</div>
+</div>
+<div class="w3-container">
+<hr/>
+<div class="w3-center">
+<h2>فئات الألوان</h2>
+</div>
+<div class="w3-grid" style="grid-template-columns:repeat(auto-fit,minmax(120px,1fr))">
+<div class="w3-container w3-red"><p>أحمر</p></div>
+<div class="w3-container w3-blue"><p>الأزرق</p></div>
+<div class="w3-container w3-blue-grey"><p>أزرق رمادي</p></div>
+<div class="w3-container w3-teal"><p>تيل</p></div>
+<div class="w3-container w3-yellow"><p>الأصفر</p></div>
+<div class="w3-container w3-orange"><p>البرتقال</p></div>
+</div>
+<hr/>
+<div class="w3-center">
+<h2>المدمج في الاستجابة</h2>
+<p class="w3-large">تغيير حجم الصفحة لرؤية التأثير!</p>
+</div>
+<br/>
+<div class="w3-row w3-border">
+<div class="w3-half w3-container w3-blue w3-border">
+<h5>نصف w3</h5>
+<p>تستخدم الفئة w3 نصف (50٪) من نافذة الشاشة.</p>
+<p>على الشاشات الصغيرة (بحد أقصى 600 بكسل) ، يتم تغيير حجمها تلقائيًا إلى عرض ملء الشاشة.</p>
+</div>
+<div class="w3-half w3-container">
+<h5>نصف w3</h5>
+</div>
+</div>
+<br/>
+<div class="w3-row w3-border">
+<div class="w3-third w3-container w3-green">
+<h5>W3-الثالث</h5>
+<p>تستخدم الفئة الثالثة ثلث (33.33٪) من نافذة الشاشة.</p>
+<p>على الشاشات الصغيرة (بحد أقصى 600 بكسل) ، يتم تغيير حجمها تلقائيًا إلى عرض ملء الشاشة.</p>
+</div>
+<div class="w3-third w3-container">
+<h5>W3-الثالث</h5>
+</div>
+<div class="w3-third w3-container">
+<h5>W3-الثالث</h5>
+</div>
+</div>
+<br/>
+<div class="w3-row w3-border">
+<div class="w3-quarter w3-container w3-red">
+<h5>الربع w3</h5>
+<p>يستخدم الفصل w3 ربع (25٪) من نافذة الشاشة.</p>
+<p>على الشاشات الصغيرة (بحد أقصى 600 بكسل) ، يتم تغيير حجمها تلقائيًا إلى عرض ملء الشاشة.</p>
+</div>
+<div class="w3-quarter w3-container">
+<h5>الربع w3</h5>
+</div>
+<div class="w3-quarter w3-container">
+<h5>الربع w3</h5>
+</div>
+<div class="w3-quarter w3-container">
+<h5>الربع w3</h5>
+</div>
+</div>
+<div class="w3-center">
+<h2>حاويات الحاويات</h2>
+<p>استخدم الحاويات لإنشاء رؤوس وأقسام وتذييلات.</p>
+</div>
+<header class="w3-container w3-blue-grey">
+<h2>ترويسة</h2>
+</header>
+<div class="w3-padding w3-white w3-display-container">
+<span class="w3-button w3-display-topright" onclick="this.parentElement.style.display='none'"><i class="fa fa-remove"></i></span>
+<h2>لندن</h2>
+<p>لندن هي عاصمة إنجلترا. وهي المدينة الأكثر اكتظاظا بالسكان في المملكة المتحدة، مع منطقة حضرية من أكثر من 13 مليون نسمة.</p>
+<p>كانت لندن ، التي تقف على نهر التايمز ، مستوطنة رئيسية منذ ألفي عام ، ويعود تاريخها إلى تأسيسها من قبل الرومان ، الذين أطلقوا عليها اسم Londinium.</p>
+<p>بالمناسبة ، يمكنك إضافة رمز قريب إلى جميع الحاويات إذا كنت تريد القدرة على إخفائها. انظر إلى يمينك!</p>
+</div>
+<footer class="w3-container w3-blue-grey">
+<h5>التذييلات</h5>
+<p class="w3-opacity">معلومات تذييل يذهب هنا</p>
+</footer>
+<hr/>
+<div class="w3-center">
+<h2>مواضيع الألوان</h2>
+<p>وقد تم تصميم مواضيع الألوان للعمل بانسجام مع بعضها البعض.</p>
+</div>
+</div>
+<div class="w3-grid w3-padding" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px">
+<div>
+<div class="w3-card white">
+<div class="w3-container w3-indigo">
+<h3>موضوع نيلي</h3>
+</div>
+<div class="w3-container">
+<h3 class="w3-text-indigo">أفلام 2014</h3>
+</div>
+<ul class="w3-ul w3-border-top">
+<li>
+<h3>المجمدة</h3>
+<p>الرد على الرسوم المتحركة كان سخيفا</p>
+</li>
+<li>
+<h3>الخطأ في نجومنا</h3>
+<p>لمس ، تجتاح وصنعت بشكل جيد حقا</p>
+</li>
+<li>
+<h3>المنتقمون</h3>
+<p>نجاح كبير لمارفل وديزني</p>
+</li>
+</ul>
+<div class="w3-container w3-indigo w3-large"><span class="w3-right">التالي</span></div>
+</div>
+</div>
+<div>
+<div class="w3-card white">
+<div class="w3-container w3-theme">
+<h3>الموضوع</h3>
+</div>
+<div class="w3-container">
+<h3 class="w3-text-theme">أفلام 2014</h3>
+</div>
+<ul class="w3-ul w3-border-top">
+<li>
+<h3>المجمدة</h3>
+<p>الرد على الرسوم المتحركة كان سخيفا</p>
+</li>
+<li>
+<h3>الخطأ في نجومنا</h3>
+<p>لمس ، تجتاح وصنعت بشكل جيد حقا</p>
+</li>
+<li>
+<h3>المنتقمون</h3>
+<p>نجاح كبير لمارفل وديزني</p>
+</li>
+</ul>
+<div class="w3-container w3-theme w3-large"><span class="w3-right">التالي</span></div>
+</div>
+</div>
+</div>
+<div class="w3-container w3-center">
+<hr/>
+<h3>بطاقات تشبه الورق مع الظلال</h3>
+</div>
+<div class="w3-grid w3-padding" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px">
+<div>
+<div class="w3-card">
+<img alt="Car" src="../w3images/car.jpg" style="width:100%"/>
+<div class="w3-container">
+<p>بطاقة w3</p>
+</div>
+</div>
+</div>
+<div>
+<div class="w3-card-4">
+<img alt="Car" src="../w3images/car.jpg" style="width:100%"/>
+<div class="w3-container">
+<p>بطاقة w3-card-4</p>
+</div>
+</div>
+</div>
+<div>
+<div class="w3-card-4">
+<img alt="Car" src="../w3images/car.jpg" style="width:100%"/>
+<div class="w3-container">
+<p>بطاقة w3-card-4</p>
+</div>
+</div>
+</div>
+</div>
+<div class="w3-container">
+<hr/>
+<div class="w3-center">
+<h2>الجداول</h2>
+<p class="w3-large">لا تقلق W3.CSS يعتني بطاولاتك</p>
+</div>
+<div class="w3-responsive w3-card-4">
+<table class="w3-table w3-striped w3-bordered">
+<thead>
+<tr class="w3-theme">
+<th>الاسم الأول</th>
+<th>اسم العائلة</th>
+<th>النقاط</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>جيل</td>
+<td>سميث</td>
+<td>50</td>
+</tr>
+<tr class="w3-white">
+<td>حواء</td>
+<td>جاكسون</td>
+<td>94</td>
+</tr>
+<tr>
+<td>آدم</td>
+<td>جونسون</td>
+<td>67</td>
+</tr>
+</tbody>
+</table>
+</div>
+<hr/>
+<h2 class="w3-center">النماذج والقوائم</h2>
+</div>
+<div class="w3-grid w3-padding" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px">
+<div>
+<form class="w3-container w3-card-4">
+<h2>نموذج الإدخال</h2>
+<div class="w3-section">
+<input class="w3-input" required="" type="text"/>
+<label>الاسم</label>
+</div>
+<div class="w3-section">
+<input class="w3-input" required="" type="email"/>
+<label>البريد الإلكتروني</label>
+</div>
+<div class="w3-section">
+<input class="w3-input" required="" type="text"/>
+<label>الموضوع</label>
+</div>
+<div class="w3-grid" style="grid-template-columns:repeat(auto-fit,minmax(180px,1fr))">
+<div>
+<input checked="checked" class="w3-check" id="milk" type="checkbox"/>
+<label>حليب حليب</label>
+<br/>
+<input class="w3-check" id="sugar" type="checkbox"/>
+<label>السكر</label>
+<br/>
+<input class="w3-check" disabled="" id="lemon" type="checkbox"/>
+<label>ليمون (معاق)</label>
+<br/><br/>
+</div>
+<div>
+<input checked="" class="w3-radio" id="male" name="gender" type="radio" value="male"/>
+<label>ذكر</label>
+<br/>
+<input class="w3-radio" id="female" name="gender" type="radio" value="female"/>
+<label>إناث</label>
+<br/>
+<input class="w3-radio" disabled="" id="unknown" name="gender" type="radio" value=""/>
+<label> لا أعرف (معاق)</label>
+</div>
+</div>
+</form>
+</div>
+<div>
+<div class="w3-card-4 w3-container">
+<h2>قوائمنا</h2>
+<ul class="w3-ul w3-margin-bottom">
+<li>جيل</li>
+<li>حواء</li>
+<li>آدم</li>
+</ul>
+<br/>
+<ul class="w3-ul w3-border w3-hoverable">
+<li class="w3-theme">جيل</li>
+<li>حواء</li>
+<li>آدم</li>
+<li>ستيف</li>
+</ul>
+<br/>
+</div>
+</div>
+</div>
+<hr/>
+<h2 class="w3-center">أشرطة التقدم</h2>
+<div class="w3-container">
+<div class="w3-light-gray">
+<div class="w3-center w3-padding w3-theme" id="myBar" style="width:5%">5%</div>
+</div><br/>
+<button class="w3-btn w3-theme" onclick="move()">اضغط علي</button>
+</div>
+<hr/>
+<h2 class="w3-center">عروض الشرائح</h2>
+<div class="w3-content" style="max-width:800px;position:relative">
+<img class="mySlides w3-animate-opacity" src="../w3images/snow.jpg" style="width:100%"/>
+<img class="mySlides w3-animate-opacity" src="../w3images/lights.jpg" style="width:100%"/>
+<img class="mySlides w3-animate-opacity" src="../w3images/mountains.jpg" style="width:100%"/>
+<img class="mySlides w3-animate-opacity" src="../w3images/forest.jpg" style="width:100%"/>
+<a class="w3-button w3-hover-dark-grey" onclick="plusDivs(-1)" style="position:absolute;top:45%;left:0;">❮</a>
+<a class="w3-button w3-hover-dark-grey" onclick="plusDivs(+1)" style="position:absolute;top:45%;right:0;">❯</a>
+</div>
+<div class="w3-container">
+<hr/>
+<h2 class="w3-center">الملاحة</h2>
+<div class="w3-bar w3-theme">
+<a class="w3-bar-item w3-button w3-padding-16" href="#">منزل</a>
+<a class="w3-bar-item w3-button w3-padding-16" href="#">الرابط 1</a>
+<div class="w3-dropdown-hover">
+<button class="w3-button w3-padding-16">
+      إسقاط أسفل <i class="fa fa-caret-down"></i>
+</button>
+<div class="w3-dropdown-content w3-card-4 w3-bar-block">
+<a class="w3-bar-item w3-button" href="javascript:void(0)">الرابط 1</a>
+<a class="w3-bar-item w3-button" href="javascript:void(0)">لينك 2</a>
+<a class="w3-bar-item w3-button" href="javascript:void(0)">لينك 3</a>
+</div>
+</div>
+</div>
+<hr/>
+<h2 class="w3-center">الأكورديونات</h2>
+<button class="w3-padding-16 w3-theme w3-button w3-block w3-left-align" onclick="myAccFunc('Demo1')">القسم المفتوح 1</button>
+<div class="w3-hide" id="Demo1">
+<div class="w3-container">
+<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididont ut labore et dolore magna aliqua. ut enim ad minim veniam, quis nostrud exercitation ullamco laboris ni ut ut lat aliquip ex com com co co coco consequat.</p>
+</div>
+</div>
+<button class="w3-padding-16 w3-theme w3-button w3-block w3-left-align" onclick="myAccFunc('Demo2')">القسم 2 مفتوح</button>
+<div class="w3-hide" id="Demo2">
+<a class="w3-button w3-block w3-left-align" href="#">الرابط 1</a>
+<a class="w3-button w3-block w3-left-align" href="#">لينك 2</a>
+<a class="w3-button w3-block w3-left-align" href="#">لينك 3</a>
+</div>
+<button class="w3-padding-16 w3-theme w3-button w3-block w3-left-align" onclick="myAccFunc('Demo3')">القسم المفتوح 3</button>
+<div class="w3-hide w3-black" id="Demo3">
+<div class="w3-container">
+<p>الأكورديون مع الصور:</p>
+<img class="w3-animate-zoom" src="../w3images/snow.jpg" style="width:30%;"/>
+<p>جبال الألب الفرنسية</p>
+</div>
+</div>
+<hr/>
+<h2 class="w3-center">الألسنة</h2>
+<div class="w3-border">
+<div class="w3-bar w3-theme">
+<button class="w3-bar-item w3-button testbtn w3-padding-16" onclick="openCity(event,'London')">لندن</button>
+<button class="w3-bar-item w3-button testbtn w3-padding-16" onclick="openCity(event,'Paris')">باريس</button>
+<button class="w3-bar-item w3-button testbtn w3-padding-16" onclick="openCity(event,'Tokyo')">طوكيو</button>
+</div>
+<div class="w3-container city w3-animate-opacity" id="London">
+<h2>لندن</h2>
+<p>لندن هي عاصمة إنجلترا.</p>
+<p>وهي المدينة الأكثر اكتظاظا بالسكان في المملكة المتحدة، مع منطقة حضرية من أكثر من 13 مليون نسمة.</p>
+</div>
+<div class="w3-container city w3-animate-opacity" id="Paris">
+<h2>باريس</h2>
+<p>باريس هي عاصمة فرنسا.</p>
+<p>منطقة باريس هي واحدة من أكبر المراكز السكانية في أوروبا، مع أكثر من 12 مليون نسمة.</p>
+</div>
+<div class="w3-container city w3-animate-opacity" id="Tokyo">
+<h2>طوكيو</h2>
+<p>طوكيو هي عاصمة اليابان.</p>
+<p>وهي مركز منطقة طوكيو الكبرى، والمنطقة الحضرية الأكثر اكتظاظا بالسكان في العالم.</p>
+</div>
+</div>
+<hr/>
+<h2 class="w3-center">أزرار</h2>
+<div class="w3-center">
+<br/>
+<a class="w3-button w3-theme">زر زر</a>
+<a class="w3-button w3-theme">زر زر</a>
+<a class="w3-button w3-theme-d3 w3-disabled">زر زر</a>
+<br/><br/>
+<a class="w3-button w3-circle w3-large w3-black"><i class="fa fa-plus"></i></a>
+<a class="w3-button w3-circle w3-large w3-theme"><i class="fa fa-plus"></i></a>
+<a class="w3-button w3-circle w3-large w3-card-4"><i class="fa fa-plus"></i></a>
+</div>
+<br/>
+<div class="w3-center">
+<div class="w3-dropdown-hover">
+<button class="w3-button w3-theme">إسقاط أسفل <i class="fa fa-caret-down"></i></button>
+<div class="w3-dropdown-content w3-bar-block w3-border">
+<a class="w3-bar-item w3-button" href="#">الرابط 1</a>
+<a class="w3-bar-item w3-button" href="#">لينك 2</a>
+<a class="w3-bar-item w3-button" href="#">لينك 3</a>
+</div>
+</div>
+</div>
+</div>
+<hr/>
+<div class="w3-center">
+<h2>ترقيم الصفحات</h2>
+<!-- Pagination -->
+<div class="w3-center w3-padding-32">
+<div class="w3-bar">
+<a class="w3-bar-item w3-button w3-hover-theme" href="#">«</a>
+<a class="w3-bar-item w3-button w3-theme w3-hover-theme" href="#">1</a>
+<a class="w3-bar-item w3-button w3-hover-theme" href="#">2</a>
+<a class="w3-bar-item w3-button w3-hover-theme" href="#">3</a>
+<a class="w3-bar-item w3-button w3-hover-theme" href="#">4</a>
+<a class="w3-bar-item w3-button w3-hover-theme" href="#">5</a>
+<a class="w3-bar-item w3-button w3-hover-theme" href="#">»</a>
+</div>
+</div>
+</div>
+<br/>
+<!-- Footer -->
+<footer class="w3-container w3-theme-dark w3-padding-16">
+<h3>التذييلات</h3>
+<p>مدعوم من <a href="default.html" target="_blank">w3.css, المملكة المتحدة</a></p>
+<div class="w3-tooltip w3-right" style="position:relative;bottom:55px;">
+<span class="w3-text w3-theme-light w3-padding">الذهاب إلى الأعلى</span>    
+    <a class="w3-text-white" href="#myHeader"><span class="w3-xlarge">
+<i class="fa fa-chevron-circle-up"></i></span></a>
+</div>
+<p>تذكر أن تحقق من <a class="w3-btn w3-theme-light" href="w3css_references.html" target="_blank">W3.CSS المرجع</a> لدينا</p>
+</footer>
+<!-- Script for Sidebar, Tabs, Accordions, Progress bars and slideshows -->
+<script>
+// Side navigation
+const sidebar = document.getElementById("mySidebar");
+
+function w3_open() {
+  sidebar.style.width = "100%";
+  sidebar.style.fontSize = "40px";
+  sidebar.style.paddingTop = "10%";
+  sidebar.style.display = "block";
+}
+
+function w3_close() {
+  sidebar.style.display = "none";
+}
+
+// Tabs
+const cities = document.querySelectorAll(".city");
+const tabButtons = document.querySelectorAll(".testbtn");
+
+function openCity(event, cityName) {
+  cities.forEach(city => {
+    city.style.display = "none";
+  });
+
+  tabButtons.forEach(button => {
+    button.classList.remove("w3-dark-grey");
+  });
+
+  document.getElementById(cityName).style.display = "block";
+  event.currentTarget.classList.add("w3-dark-grey");
+}
+
+tabButtons[0].click();
+
+// Accordions
+function myAccFunc(id) {
+  document.getElementById(id).classList.toggle("w3-show");
+}
+
+// Slideshows
+const slides = document.querySelectorAll(".mySlides");
+let slideIndex = 1;
+
+function plusDivs(n) {
+  showDivs(slideIndex += n);
+}
+
+function showDivs(n) {
+  if (n > slides.length) {
+    slideIndex = 1;
+  }
+
+  if (n < 1) {
+    slideIndex = slides.length;
+  }
+
+  slides.forEach(slide => {
+    slide.style.display = "none";
+  });
+
+  slides[slideIndex - 1].style.display = "block";
+}
+
+showDivs(1);
+
+// Progress Bars
+function move() {
+  const bar = document.getElementById("myBar");
+  let width = 5;
+
+  const timer = setInterval(() => {
+    if (width >= 100) {
+      clearInterval(timer);
+      return;
+    }
+
+    width++;
+    bar.style.width = width + "%";
+    bar.textContent = width + "%";
+  }, 10);
+}
+</script>
+</body>
+<!-- Mirrored from www.w3schools.com/w3css/tryw3css_templates_black.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 00:36:23 GMT -->
+</html>

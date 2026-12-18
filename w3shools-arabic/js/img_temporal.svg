@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg
+  viewBox="0 0 2300 1380"
+  width="100%"
+  height="100%"
+  fill="none"
+  stroke-width="3"
+  style="background-color: #fff;"
+  xmlns="http://www.w3.org/2000/svg"
+>
+<style>
+<![CDATA[
+  text {
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 70px;
+  }
+]]>
+</style>
+
+<rect x="0" y="0" width="690" height="1060" fill="#e7e9eb" stroke="#aaa"/>
+<rect x="720" y="0" width="1575" height="1060" fill="#e7e9eb" stroke="#aaa"/>
+<rect x="0" y="1100" width="2297" height="280" fill="#e7e9eb" stroke="#aaa"/>
+
+<text x="110" y="150" style="font-size: 90px; fill: #000; white-space: pre;" >Exact Time</text>
+<text x="135" y="260" style="font-size: 70px; fill: #000; white-space: pre;" >Since Epoch</text>
+
+<text x="1130" y="140" style="font-size: 90px; fill: #000; white-space: pre;" >Calendar Time</text>
+<text x="1195" y="270" style="font-size: 70px; fill: #000; white-space: pre;" >Wall-Clock Time</text>
+
+<rect x="40" y="370" fill="#fff" width="600" height="160" stroke="#aaa"/>
+<text style="fill: #000; white-space: pre;" x="250" y="480">Now</text>
+
+<rect x="40" y="600" fill="#fff" width="600" height="160" stroke="#aaa"/>
+<text style="fill: #000; white-space: pre;" x="220" y="710">Instant</text>
+
+<rect x="770" y="370" fill="#fff" width="1470" height="160" stroke="#aaa"/>
+<text style="fill: #000; white-space: pre;" x="1230" y="480">PlainDateTime</text>
+
+<rect x="770" y="600" fill="#fff" width="710" height="150" stroke="#aaa"/>
+<text style="fill: #000; white-space: pre;" x="960" y="710">PlainTime</text>
+
+<rect x="1530" y="600" fill="#fff" width="710" height="390" stroke="#aaa"/>
+<text style="fill: #000; white-space: pre;" x="1690" y="720">PlainDate</text>
+<text style="font-size:60px; fill: #000; white-space: pre;" x="1640" y="850">PlainMonthDay</text>
+<text style="font-size:60px; fill: #000; white-space: pre;" x="1640" y="950">PlainYearMonth</text>
+
+<rect x="40" y="830" fill="#fff" width="1440" height="160" stroke="#aaa"/>
+<text style="fill: #000; white-space: pre;" x="440" y="940">ZonedDateTime</text>
+
+<rect x="40" y="1160" fill="#fff" width="600" height="160" stroke="#aaa"/>
+<text style="fill: #000; white-space: pre;" x="170" y="1270">Duration</text>
+<text x="750" y="1210" style="font-size:60px; fill: #000; white-space: pre;" >
+Years, months, weeks, days, hours, minutes,</text>
+<text x="750" y="1310" style="font-size:60px; fill: #000; white-space: pre;" >
+seconds, milliseconds, microseconds, nanoseconds.</text>
+
+<xpath stroke="#000" d="m520,1040 v150"/>
+<xpath stroke="#000" d="m1490,1040 v150"/>
+<xpath stroke="#000" d="m1860,1750 h70 v-320 h60"/>
+<xpath stroke="#000" d="m1860,1330 h70 v240 h70"/>
+<xpath stroke="#000" d="m2570,930 h60 v0 h60"/>
+<xpath stroke="#000" d="m2570,930 h60 v220 h60"/>
+</svg>

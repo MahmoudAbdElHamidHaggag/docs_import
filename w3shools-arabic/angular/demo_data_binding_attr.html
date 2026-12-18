@@ -1,0 +1,42 @@
+<html dir="rtl" lang="ar"><body><h3>الربط بالصفات (attr.*)</h3>
+<p>اربط إلى سمات مثل <code dir="ltr" lang="en">colspan</code> أو <code dir="ltr" lang="en">title</code> باستخدام <code dir="ltr" lang="en">[attr.*]</code>.</p>
+<div class="toolbar" style="display:flex;gap:10px;align-items:center;">
+<label>كولسبان: <input id="span" max="3" min="1" type="range" value="1"/> <span id="spanVal">1</span></label>
+<label>العنوان: <input id="title" value="Data table"/></label>
+</div>
+<table id="table" style="border-collapse:collapse;margin-top:10px;" title="Data table">
+<thead>
+<tr><th style="border:1px solid #ccc;padding:8px 10px;">ألف ألف</th><th style="border:1px solid #ccc;padding:8px 10px;">B ب</th><th style="border:1px solid #ccc;padding:8px 10px;">جيم جيم</th></tr>
+</thead>
+<tbody>
+<tr>
+<td colspan="1" id="cellA" style="border:1px solid #ccc;padding:8px 10px;background:#f9fbff">كولسبان1</td>
+<td id="cellB" style="border:1px solid #ccc;padding:8px 10px;">B ب</td>
+<td id="cellC" style="border:1px solid #ccc;padding:8px 10px;">جيم جيم</td>
+</tr>
+</tbody>
+</table>
+<script>
+  (function(){
+    var span = document.getElementById('span');
+    var spanVal = document.getElementById('spanVal');
+    var title = document.getElementById('title');
+    var table = document.getElementById('table');
+    var cellA = document.getElementById('cellA');
+    var cellB = document.getElementById('cellB');
+    var cellC = document.getElementById('cellC');
+    function render(){
+      var s = +span.value || 1;
+      spanVal.textContent = String(s);
+      cellA.colSpan = s;
+      cellA.textContent = 'colspan=' + s;
+      cellB.style.display = s < 2 ? '' : 'none';
+      cellC.style.display = s < 3 ? '' : 'none';
+      table.title = title.value || '';
+    }
+    span.addEventListener('input', render);
+    title.addEventListener('input', render);
+    render();
+  })();
+  </script>
+</body></html>

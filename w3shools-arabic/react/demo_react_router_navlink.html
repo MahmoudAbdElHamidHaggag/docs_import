@@ -1,0 +1,70 @@
+<html dir="rtl" lang="ar"><head><style>
+.activeclass {
+color: rgb(0, 123, 255); text-decoration: none; font-weight: bold; padding: 5px 10px;
+}
+</style>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head><body><div id="root">
+<nav>
+<a class="activeclass" data-discover="true" href="#" id="home" onclick="navigate('home')">منزل</a> |
+    <a data-discover="true" href="#" id="about" onclick="navigate('about')">حول</a> |
+    <a data-discover="true" href="#" id="contact" onclick="navigate('contact')">الاتصال</a>
+</nav>
+<div id="content">
+<h1>الصفحة الرئيسية</h1>
+</div>
+</div>
+<script>
+function navigate(page) {
+  const content = document.getElementById('content');
+  if (page === 'home') {
+    content.innerHTML = '<h1>Home Page</h1>';
+    document.getElementById('home').classList.add('activeclass');
+    document.getElementById('about').classList.remove('activeclass');
+    document.getElementById('contact').classList.remove('activeclass');
+  } else if (page === 'about') {
+    content.innerHTML = '<h1>About Page</h1>'; 
+    document.getElementById('home').classList.remove('activeclass');
+    document.getElementById('about').classList.add('activeclass');
+    document.getElementById('contact').classList.remove('activeclass');
+  } else if (page === 'contact') {
+    content.innerHTML = '<h1>Contact Page</h1>';
+    document.getElementById('home').classList.remove('activeclass');
+    document.getElementById('about').classList.remove('activeclass');
+    document.getElementById('contact').classList.add('activeclass');
+  }
+}
+</script>
+</body></html>

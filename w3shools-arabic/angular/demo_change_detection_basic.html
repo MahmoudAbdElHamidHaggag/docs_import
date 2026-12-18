@@ -1,0 +1,40 @@
+<html dir="rtl" lang="ar"><body><h3>إشارات OnPush</h3>
+<div class="controls" style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:8px;">
+<button id="inc">الزيادة التزايدي</button>
+<span>العد: <strong id="count">0</strong></span>
+<button id="mutate">إضافة عنصر (طفرة)</button>
+<button id="replace">استبدال قائمة (مرجع جديد)</button>
+<span style="color:#666">(محاكاة الطفرة مقابل استبدال)</span>
+</div>
+<ul id="list"></ul>
+<script>
+  (function(){
+    var countEl = document.getElementById('count');
+    var listEl = document.getElementById('list');
+    var state = { count: 0, items: ['A','B'] };
+    function render(){
+      countEl.textContent = state.count;
+      listEl.innerHTML = '';
+      state.items.forEach(function(x){
+        var li = document.createElement('li');
+        li.textContent = x;
+        listEl.appendChild(li);
+      });
+    }
+    document.getElementById('inc').addEventListener('click', function(){ state.count += 1; render(); });
+    document.getElementById('mutate').addEventListener('click', function(){
+      // mutate same array
+      var next = String.fromCharCode(65 + state.items.length); // A=65
+      state.items.push(next);
+      render();
+    });
+    document.getElementById('replace').addEventListener('click', function(){
+      // replace with new array (copy + new item)
+      var next = String.fromCharCode(65 + state.items.length);
+      state.items = state.items.concat(next);
+      render();
+    });
+    render();
+  })();
+  </script>
+</body></html>

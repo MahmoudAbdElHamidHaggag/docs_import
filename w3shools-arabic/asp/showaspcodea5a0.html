@@ -1,0 +1,12 @@
+<html>
+<!-- Mirrored from www.w3schools.com/asp/showaspcode.asp?source=demo_totalbytes by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:45 GMT -->
+<head>
+<style>
+html,body {
+    font: 15px Consolas,'Courier New',Verdana, Arial, Helvetica;
+}
+</style>
+</head>
+<body>&lt;!DOCTYPE html&gt;<br/>&lt;html&gt;<br/>&lt;body&gt;<br/><br/>&lt;form action="demo_totalbytes.asp" method="post"&gt;<br/>Please type something:<br/>&lt;input type="text" name="txt"&gt;&lt;br&gt;&lt;br&gt;<br/>&lt;input type="submit" value="Submit"&gt;<br/>&lt;/form&gt;<br/><br/><font color="#ff0000">&lt;%<br/>If Request.Form("txt")&lt;&gt;"" Then<br/>    Response.Write("You submitted: ")<br/>    Response.Write(Request.Form)<br/>    Response.Write("&lt;br&gt;&lt;br&gt;")<br/>    Response.Write("Total bytes: ")<br/>    Response.Write(Request.Totalbytes)<br/>End If<br/>%&gt;</font><br/><br/>&lt;/body&gt;<br/>&lt;/html&gt;<br/>
+<!-- Mirrored from www.w3schools.com/asp/showaspcode.asp?source=demo_totalbytes by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:45 GMT -->
+</body></html>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head><title>W3.CSS</title>
+<!-- Mirrored from www.w3schools.com/w3css/tryw3css_examples_home.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 11:25:33 GMT -->
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="6/w3.css" rel="stylesheet"/>
+<style>
+.w3-theme {color:#fff !important;background-color:#4CAF50 !important}
+.w3-btn {background-color:#4CAF50;margin-bottom:4px}
+.w3-code{border-left:4px solid #4CAF50}
+.myMenu {margin-bottom:150px}
+</style>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head><body>
+<!-- Top -->
+<div class="w3-top">
+<div class="w3-row w3-white w3-padding">
+<div class="w3-half" style="margin:4px 0 6px 0"><a href="../index.html"><img alt="W3Schools.com" src="../images/w3schools.png"/></a></div>
+<div class="w3-half w3-margin-top w3-wide w3-hide-medium w3-hide-small"><div class="w3-right">أكبر موقع على شبكة الإنترنت في العالم موقع تطوير</div></div>
+</div>
+<div class="w3-bar w3-theme w3-large" style="z-index:4;">
+<a class="w3-bar-item w3-button w3-left w3-hide-large w3-hover-white w3-large w3-theme w3-padding-16" href="javascript:void(0)" onclick="w3_open()">☰</a>
+<a class="w3-bar-item w3-button w3-hide-medium w3-hide-small w3-hover-white w3-padding-16" href="javascript:void(0)" onclick="w3_show_nav('menuTut')">توتوريال</a>
+<a class="w3-bar-item w3-button w3-hide-medium w3-hover-white w3-padding-16" href="javascript:void(0)" onclick="w3_show_nav('menuRef')">مراجعها:</a>
+</div>
+</div>
+<!-- Sidebar -->
+<div class="w3-sidebar w3-bar-block w3-collapse w3-animate-left" id="mySidebar" style="z-index:3;width:270px">
+<div class="w3-bar w3-hide-large w3-large">
+<a class="w3-bar-item w3-button w3-theme w3-hover-white w3-padding-16" href="javascript:void(0)" onclick="w3_show_nav('menuTut')" style="width:50%">دروس تعليمية</a>
+<a class="w3-bar-item w3-button w3-theme w3-hover-white w3-padding-16" href="javascript:void(0)" onclick="w3_show_nav('menuRef')" style="width:50%">مراجع</a>
+</div>
+<a class="w3-button w3-right w3-xlarge w3-hide-large" href="javascript:void(0)" onclick="w3_close()" title="Close Menu">×</a>
+<div class="myMenu" id="menuTut">
+<div class="w3-container">
+<h3>دروس تعليمية</h3>
+</div>
+<a class="w3-bar-item w3-button" href="../html/default.html">تعلم HTML</a>
+<a class="w3-bar-item w3-button" href="../css/default.html">تعلم CSS</a>
+<a class="w3-bar-item w3-button" href="default.html">تعلم W3.CSS</a>
+<a class="w3-bar-item w3-button" href="../colors/default.html">تعلم الألوان</a>
+<a class="w3-bar-item w3-button" href="../js/default.html">تعلم JavaScript</a>
+<a class="w3-bar-item w3-button" href="../xml/default.html">تعلم XML</a>
+<a class="w3-bar-item w3-button" href="../sql/default.html">تعلم SQL</a>
+<a class="w3-bar-item w3-button" href="../php/default.html">تعلم PHP</a>
+</div>
+<div class="myMenu" id="menuRef" style="display:none">
+<div class="w3-container">
+<h3>مراجع</h3>
+</div>
+<a class="w3-bar-item w3-button" href="../tags/default.html">HTML العلامة المرجعية</a>
+<a class="w3-bar-item w3-button" href="../colors/default.html">HTML مرجع اللون</a>
+<a class="w3-bar-item w3-button" href="../cssref/index.html">CSS المرجع</a>
+<a class="w3-bar-item w3-button" href="../cssref/css_selectors.html">CSS مرجع محدد</a>
+<a class="w3-bar-item w3-button" href="w3css_references.html">W3.CSS المرجع</a>
+<a class="w3-bar-item w3-button" href="../jsref/default.html">JavaScript المرجع</a>
+<a class="w3-bar-item w3-button" href="../php/php_ref_array.html">PHP المرجع</a>
+<a class="w3-bar-item w3-button" href="../sql/sql_quickref.html">SQL المرجع</a>
+</div>
+</div>
+<!-- Overlay effect when opening sidebar on small screens -->
+<div class="w3-overlay w3-hide-large" id="myOverlay" onclick="w3_close()" style="cursor:pointer" title="close side menu"></div>
+<!-- Main content: shift it to the right by 270 pixels when the sidebar is visible -->
+<div class="w3-main w3-container" style="margin-left:270px;margin-top:117px;">
+<div class="w3-panel w3-padding-large w3-card-4 w3-light-grey">
+<h1 class="w3-jumbo">CSS</h1>
+<p class="w3-xlarge">لغة تصميم صفحات الويب</p>
+<a class="w3-button w3-theme w3-hover-white" href="../css/default.html">تعلم CSS</a>
+<a class="w3-button w3-theme w3-hover-white" href="../cssref/index.html">CSS المرجع</a>
+<p class="w3-large">
+</p><p></p><div class="w3-code cssHigh notranslate">
+  الجسم<br/>
+      الخلفية-اللون: d0e4fe;<br/>}<br/>H1<br/>
+      اللون: برتقالي.<br/>
+      النص محاذاة: مركز؛<br/>}<br/>ع<br/>
+      font-family: "تايمز نيو رومان";<br/>
+      حجم الخط: 20px.<br/>}
+  </div>
+<a class="w3-button w3-theme w3-hover-white" href="../css/tryit438d.html?filename=trycss_default" target="_blank">جربها بنفسك</a>
+</div>
+<div class="w3-panel w3-padding-large w3-card-4 w3-light-grey">
+<h1 class="w3-jumbo">ج.س.</h1>
+<p class="w3-xlarge">لغة برمجة صفحات الويب</p>
+<a class="w3-button w3-theme w3-hover-white" href="../js/default.html">تعلم JS</a>
+<a class="w3-button w3-theme w3-hover-white" href="../jsref/default.html">JS المرجع</a>
+<p></p><div class="w3-code jsHigh notranslate">
+   // انقر فوق الزر لتغيير لون هذه الفقرة<br/><br/>الدالة myFunction ()<br/>
+      فار س؛<br/>
+      document.getElementById("demo")؛<br/>
+      x.style.fontSize  "25px"; <br/>
+      x.style.color  "أحمر"; <br/>}
+  </div>
+<a class="w3-button w3-theme w3-hover-white" href="../js/tryit8004.html?filename=tryjs_default" target="_blank">جربها بنفسك</a>
+</div>
+<footer class="w3-panel w3-padding-32 w3-card-4 w3-light-grey w3-center w3-opacity">
+<p><nav>
+<a href="../forum/index.html" target="_blank">منتدى المنتدى</a> |
+  <a href="../about/default.html" target="_top">حول</a>
+</nav></p>
+</footer>
+<!-- END MAIN -->
+</div>
+<script>
+// Script to open and close the sidebar
+function w3_open() {
+  document.getElementById("mySidebar").style.display = "block";
+  document.getElementById("myOverlay").style.display = "block";
+}
+ 
+function w3_close() {
+  document.getElementById("mySidebar").style.display = "none";
+  document.getElementById("myOverlay").style.display = "none";
+}
+
+function w3_show_nav(name) {
+  document.getElementById("menuTut").style.display = "none";
+  document.getElementById("menuRef").style.display = "none";
+  document.getElementById(name).style.display = "block";
+  w3-open();
+}
+</script>
+<script src="../lib/w3codecolor.js"></script>
+<script>
+w3CodeColor();
+</script>
+</body>
+<!-- Mirrored from www.w3schools.com/w3css/tryw3css_examples_home.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 11:25:36 GMT -->
+</html>

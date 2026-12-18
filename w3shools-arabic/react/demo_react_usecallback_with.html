@@ -1,0 +1,20 @@
+<html dir="rtl" lang="ar"><body><div id="root">
+<div>
+<h2>مع useCallback:</h2>
+<p>العد 1: 0</p>
+<p>العد 2: 0</p>
+<button onclick="handleClick1()">زر 1</button>
+<button onclick="handleClick2()">زر 2</button>
+</div>
+</div>
+<script>
+    function handleClick1() {
+        alert("Parent rendered");
+        alert("Child Button 1 rendered");
+    }
+    function handleClick2() {
+        alert("Parent rendered");
+        alert("Child Button 2 rendered");
+    }
+</script>
+</body></html>

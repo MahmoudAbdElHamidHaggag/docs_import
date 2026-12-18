@@ -1,0 +1,12 @@
+<html>
+<!-- Mirrored from www.w3schools.com/asp/showaspcode.asp?source=demo_simpleform by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:45 GMT -->
+<head>
+<style>
+html,body {
+    font: 15px Consolas,'Courier New',Verdana, Arial, Helvetica;
+}
+</style>
+</head>
+<body>&lt;!DOCTYPE html&gt;<br/>&lt;html&gt;<br/>&lt;body&gt;<br/>&lt;form action="demo_simpleform.asp" method="post"&gt;<br/>Your name: &lt;input type="text" name="fname" size="20" /&gt;<br/>&lt;input type="submit" value="Submit" /&gt;<br/>&lt;/form&gt;<br/><font color="#ff0000">&lt;%<br/>dim fname<br/>fname=Request.Form("fname")<br/>If fname&lt;&gt;"" Then<br/>        Response.Write("Hello " &amp; fname &amp; "!&lt;br&gt;")<br/>        Response.Write("How are you today?")<br/>End If<br/>%&gt;</font><br/>&lt;/body&gt;<br/>&lt;/html&gt;<br/>
+<!-- Mirrored from www.w3schools.com/asp/showaspcode.asp?source=demo_simpleform by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:45 GMT -->
+</body></html>

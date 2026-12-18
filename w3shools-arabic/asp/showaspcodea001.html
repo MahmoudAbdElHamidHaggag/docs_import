@@ -1,0 +1,12 @@
+<html>
+<!-- Mirrored from www.w3schools.com/asp/showaspcode.asp?source=demo_hitcounter by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:47 GMT -->
+<head>
+<style>
+html,body {
+    font: 15px Consolas,'Courier New',Verdana, Arial, Helvetica;
+}
+</style>
+</head>
+<body><font color="#ff0000">&lt;%<br/>Set FS=Server.CreateObject("Scripting.FileSystemObject")<br/>Set RS=FS.OpenTextFile(Server.MapPath("counter.txt"), 1, False)<br/>fcount=RS.ReadLine<br/>RS.Close<br/><br/>fcount=fcount+1<br/><br/>'This code is disabled due to the write access security on our server:<br/>'Set RS=FS.OpenTextFile(Server.MapPath("counter.txt"), 2, False)<br/>'RS.Write fcount<br/>'RS.Close<br/><br/>Set RS=Nothing<br/>Set FS=Nothing<br/><br/>%&gt;</font><br/>&lt;!DOCTYPE html&gt;<br/>&lt;html&gt;<br/>&lt;body&gt;<br/>&lt;p&gt;<br/>This page has been visited <font color="#ff0000">&lt;%=fcount%&gt;</font>  times.<br/>&lt;/p&gt;<br/>&lt;/body&gt;<br/>&lt;/html&gt;<br/>
+<!-- Mirrored from www.w3schools.com/asp/showaspcode.asp?source=demo_hitcounter by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:47 GMT -->
+</body></html>

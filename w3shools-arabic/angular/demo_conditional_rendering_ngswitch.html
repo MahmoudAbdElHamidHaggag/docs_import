@@ -1,0 +1,25 @@
+<html dir="rtl" lang="ar"><body><h3>عرض مشروط مع ngSwitch</h3>
+<label>
+  الحالة:
+  <select id="status">
+<option value="loading">تحميل</option>
+<option value="success">النجاح</option>
+<option value="error">خطأ</option>
+</select>
+</label>
+<p id="view">جاري التحميل...</p>
+<script>
+  (function(){
+    var select = document.getElementById('status');
+    var view = document.getElementById('view');
+    function render(){
+      var v = select.value;
+      if (v === 'loading') view.textContent = 'Loading...';
+      else if (v === 'success') view.textContent = 'Success! Data loaded.';
+      else view.textContent = 'Error: Something went wrong.';
+    }
+    select.addEventListener('change', render);
+    render();
+  })();
+  </script>
+</body></html>

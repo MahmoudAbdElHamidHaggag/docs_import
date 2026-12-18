@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_gesture_longpress_progress.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+<head>
+<meta charset="utf-8"/>
+<title>تقدم الصحافة الطويلة (النتيجة)</title>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<style>
+  :root { --green:#34c759; --gray:#8e8e93; --blue:#0a84ff; }
+  body { font-family:-apple-system,system-ui,Segoe UI,Roboto,Arial,sans-serif; margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center; }
+  .dot { width:80px; height:80px; border-radius:50%; background:var(--gray); transition: transform .15s ease; display:flex; align-items:center; justify-content:center; color:#fff; }
+  .dot.on { background:var(--green); }
+  .hint { margin-top:8px; color:#555; font-size:14px; text-align:center; }
+</style>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head>
+<body>
+<div style="text-align:center">
+<div class="dot" id="dot">•</div>
+<div class="hint">اضغط مع الاستمرار لإكمال (0.6 ثانية)</div>
+</div>
+<script>
+(function(){
+  const dot = document.getElementById('dot');
+  let pressTimer=null; let pressing=false; let done=false;
+  function start(){
+    pressing=true;
+    dot.style.transform='scale(0.9)';
+    clearTimeout(pressTimer);
+    pressTimer=setTimeout(()=>{ done=!done; dot.classList.toggle('on', done); }, 600);
+  }
+  function end(){ pressing=false; dot.style.transform='scale(1)'; clearTimeout(pressTimer); }
+  dot.addEventListener('mousedown', start);
+  document.addEventListener('mouseup', end);
+  dot.addEventListener('touchstart', e=>{ e.preventDefault(); start(); }, {passive:false});
+  document.addEventListener('touchend', end);
+})();
+</script>
+</body>
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_gesture_longpress_progress.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+</html>

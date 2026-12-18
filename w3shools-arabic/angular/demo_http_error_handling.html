@@ -1,0 +1,90 @@
+<html dir="rtl" lang="ar"><body><h3>HTTP التعامل مع الخطأ</h3>
+<div>
+<button id="okBtn">تحميل موافق</button>
+<button id="failBtn">فشل التحميل</button>
+<button disabled="" id="retryBtn">أعد المحاولة</button>
+</div>
+<p hidden="" id="status">جاري التحميل...</p>
+<p class="error" hidden="" id="error" style="color:crimson"></p>
+<p class="ok" hidden="" id="ok" style="color:seagreen"></p>
+<ul id="list"></ul>
+<script>
+  (function() {
+    var okBtn = document.getElementById('okBtn');
+    var failBtn = document.getElementById('failBtn');
+    var retryBtn = document.getElementById('retryBtn');
+    var statusEl = document.getElementById('status');
+    var errEl = document.getElementById('error');
+    var okEl = document.getElementById('ok');
+    var list = document.getElementById('list');
+    var lastAction = '';
+    var mockUsers = [
+      { name: 'Leanne Graham', email: 'leanne@example.com' },
+      { name: 'Ervin Howell', email: 'ervin@example.com' }
+    ];
+
+    function setLoading(isLoading) {
+      statusEl.hidden = !isLoading;
+      okBtn.disabled = isLoading;
+      failBtn.disabled = isLoading;
+      retryBtn.disabled = isLoading || !lastAction;
+    }
+
+    function showOk(items) {
+      errEl.hidden = true;
+      okEl.hidden = false;
+      okEl.textContent = 'Loaded ' + (Array.isArray(items) ? items.length + ' items' : '1 item');
+    }
+
+    function showError(status) {
+      okEl.hidden = true;
+      errEl.hidden = false;
+      errEl.textContent = 'Request failed (status ' + status + '). Please try again.';
+    }
+
+    function clearList() { list.innerHTML = ''; }
+    function renderList(items) {
+      clearList();
+      items.forEach(function(u) {
+        var li = document.createElement('li');
+        li.textContent = u.name + ' (' + u.email + ')';
+        list.appendChild(li);
+      });
+    }
+
+    function loadOk() {
+      lastAction = 'ok';
+      setLoading(true);
+      clearList();
+      okEl.hidden = true;
+      errEl.hidden = true;
+      setTimeout(function() {
+        renderList(mockUsers);
+        showOk(mockUsers);
+        setLoading(false);
+      }, 500);
+    }
+
+    function loadFail() {
+      lastAction = 'fail';
+      setLoading(true);
+      clearList();
+      okEl.hidden = true;
+      errEl.hidden = true;
+      setTimeout(function() {
+        showError(404);
+        setLoading(false);
+      }, 500);
+    }
+
+    function retry() {
+      if (lastAction === 'ok') loadOk();
+      else if (lastAction === 'fail') loadFail();
+    }
+
+    okBtn.addEventListener('click', loadOk);
+    failBtn.addEventListener('click', loadFail);
+    retryBtn.addEventListener('click', retry);
+  })();
+  </script>
+</body></html>

@@ -1,0 +1,19 @@
+<html dir="rtl" lang="ar"><body><h3>خدمة مع إشارات</h3>
+<p id="svcSigA">عدد (عرض أ): 0</p>
+<p id="svcSigB">عدد (عرض B): 0</p>
+<button id="svcSigInc">الزيادة التزايدي</button>
+<script>
+  (function(){
+    // Simulated service with a single reactive value
+    const service = { value: 0 };
+    const a = document.getElementById('svcSigA');
+    const b = document.getElementById('svcSigB');
+    function render(){
+      a.textContent = `Count (View A): ${service.value}`;
+      b.textContent = `Count (View B): ${service.value}`;
+    }
+    document.getElementById('svcSigInc').addEventListener('click', ()=>{ service.value++; render(); });
+    render();
+  })();
+</script>
+</body></html>

@@ -1,0 +1,47 @@
+<html dir="rtl" lang="ar"><body><div class="w3-container w3-light-grey w3-section w3-padding-large" id="appml_filtercontainer" style="display:none;">
+<span class="w3-button w3-large w3-right" id="appmlbtn_queryClose" onclick="this.parentNode.style.display='none';">×</span>
+<h2>تصفية</h2>
+<div id="appml_filter">
+<div appml-repeat="filteritems">
+<div class="w3-row w3-section">
+<div class="w3-col m4">
+<label>تصنيف item:</label>
+</div>
+<div class="w3-col m2">
+<input id="appml_datatype_{{item}}" type="hidden"/>
+<select class="w3-select w3-border" id="appml_operator_{{item}}">
+<option value="0">=</option>
+<option value="1">&lt;&gt;</option>
+<option value="2">&lt;</option>
+<option value="3">&gt;</option>
+<option value="4">&lt;=</option>
+<option value="5">&gt;=</option>
+<option value="6">%</option>
+</select>
+</div>
+<div class="w3-col m6">
+<input class="w3-input w3-border" id="appml_query_{{item}}"/>
+</div>
+</div>
+</div>
+</div>
+<div id="appml_orderby">
+<h2>ترتيب حسب</h2>
+<div class="w3-row w3-section">
+<div class="w3-col m5">
+<select class="w3-select w3-border" id="appml_orderselect">
+<option value=""></option>
+<option appml-repeat="sortitems" value="{{item}}">علامة  عنصر</option>
+</select>
+</div>
+<div class="w3-col m7">
+<span class="w3-margin-left">
+    أسك <input class="w3-radio" id="appml_orderdirection_asc" name="appml_orderdirection" type="radio" value="asc"/>
+    ديسك <input class="w3-radio" id="appml_orderdirection_desc" name="appml_orderdirection" type="radio" value="desc"/>
+</span>
+</div>
+</div>
+</div>
+<br/>
+<button class="w3-button w3-green" id="appmlbtn_queryOK" type="button">حسناً</button>
+</div></body></html>

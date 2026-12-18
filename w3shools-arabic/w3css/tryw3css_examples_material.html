@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head><title>W3.CSS</title>
+<!-- Mirrored from www.w3schools.com/w3css/tryw3css_examples_material.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 11:25:30 GMT -->
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="6/w3.css" rel="stylesheet"/>
+<link href="../lib/w3-theme-teal.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css?family=Roboto" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet"/><style>
+body {font-family: "Roboto", sans-serif}
+.w3-bar-block .w3-bar-item {
+  padding: 16px;
+  font-weight: bold;
+}
+</style>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head><body>
+<nav class="w3-sidebar w3-bar-block w3-collapse w3-animate-left w3-card" id="mySidebar" style="z-index:3;width:250px;">
+<a class="w3-bar-item w3-button w3-border-bottom w3-large" href="#"><img src="../images/w3schools.png" style="width:80%;"/></a>
+<a class="w3-bar-item w3-button w3-hide-large w3-large" href="javascript:void(0)" onclick="w3_close()">أغلق <i class="fa fa-remove"></i></a>
+<a class="w3-bar-item w3-button w3-teal" href="#">منزل</a>
+<a class="w3-bar-item w3-button" href="#">الرابط 1</a>
+<a class="w3-bar-item w3-button" href="#">لينك 2</a>
+<a class="w3-bar-item w3-button" href="#">لينك 3</a>
+<a class="w3-bar-item w3-button" href="#">لينك 4</a>
+<a class="w3-bar-item w3-button" href="#">لينك 5</a>
+<div>
+<a class="w3-bar-item w3-button" href="javascript:void(0)" onclick="myAccordion('demo')">إسقاط أسفل <i class="fa fa-caret-down"></i></a>
+<div class="w3-hide" id="demo">
+<a class="w3-bar-item w3-button" href="#">وصلة</a>
+<a class="w3-bar-item w3-button" href="#">وصلة</a>
+<a class="w3-bar-item w3-button" href="#">وصلة</a>
+</div>
+</div>
+</nav>
+<div class="w3-overlay w3-hide-large w3-animate-opacity" id="myOverlay" onclick="w3_close()" style="cursor:pointer"></div>
+<div class="w3-main" style="margin-left:250px;">
+<div class="w3-container w3-top w3-theme w3-large" id="myTop">
+<p><i class="fa fa-bars w3-button w3-teal w3-hide-large w3-xlarge" onclick="w3_open()"></i>
+<span class="w3-hide" id="myIntro">W3.CSS: مقدمة</span></p>
+</div>
+<header class="w3-container w3-theme" style="padding:64px 32px">
+<h1 class="w3-xxxlarge">W3.CSS</h1>
+</header>
+<div class="w3-container" style="padding:32px">
+<h2>ما هو W3.CSS؟</h2>
+<p>W3.CSS هو إطار CSS حديث مع استجابة مدمجة:</p>
+<ul class="w3-leftbar w3-theme-border" style="list-style:none">
+<li>أصغر وأسرع من CSS إطارات أخرى.</li>
+<li>أسهل في التعلم وأسهل في الاستخدام من CSS إطارات أخرى.</li>
+<li>يستخدم معيار CSS فقط (رقم jQuery أو JavaScript مكتبة).</li>
+<li>يسرع تطبيقات المحمول HTML.</li>
+<li>يوفر CSS المساواة لجميع الأجهزة. جهاز الكمبيوتر ، الكمبيوتر المحمول ، الكمبيوتر اللوحي ، والمحمول:</li>
+</ul>
+<br/>
+<img alt="Responsive" src="img_responsive.png" style="width:100%"/>
+<hr/>
+<h2>W3.CSS مجاني</h2>
+<p>W3.CSS مجاني للاستخدام. لا يلزم الحصول على ترخيص.</p>
+<hr/>
+<h2>سهل الاستخدام</h2>
+<div class="w3-container w3-sand w3-leftbar">
+<p><i>اجعل الأمر بسيطًا قدر الإمكان ، ولكن ليس أبسط.</i><br/> ألبرت أينشتاين</p>
+</div>
+<hr/>
+<h2>W3.CSS قوالب موقع ويب</h2>
+<p>لقد أنشأنا بعض قوالب W3CSS سريعة الاستجابة لتتمكن من استخدامها.</p>
+<p>أنت حر في تعديل أو حفظ أو مشاركة أو استخدام أو القيام بما تريد معهم:</p>
+<div class="w3-panel w3-light-grey w3-padding-16 w3-card">
+<h3 class="w3-center">قالب الفرقة</h3>
+<div class="w3-content" style="max-width:800px">
+<a href="tryw3css_templates_band.html" target="_blank" title="Band Demo"><img alt="Band Template" src="img_temp_band.jpg" style="width:98%;margin:20px 0"/></a><br/>
+<div class="w3-row">
+<div class="w3-col m6">
+<a class="w3-button w3-padding-large w3-dark-grey" href="tryw3css_templates_band.html" style="width:98.5%" target="_blank">ديمو</a>
+</div>
+<div class="w3-col m6">
+<a class="w3-button w3-padding-large w3-dark-grey" href="w3css_templates.html" style="width:98.5%">المزيد من القوالب »</a>
+</div>
+</div>
+</div>
+</div>
+<div class="w3-container w3-padding-16 w3-card" style="background-color:#eee">
+<h3 class="w3-center">قالب المدونة</h3>
+<div class="w3-content" style="max-width:800px">
+<img alt="Blog Template" src="img_temp_blog.jpg" style="width:98%;margin:20px 0"/><br/>
+<div class="w3-row">
+<div class="w3-col m6">
+<a class="w3-button w3-padding-large w3-dark-grey" href="tryw3css_templates_blog.html" style="width:98.5%" target="_blank">ديمو</a>
+</div>
+<div class="w3-col m6">
+<a class="w3-button w3-padding-large w3-dark-grey" href="w3css_templates.html" style="width:98.5%">المزيد من القوالب »</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+<footer class="w3-container w3-theme" style="padding:32px">
+<p>معلومات تذييل يذهب هنا</p>
+</footer>
+</div>
+<script>
+// Open and close the sidebar on medium and small screens
+function w3_open() {
+  document.getElementById("mySidebar").style.display = "block";
+  document.getElementById("myOverlay").style.display = "block";
+}
+
+function w3_close() {
+  document.getElementById("mySidebar").style.display = "none";
+  document.getElementById("myOverlay").style.display = "none";
+}
+
+// Change style of top container on scroll
+window.onscroll = function() {myFunction()};
+function myFunction() {
+  if (document.body.scrollTop > 80 || document.documentElement.scrollTop > 80) {
+    document.getElementById("myTop").classList.add("w3-card-4", "w3-animate-opacity");
+    document.getElementById("myIntro").classList.add("w3-show-inline-block");
+  } else {
+    document.getElementById("myIntro").classList.remove("w3-show-inline-block");
+    document.getElementById("myTop").classList.remove("w3-card-4", "w3-animate-opacity");
+  }
+}
+
+// Accordions
+function myAccordion(id) {
+  var x = document.getElementById(id);
+  if (x.className.indexOf("w3-show") == -1) {
+    x.className += " w3-show";
+    x.previousElementSibling.className += " w3-theme";
+  } else { 
+    x.className = x.className.replace("w3-show", "");
+    x.previousElementSibling.className = 
+    x.previousElementSibling.className.replace(" w3-theme", "");
+  }
+}
+</script>
+</body>
+<!-- Mirrored from www.w3schools.com/w3css/tryw3css_examples_material.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 11:25:31 GMT -->
+</html> 

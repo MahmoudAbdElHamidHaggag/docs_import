@@ -1,0 +1,21 @@
+<html dir="rtl" lang="ar"><body><div id="root">
+<form>
+<label>اسمي هو:<input name="firstname" type="text"/></label>
+<p>أريد برغر مع:</p>
+<label>طماطم:<input name="tomato" type="checkbox"/></label>
+<label>بصل:<input name="onion" type="checkbox"/></label>
+<button onclick="handleSubmit()" type="button">إرسال</button>
+</form>
+</div>
+<script>
+function handleSubmit() {
+  let fillings = '';
+    if (document.forms[0].tomato.checked) fillings += 'tomato';
+    if (document.forms[0].onion.checked) {
+      if (document.forms[0].tomato.checked) fillings += ' and ';
+      fillings += 'onion';
+    }
+    if (fillings == '') fillings = 'no fillings';
+    alert(`${document.forms[0].firstname.value} wants a burger with ${fillings}`);
+}
+</script></body></html>

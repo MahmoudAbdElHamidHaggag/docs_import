@@ -1,0 +1,41 @@
+<html dir="rtl" lang="ar"><body><h3>التصميم الديناميكي الديناميكي</h3>
+<div class="toolbar">
+<label><input checked="" id="fancy" type="checkbox"/> فانسي</label>
+<label><input id="rounded" type="checkbox"/> مدورة</label>
+<label>اللون <input id="color" type="color" value="#4169e1"/></label>
+<label>الحشو <input id="padding" max="40" min="0" type="range" value="12"/> <span id="padVal">12</span>بكسل</label>
+<label>حجم الخط <input id="font" max="36" min="12" type="range" value="18"/> <span id="fontVal">18</span>بكسل</label>
+</div>
+<div class="box" id="box" style="color:#4169e1;border-color:#4169e1;padding:12px;font-size:18px;">مربع على غرار</div>
+<style>
+  .box { border: 2px solid #ccc; margin-top: 12px; border-radius: 6px; transition: all .15s ease-in-out; }
+  .fancy { box-shadow: 0 2px 8px rgba(0,0,0,.15); background: #f9fbff; }
+  .rounded { border-radius: 14px; }
+  .toolbar { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+  .toolbar label { display: inline-flex; align-items: center; gap: 6px; }
+  </style>
+<script>
+  (function(){
+    var box = document.getElementById('box');
+    var fancy = document.getElementById('fancy');
+    var rounded = document.getElementById('rounded');
+    var color = document.getElementById('color');
+    var padding = document.getElementById('padding');
+    var font = document.getElementById('font');
+    var padVal = document.getElementById('padVal');
+    var fontVal = document.getElementById('fontVal');
+    function render(){
+      box.classList.toggle('fancy', !!fancy.checked);
+      box.classList.toggle('rounded', !!rounded.checked);
+      box.style.color = color.value;
+      box.style.borderColor = color.value;
+      box.style.padding = (padding.value|0) + 'px';
+      box.style.fontSize = (font.value|0) + 'px';
+      padVal.textContent = padding.value|0;
+      fontVal.textContent = font.value|0;
+    }
+    [fancy, rounded, color, padding, font].forEach(function(el){ el.addEventListener('input', render); });
+    render();
+  })();
+  </script>
+</body></html>

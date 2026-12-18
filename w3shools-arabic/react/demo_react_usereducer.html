@@ -1,0 +1,21 @@
+<html dir="rtl" lang="ar"><body><div id="root">
+<div>
+<label><input onclick="handleIncrease(1)" type="button" value="John"/><span id="player1">0</span></label>
+</div>
+<div>
+<label><input onclick="handleIncrease(2)" type="button" value="Sally"/><span id="player2">0</span></label>
+</div>
+</div>
+<script>
+let a = 0;
+let b = 0;
+function handleIncrease(player) {
+  if (player === 1) {
+    a++;
+    document.getElementById("player1").innerHTML = a;
+  } else {
+    b++;
+    document.getElementById("player2").innerHTML = b;
+  }
+}
+</script></body></html>
