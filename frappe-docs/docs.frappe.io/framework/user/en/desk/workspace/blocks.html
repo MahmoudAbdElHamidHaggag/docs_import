@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<!-- Built on Frappe. https://frappeframework.com/ -->
+<html lang="en" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+	<meta name="generator" content="frappe">
+
+	
+		<meta name="title" content="Server Error"><meta name="language" content="en"><meta property="og:type"  content="article"><meta property="og:title"  content="Server Error"><meta name="twitter:title" content="Server Error"><meta name="twitter:card" content="summary">
+	
+
+	<title>Error</title>
+
+	
+	<link
+		rel="shortcut icon"
+		href="/assets/frappe/images/frappe-favicon.svg"
+		type="image/x-icon"
+	>
+	<script defer data-domain="docs.frappe.io" src="https://analytics.frappe.cloud/js/plausible.js"></script>
+<link type="text/css" rel="stylesheet" href="/assets/frappe/dist/css/website.bundle.NHCFLMVQ.css">
+<link rel="stylesheet" href="/assets/frappe/css/hljs-night-owl.css">
+
+		
+
+	<script>
+		window.frappe = {};
+		window._version_number = "1795682856.7701402";
+		frappe.ready_events = [];
+		frappe.ready = function(fn) {
+			frappe.ready_events.push(fn);
+		}
+		window.dev_server = 0;
+		window.socketio_port = 9000;
+		window.show_language_picker = false;
+	</script>
+</head>
+<body frappe-session-status="logged-out" data-path="error" class="">
+
+		
+
+
+
+
+
+
+
+
+
+
+<div id="page-error" data-path="framework/user/en/desk/workspace/blocks">
+	
+<div class="page-content-wrapper">
+	<!-- breadcrumbs -->
+	<div class="page-breadcrumbs">
+		
+			
+		
+	</div>
+
+	
+	<main class="container">
+		<div class="page-header-wrapper">
+			<div class="page-header">
+				
+			</div>
+
+			
+		</div>
+
+		<div class="page_content">
+<style>
+	body {
+		background-color: var(--subtle-accent);
+		font-size: var(--text-base);
+	}
+
+	.error-content {
+		text-align: left;
+		margin-top: var(--margin-md);
+		border-radius: 8px;
+		background-color: #f5f7fa;
+		max-height: 400px;
+		overflow: auto;
+	}
+
+	code::-webkit-scrollbar {
+		display: none;
+	}
+
+	.fix-command {
+		background-color: #f5f7fa;
+		border-radius: 8px;
+		padding: var(--padding-sm);
+		margin-bottom: var(--margin-sm);
+		user-select: all;
+	}
+</style>
+
+<div class="error-page">
+	<div>
+		<h4>
+			Server Error
+		</h4>
+		<div class="details">
+			<p>500 : There was an error building this page</p>
+
+			
+
+			
+			<button class="btn btn-xs btn-secondary text-muted small view-error" >
+				Show Error
+			</button>
+
+			<div class="error-content hidden">
+				<pre><code>Traceback (most recent call last):
+  File "apps/frappe/frappe/website/serve.py", line 21, in get_response
+    return renderer_instance.render()
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "apps/frappe/frappe/website/page_renderers/document_page.py", line 41, in render
+    html = self.get_html()
+  File "apps/frappe/frappe/website/utils.py", line 578, in cache_html_decorator
+    html = func(*args, **kwargs)
+  File "apps/frappe/frappe/website/page_renderers/document_page.py", line 52, in get_html
+    return frappe.get_template(self.template_path).render(self.context)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "apps/frappe/frappe/utils/jinja.py", line 76, in get_template
+    return jenv.get_template(path, globals=jenv.globals)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "env/lib/python3.14/site-packages/jinja2/environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "env/lib/python3.14/site-packages/jinja2/environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "env/lib/python3.14/site-packages/jinja2/loaders.py", line 604, in load
+    return loader.load(environment, name, globals)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "env/lib/python3.14/site-packages/jinja2/loaders.py", line 552, in load
+    loader, local_name = self.get_loader(name)
+                         ~~~~~~~~~~~~~~~^^^^^^
+  File "env/lib/python3.14/site-packages/jinja2/loaders.py", line 528, in get_loader
+    prefix, name = template.split(self.delimiter, 1)
+                   ^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'split'
+</code></pre>
+			</div>
+			
+
+		</div>
+	</div>
+</div>
+
+</div>
+
+		<div class="page-footer"></div>
+	</main>
+	
+</div>
+
+</div>
+
+
+<div id="all-symbols" style="display:none"></div><script type="text/javascript">fetch(`/assets/frappe/icons/lucide/icons.svg?v=${window._version_number}`, {credentials: "same-origin"}).then((r) => r.text()).then((svg) => {let c = document.getElementById("all-symbols"); c.insertAdjacentHTML("beforeend", svg);});</script>
+	<!-- js should be loaded in body! -->
+	<script>
+		frappe.boot = {"lang":"en","apps_data":{"apps":[],"is_desk_apps":1,"default_path":""},"sysdefaults":{"float_precision":3,"currency_precision":null,"date_format":"dd-mm-yyyy","time_format":"HH:mm:ss","first_day_of_the_week":"Sunday","number_format":"#,##,###.##","rounding_method":"Banker's Rounding","currency":"INR"},"time_zone":{"system":"Asia/Kolkata","user":"Asia/Kolkata"},"assets_json":{"arrangement_editor.bundle.js":"/assets/frappe/dist/js/arrangement_editor.bundle.BGGFI3FU.js","attachment_queue_review.bundle.js":"/assets/frappe/dist/js/attachment_queue_review.bundle.N3H7JODA.js","billing.bundle.js":"/assets/frappe/dist/js/billing.bundle.PZG6FW7H.js","bootstrap-4-web.bundle.js":"/assets/frappe/dist/js/bootstrap-4-web.bundle.PGDPT45M.js","bottom_sheet.bundle.js":"/assets/frappe/dist/js/bottom_sheet.bundle.QOS2YNDC.js","calendar.bundle.js":"/assets/frappe/dist/js/calendar.bundle.6MMEMEAK.js","controls.bundle.js":"/assets/frappe/dist/js/controls.bundle.TUPA5VF4.js","data_import_tools.bundle.js":"/assets/frappe/dist/js/data_import_tools.bundle.QMIUTASU.js","data_import_wizard.bundle.js":"/assets/frappe/dist/js/data_import_wizard.bundle.3OAPISTY.js","desk.bundle.js":"/assets/frappe/dist/js/desk.bundle.SBNSHIJ3.js","desk_charts.bundle.js":"/assets/frappe/dist/js/desk_charts.bundle.3XSQ6RS4.js","desktop_icons.bundle.js":"/assets/frappe/dist/js/desktop_icons.bundle.M5TEH2OH.js","dialog.bundle.js":"/assets/frappe/dist/js/dialog.bundle.W4DCPX7B.js","doctype_settings.bundle.js":"/assets/frappe/dist/js/doctype_settings.bundle.IZ2QPTSA.js","embedded_list.bundle.js":"/assets/frappe/dist/js/embedded_list.bundle.HS5K6NAU.js","flow_launcher.bundle.js":"/assets/frappe/dist/js/flow_launcher.bundle.LS2FQJOT.js","form.bundle.js":"/assets/frappe/dist/js/form.bundle.6UUYN255.js","frappe-web.bundle.js":"/assets/frappe/dist/js/frappe-web.bundle.GR6AVD64.js","grid_import.bundle.js":"/assets/frappe/dist/js/grid_import.bundle.FIFMIWOC.js","leaflet.bundle.js":"/assets/frappe/dist/js/leaflet.bundle.NSKLWR4B.js","libs.bundle.js":"/assets/frappe/dist/js/libs.bundle.MRDOEXQW.js","list.bundle.js":"/assets/frappe/dist/js/list.bundle.EBLRXYC7.js","list_filter.bundle.js":"/assets/frappe/dist/js/list_filter.bundle.4N6GO2BL.js","list_view_virtualization.bundle.js":"/assets/frappe/dist/js/list_view_virtualization.bundle.QEB7J2XW.js","logtypes.bundle.js":"/assets/frappe/dist/js/logtypes.bundle.UUEVTNGE.js","mobile_nav.bundle.js":"/assets/frappe/dist/js/mobile_nav.bundle.ACJ5PNDD.js","module_folder.bundle.js":"/assets/frappe/dist/js/module_folder.bundle.F3VLNA76.js","onboarding_tours.bundle.js":"/assets/frappe/dist/js/onboarding_tours.bundle.FDASA3W5.js","optional_sections.bundle.js":"/assets/frappe/dist/js/optional_sections.bundle.A7PTNHRW.js","photoswipe.bundle.js":"/assets/frappe/dist/js/photoswipe.bundle.AOUZXBCF.js","print.bundle.js":"/assets/frappe/dist/js/print.bundle.IYPSM43R.js","print_pages.bundle.js":"/assets/frappe/dist/js/print_pages.bundle.RTOKPOF2.js","report.bundle.js":"/assets/frappe/dist/js/report.bundle.OAA3TPRO.js","sentry.bundle.js":"/assets/frappe/dist/js/sentry.bundle.OGKL3J5B.js","side_panel.bundle.js":"/assets/frappe/dist/js/side_panel.bundle.TMX42PNB.js","syntax_highlighting.bundle.js":"/assets/frappe/dist/js/syntax_highlighting.bundle.FQITEYWL.js","talk_to_us.bundle.js":"/assets/frappe/dist/js/talk_to_us.bundle.IQP4QP7M.js","telemetry.bundle.js":"/assets/frappe/dist/js/telemetry.bundle.CHFVMD5G.js","upload_first.bundle.js":"/assets/frappe/dist/js/upload_first.bundle.BLTUXO2I.js","upload_first_review.bundle.js":"/assets/frappe/dist/js/upload_first_review.bundle.HLTFMU2M.js","user_settings_dialog.bundle.js":"/assets/frappe/dist/js/user_settings_dialog.bundle.HDB67K77.js","video_player.bundle.js":"/assets/frappe/dist/js/video_player.bundle.IEOGW6YU.js","web_form.bundle.js":"/assets/frappe/dist/js/web_form.bundle.OWGPXAWE.js","web_form_request.bundle.js":"/assets/frappe/dist/js/web_form_request.bundle.TTVUWJ47.js","kanban_board.bundle.js":"/assets/frappe/dist/js/kanban_board.bundle.CHCZBBJS.js","kanban.bundle.js":"/assets/frappe/dist/js/kanban.bundle.RKPQQEJ2.js","kanban_settings.bundle.js":"/assets/frappe/dist/js/kanban_settings.bundle.3RG46NHA.js","form_builder.bundle.js":"/assets/frappe/dist/js/form_builder.bundle.GLF3BZFW.js","layout_builder.bundle.js":"/assets/frappe/dist/js/layout_builder.bundle.3HTO2JDO.js","print_format_builder.bundle.js":"/assets/frappe/dist/js/print_format_builder.bundle.BHHWMYTV.js","workflow_builder.bundle.js":"/assets/frappe/dist/js/workflow_builder.bundle.XA7H6TP2.js","build_events.bundle.js":"/assets/frappe/dist/js/build_events.bundle.TMYQXWZ5.js","file_uploader.bundle.js":"/assets/frappe/dist/js/file_uploader.bundle.B4PJZUR2.js","bottom_sheet.bundle.css":"/assets/frappe/dist/css/bottom_sheet.bundle.GCMDBV6E.css","desk.bundle.css":"/assets/frappe/dist/css/desk.bundle.O4OJ4TNK.css","desk_charts.bundle.css":"/assets/frappe/dist/css/desk_charts.bundle.EVKJW5UD.css","email.bundle.css":"/assets/frappe/dist/css/email.bundle.Q4IAA7DN.css","leaflet.bundle.css":"/assets/frappe/dist/css/leaflet.bundle.JLITKFKH.css","login.bundle.css":"/assets/frappe/dist/css/login.bundle.CTZDGQUU.css","optional_sections.bundle.css":"/assets/frappe/dist/css/optional_sections.bundle.BRHFM6M7.css","print.bundle.css":"/assets/frappe/dist/css/print.bundle.A2QYG5ZZ.css","print_format.bundle.css":"/assets/frappe/dist/css/print_format.bundle.RPFF2YWM.css","report.bundle.css":"/assets/frappe/dist/css/report.bundle.OEMJZQDX.css","web_form.bundle.css":"/assets/frappe/dist/css/web_form.bundle.NLWTNUS6.css","website.bundle.css":"/assets/frappe/dist/css/website.bundle.NHCFLMVQ.css","frappe.flow.chat.island.js":"/assets/frappe/dist/flow/frappe.flow.chat.island.nRQqWpUA.js","frappe.flow.chat.island.css":"/assets/frappe/dist/flow/frappe.island.BQybrvTG.css","frappe.chart.island.js":"/assets/frappe/dist/island/frappe.chart.island.DrRqET40.js","frappe.chart.island.css":"/assets/frappe/dist/island/frappe.island.DBsJOuA3.css","frappe.page.notifications.island.js":"/assets/frappe/dist/page-island/frappe.page.notifications.island.BUJscHOJ.js","frappe.page.notifications.island.css":"/assets/frappe/dist/page-island/frappe.island.DRu7MAKc.css","frappe.page.profile.island.js":"/assets/frappe/dist/page-island/frappe.page.profile.island.DjVlnsOw.js","frappe.page.profile.island.css":"/assets/frappe/dist/page-island/frappe.island.DRu7MAKc.css","frappe.page.search.island.js":"/assets/frappe/dist/page-island/frappe.page.search.island.6ABODWpa.js","frappe.page.search.island.css":"/assets/frappe/dist/page-island/frappe.island.DRu7MAKc.css","insights.chart.island.js":"/assets/insights/dist/island/insights.chart.island.DMe5yOm-.js","insights.chart.island.css":"/assets/insights/dist/island/insights.island.KuDLRJK2.css","insights.dashboard.island.js":"/assets/insights/dist/island/insights.dashboard.island.DdkSq0nt.js","insights.dashboard.island.css":"/assets/insights/dist/island/insights.island.KuDLRJK2.css","rtl_bottom_sheet.bundle.css":"/assets/frappe/dist/css-rtl/bottom_sheet.bundle.N65QYSIL.css","rtl_desk_charts.bundle.css":"/assets/frappe/dist/css-rtl/desk_charts.bundle.TMXP2A4P.css","rtl_email.bundle.css":"/assets/frappe/dist/css-rtl/email.bundle.HLT5G4VG.css","rtl_leaflet.bundle.css":"/assets/frappe/dist/css-rtl/leaflet.bundle.TO5LYTHW.css","rtl_optional_sections.bundle.css":"/assets/frappe/dist/css-rtl/optional_sections.bundle.ZH4CYSBK.css","rtl_login.bundle.css":"/assets/frappe/dist/css-rtl/login.bundle.IGJRAPP2.css","rtl_web_form.bundle.css":"/assets/frappe/dist/css-rtl/web_form.bundle.U2EZ7J76.css","rtl_report.bundle.css":"/assets/frappe/dist/css-rtl/report.bundle.33IMON6S.css","rtl_print.bundle.css":"/assets/frappe/dist/css-rtl/print.bundle.LFCAJJFF.css","rtl_print_format.bundle.css":"/assets/frappe/dist/css-rtl/print_format.bundle.4I2LIC3T.css","rtl_website.bundle.css":"/assets/frappe/dist/css-rtl/website.bundle.2EL3EBTA.css","rtl_desk.bundle.css":"/assets/frappe/dist/css-rtl/desk.bundle.J652YESR.css"},"sitename":"frappedocs.frappe.cloud","is_fc_site":0}
+		// for backward compatibility of some libs
+		frappe.sys_defaults = frappe.boot.sysdefaults;
+		frappe._messages = {};
+		frappe._translations_loaded = fetch(
+			`/api/method/frappe.translate.get_boot_translations?v=${frappe.boot.translations_version}&lang=${frappe.boot.lang}`,
+			{credentials: "same-origin"}
+		).then(r => r.json()).then(data => {
+			frappe._messages = data.message || {};
+		}).catch(() => {});
+	</script>
+	<script type="text/javascript" src="/assets/frappe/dist/js/frappe-web.bundle.GR6AVD64.js"></script>
+	
+	<script type="text/javascript" src="/website_script.js"></script>
+<script>
+	let toggle_button = $(".view-error");
+	let error_log = $(".error-content");
+
+	toggle_button.on('click', () => {
+		if (error_log.hasClass("hidden")) {
+			toggle_button.html(`Hide Error`);
+			error_log.removeClass("hidden");
+		} else {
+			toggle_button.html(`Show Error`);
+			error_log.addClass("hidden");
+		}
+	})
+</script>
+
+	<script>frappe.csrf_token = "None";</script></body>
+</html>

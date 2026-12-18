@@ -1,0 +1,3066 @@
+<!DOCTYPE html><html lang="en" dir="ltr" class="scroll-pt-20">
+
+<!-- Mirrored from docs.frappe.io/hr/employee-tax-exemption-declaration by HTTrack Website Copier/3.x [XR&CO'2014], Sat, 28 Nov 2026 20:35:47 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        
+    Employee Tax Exemption Declaration
+
+    </title>
+
+    <meta name="title" content="Employee Tax Exemption Declaration"><meta property="og:site_name"  content="Frappe HR"><meta name="image" content="../api/method/wiki.api.og_image0aaf.jpg?route=hr/employee-tax-exemption-declaration&amp;v=67e57198eb08"><meta property="og:image:width"  content="1200"><meta property="og:image:height"  content="630"><meta property="og:image:type"  content="image/jpeg"><meta name="language" content="en"><meta property="og:type"  content="article"><meta property="og:title"  content="Employee Tax Exemption Declaration"><meta property="og:image"  content="../api/method/wiki.api.og_image0aaf.jpg?route=hr/employee-tax-exemption-declaration&amp;v=67e57198eb08"><meta name="twitter:title" content="Employee Tax Exemption Declaration"><meta name="twitter:image" content="../api/method/wiki.api.og_image0aaf.jpg?route=hr/employee-tax-exemption-declaration&amp;v=67e57198eb08"><meta name="twitter:card" content="summary_large_image">
+    
+    
+    <link rel="canonical" href="employee-tax-exemption-declaration.html">
+    <link rel="alternate" type="text/markdown" href="employee-tax-exemption-declaration.md">
+    
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Frappe HR", "item": "https://docs.frappe.io/hr"}, {"@type": "ListItem", "position": 2, "name": "Employee Tax Exemption Declaration", "item": "https://docs.frappe.io/hr/employee-tax-exemption-declaration"}]}</script>
+    
+
+    <link rel="stylesheet" href="../assets/wiki/css/tailwindc4ca.css?v=041ac68b7196be5e28687285e06dc4d8">
+
+    <!-- Hide x-cloak elements until Alpine loads -->
+    <style>
+        [x-cloak] { display: none !important; }
+        /* Sidebar collapsed state before Alpine loads */
+        html[data-sidebar-collapsed] .wiki-sidebar { width: 0 !important; border-inline-end-width: 0 !important; }
+        html[data-sidebar-collapsed] .wiki-sidebar-toggle { inset-inline-start: 0.5rem !important; }
+        html:not([data-sidebar-collapsed]) .wiki-sidebar-toggle { inset-inline-start: calc(18rem - 0.25rem); }
+    </style>
+
+    <!-- Theme + sidebar initialization - must run before page renders to prevent flash -->
+    <script>
+        (function() {
+            // `theme` is frappe-ui's key, which the editor SPA now writes through
+            // useColorScheme; `wiki-theme` is what both surfaces used before and
+            // is still read so an existing preference survives. frappe-ui also
+            // stores 'system', which resolves against the OS.
+            let stored = null;
+            try {
+                stored = localStorage.getItem('theme') || localStorage.getItem('wiki-theme');
+            } catch(e) {}
+            const theme = stored === 'dark' || stored === 'light'
+                ? stored
+                : stored === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches
+                    ? 'dark'
+                    // Default to light theme if no preference is stored
+                    : 'light';
+            document.documentElement.setAttribute('data-theme', theme);
+
+            // Read sidebar collapsed state to prevent layout shift
+            try {
+                var sidebarState = localStorage.getItem('sidebar.isCollapsed');
+                if (sidebarState === 'true') {
+                    document.documentElement.setAttribute('data-sidebar-collapsed', '');
+                }
+            } catch(e) {}
+        })();
+
+        // CSRF token for API requests
+        window.CSRF_TOKEN = '55f33e6e7721df5961974bf208bdf2e04f6ea03133768d893247b8f6';
+    </script>
+
+    <script src="../assets/wiki/js/vendor/alpinejs/plugins/persist.js"></script>
+    <script src="../assets/wiki/js/vendor/alpinejs/plugins/collapse.js"></script>
+
+    <script defer src="../assets/wiki/js/vendor/alpinejs/core.js"></script>
+
+    
+<link rel="icon" href="../files/hr.png">
+
+
+    <script defer data-domain="docs.frappe.io" src="https://analytics.frappe.cloud/js/plausible.js"></script>
+
+</head><body class="min-h-screen antialiased bg-[var(--surface-base)] text-[var(--ink-gray-9)] text-base max-w-[2000px] mx-auto"
+      >
+    
+    
+
+
+<div x-data="wikiSearch()"
+     x-cloak
+     @open-search.window="open()"
+     @keydown.window.meta.k.prevent="open()"
+     @keydown.window.ctrl.k.prevent="open()"
+     @keydown.escape.window="close()"
+     class="relative z-50">
+
+    <!-- Backdrop -->
+    <div x-show="isOpen"
+         x-transition:enter="transition-opacity ease-out duration-100"
+         x-transition:enter-start="opacity-0"
+         x-transition:enter-end="opacity-100"
+         x-transition:leave="transition-opacity ease-in duration-150"
+         x-transition:leave-start="opacity-100"
+         x-transition:leave-end="opacity-0"
+         @click="close()"
+         class="fixed inset-0 z-50 bg-black-overlay-200 [[data-theme=dark]_&]:bg-black-overlay-700">
+    </div>
+
+    <!-- Modal Container - top-positioned like the docs palette -->
+    <div x-show="isOpen"
+         class="fixed inset-0 z-50 flex items-start justify-center pt-[10vh] px-4"
+         @click.self="close()">
+
+        <!-- Modal -->
+        <div x-show="isOpen"
+             x-transition:enter="transition ease-out duration-100"
+             x-transition:enter-start="opacity-50 scale-[0.98]"
+             x-transition:enter-end="opacity-100 scale-100"
+             x-transition:leave="transition ease-in duration-150"
+             x-transition:leave-start="opacity-100 scale-100"
+             x-transition:leave-end="opacity-50 scale-[0.98]"
+             @click.stop
+             class="flex flex-col w-full max-w-xl bg-[var(--surface-elevation-1)] rounded-7 shadow-xl overflow-hidden">
+
+            <!-- Search Input -->
+            <div class="relative">
+                <div class="absolute inset-y-0 start-0 flex items-center ps-4.5">
+                    
+    
+        
+    
+    
+    
+
+    
+    <svg class="w-4 h-4 text-[var(--ink-gray-6)]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 21-4.34-4.34" /> <circle cx="11" cy="11" r="8" /></svg>
+    
+
+                </div>
+                <input type="text"
+                       x-ref="searchInput"
+                       x-model="query"
+                       autocomplete="off"
+                       @input.debounce.200ms="search()"
+                       placeholder="Search documentation"
+                       class="w-full border-none bg-transparent py-3 ps-11.5 pe-4.5 text-base text-[var(--ink-gray-7)] placeholder-[var(--ink-gray-4)] outline-none focus:ring-0">
+            </div>
+
+            <!-- Results -->
+            <div class="max-h-96 overflow-auto border-t border-[var(--outline-gray-1)] [[data-theme=dark]_&]:border-[var(--outline-gray-2)]">
+                <template x-if="matchedThemes.length > 0">
+                    <div class="mt-3 mb-2" data-testid="search-actions">
+                        <div class="px-4.5 py-1.5 text-sm text-[var(--ink-gray-5)]">Actions</div>
+                        <ul>
+                            
+                            <li x-show="matchedThemes.includes('dark')" class="px-2.5">
+                                <button type="button"
+                                        data-testid="search-theme-dark"
+                                        @click="setTheme('dark')"
+                                        @mouseenter="selectedIndex = matchedThemes.indexOf('dark')"
+                                        :class="selectedIndex === matchedThemes.indexOf('dark') ? 'bg-[var(--surface-gray-3)]' : ''"
+                                        class="flex w-full items-center gap-3 rounded-4 px-2 py-2 text-start outline-none cursor-pointer">
+                                    
+    
+        
+    
+        
+    
+    
+    
+
+    
+    <svg class="w-4 h-4 shrink-0 text-[var(--ink-gray-6)]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 5h4" /> <path d="M20 3v4" /> <path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" /></svg>
+    
+
+                                    <span class="flex-1 text-base font-medium text-[var(--ink-gray-7)]">Theme: Dark</span>
+                                    <span x-show="($store.theme.isDark ? 'dark' : 'light') === 'dark'" class="flex">
+                                        
+    
+        
+    
+        
+    
+    
+    
+
+    
+    <svg class="w-4 h-4 shrink-0 text-[var(--ink-gray-6)]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+    
+
+                                    </span>
+                                </button>
+                            </li>
+                            
+                            <li x-show="matchedThemes.includes('light')" class="px-2.5">
+                                <button type="button"
+                                        data-testid="search-theme-light"
+                                        @click="setTheme('light')"
+                                        @mouseenter="selectedIndex = matchedThemes.indexOf('light')"
+                                        :class="selectedIndex === matchedThemes.indexOf('light') ? 'bg-[var(--surface-gray-3)]' : ''"
+                                        class="flex w-full items-center gap-3 rounded-4 px-2 py-2 text-start outline-none cursor-pointer">
+                                    
+    
+        
+    
+        
+    
+    
+    
+
+    
+    <svg class="w-4 h-4 shrink-0 text-[var(--ink-gray-6)]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4" /> <path d="M12 2v2" /> <path d="M12 20v2" /> <path d="m4.93 4.93 1.41 1.41" /> <path d="m17.66 17.66 1.41 1.41" /> <path d="M2 12h2" /> <path d="M20 12h2" /> <path d="m6.34 17.66-1.41 1.41" /> <path d="m19.07 4.93-1.41 1.41" /></svg>
+    
+
+                                    <span class="flex-1 text-base font-medium text-[var(--ink-gray-7)]">Theme: Light</span>
+                                    <span x-show="($store.theme.isDark ? 'dark' : 'light') === 'light'" class="flex">
+                                        
+    
+        
+    
+        
+    
+    
+    
+
+    
+    <svg class="w-4 h-4 shrink-0 text-[var(--ink-gray-6)]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+    
+
+                                    </span>
+                                </button>
+                            </li>
+                            
+                        </ul>
+                    </div>
+                </template>
+
+                <!-- Loading State -->
+                <template x-if="loading">
+                    <div class="flex items-center justify-center my-8">
+                        <div class="animate-spin rounded-full h-6 w-6 border-2 border-[var(--ink-gray-3)] border-t-[var(--ink-gray-7)]"></div>
+                    </div>
+                </template>
+
+                <!-- No Query State -->
+                <template x-if="!loading && !query">
+                    <div class="my-8 text-center text-base text-[var(--ink-gray-6)]">
+                        Type to search documentation
+                    </div>
+                </template>
+
+                <!-- No Results State -->
+                <template x-if="!loading && query && results.length === 0 && matchedThemes.length === 0 && !error">
+                    <div class="my-8 text-center text-base text-[var(--ink-gray-6)]">
+                        No results for "<b class="text-[var(--ink-gray-9)]" x-text="query"></b>"
+                    </div>
+                </template>
+
+                <!-- Error State -->
+                <template x-if="!loading && error">
+                    <div class="my-8 text-center text-base text-[var(--ink-gray-6)]" x-text="error"></div>
+                </template>
+
+                <!-- Results List -->
+                <template x-if="!loading && results.length > 0">
+                    <ul class="mt-3 mb-2">
+                        <template x-for="(result, index) in results" :key="index">
+                            <li class="px-2.5">
+                                <a :href="'/' + result.route"
+                                   data-testid="search-result"
+                                   @click.prevent="navigateTo(result.route)"
+                                   @mouseenter="selectedIndex = matchedThemes.length + index"
+                                   :class="selectedIndex === matchedThemes.length + index ? 'bg-[var(--surface-gray-3)]' : ''"
+                                   class="flex w-full min-w-0 items-start gap-3 rounded-4 px-2 py-2 outline-none cursor-pointer">
+                                    
+    
+        
+    
+        
+    
+        
+    
+    
+    
+
+    
+    <svg class="w-4 h-4 mt-0.5 shrink-0 text-[var(--ink-gray-6)]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /> <path d="M14 2v5a1 1 0 0 0 1 1h5" /> <path d="M10 9H8" /> <path d="M16 13H8" /> <path d="M16 17H8" /></svg>
+    
+
+                                    <span class="flex min-w-0 flex-1 flex-col gap-1">
+                                        <span class="text-base font-medium text-[var(--ink-gray-7)] overflow-hidden text-ellipsis whitespace-nowrap [&_mark]:bg-transparent [&_mark]:text-[var(--ink-gray-9)] [&_mark]:font-semibold" x-html="result.title"></span>
+                                        <span class="text-p-sm text-[var(--ink-gray-5)] line-clamp-2 [&_mark]:bg-transparent [&_mark]:text-[var(--ink-gray-8)] [&_mark]:font-semibold" x-html="result.content"></span>
+                                    </span>
+                                </a>
+                            </li>
+                        </template>
+                    </ul>
+                </template>
+            </div><div class="mt-2 hidden sm:flex items-center justify-between border-t border-[var(--outline-gray-1)] [[data-theme=dark]_&]:border-[var(--outline-gray-2)] px-2.5 py-2 text-xs text-[var(--ink-gray-6)]">
+                <div class="flex items-center gap-4">
+                    <div class="flex items-center gap-1">
+                        <kbd dir="ltr" class="inline-flex items-center gap-0.5 whitespace-nowrap rounded-1 bg-[var(--surface-gray-2)] p-0.5 font-[inherit] text-[11px] font-medium leading-normal tracking-[0.02em] text-[var(--ink-gray-5)]">
+                            
+    
+    
+    
+
+    
+    <svg class="w-4 h-4 " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14" /> <path d="m19 12-7 7-7-7" /></svg>
+    
+
+                        </kbd>
+                        <kbd dir="ltr" class="inline-flex items-center gap-0.5 whitespace-nowrap rounded-1 bg-[var(--surface-gray-2)] p-0.5 font-[inherit] text-[11px] font-medium leading-normal tracking-[0.02em] text-[var(--ink-gray-5)]">
+                            
+    
+    
+    
+
+    
+    <svg class="w-4 h-4 " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 7-7 7 7" /> <path d="M12 19V5" /></svg>
+    
+
+                        </kbd>
+                        <span class="ms-1">to navigate</span>
+                    </div>
+                    <div class="flex items-center gap-1">
+                        <kbd dir="ltr" class="inline-flex items-center gap-0.5 whitespace-nowrap rounded-1 bg-[var(--surface-gray-2)] p-0.5 font-[inherit] text-[11px] font-medium leading-normal tracking-[0.02em] text-[var(--ink-gray-5)]">
+                            
+    
+    
+    
+
+    
+    <svg class="w-4 h-4 " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 4v7a4 4 0 0 1-4 4H4" /> <path d="m9 10-5 5 5 5" /></svg>
+    
+
+                        </kbd>
+                        <span class="ms-1">to select</span>
+                    </div><div class="flex items-center gap-1">
+                        <kbd dir="ltr" class="inline-flex items-center gap-0.5 whitespace-nowrap rounded-1 bg-[var(--surface-gray-2)] p-0.5 font-[inherit] text-[11px] font-medium leading-normal tracking-[0.02em] text-[var(--ink-gray-5)]">
+                            <template x-if="isMac">
+    
+        
+            
+        
+    
+        
+            
+        
+    
+    
+    
+
+    
+    <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6v12a3 3 0 1 0 3-3H6a3 3 0 1 0 3 3V6a3 3 0 1 0-3 3h12a3 3 0 1 0-3-3" /></svg>
+    
+</template>
+                            <template x-if="!isMac"><span class="pe-0.5">Ctrl</span></template>
+                            
+    
+    
+    
+
+    
+    <svg class="w-4 h-4 " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 4v7a4 4 0 0 1-4 4H4" /> <path d="m9 10-5 5 5 5" /></svg>
+    
+
+                        </kbd>
+                        <span class="ms-1">new tab</span>
+                    </div>
+                    <div class="flex items-center gap-1">
+                        <kbd dir="ltr" class="inline-flex items-center gap-0.5 whitespace-nowrap rounded-1 bg-[var(--surface-gray-2)] p-0.5 px-1 font-[inherit] font-medium leading-normal tracking-[0.02em] text-sm text-[var(--ink-gray-5)]">
+                            esc
+                        </kbd>
+                        <span class="ms-1">to close</span>
+                    </div>
+                </div>
+                <div class="flex items-center gap-1">
+                    <kbd dir="ltr" class="inline-flex items-center gap-0.5 whitespace-nowrap rounded-1 bg-[var(--surface-gray-2)] p-0.5 font-[inherit] text-[11px] font-medium leading-normal tracking-[0.02em] text-[var(--ink-gray-5)]">
+                        <template x-if="isMac">
+    
+        
+            
+        
+    
+        
+            
+        
+    
+    
+    
+
+    
+    <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6v12a3 3 0 1 0 3-3H6a3 3 0 1 0 3 3V6a3 3 0 1 0-3 3h12a3 3 0 1 0-3-3" /></svg>
+    
+</template>
+                        <template x-if="!isMac"><span class="pe-0.5">Ctrl</span></template>
+                        <span class="text-sm">K</span>
+                    </kbd>
+                    <span class="ms-1">to open</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    function wikiSearch() {
+        return {
+            isOpen: false,
+            isMac: navigator.platform.includes('Mac'),
+            query: '',
+            results: [],
+            total: 0,
+            loading: false,
+            error: null,
+            selectedIndex: 0,
+            space: '0v9lvs6ba7',
+
+            get matchedThemes() {
+                const words = this.query.toLowerCase().split(/[^a-z]+/).filter(Boolean);
+                if (words.join('').length < 2) return [];
+                return ['dark', 'light'].filter((theme) =>
+                    words.every((word) => [theme, 'theme', 'mode'].some((keyword) => keyword.startsWith(word)))
+                );
+            },
+
+            setTheme(theme) {
+                this.close();
+                Alpine.store('theme').set(theme);
+            },
+
+            open() {
+                this.isOpen = true;
+                document.body.style.overflow = 'hidden';
+                this.$nextTick(() => {
+                    this.$refs.searchInput.focus();
+                });
+            },
+
+            close() {
+                this.isOpen = false;
+                document.body.style.overflow = '';
+                this.query = '';
+                this.results = [];
+                this.total = 0;
+                this.error = null;
+                this.selectedIndex = 0;
+            },
+
+            async search() {
+                if (!this.query.trim()) {
+                    this.results = [];
+                    this.total = 0;
+                    this.error = null;
+                    return;
+                }
+
+                this.loading = true;
+                this.error = null;
+                this.selectedIndex = 0;
+
+                try {
+                    const params = new URLSearchParams();
+                    params.append('query', this.query);
+                    if (this.space) {
+                        params.append('space', this.space);
+                    }
+
+                    const response = await fetch(`/api/method/wiki.frappe_wiki.doctype.wiki_document.search.search?${params.toString()}`, {
+                        method: 'GET',
+                        headers: {
+                            'Accept': 'application/json'
+                        }
+                    });
+
+                    if (!response.ok) {
+                        throw new Error(`HTTP ${response.status}: ${response.statusText}`);
+                    }
+
+                    const data = await response.json();
+
+                    if (data.exc_type) {
+                        // Handle Frappe errors
+                        console.error('Frappe error:', data);
+                        this.error = 'Search index not available. Please contact administrator.';
+                        this.results = [];
+                        this.total = 0;
+                    } else if (data.message) {
+                        this.results = data.message.results || [];
+                        this.total = data.message.total || 0;
+                        this.error = null;
+                    } else {
+                        // Unexpected response format
+                        console.warn('Unexpected response format:', data);
+                        this.results = [];
+                        this.total = 0;
+                    }
+                } catch (error) {
+                    console.error('Search error:', error);
+                    this.error = 'Search failed: ' + error.message;
+                    this.results = [];
+                    this.total = 0;
+                } finally {
+                    this.loading = false;
+                }
+            },
+
+            navigateTo(route) {
+                this.close();
+                Alpine.store('navigation').navigateTo(route);
+            },
+
+            init() {
+                // Keyboard navigation — bind once so removeEventListener
+                // actually detaches the same function reference
+                this.boundKeydown = this.handleKeydown.bind(this);
+                this.$watch('query', () => {
+                    this.selectedIndex = 0;
+                });
+                this.$watch('isOpen', (value) => {
+                    if (value) {
+                        document.addEventListener('keydown', this.boundKeydown);
+                    } else {
+                        document.removeEventListener('keydown', this.boundKeydown);
+                    }
+                });
+            },
+
+            handleKeydown(e) {
+                const themes = this.matchedThemes;
+                const pages = this.loading ? [] : this.results;
+                const count = themes.length + pages.length;
+                if (e.key === 'ArrowDown') {
+                    e.preventDefault();
+                    this.selectedIndex = Math.min(this.selectedIndex + 1, Math.max(count - 1, 0));
+                } else if (e.key === 'ArrowUp') {
+                    e.preventDefault();
+                    this.selectedIndex = Math.max(this.selectedIndex - 1, 0);
+                } else if (e.key === 'Enter' && this.selectedIndex < themes.length) {
+                    e.preventDefault();
+                    this.setTheme(themes[this.selectedIndex]);
+                } else if (e.key === 'Enter' && pages.length > 0) {
+                    e.preventDefault();
+                    const route = pages[this.selectedIndex - themes.length].route;
+                    if (e.metaKey || e.ctrlKey) {
+                        window.open('/' + route, '_blank', 'noopener');
+                    } else {
+                        this.navigateTo(route);
+                    }
+                }
+            }
+        }
+    }
+</script>
+
+    <!-- Mobile-only navbar at top -->
+    
+
+
+<div class="sticky top-0 z-30 lg:hidden" x-data="mobileNav()" data-testid="mobile-nav">
+    <header class="bg-[var(--surface-base)] border-b border-[var(--outline-gray-1)]" data-testid="mobile-header">
+        <div class="flex items-center justify-between px-4 py-3">
+            <div class="flex items-center gap-2 min-w-0">
+                <img class="size-6 shrink-0 rounded-[5px] object-contain" src="../files/hr.png" alt=""/>
+                <span class="font-semibold text-[var(--ink-gray-9)] truncate" data-testid="mobile-space-name">Frappe HR</span>
+            </div>
+
+            <div class="flex items-center gap-1">
+                
+                    
+                
+                    
+                
+                    
+                
+                    
+                    <a href="https://github.com/frappe/hrms"
+                       target="_blank" rel="noopener noreferrer"
+                       title="Github"
+                       class="p-2 text-[var(--ink-gray-5)] hover:text-[var(--ink-gray-9)] hover:bg-[var(--surface-gray-2)] rounded-5 transition-colors duration-200">
+                        
+    
+    
+    
+
+    
+    
+    <svg class="w-4 h-4  fill-current" viewBox="0 0 16 16" aria-hidden="true">
+        <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z" />
+    </svg>
+    
+
+                    </a>
+                    
+                
+                <button @click="$dispatch('open-search')"
+                        data-testid="mobile-search-button"
+                        class="p-2 text-[var(--ink-gray-5)] hover:text-[var(--ink-gray-9)] hover:bg-[var(--surface-gray-2)] rounded-5 transition-colors duration-200">
+                    
+    
+    
+    
+
+    
+    <svg class="w-4 h-4 " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 21-4.34-4.34" /> <circle cx="11" cy="11" r="8" /></svg>
+    
+
+                </button>
+                <button @click="$store.theme.toggle()"
+                        data-testid="mobile-theme-toggle"
+                        class="p-2 text-[var(--ink-gray-5)] hover:text-[var(--ink-gray-9)] hover:bg-[var(--surface-gray-2)] rounded-5 transition-colors duration-200">
+                    <template x-if="$store.theme.isDark">
+                        
+    
+    
+    
+
+    
+    <svg class="w-4 h-4 " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4" /> <path d="M12 2v2" /> <path d="M12 20v2" /> <path d="m4.93 4.93 1.41 1.41" /> <path d="m17.66 17.66 1.41 1.41" /> <path d="M2 12h2" /> <path d="M20 12h2" /> <path d="m6.34 17.66-1.41 1.41" /> <path d="m19.07 4.93-1.41 1.41" /></svg>
+    
+
+                    </template>
+                    <template x-if="!$store.theme.isDark">
+                        
+    
+    
+    
+
+    
+    <svg class="w-4 h-4 " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" /></svg>
+    
+
+                    </template>
+                </button>
+            </div>
+        </div>
+
+        <div class="border-t border-[var(--outline-gray-1)]" x-show="hasToc" x-cloak>
+            <button @click="tocOpen = !tocOpen"
+                    data-testid="mobile-toc-toggle"
+                    class="w-full flex items-center justify-between px-4 py-2.5 text-sm text-[var(--ink-gray-7)] hover:bg-[var(--surface-gray-2)] transition-colors duration-200">
+                <div class="flex items-center gap-2">
+                    
+    
+    
+    
+
+    
+    <svg class="w-4 h-4 " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h.01" /> <path d="M3 12h.01" /> <path d="M3 19h.01" /> <path d="M8 5h13" /> <path d="M8 12h13" /> <path d="M8 19h13" /></svg>
+    
+
+                    <span>On this page</span>
+                </div>
+                <div class="flex items-center gap-2">
+                    <span class="text-[var(--ink-gray-5)] truncate max-w-32" x-text="activeTocText"></span>
+                    <span class="inline-flex" :class="tocOpen ? 'rotate-180' : ''">
+    
+        
+    
+        
+    
+        
+    
+    
+    
+
+    
+    <svg class="w-4 h-4 transition-transform duration-200 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+    
+</span>
+                </div>
+            </button>
+
+            <div x-show="tocOpen"
+                 x-collapse
+                 class="border-t border-[var(--outline-gray-1)] bg-[var(--surface-gray-1)]">
+                <nav class="py-2 max-h-64 overflow-y-auto">
+                    <template x-for="heading in tocHeadings" :key="heading.id">
+                        <a :href="'#' + heading.id"
+                           @click.prevent="scrollToHeading(heading.id); tocOpen = false"
+                           :class="activeTocId === heading.id
+                               ? 'text-[var(--ink-gray-9)] font-medium bg-[var(--surface-gray-2)]'
+                               : 'text-[var(--ink-gray-5)] hover:text-[var(--ink-gray-9)] hover:bg-[var(--surface-gray-2)]'"
+                           :style="`padding-inline-start: ${1 + (heading.level - 2) * 0.75}rem`"
+                           class="flex items-center gap-2 px-4 py-2 text-sm transition-colors duration-200">
+                           <svg class="w-3 h-3 shrink-0" :class="activeTocId === heading.id ? 'text-[var(--ink-gray-7)]' : 'text-[var(--ink-gray-4)]'" fill="currentColor" viewBox="0 0 8 8">
+                               <circle cx="4" cy="4" r="3"/>
+                           </svg>
+                           <span x-text="heading.text"></span>
+                        </a>
+                    </template>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <button @click="toggleSidebar()"
+            x-show="!sidebarOpen"
+            data-testid="mobile-menu-toggle"
+            aria-label="Open navigation menu"
+            :aria-expanded="sidebarOpen"
+            class="fixed bottom-4 end-4 z-30 shadow-2xl inline-flex items-center justify-center gap-2 shrink-0 h-10 px-3 rounded-5 text-lg-medium text-[var(--ink-gray-8)] bg-[var(--surface-base)] border border-[var(--outline-gray-2)] hover:border-[var(--outline-gray-3)] active:border-[var(--outline-gray-3)] active:bg-[var(--surface-gray-4)] transition-colors cursor-pointer">
+        
+    
+        
+            
+        
+    
+        
+            
+        
+    
+    
+    
+
+    
+    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16" /> <path d="M4 12h16" /> <path d="M4 19h16" /></svg>
+    
+
+        <span>Menu</span>
+    </button>
+
+    <div x-show="sidebarOpen"
+         x-transition:enter="transition-opacity duration-300 ease-[cubic-bezier(0.32,0.72,0,1)]"
+         x-transition:enter-start="opacity-0"
+         x-transition:enter-end="opacity-100"
+         x-transition:leave="transition-opacity duration-200 ease-[cubic-bezier(0.32,0.72,0,1)]"
+         x-transition:leave-start="opacity-100"
+         x-transition:leave-end="opacity-0"
+         @click="closeSidebar()"
+         class="fixed inset-0 bg-black/40 z-40"
+         data-testid="mobile-overlay"
+         x-cloak>
+    </div>
+
+    <div x-show="sidebarOpen"
+         x-ref="bottomSheet"
+         x-transition:enter="transition-transform duration-300 ease-[cubic-bezier(0.32,0.72,0,1)]"
+         x-transition:enter-start="translate-y-full"
+         x-transition:enter-end="translate-y-0"
+         x-transition:leave="transition-transform duration-200 ease-[cubic-bezier(0.32,0.72,0,1)]"
+         x-transition:leave-start="translate-y-0"
+         x-transition:leave-end="translate-y-full"
+         :style="isDragging ? `transform: translateY(${Math.max(0, dragOffset)}px); transition: none;` : ''"class="fixed left-0 right-0 bottom-0 h-[80dvh] bg-[var(--surface-base)] z-50 flex flex-col rounded-t-8 shadow-2xl"
+         data-testid="mobile-bottom-sheet"
+         x-cloak>
+
+        <div class="pt-2 pb-1 flex items-center justify-center shrink-0 cursor-grab active:cursor-grabbing touch-none" data-testid="mobile-drag-handle"
+             @mousedown="startDrag($event)"
+             @touchstart.passive="startDrag($event)"
+             @click="closeSidebar()">
+            <div class="h-1.5 w-10 rounded-full bg-[var(--surface-gray-3)]"></div>
+        </div>
+
+        <div class="px-4 pb-3 flex items-center justify-between">
+            <div class="flex items-center gap-3 flex-1 min-w-0">
+                <img class="size-7 shrink-0 rounded-[5px] object-contain" src="../files/hr.png" alt=""/>
+                <h3 class="text-lg-semibold text-[var(--ink-gray-9)] truncate">Frappe HR</h3>
+                
+                <button @click="spaceSwitcherOpen = !spaceSwitcherOpen"
+                        class="p-1.5 rounded-4 hover:bg-[var(--surface-gray-2)] transition-colors duration-200 flex-shrink-0"
+                        title="Switch wiki space">
+                    <span class="inline-flex" :class="{ 'rotate-180': spaceSwitcherOpen }">
+    
+        
+    
+        
+    
+        
+    
+    
+    
+
+    
+    <svg class="w-4 h-4 text-[var(--ink-gray-5)] transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 15 5 5 5-5" /> <path d="m7 9 5-5 5 5" /></svg>
+    
+</span>
+                </button>
+                
+            </div>
+            <button @click="closeSidebar()"
+                    aria-label="Close sidebar"
+                    class="p-2 text-[var(--ink-gray-5)] hover:text-[var(--ink-gray-9)] hover:bg-[var(--surface-gray-2)] rounded-5 transition-colors duration-200 flex-shrink-0">
+                
+    
+    
+    
+
+    
+    <svg class="w-4 h-4 " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18" /> <path d="m6 6 12 12" /></svg>
+    
+
+            </button>
+        </div>
+
+        
+        <div x-show="spaceSwitcherOpen"
+             x-collapse
+             class="bg-[var(--surface-gray-1)] flex-shrink-0">
+            <div class="py-2 max-h-64 overflow-y-auto">
+                
+                <a href="../enterprise.html"
+                   class="flex items-center justify-between gap-3 px-4 py-2.5 text-sm transition-colors duration-200 text-[var(--ink-gray-7)] hover:bg-[var(--surface-gray-2)] hover:text-[var(--ink-gray-9)]">
+                    <span class="flex min-w-0 items-center gap-2">
+                        <img class="size-6 shrink-0 rounded-[5px] object-contain" src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20shape-rendering%3D%22auto%22%20aria-hidden%3D%22true%22%3E%3C!--%20Generated%20by%20DiceBear%20(https%3A%2F%2Fwww.dicebear.com)%20--%3E%3Cmetadata%20xmlns%3Ardf%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2F02%2F22-rdf-syntax-ns%23%22%20xmlns%3Axsi%3D%22http%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema-instance%22%20xmlns%3Adc%3D%22http%3A%2F%2Fpurl.org%2Fdc%2Felements%2F1.1%2F%22%20xmlns%3Adcterms%3D%22http%3A%2F%2Fpurl.org%2Fdc%2Fterms%2F%22%3E%3Crdf%3ARDF%3E%3Crdf%3ADescription%3E%3Cdc%3Atitle%3EBlobs%3C%2Fdc%3Atitle%3E%3Cdc%3Acreator%3EDiceBear%3C%2Fdc%3Acreator%3E%3Cdc%3Asource%20xsi%3Atype%3D%22dcterms%3AURI%22%3Ehttps%3A%2F%2Fwww.dicebear.com%3C%2Fdc%3Asource%3E%3Cdcterms%3Alicense%20xsi%3Atype%3D%22dcterms%3AURI%22%3Ehttps%3A%2F%2Fcreativecommons.org%2Fpublicdomain%2Fzero%2F1.0%2F%3C%2Fdcterms%3Alicense%3E%3Cdc%3Arights%3E%E2%80%9CBlobs%E2%80%9D%20(https%3A%2F%2Fwww.dicebear.com)%20by%20%E2%80%9CDiceBear%E2%80%9D%2C%20licensed%20under%20%E2%80%9CCC0%201.0%E2%80%9D%20(https%3A%2F%2Fcreativecommons.org%2Fpublicdomain%2Fzero%2F1.0%2F)%3C%2Fdc%3Arights%3E%3C%2Frdf%3ADescription%3E%3C%2Frdf%3ARDF%3E%3C%2Fmetadata%3E%3Cdefs%3E%3Cg%20id%3D%22blob-dune-2270ffae%22%3E%3Cpath%20d%3D%22M75.03%2041.71c-.97%208.49-6.34%2030.79-12.35%2036.7-6.01%205.9-14.23%203.53-23.69-1.27-9.46-4.81-33.78-18.99-33.06-27.56.73-8.57%2026.98-20.17%2037.41-23.86s19.89-.93%2025.17%201.73c5.29%202.67%207.49%205.77%206.52%2014.26%22%20fill%3D%22%23ffffff%22%2F%3E%3C%2Fg%3E%3Cg%20id%3D%22blob-drift-2270ffae%22%3E%3Cpath%20d%3D%22M95.08%2050.28c-.99%209.4-12.54%2023.49-25.56%2026.74-13.02%203.26-42.24-4.35-52.55-7.2-10.31-2.84-11.79-2.39-9.31-9.87%202.48-7.49%2012.9-28.48%2024.2-35.04%2011.31-6.56%2033.11-8.53%2043.64-4.3%2010.54%204.22%2020.58%2020.27%2019.58%2029.67%22%20fill%3D%22%23ffffff%22%2F%3E%3C%2Fg%3E%3Cg%20id%3D%22blob-pond-2270ffae%22%3E%3Cpath%20d%3D%22M84.12%2056.18c.11%207.82-3.88%2019.27-8.57%2022.12-4.68%202.85-8.45-3.23-19.56-5.01-11.1-1.78-40.23-.84-47.06-5.69-6.84-4.85%203.35-16.54%206.05-23.4s5.83-13.21%2010.15-17.75c4.33-4.54%207.5-10.31%2015.8-9.49%208.29.82%2026.77%207.87%2033.97%2014.41%207.2%206.53%209.11%2016.99%209.22%2024.81%22%20fill%3D%22%23ffffff%22%2F%3E%3C%2Fg%3E%3Cg%20id%3D%22body-quartet-2270ffae%22%3E%3Cg%20opacity%3D%22.16%22%20transform%3D%22matrix(1.8%200%200%201.8%20-40%20-40)%22%3E%3Cg%20class%3D%22dbba-l1%22%3E%3Cuse%20transform%3D%22translate(0.1465%2C%20-6.9526)%20rotate(129.6378%2C%2050%2C%2050)%20translate(50%2C%2050)%20scale(0.9782)%20translate(-50%2C%20-50)%22%20href%3D%22%23blob-dune-2270ffae%22%2F%3E%3C%2Fg%3E%3C%2Fg%3E%3Cg%20opacity%3D%22.28%22%20transform%3D%22translate(-7.5%20-7.5)scale(1.15)%22%3E%3Cg%20class%3D%22dbba-l2%22%3E%3Cuse%20transform%3D%22translate(-6.6977%2C%204.9077)%20rotate(-37.3838%2C%2050%2C%2050)%20translate(50%2C%2050)%20scale(0.8666)%20translate(-50%2C%20-50)%22%20href%3D%22%23blob-drift-2270ffae%22%2F%3E%3C%2Fg%3E%3C%2Fg%3E%3Cg%20opacity%3D%22.42%22%20transform%3D%22matrix(.6%200%200%20.6%2020%2020)%22%3E%3Cg%20class%3D%22dbba-l3%22%3E%3Cuse%20transform%3D%22translate(2.3063%2C%20-1.7781)%20rotate(-108.0352%2C%2050%2C%2050)%20translate(50%2C%2050)%20scale(0.9707)%20translate(-50%2C%20-50)%22%20href%3D%22%23blob-pond-2270ffae%22%2F%3E%3C%2Fg%3E%3C%2Fg%3E%3Cg%20opacity%3D%22.6%22%20transform%3D%22matrix(.3%200%200%20.3%2035%2035)%22%3E%3Cg%20class%3D%22dbba-l4%22%3E%3Cuse%20transform%3D%22translate(-1.2985%2C%200.1193)%20rotate(-70.9129%2C%2050%2C%2050)%20translate(50%2C%2050)%20scale(0.9593)%20translate(-50%2C%20-50)%22%20href%3D%22%23blob-dune-2270ffae%22%2F%3E%3C%2Fg%3E%3C%2Fg%3E%3C%2Fg%3E%3Cg%20id%3D%22animation-none-2270ffae%22%3E%3C%2Fg%3E%3CclipPath%20id%3D%22clip-2270ffae%22%3E%3Crect%20width%3D%22100%22%20height%3D%22100%22%20rx%3D%220%22%20ry%3D%220%22%2F%3E%3C%2FclipPath%3E%3C%2Fdefs%3E%3Cg%20clip-path%3D%22url(%23clip-2270ffae)%22%3E%3Crect%20width%3D%22100%22%20height%3D%22100%22%20fill%3D%22%231d4ed8%22%2F%3E%3Cuse%20transform%3D%22translate(12.4762%2C%20-12.4533)%22%20href%3D%22%23body-quartet-2270ffae%22%2F%3E%3Cuse%20href%3D%22%23animation-none-2270ffae%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E" alt=""/>
+                        <span class="truncate">Enterprise</span>
+                    </span>
+                    
+                </a>
+                
+                <a href="../erpnext/introduction.html"
+                   class="flex items-center justify-between gap-3 px-4 py-2.5 text-sm transition-colors duration-200 text-[var(--ink-gray-7)] hover:bg-[var(--surface-gray-2)] hover:text-[var(--ink-gray-9)]">
+                    <span class="flex min-w-0 items-center gap-2">
+                        <img class="size-6 shrink-0 rounded-[5px] object-contain" src="../files/Group%2083722.png" alt=""/>
+                        <span class="truncate">ERPNext</span>
+                    </span>
+                    
+                </a>
+                
+                <a href="../raven/getting-started/what-is-raven.html"
+                   class="flex items-center justify-between gap-3 px-4 py-2.5 text-sm transition-colors duration-200 text-[var(--ink-gray-7)] hover:bg-[var(--surface-gray-2)] hover:text-[var(--ink-gray-9)]">
+                    <span class="flex min-w-0 items-center gap-2">
+                        <img class="size-6 shrink-0 rounded-[5px] object-contain" src="../files/raven_logo.svg" alt=""/>
+                        <span class="truncate">Raven</span>
+                    </span>
+                    
+                </a>
+                
+                <a href="../framework/user/en/introduction.html"
+                   class="flex items-center justify-between gap-3 px-4 py-2.5 text-sm transition-colors duration-200 text-[var(--ink-gray-7)] hover:bg-[var(--surface-gray-2)] hover:text-[var(--ink-gray-9)]">
+                    <span class="flex min-w-0 items-center gap-2">
+                        <img class="size-6 shrink-0 rounded-[5px] object-contain" src="../files/Group%2083729.png" alt=""/>
+                        <span class="truncate">Framework</span>
+                    </span>
+                    
+                </a>
+                
+                <a href="../cloud/introduction.html"
+                   class="flex items-center justify-between gap-3 px-4 py-2.5 text-sm transition-colors duration-200 text-[var(--ink-gray-7)] hover:bg-[var(--surface-gray-2)] hover:text-[var(--ink-gray-9)]">
+                    <span class="flex min-w-0 items-center gap-2">
+                        <img class="size-6 shrink-0 rounded-[5px] object-contain" src="https://frappe.io/files/cloud.png" alt=""/>
+                        <span class="truncate">Cloud</span>
+                    </span>
+                    
+                </a>
+                
+                <a href="introduction.html"
+                   class="flex items-center justify-between gap-3 px-4 py-2.5 text-sm transition-colors duration-200 bg-[var(--surface-gray-2)] text-[var(--ink-gray-9)] font-medium">
+                    <span class="flex min-w-0 items-center gap-2">
+                        <img class="size-6 shrink-0 rounded-[5px] object-contain" src="../files/hr.png" alt=""/>
+                        <span class="truncate">Frappe HR</span>
+                    </span>
+                    
+                    
+    
+        
+    
+        
+    
+    
+    
+
+    
+    <svg class="w-4 h-4 text-[var(--ink-gray-9)] flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+    
+
+                    
+                </a>
+                
+                <a href="../learning/setup-guide/your-first-steps-with-frappe-learning.html"
+                   class="flex items-center justify-between gap-3 px-4 py-2.5 text-sm transition-colors duration-200 text-[var(--ink-gray-7)] hover:bg-[var(--surface-gray-2)] hover:text-[var(--ink-gray-9)]">
+                    <span class="flex min-w-0 items-center gap-2">
+                        <img class="size-6 shrink-0 rounded-[5px] object-contain" src="../files/learning.png" alt=""/>
+                        <span class="truncate">Learning</span>
+                    </span>
+                    
+                </a>
+                
+                <a href="../crm/setup-guide/your-first-steps-with-frappe-crm.html"
+                   class="flex items-center justify-between gap-3 px-4 py-2.5 text-sm transition-colors duration-200 text-[var(--ink-gray-7)] hover:bg-[var(--surface-gray-2)] hover:text-[var(--ink-gray-9)]">
+                    <span class="flex min-w-0 items-center gap-2">
+                        <img class="size-6 shrink-0 rounded-[5px] object-contain" src="../files/Group%2045.png" alt=""/>
+                        <span class="truncate">CRM</span>
+                    </span>
+                    
+                </a>
+                
+                <a href="../builder"
+                   class="flex items-center justify-between gap-3 px-4 py-2.5 text-sm transition-colors duration-200 text-[var(--ink-gray-7)] hover:bg-[var(--surface-gray-2)] hover:text-[var(--ink-gray-9)]">
+                    <span class="flex min-w-0 items-center gap-2">
+                        <img class="size-6 shrink-0 rounded-[5px] object-contain" src="../files/Group%2038.png" alt=""/>
+                        <span class="truncate">Builder</span>
+                    </span>
+                    
+                </a>
+                
+                <a href="../insights/introduction.html"
+                   class="flex items-center justify-between gap-3 px-4 py-2.5 text-sm transition-colors duration-200 text-[var(--ink-gray-7)] hover:bg-[var(--surface-gray-2)] hover:text-[var(--ink-gray-9)]">
+                    <span class="flex min-w-0 items-center gap-2">
+                        <img class="size-6 shrink-0 rounded-[5px] object-contain" src="../files/insights491fc8.webp" alt=""/>
+                        <span class="truncate">Insights</span>
+                    </span>
+                    
+                </a>
+                
+                <a href="../education/introduction.html"
+                   class="flex items-center justify-between gap-3 px-4 py-2.5 text-sm transition-colors duration-200 text-[var(--ink-gray-7)] hover:bg-[var(--surface-gray-2)] hover:text-[var(--ink-gray-9)]">
+                    <span class="flex min-w-0 items-center gap-2">
+                        <img class="size-6 shrink-0 rounded-[5px] object-contain" src="../files/Group%2083734.png" alt=""/>
+                        <span class="truncate">Education</span>
+                    </span>
+                    
+                </a>
+                
+                <a href="../helpdesk/installation.html"
+                   class="flex items-center justify-between gap-3 px-4 py-2.5 text-sm transition-colors duration-200 text-[var(--ink-gray-7)] hover:bg-[var(--surface-gray-2)] hover:text-[var(--ink-gray-9)]">
+                    <span class="flex min-w-0 items-center gap-2">
+                        <img class="size-6 shrink-0 rounded-[5px] object-contain" src="../files/Group%2083730.png" alt=""/>
+                        <span class="truncate">Helpdesk</span>
+                    </span>
+                    
+                </a>
+                
+                <a href="../wiki/introduction/what-is-frappe-wiki.html"
+                   class="flex items-center justify-between gap-3 px-4 py-2.5 text-sm transition-colors duration-200 text-[var(--ink-gray-7)] hover:bg-[var(--surface-gray-2)] hover:text-[var(--ink-gray-9)]">
+                    <span class="flex min-w-0 items-center gap-2">
+                        <img class="size-6 shrink-0 rounded-[5px] object-contain" src="../files/wiki.webp" alt=""/>
+                        <span class="truncate">Wiki</span>
+                    </span>
+                    
+                </a>
+                
+                <a href="../drive/introduction.html"
+                   class="flex items-center justify-between gap-3 px-4 py-2.5 text-sm transition-colors duration-200 text-[var(--ink-gray-7)] hover:bg-[var(--surface-gray-2)] hover:text-[var(--ink-gray-9)]">
+                    <span class="flex min-w-0 items-center gap-2">
+                        <img class="size-6 shrink-0 rounded-[5px] object-contain" src="../files/Group%2083735.png" alt=""/>
+                        <span class="truncate">Drive</span>
+                    </span>
+                    
+                </a>
+                
+                <a href="../books/getting-started-with-frappe-books.html"
+                   class="flex items-center justify-between gap-3 px-4 py-2.5 text-sm transition-colors duration-200 text-[var(--ink-gray-7)] hover:bg-[var(--surface-gray-2)] hover:text-[var(--ink-gray-9)]">
+                    <span class="flex min-w-0 items-center gap-2">
+                        <img class="size-6 shrink-0 rounded-[5px] object-contain" src="../files/books.png" alt=""/>
+                        <span class="truncate">Books</span>
+                    </span>
+                    
+                </a>
+                
+                <a href="../gantt/introduction.html"
+                   class="flex items-center justify-between gap-3 px-4 py-2.5 text-sm transition-colors duration-200 text-[var(--ink-gray-7)] hover:bg-[var(--surface-gray-2)] hover:text-[var(--ink-gray-9)]">
+                    <span class="flex min-w-0 items-center gap-2">
+                        <img class="size-6 shrink-0 rounded-[5px] object-contain" src="../files/gantt.png" alt=""/>
+                        <span class="truncate">Gantt</span>
+                    </span>
+                    
+                </a>
+                
+                <a href="../index.html"
+                   class="flex items-center justify-between gap-3 px-4 py-2.5 text-sm transition-colors duration-200 text-[var(--ink-gray-7)] hover:bg-[var(--surface-gray-2)] hover:text-[var(--ink-gray-9)]">
+                    <span class="flex min-w-0 items-center gap-2">
+                        <img class="size-6 shrink-0 rounded-[5px] object-contain" src="../files/print-designer.webp" alt=""/>
+                        <span class="truncate">Print Designer</span>
+                    </span>
+                    
+                </a>
+                
+                <a href="../lending/introduction.html"
+                   class="flex items-center justify-between gap-3 px-4 py-2.5 text-sm transition-colors duration-200 text-[var(--ink-gray-7)] hover:bg-[var(--surface-gray-2)] hover:text-[var(--ink-gray-9)]">
+                    <span class="flex min-w-0 items-center gap-2">
+                        <img class="size-6 shrink-0 rounded-[5px] object-contain" src="../files/Group%2083723.png" alt=""/>
+                        <span class="truncate">Lending</span>
+                    </span>
+                    
+                </a>
+                
+                <a href="../school/training-partners.html"
+                   class="flex items-center justify-between gap-3 px-4 py-2.5 text-sm transition-colors duration-200 text-[var(--ink-gray-7)] hover:bg-[var(--surface-gray-2)] hover:text-[var(--ink-gray-9)]">
+                    <span class="flex min-w-0 items-center gap-2">
+                        <img class="size-6 shrink-0 rounded-[5px] object-contain" src="../files/Group%2083731.png" alt=""/>
+                        <span class="truncate">School</span>
+                    </span>
+                    
+                </a>
+                
+            </div>
+        </div>
+        
+
+        <div class="px-3 pt-2 pb-1 shrink-0">
+            <div class="relative flex items-center w-full">
+                <div class="absolute inset-y-0 start-0 flex items-center ps-3 text-[var(--ink-gray-8)]">
+                    
+    
+        
+            
+        
+    
+        
+    
+    
+    
+
+    
+    <svg class="size-[18px] text-[var(--ink-gray-5)]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 21-4.34-4.34" /> <circle cx="11" cy="11" r="8" /></svg>
+    
+
+                </div>
+                <input type="search"
+                       x-model="navQuery"
+                       @input="filterTree()"
+                       data-testid="mobile-nav-search"
+                       placeholder="Search"
+                       aria-label="Search navigation"
+                       autocomplete="off"
+                       class="w-full h-10 rounded-5 py-1.5 ps-10 pe-3 text-lg text-[var(--ink-gray-8)] border border-[var(--surface-gray-2)] bg-[var(--surface-gray-2)] placeholder-[var(--ink-gray-4)] transition-colors hover:border-[var(--outline-elevation-2)] hover:bg-[var(--surface-gray-3)] focus:bg-[var(--surface-base)] focus:border-[var(--outline-gray-4)] focus:shadow-sm focus:ring-0 focus:outline-none">
+            </div>
+        </div><nav class="wiki-sheet px-3 pt-2 pb-6 flex-1 overflow-y-auto" x-ref="sheetNav" @click="handleNavClick($event)">
+            <div x-show="!navHasResults" x-cloak class="px-2 py-6 text-md text-[var(--ink-gray-5)] text-center">
+                No results for "<span x-text="navQuery"></span>"
+            </div>
+        </nav>
+
+        
+        <div class="p-3 bg-[var(--surface-base)]">
+            <div class="flex flex-wrap items-center gap-2">
+                
+                    
+                    <a href="https://school.frappe.io/lms/courses"
+                       target="_blank" rel="noopener noreferrer"
+                       class="px-2 py-1.5 text-sm text-[var(--ink-gray-5)] hover:text-[var(--ink-gray-9)] hover:bg-[var(--surface-gray-2)] rounded-5 transition-colors duration-200">
+                        Learn
+                    </a>
+                    
+                
+                    
+                    <a href="https://discuss.frappe.io/c/hr/22"
+                       target="_blank" rel="noopener noreferrer"
+                       class="px-2 py-1.5 text-sm text-[var(--ink-gray-5)] hover:text-[var(--ink-gray-9)] hover:bg-[var(--surface-gray-2)] rounded-5 transition-colors duration-200">
+                        Discuss
+                    </a>
+                    
+                
+                    
+                    <a href="https://frappe.io/hr"
+                       target="_blank" rel="noopener noreferrer"
+                       class="px-2 py-1.5 text-sm text-[var(--ink-gray-5)] hover:text-[var(--ink-gray-9)] hover:bg-[var(--surface-gray-2)] rounded-5 transition-colors duration-200">
+                        Website
+                    </a>
+                    
+                
+                    
+                    <a href="https://github.com/frappe/hrms"
+                       target="_blank" rel="noopener noreferrer"
+                       title="Github"
+                       class="p-2 text-[var(--ink-gray-5)] hover:text-[var(--ink-gray-9)] hover:bg-[var(--surface-gray-2)] rounded-5 transition-colors duration-200">
+                        
+    
+        
+            
+        
+    
+        
+            
+        
+    
+    
+    
+
+    
+    
+    <svg class="w-5 h-5 fill-current" viewBox="0 0 16 16" aria-hidden="true">
+        <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z" />
+    </svg>
+    
+
+                    </a>
+                    
+                
+            </div>
+        </div>
+        
+    </div>
+</div>
+
+<script>
+    function mobileNav() {
+        return {
+            sidebarOpen: false,
+            tocOpen: false,
+            spaceSwitcherOpen: false,
+            navQuery: '',
+            navHasResults: true,
+            tocHeadings: [],
+            activeTocId: '',
+            activeTocText: '',
+            hasToc: false,
+
+            isDragging: false,
+            dragOffset: 0,
+            dragStartY: 0,
+
+            init() {
+                // The sheet is hidden from lg up, so close it there or the tree stays inside it.
+                window.matchMedia('(min-width: 1024px)').addEventListener('change', (event) => {
+                    if (event.matches) this.closeSidebar();
+                });
+
+                document.addEventListener('mousemove', this.onDrag.bind(this));
+                document.addEventListener('mouseup', this.endDrag.bind(this));
+                document.addEventListener('touchmove', this.onDrag.bind(this), { passive: false });
+                document.addEventListener('touchend', this.endDrag.bind(this));
+
+                this.$watch('$root.headings', (headings) => {
+                    if (headings && headings.length > 0) {
+                        this.tocHeadings = headings;
+                        this.hasToc = true;
+                    }
+                });
+
+                this.$watch('$root.activeId', (activeId) => {
+                    this.activeTocId = activeId;
+                    const heading = this.tocHeadings.find(h => h.id === activeId);
+                    this.activeTocText = heading ? heading.text : '';
+                });
+
+                this.$nextTick(() => {
+                    if (this.$root.headings && this.$root.headings.length > 0) {
+                        this.tocHeadings = this.$root.headings;
+                        this.hasToc = true;
+                        this.activeTocId = this.$root.activeId || '';
+                        const heading = this.tocHeadings.find(h => h.id === this.activeTocId);
+                        this.activeTocText = heading ? heading.text : '';
+                    }
+                });
+            },
+
+            toggleSidebar() {
+                this.sidebarOpen = !this.sidebarOpen;
+                document.body.style.overflow = this.sidebarOpen ? 'hidden' : '';
+                if (this.sidebarOpen) {
+                    const tree = document.querySelector('.wiki-sidebar .wiki-tree');
+                    if (tree) this.$refs.sheetNav.append(tree);
+                    // Drawer content is only measurable once it is visible
+                    this.$nextTick(() => {
+                        this.$refs.sheetNav.querySelector('[aria-current="page"]')?.scrollIntoView({ block: 'nearest' });
+                    });
+                } else {
+                    this.returnTree();
+                }
+            },
+
+            returnTree() {
+                const tree = this.$refs.sheetNav.querySelector('.wiki-tree');
+                if (tree) document.querySelector('.wiki-sidebar nav').append(tree);
+            },
+
+            closeSidebar() {
+                this.sidebarOpen = false;
+                document.body.style.overflow = '';
+                // A stale query would leave the tree pruned the next time it opens.
+                this.navQuery = '';
+                this.filterTree();
+                this.returnTree();
+            },
+
+            filterTree() {
+                const root = this.$refs.sheetNav;
+                if (!root) return;
+
+                const query = this.navQuery.trim().toLowerCase();
+
+                if (!query) {
+                    root.querySelectorAll('.wiki-item').forEach((item) =>
+                        item.classList.remove('hidden'),
+                    );
+                    this.navHasResults = true;
+                    return;
+                }
+
+                const items = Array.from(root.querySelectorAll('.wiki-item'));
+
+                const shown = new Map();
+                // Walk backwards so a row's descendants are resolved before it.
+                for (const item of items.slice().reverse()) {
+                    const title = (item.querySelector('.wiki-row')?.textContent || '')
+                        .trim()
+                        .toLowerCase();
+                    const descendantMatched = Array.from(
+                        item.querySelectorAll('.wiki-item'),
+                    ).some((child) => shown.get(child));
+                    const show = title.includes(query) || descendantMatched;
+
+                    shown.set(item, show);
+                    item.classList.toggle('hidden', !show);
+
+                    if (descendantMatched) item.querySelector(':scope > details').open = true;
+                }
+
+                this.navHasResults = items.some((item) => shown.get(item));
+            },
+
+            scrollToHeading(id) {
+                const element = document.getElementById(id);
+                if (element) {
+                    element.scrollIntoView({ block: 'start' });
+                    history.pushState(null, null, `#${id}`);
+                }
+            },
+
+            handleNavClick(event) {
+                const link = event.target.closest('a');
+                if (link) {
+                    this.closeSidebar();
+                }
+            },
+
+            startDrag(event) {
+                this.isDragging = true;
+                this.dragStartY = event.type === 'touchstart' ? event.touches[0].clientY : event.clientY;
+                this.dragOffset = 0;
+            },
+
+            onDrag(event) {
+                if (!this.isDragging) return;
+
+                const currentY = event.type === 'touchmove' ? event.touches[0].clientY : event.clientY;
+                this.dragOffset = currentY - this.dragStartY;
+
+                if (event.type === 'touchmove' && this.dragOffset > 0) {
+                    event.preventDefault();
+                }
+            },
+
+            endDrag() {
+                if (!this.isDragging) return;
+
+                this.isDragging = false;
+
+                if (this.dragOffset > 100) {
+                    this.closeSidebar();
+                }
+
+                this.dragOffset = 0;
+            }
+        }
+    }
+</script>
+    
+    
+<header class="hidden lg:flex items-center gap-3 py-3 px-6 bg-[var(--surface-base)] sticky top-0 z-30 h-[53px] border-b border-[var(--outline-gray-1)]"
+        x-data>
+    <div class="flex-1 min-w-0 flex items-center"
+         x-data="{ spaceSwitcherOpen: false }" @click.outside="spaceSwitcherOpen = false">
+        
+        <button type="button"
+                @click="spaceSwitcherOpen = !spaceSwitcherOpen"
+                @keydown.escape="spaceSwitcherOpen = false"
+                aria-haspopup="menu"
+                :aria-expanded="spaceSwitcherOpen"
+                class="flex h-8 max-w-[15rem] items-center rounded-5 px-2 -ms-2 duration-300 ease-in-out cursor-pointer"
+                :class="spaceSwitcherOpen ? 'bg-[var(--surface-gray-3)]' : 'hover:bg-[var(--surface-gray-3)]'"
+                title="Switch wiki space">
+            <img class="size-6 shrink-0 rounded-[5px] object-contain" src="../files/hr.png" alt=""/>
+            <span class="ms-2 text-base-medium leading-tight text-[var(--ink-gray-9)] truncate">Frappe HR</span>
+            <span class="inline-flex" :class="{ 'rotate-180': spaceSwitcherOpen }">
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+    
+    
+
+    
+    <svg class="w-4 h-4 ms-2  shrink-0 text-[var(--ink-gray-5)] transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+    
+</span>
+        </button>
+
+        <div x-show="spaceSwitcherOpen"
+             x-cloak
+             x-transition:enter="transition ease-out duration-100"
+             x-transition:enter-start="opacity-0 scale-95"
+             x-transition:enter-end="opacity-100 scale-100"
+             x-transition:leave="transition ease-in duration-75"
+             x-transition:leave-start="opacity-100 scale-100"
+             x-transition:leave-end="opacity-0 scale-95"
+             class="fixed top-[57px] start-4 w-[17rem] bg-[var(--surface-base)] border border-[var(--outline-gray-1)] rounded-6 shadow-lg z-50 py-1 max-h-80 overflow-y-auto">
+            
+            <a href="../enterprise.html"
+               class="flex items-center justify-between gap-3 px-3 py-2 text-sm transition-colors duration-200 text-[var(--ink-gray-7)] hover:bg-[var(--surface-gray-2)] hover:text-[var(--ink-gray-9)]">
+                <span class="flex min-w-0 items-center gap-2">
+                    <img class="size-6 shrink-0 rounded-[5px] object-contain" src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20shape-rendering%3D%22auto%22%20aria-hidden%3D%22true%22%3E%3C!--%20Generated%20by%20DiceBear%20(https%3A%2F%2Fwww.dicebear.com)%20--%3E%3Cmetadata%20xmlns%3Ardf%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2F02%2F22-rdf-syntax-ns%23%22%20xmlns%3Axsi%3D%22http%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema-instance%22%20xmlns%3Adc%3D%22http%3A%2F%2Fpurl.org%2Fdc%2Felements%2F1.1%2F%22%20xmlns%3Adcterms%3D%22http%3A%2F%2Fpurl.org%2Fdc%2Fterms%2F%22%3E%3Crdf%3ARDF%3E%3Crdf%3ADescription%3E%3Cdc%3Atitle%3EBlobs%3C%2Fdc%3Atitle%3E%3Cdc%3Acreator%3EDiceBear%3C%2Fdc%3Acreator%3E%3Cdc%3Asource%20xsi%3Atype%3D%22dcterms%3AURI%22%3Ehttps%3A%2F%2Fwww.dicebear.com%3C%2Fdc%3Asource%3E%3Cdcterms%3Alicense%20xsi%3Atype%3D%22dcterms%3AURI%22%3Ehttps%3A%2F%2Fcreativecommons.org%2Fpublicdomain%2Fzero%2F1.0%2F%3C%2Fdcterms%3Alicense%3E%3Cdc%3Arights%3E%E2%80%9CBlobs%E2%80%9D%20(https%3A%2F%2Fwww.dicebear.com)%20by%20%E2%80%9CDiceBear%E2%80%9D%2C%20licensed%20under%20%E2%80%9CCC0%201.0%E2%80%9D%20(https%3A%2F%2Fcreativecommons.org%2Fpublicdomain%2Fzero%2F1.0%2F)%3C%2Fdc%3Arights%3E%3C%2Frdf%3ADescription%3E%3C%2Frdf%3ARDF%3E%3C%2Fmetadata%3E%3Cdefs%3E%3Cg%20id%3D%22blob-dune-2270ffae%22%3E%3Cpath%20d%3D%22M75.03%2041.71c-.97%208.49-6.34%2030.79-12.35%2036.7-6.01%205.9-14.23%203.53-23.69-1.27-9.46-4.81-33.78-18.99-33.06-27.56.73-8.57%2026.98-20.17%2037.41-23.86s19.89-.93%2025.17%201.73c5.29%202.67%207.49%205.77%206.52%2014.26%22%20fill%3D%22%23ffffff%22%2F%3E%3C%2Fg%3E%3Cg%20id%3D%22blob-drift-2270ffae%22%3E%3Cpath%20d%3D%22M95.08%2050.28c-.99%209.4-12.54%2023.49-25.56%2026.74-13.02%203.26-42.24-4.35-52.55-7.2-10.31-2.84-11.79-2.39-9.31-9.87%202.48-7.49%2012.9-28.48%2024.2-35.04%2011.31-6.56%2033.11-8.53%2043.64-4.3%2010.54%204.22%2020.58%2020.27%2019.58%2029.67%22%20fill%3D%22%23ffffff%22%2F%3E%3C%2Fg%3E%3Cg%20id%3D%22blob-pond-2270ffae%22%3E%3Cpath%20d%3D%22M84.12%2056.18c.11%207.82-3.88%2019.27-8.57%2022.12-4.68%202.85-8.45-3.23-19.56-5.01-11.1-1.78-40.23-.84-47.06-5.69-6.84-4.85%203.35-16.54%206.05-23.4s5.83-13.21%2010.15-17.75c4.33-4.54%207.5-10.31%2015.8-9.49%208.29.82%2026.77%207.87%2033.97%2014.41%207.2%206.53%209.11%2016.99%209.22%2024.81%22%20fill%3D%22%23ffffff%22%2F%3E%3C%2Fg%3E%3Cg%20id%3D%22body-quartet-2270ffae%22%3E%3Cg%20opacity%3D%22.16%22%20transform%3D%22matrix(1.8%200%200%201.8%20-40%20-40)%22%3E%3Cg%20class%3D%22dbba-l1%22%3E%3Cuse%20transform%3D%22translate(0.1465%2C%20-6.9526)%20rotate(129.6378%2C%2050%2C%2050)%20translate(50%2C%2050)%20scale(0.9782)%20translate(-50%2C%20-50)%22%20href%3D%22%23blob-dune-2270ffae%22%2F%3E%3C%2Fg%3E%3C%2Fg%3E%3Cg%20opacity%3D%22.28%22%20transform%3D%22translate(-7.5%20-7.5)scale(1.15)%22%3E%3Cg%20class%3D%22dbba-l2%22%3E%3Cuse%20transform%3D%22translate(-6.6977%2C%204.9077)%20rotate(-37.3838%2C%2050%2C%2050)%20translate(50%2C%2050)%20scale(0.8666)%20translate(-50%2C%20-50)%22%20href%3D%22%23blob-drift-2270ffae%22%2F%3E%3C%2Fg%3E%3C%2Fg%3E%3Cg%20opacity%3D%22.42%22%20transform%3D%22matrix(.6%200%200%20.6%2020%2020)%22%3E%3Cg%20class%3D%22dbba-l3%22%3E%3Cuse%20transform%3D%22translate(2.3063%2C%20-1.7781)%20rotate(-108.0352%2C%2050%2C%2050)%20translate(50%2C%2050)%20scale(0.9707)%20translate(-50%2C%20-50)%22%20href%3D%22%23blob-pond-2270ffae%22%2F%3E%3C%2Fg%3E%3C%2Fg%3E%3Cg%20opacity%3D%22.6%22%20transform%3D%22matrix(.3%200%200%20.3%2035%2035)%22%3E%3Cg%20class%3D%22dbba-l4%22%3E%3Cuse%20transform%3D%22translate(-1.2985%2C%200.1193)%20rotate(-70.9129%2C%2050%2C%2050)%20translate(50%2C%2050)%20scale(0.9593)%20translate(-50%2C%20-50)%22%20href%3D%22%23blob-dune-2270ffae%22%2F%3E%3C%2Fg%3E%3C%2Fg%3E%3C%2Fg%3E%3Cg%20id%3D%22animation-none-2270ffae%22%3E%3C%2Fg%3E%3CclipPath%20id%3D%22clip-2270ffae%22%3E%3Crect%20width%3D%22100%22%20height%3D%22100%22%20rx%3D%220%22%20ry%3D%220%22%2F%3E%3C%2FclipPath%3E%3C%2Fdefs%3E%3Cg%20clip-path%3D%22url(%23clip-2270ffae)%22%3E%3Crect%20width%3D%22100%22%20height%3D%22100%22%20fill%3D%22%231d4ed8%22%2F%3E%3Cuse%20transform%3D%22translate(12.4762%2C%20-12.4533)%22%20href%3D%22%23body-quartet-2270ffae%22%2F%3E%3Cuse%20href%3D%22%23animation-none-2270ffae%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E" alt=""/>
+                    <span class="truncate">Enterprise</span>
+                </span>
+                
+            </a>
+            
+            <a href="../erpnext/introduction.html"
+               class="flex items-center justify-between gap-3 px-3 py-2 text-sm transition-colors duration-200 text-[var(--ink-gray-7)] hover:bg-[var(--surface-gray-2)] hover:text-[var(--ink-gray-9)]">
+                <span class="flex min-w-0 items-center gap-2">
+                    <img class="size-6 shrink-0 rounded-[5px] object-contain" src="../files/Group%2083722.png" alt=""/>
+                    <span class="truncate">ERPNext</span>
+                </span>
+                
+            </a>
+            
+            <a href="../raven/getting-started/what-is-raven.html"
+               class="flex items-center justify-between gap-3 px-3 py-2 text-sm transition-colors duration-200 text-[var(--ink-gray-7)] hover:bg-[var(--surface-gray-2)] hover:text-[var(--ink-gray-9)]">
+                <span class="flex min-w-0 items-center gap-2">
+                    <img class="size-6 shrink-0 rounded-[5px] object-contain" src="../files/raven_logo.svg" alt=""/>
+                    <span class="truncate">Raven</span>
+                </span>
+                
+            </a>
+            
+            <a href="../framework/user/en/introduction.html"
+               class="flex items-center justify-between gap-3 px-3 py-2 text-sm transition-colors duration-200 text-[var(--ink-gray-7)] hover:bg-[var(--surface-gray-2)] hover:text-[var(--ink-gray-9)]">
+                <span class="flex min-w-0 items-center gap-2">
+                    <img class="size-6 shrink-0 rounded-[5px] object-contain" src="../files/Group%2083729.png" alt=""/>
+                    <span class="truncate">Framework</span>
+                </span>
+                
+            </a>
+            
+            <a href="../cloud/introduction.html"
+               class="flex items-center justify-between gap-3 px-3 py-2 text-sm transition-colors duration-200 text-[var(--ink-gray-7)] hover:bg-[var(--surface-gray-2)] hover:text-[var(--ink-gray-9)]">
+                <span class="flex min-w-0 items-center gap-2">
+                    <img class="size-6 shrink-0 rounded-[5px] object-contain" src="https://frappe.io/files/cloud.png" alt=""/>
+                    <span class="truncate">Cloud</span>
+                </span>
+                
+            </a>
+            
+            <a href="introduction.html"
+               class="flex items-center justify-between gap-3 px-3 py-2 text-sm transition-colors duration-200 bg-[var(--surface-gray-2)] text-[var(--ink-gray-9)]">
+                <span class="flex min-w-0 items-center gap-2">
+                    <img class="size-6 shrink-0 rounded-[5px] object-contain" src="../files/hr.png" alt=""/>
+                    <span class="truncate">Frappe HR</span>
+                </span>
+                
+                
+    
+        
+    
+        
+    
+    
+    
+
+    
+    <svg class="w-4 h-4 text-[var(--ink-gray-9)] flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+    
+
+                
+            </a>
+            
+            <a href="../learning/setup-guide/your-first-steps-with-frappe-learning.html"
+               class="flex items-center justify-between gap-3 px-3 py-2 text-sm transition-colors duration-200 text-[var(--ink-gray-7)] hover:bg-[var(--surface-gray-2)] hover:text-[var(--ink-gray-9)]">
+                <span class="flex min-w-0 items-center gap-2">
+                    <img class="size-6 shrink-0 rounded-[5px] object-contain" src="../files/learning.png" alt=""/>
+                    <span class="truncate">Learning</span>
+                </span>
+                
+            </a>
+            
+            <a href="../crm/setup-guide/your-first-steps-with-frappe-crm.html"
+               class="flex items-center justify-between gap-3 px-3 py-2 text-sm transition-colors duration-200 text-[var(--ink-gray-7)] hover:bg-[var(--surface-gray-2)] hover:text-[var(--ink-gray-9)]">
+                <span class="flex min-w-0 items-center gap-2">
+                    <img class="size-6 shrink-0 rounded-[5px] object-contain" src="../files/Group%2045.png" alt=""/>
+                    <span class="truncate">CRM</span>
+                </span>
+                
+            </a>
+            
+            <a href="../builder"
+               class="flex items-center justify-between gap-3 px-3 py-2 text-sm transition-colors duration-200 text-[var(--ink-gray-7)] hover:bg-[var(--surface-gray-2)] hover:text-[var(--ink-gray-9)]">
+                <span class="flex min-w-0 items-center gap-2">
+                    <img class="size-6 shrink-0 rounded-[5px] object-contain" src="../files/Group%2038.png" alt=""/>
+                    <span class="truncate">Builder</span>
+                </span>
+                
+            </a>
+            
+            <a href="../insights/introduction.html"
+               class="flex items-center justify-between gap-3 px-3 py-2 text-sm transition-colors duration-200 text-[var(--ink-gray-7)] hover:bg-[var(--surface-gray-2)] hover:text-[var(--ink-gray-9)]">
+                <span class="flex min-w-0 items-center gap-2">
+                    <img class="size-6 shrink-0 rounded-[5px] object-contain" src="../files/insights491fc8.webp" alt=""/>
+                    <span class="truncate">Insights</span>
+                </span>
+                
+            </a>
+            
+            <a href="../education/introduction.html"
+               class="flex items-center justify-between gap-3 px-3 py-2 text-sm transition-colors duration-200 text-[var(--ink-gray-7)] hover:bg-[var(--surface-gray-2)] hover:text-[var(--ink-gray-9)]">
+                <span class="flex min-w-0 items-center gap-2">
+                    <img class="size-6 shrink-0 rounded-[5px] object-contain" src="../files/Group%2083734.png" alt=""/>
+                    <span class="truncate">Education</span>
+                </span>
+                
+            </a>
+            
+            <a href="../helpdesk/installation.html"
+               class="flex items-center justify-between gap-3 px-3 py-2 text-sm transition-colors duration-200 text-[var(--ink-gray-7)] hover:bg-[var(--surface-gray-2)] hover:text-[var(--ink-gray-9)]">
+                <span class="flex min-w-0 items-center gap-2">
+                    <img class="size-6 shrink-0 rounded-[5px] object-contain" src="../files/Group%2083730.png" alt=""/>
+                    <span class="truncate">Helpdesk</span>
+                </span>
+                
+            </a>
+            
+            <a href="../wiki/introduction/what-is-frappe-wiki.html"
+               class="flex items-center justify-between gap-3 px-3 py-2 text-sm transition-colors duration-200 text-[var(--ink-gray-7)] hover:bg-[var(--surface-gray-2)] hover:text-[var(--ink-gray-9)]">
+                <span class="flex min-w-0 items-center gap-2">
+                    <img class="size-6 shrink-0 rounded-[5px] object-contain" src="../files/wiki.webp" alt=""/>
+                    <span class="truncate">Wiki</span>
+                </span>
+                
+            </a>
+            
+            <a href="../drive/introduction.html"
+               class="flex items-center justify-between gap-3 px-3 py-2 text-sm transition-colors duration-200 text-[var(--ink-gray-7)] hover:bg-[var(--surface-gray-2)] hover:text-[var(--ink-gray-9)]">
+                <span class="flex min-w-0 items-center gap-2">
+                    <img class="size-6 shrink-0 rounded-[5px] object-contain" src="../files/Group%2083735.png" alt=""/>
+                    <span class="truncate">Drive</span>
+                </span>
+                
+            </a>
+            
+            <a href="../books/getting-started-with-frappe-books.html"
+               class="flex items-center justify-between gap-3 px-3 py-2 text-sm transition-colors duration-200 text-[var(--ink-gray-7)] hover:bg-[var(--surface-gray-2)] hover:text-[var(--ink-gray-9)]">
+                <span class="flex min-w-0 items-center gap-2">
+                    <img class="size-6 shrink-0 rounded-[5px] object-contain" src="../files/books.png" alt=""/>
+                    <span class="truncate">Books</span>
+                </span>
+                
+            </a>
+            
+            <a href="../gantt/introduction.html"
+               class="flex items-center justify-between gap-3 px-3 py-2 text-sm transition-colors duration-200 text-[var(--ink-gray-7)] hover:bg-[var(--surface-gray-2)] hover:text-[var(--ink-gray-9)]">
+                <span class="flex min-w-0 items-center gap-2">
+                    <img class="size-6 shrink-0 rounded-[5px] object-contain" src="../files/gantt.png" alt=""/>
+                    <span class="truncate">Gantt</span>
+                </span>
+                
+            </a>
+            
+            <a href="../index.html"
+               class="flex items-center justify-between gap-3 px-3 py-2 text-sm transition-colors duration-200 text-[var(--ink-gray-7)] hover:bg-[var(--surface-gray-2)] hover:text-[var(--ink-gray-9)]">
+                <span class="flex min-w-0 items-center gap-2">
+                    <img class="size-6 shrink-0 rounded-[5px] object-contain" src="../files/print-designer.webp" alt=""/>
+                    <span class="truncate">Print Designer</span>
+                </span>
+                
+            </a>
+            
+            <a href="../lending/introduction.html"
+               class="flex items-center justify-between gap-3 px-3 py-2 text-sm transition-colors duration-200 text-[var(--ink-gray-7)] hover:bg-[var(--surface-gray-2)] hover:text-[var(--ink-gray-9)]">
+                <span class="flex min-w-0 items-center gap-2">
+                    <img class="size-6 shrink-0 rounded-[5px] object-contain" src="../files/Group%2083723.png" alt=""/>
+                    <span class="truncate">Lending</span>
+                </span>
+                
+            </a>
+            
+            <a href="../school/training-partners.html"
+               class="flex items-center justify-between gap-3 px-3 py-2 text-sm transition-colors duration-200 text-[var(--ink-gray-7)] hover:bg-[var(--surface-gray-2)] hover:text-[var(--ink-gray-9)]">
+                <span class="flex min-w-0 items-center gap-2">
+                    <img class="size-6 shrink-0 rounded-[5px] object-contain" src="../files/Group%2083731.png" alt=""/>
+                    <span class="truncate">School</span>
+                </span>
+                
+            </a>
+            
+        </div>
+        
+    </div>
+
+    
+    <div class="flex w-full max-w-md justify-center px-2">
+        <button @click="$dispatch('open-search')"
+                aria-label="Open search"
+                class="relative flex h-8 w-full items-center rounded-4 border border-[var(--surface-gray-2)] bg-[var(--surface-gray-2)] ps-9 pe-9 text-base text-[var(--ink-gray-4)] transition-colors hover:border-[var(--outline-elevation-2)] hover:bg-[var(--surface-gray-3)] cursor-pointer"
+                x-data="{ isMac: navigator.platform.includes('Mac') }">
+            <span class="absolute inset-y-0 start-0 flex items-center ps-2.5 text-[var(--ink-gray-5)]">
+                
+    
+        
+    
+    
+    
+
+    
+    <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 21-4.34-4.34" /> <circle cx="11" cy="11" r="8" /></svg>
+    
+
+            </span>
+            <span class="truncate text-start">Search documentation</span>
+            <span class="absolute inset-y-0 end-0 flex items-center pe-2.5 text-xs text-[var(--ink-gray-5)]">
+                <span dir="ltr" class="flex items-center gap-1">
+                    <template x-if="isMac">
+                        <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M15 6v12a3 3 0 1 0 3-3H6a3 3 0 1 0 3 3V6a3 3 0 1 0-3 3h12a3 3 0 1 0-3-3"></path>
+                        </svg>
+                    </template>
+                    <template x-if="!isMac">
+                        <span>Ctrl</span>
+                    </template>
+                    K
+                </span>
+            </span>
+        </button>
+    </div>
+
+    
+    <nav class="flex-1 flex items-center justify-end gap-2 sm:gap-3">
+        
+        
+            
+            <a href="https://school.frappe.io/lms/courses"
+               target="_blank" rel="noopener noreferrer"
+               class="px-1 py-1.5 text-sm-medium text-[var(--ink-gray-5)] hover:text-[var(--ink-gray-9)] rounded-5 transition-colors duration-200">
+                Learn
+            </a>
+            
+        
+            
+            <a href="https://discuss.frappe.io/c/hr/22"
+               target="_blank" rel="noopener noreferrer"
+               class="px-1 py-1.5 text-sm-medium text-[var(--ink-gray-5)] hover:text-[var(--ink-gray-9)] rounded-5 transition-colors duration-200">
+                Discuss
+            </a>
+            
+        
+            
+            <a href="https://frappe.io/hr"
+               target="_blank" rel="noopener noreferrer"
+               class="px-1 py-1.5 text-sm-medium text-[var(--ink-gray-5)] hover:text-[var(--ink-gray-9)] rounded-5 transition-colors duration-200">
+                Website
+            </a>
+            
+        
+            
+        
+
+        
+        <button @click="$store.theme.toggle()"
+                aria-label="Toggle theme"
+                class="inline-flex items-center justify-center shrink-0 h-7 w-7 rounded-4 text-[var(--ink-gray-8)] bg-transparent hover:bg-[var(--surface-gray-3)] active:bg-[var(--surface-gray-4)] transition-colors cursor-pointer">
+            <template x-if="$store.theme.isDark">
+                
+    
+        
+    
+    
+    
+
+    
+    <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4" /> <path d="M12 2v2" /> <path d="M12 20v2" /> <path d="m4.93 4.93 1.41 1.41" /> <path d="m17.66 17.66 1.41 1.41" /> <path d="M2 12h2" /> <path d="M20 12h2" /> <path d="m6.34 17.66-1.41 1.41" /> <path d="m19.07 4.93-1.41 1.41" /></svg>
+    
+
+            </template>
+            <template x-if="!$store.theme.isDark">
+                
+    
+        
+    
+    
+    
+
+    
+    <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 5h4" /> <path d="M20 3v4" /> <path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" /></svg>
+    
+
+            </template>
+        </button>
+
+        
+        
+            
+        
+            
+        
+            
+        
+            
+            <a href="https://github.com/frappe/hrms"
+               target="_blank" rel="noopener noreferrer"
+               title="Github"
+               aria-label="Github"
+               class="inline-flex items-center justify-center shrink-0 h-7 w-7 rounded-4 text-[var(--ink-gray-8)] bg-transparent hover:bg-[var(--surface-gray-3)] active:bg-[var(--surface-gray-4)] transition-colors">
+                
+    
+        
+    
+    
+    
+
+    
+    
+    <svg class="w-4 h-4 shrink-0 fill-current" viewBox="0 0 16 16" aria-hidden="true">
+        <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z" />
+    </svg>
+    
+
+            </a>
+            
+        
+    </nav>
+</header>
+    
+
+    <!-- Main flex container: sidebar + content column, both below the chrome -->
+    <div class="flex min-h-[calc(100vh-var(--wiki-chrome-h))]">
+        
+        
+
+
+<div class="wiki-sidebar hidden lg:flex w-72 bg-[var(--surface-base)] border-e border-[var(--outline-gray-1)] flex-col flex-shrink-0 transition-[width,border-width] duration-300 ease-in-out overflow-hidden sticky top-[var(--wiki-chrome-h)] h-[calc(100vh-var(--wiki-chrome-h))]"
+     x-data="wikiSidebar()"
+     :style="isCollapsed ? 'width: 0; border-inline-end-width: 0;' : 'width: 18rem;'">
+
+    
+
+    <nav class="px-2 py-2 flex-1 overflow-y-auto" x-ref="nav">
+        <ul class="wiki-tree"><li class="wiki-item"><details data-node-id="0vaj1noprs">
+                            <summary class="wiki-row" title="Introduction">Introduction</summary><ul class="wiki-children"><li class="wiki-item"><a class="wiki-row wiki-link" href="introduction.html" title="Frappe HR">Frappe HR</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="videos.html" title="Videos">Videos</a></li></ul></details></li><li class="wiki-item"><details data-node-id="0vb7l9rt9n">
+                            <summary class="wiki-row" title="Frappe HR Mobile">Frappe HR Mobile</summary><ul class="wiki-children"><li class="wiki-item"><a class="wiki-row wiki-link" href="mobile-app-installation.html" title="Mobile App Installation">Mobile App Installation</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="push-notification.html" title="Push Notification">Push Notification</a></li><li class="wiki-item"><details data-node-id="bvtfqdlb2f">
+                            <summary class="wiki-row" title="Help Articles">Help Articles</summary><ul class="wiki-children"><li class="wiki-item"><a class="wiki-row wiki-link" href="frappe-hr-mobile/help-articles/why-are-salary-slips-not-showing-in-the-frappe-hr-mobile-app.html" title="Why are salary slips not showing in the Frappe HR mobile app?">Why are salary slips not showing in the Frappe HR mobile app?</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="frappe-hr-mobile/help-articles/why-dont-my-custom-fields-show-in-the-frappe-hr-mobile-app.html" title="Why are Custom Fields not visible in the Frappe HR Mobile App?">Why are Custom Fields not visible in the Frappe HR Mobile App?</a></li></ul></details></li></ul></details></li><li class="wiki-item"><details data-node-id="0vbris8uki">
+                            <summary class="wiki-row" title="Organization Management">Organization Management</summary><ul class="wiki-children"><li class="wiki-item"><a class="wiki-row wiki-link" href="employee.html" title="Employee">Employee</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="employment-type.html" title="Employment Type">Employment Type</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="branch.html" title="Branch">Branch</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="department.html" title="Department">Department</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="designation.html" title="Designation">Designation</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="employee-grade.html" title="Employee Grade">Employee Grade</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="employee-group.html" title="Employee Group">Employee Group</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="employee-health-insurance.html" title="Employee Health Insurance">Employee Health Insurance</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="organizational-chart.html" title="Organizational Chart">Organizational Chart</a></li><li class="wiki-item"><details data-node-id="c9h6c0t1r2">
+                            <summary class="wiki-row" title="Help Articles">Help Articles</summary><ul class="wiki-children"><li class="wiki-item"><a class="wiki-row wiki-link" href="organization-management/help-articles/how-do-i-set-up-change-or-rename-employee-ids.html" title="How do I set up, change or rename Employee IDs?">How do I set up, change or rename Employee IDs?</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="organization-management/help-articles/what-happens-to-the-user-account-when-i-change-an-employees-status.html" title="What happens to the user account when I change an employee&#39;s status?">What happens to the user account when I change an employee&#39;s status?</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="organization-management/help-articles/where-is-the-holiday-list-field-on-the-employee-form-in-v16.html" title="Where is the Holiday List field on the Employee form in v16?">Where is the Holiday List field on the Employee form in v16?</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="organization-management/help-articles/why-are-birthday-and-work-anniversary-reminders-not-sent-to-everyone.html" title="Why aren’t Birthday and Work Anniversary reminders sent to all Employees?">Why aren’t Birthday and Work Anniversary reminders sent to all Employees?</a></li></ul></details></li></ul></details></li><li class="wiki-item"><details data-node-id="0vce685jhc">
+                            <summary class="wiki-row" title="Attendance">Attendance</summary><ul class="wiki-children"><li class="wiki-item"><a class="wiki-row wiki-link" href="attendance.html" title="Attendance">Attendance</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="employee-attendance-tool.html" title="Employee Attendance Tool">Employee Attendance Tool</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="attendance-request.html" title="Attendance Request">Attendance Request</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="upload-attendance.html" title="Upload Attendance">Upload Attendance</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="employee-checkin.html" title="Employee Checkin">Employee Checkin</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="auto-attendance.html" title="Auto Attendance">Auto Attendance</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="integrating-frappe-hr-with-biometric-attendance-devices.html" title="Integrating Frappe HR With Biometric Attendance Devices">Integrating Frappe HR With Biometric Attendance Devices</a></li></ul></details></li><li class="wiki-item"><details data-node-id="0vdft9d13o">
+                            <summary class="wiki-row" title="Shift Management">Shift Management</summary><ul class="wiki-children"><li class="wiki-item"><a class="wiki-row wiki-link" href="shift-management.html" title="Shift Management">Shift Management</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="shift-type.html" title="Shift Type                                          ">Shift Type                                          </a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="shift-location.html" title="Shift Location">Shift Location</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="shift-request.html" title="Shift Request">Shift Request</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="shift-assignment.html" title="Shift Assignment">Shift Assignment</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="shift-schedule.html" title="Shift Schedule">Shift Schedule</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="shift-schedule-assignment.html" title="Shift Schedule Assignment">Shift Schedule Assignment</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="shift-assignment-tool.html" title="Shift Assignment Tool">Shift Assignment Tool</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="roster.html" title="Roster">Roster</a></li><li class="wiki-item"><details data-node-id="9ulvq9ov6k">
+                            <summary class="wiki-row" title="Help Articles">Help Articles</summary><ul class="wiki-children"><li class="wiki-item"><a class="wiki-row wiki-link" href="shift-management/help-articles/why-do-my-shift-assignments-keep-turning-inactive.html" title="Why do my Shift Assignments keep turning Inactive?">Why do my Shift Assignments keep turning Inactive?</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="shift-management/help-articles/why-is-a-holiday-or-weekly-off-marked-absent.html" title="Why is a holiday or weekly off marked Absent?">Why is a holiday or weekly off marked Absent?</a></li></ul></details></li></ul></details></li><li class="wiki-item"><details data-node-id="0ve16g7trj">
+                            <summary class="wiki-row" title="Leave Management">Leave Management</summary><ul class="wiki-children"><li class="wiki-item"><a class="wiki-row wiki-link" href="leaves.html" title="Leaves">Leaves</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="holiday-list.html" title="Holiday List">Holiday List</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="hr/leave-management/holiday-list-assignment.html" title="Holiday List Assignment">Holiday List Assignment</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="leave-type.html" title="Leave Type">Leave Type</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="leave-period.html" title="Leave Period">Leave Period</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="leave-policy.html" title="Leave Policy">Leave Policy</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="leave-policy-assignment.html" title="Leave Policy Assignment">Leave Policy Assignment</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="leave-allocation.html" title="Leave Allocation">Leave Allocation</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="leave-control-panel.html" title="Leave Control Panel">Leave Control Panel</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="hr/leave-management/leave-adjustment.html" title="Leave Adjustment">Leave Adjustment</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="leave-application.html" title="Leave Application">Leave Application</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="compensatory-leave-request.html" title="Compensatory Leave Request">Compensatory Leave Request</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="leave-encashment.html" title="Leave Encashment">Leave Encashment</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="leave-block-list.html" title="Leave Block List">Leave Block List</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="leave-ledger-entry.html" title="Leave Ledger Entry">Leave Ledger Entry</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="leave-ledger-report.html" title="Leave Ledger Report">Leave Ledger Report</a></li><li class="wiki-item"><details data-node-id="f5sail1s89">
+                            <summary class="wiki-row" title="Help Articles">Help Articles</summary><ul class="wiki-children"><li class="wiki-item"><a class="wiki-row wiki-link" href="leave-management/help-articles/setting-employee-wise-leave-approver.html" title="Setting Employee Wise Leave Approver">Setting Employee Wise Leave Approver</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="leave-management/help-articles/how-to-sanction-leave-encashment-amount-in-salary-slip.html" title="How to Sanction Leave Encashment Amount in Salary Slip">How to Sanction Leave Encashment Amount in Salary Slip</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="leave-management/help-articles/leave-calculation-in-salary-slip" title="Leave Calculation in Salary Slip">Leave Calculation in Salary Slip</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="leave-management/help-articles/leave-policy-assignment-and-allocation" title="Leave Policy Assignment and Allocation">Leave Policy Assignment and Allocation</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="leave-management/help-articles/half-day-leave-and-attendance.html" title="Half Day Leave and Attendance">Half Day Leave and Attendance</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="leave-management/help-articles/how-do-i-stop-approvers-from-approving-their-own-leave.html" title="How do I stop approvers from approving their own leave?">How do I stop approvers from approving their own leave?</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="leave-management/help-articles/why-is-the-leave-type-list-empty-in-my-leave-application.html" title="Why is the Leave Type list empty in a Leave Application?">Why is the Leave Type list empty in a Leave Application?</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="leave-management/help-articles/why-does-my-leave-application-ask-for-a-holiday-list-assignment.html" title="Why does my Leave Application ask for a Holiday List Assignment?">Why does my Leave Application ask for a Holiday List Assignment?</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="leave-management/help-articles/how-do-i-edit-a-leave-policy-or-leave-policy-assignment-after-submitting-it.html" title="How to edit a submitted Leave Policy or Leave Policy Assignment?">How to edit a submitted Leave Policy or Leave Policy Assignment?</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="leave-management/help-articles/how-do-i-set-up-carry-forward-and-expiry-of-unused-leave" title="How to Configure Leave Carry Forward and Expiry?">How to Configure Leave Carry Forward and Expiry?</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="earned-leaves" title="Earned Leaves">Earned Leaves</a></li></ul></details></li></ul></details></li><li class="wiki-item"><details data-node-id="0vgng9kkuj">
+                            <summary class="wiki-row" title="Performance">Performance</summary><ul class="wiki-children"><li class="wiki-item"><a class="wiki-row wiki-link" href="appraisal-template.html" title="Appraisal Template">Appraisal Template</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="appraisal-cycle.html" title="Appraisal Cycle">Appraisal Cycle</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="appraisal.html" title="Appraisal">Appraisal</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="employee-performance-feedback.html" title="Employee Performance Feedback">Employee Performance Feedback</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="goal.html" title="Goal">Goal</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="appraisal-overview-report.html" title="Appraisal Overview Report">Appraisal Overview Report</a></li></ul></details></li><li class="wiki-item"><details data-node-id="0vhd23hfme">
+                            <summary class="wiki-row" title="Travel and Expense Claim">Travel and Expense Claim</summary><ul class="wiki-children"><li class="wiki-item"><a class="wiki-row wiki-link" href="employee-advance.html" title="Employee Advance">Employee Advance</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="expense-claim.html" title="Expense Claim">Expense Claim</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="multicurrency-employee-advance-expense-claim.html" title="Multi Currency Advance &amp; Claim">Multi Currency Advance &amp; Claim</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="travel-request.html" title="Travel Request">Travel Request</a></li></ul></details></li><li class="wiki-item"><details data-node-id="0vhceglscn">
+                            <summary class="wiki-row" title="Recruitment">Recruitment</summary><ul class="wiki-children"><li class="wiki-item"><a class="wiki-row wiki-link" href="recruitment.html" title="Recruitment">Recruitment</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="staffing-plan.html" title="Staffing Plan">Staffing Plan</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="job-requisition.html" title="Job Requisition">Job Requisition</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="job-opening.html" title="Job Opening">Job Opening</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="job-portal.html" title="Job Portal">Job Portal</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="job-applicant.html" title="Job Applicant">Job Applicant</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="interview-management.html" title="Interview Management">Interview Management</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="interview-type.html" title="Interview Type">Interview Type</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="interview-round.html" title="Interview Round">Interview Round</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="interview.html" title="Interview">Interview</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="interview-feedback.html" title="Interview Feedback">Interview Feedback</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="job-offer.html" title="Job Offer">Job Offer</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="appointment-letter.html" title="Appointment Letter">Appointment Letter</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="employee-referral.html" title="Employee Referral">Employee Referral</a></li><li class="wiki-item"><details data-node-id="b8cqv1hk01">
+                            <summary class="wiki-row" title="Help Articles">Help Articles</summary><ul class="wiki-children"><li class="wiki-item"><a class="wiki-row wiki-link" href="recruitment/help-articles/how-do-i-post-job-openings-to-linkedin-or-indeed.html" title="How do I post Job Openings to LinkedIn or Indeed?">How do I post Job Openings to LinkedIn or Indeed?</a></li></ul></details></li></ul></details></li><li class="wiki-item"><details data-node-id="0vjkfjms9s">
+                            <summary class="wiki-row" title="Training">Training</summary><ul class="wiki-children"><li class="wiki-item"><a class="wiki-row wiki-link" href="training-program.html" title="Training Program">Training Program</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="training-event.html" title="Training Event">Training Event</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="training-result.html" title="Training Result">Training Result</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="training-feedback.html" title="Training Feedback">Training Feedback</a></li></ul></details></li><li class="wiki-item"><details data-node-id="0vki7b3l9f">
+                            <summary class="wiki-row" title="Employee Lifecycle">Employee Lifecycle</summary><ul class="wiki-children"><li class="wiki-item"><a class="wiki-row wiki-link" href="employee-lifecycle-management.html" title="Employee Lifecycle Management">Employee Lifecycle Management</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="employee-onboarding.html" title="Employee Onboarding">Employee Onboarding</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="employee-promotion.html" title="Employee Promotion">Employee Promotion</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="employee-separation.html" title="Employee Separation">Employee Separation</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="employee-transfer.html" title="Employee Transfer">Employee Transfer</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="employee-skill-map.html" title="Employee Skill Map">Employee Skill Map</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="exit-interview.html" title="Exit Interview">Exit Interview</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="full-and-final-statement.html" title="Full and Final Statement">Full and Final Statement</a></li></ul></details></li><li class="wiki-item"><details data-node-id="0vlj0tv7rv">
+                            <summary class="wiki-row" title="Fleet Management">Fleet Management</summary><ul class="wiki-children"><li class="wiki-item"><a class="wiki-row wiki-link" href="fleet-management.html" title="Fleet Management">Fleet Management</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="vehicle.html" title="Vehicle">Vehicle</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="vehicle-log.html" title="Vehicle Log">Vehicle Log</a></li></ul></details></li><li class="wiki-item"><details data-node-id="0vlb2qldbv">
+                            <summary class="wiki-row" title="Salary Payouts">Salary Payouts</summary><ul class="wiki-children"><li class="wiki-item"><a class="wiki-row wiki-link" href="payroll-setup.html" title="Payroll Setup">Payroll Setup</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="payroll-management.html" title="Payroll Management">Payroll Management</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="payroll-period.html" title="Payroll Period">Payroll Period</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="income-tax-slab.html" title="Income Tax Slab">Income Tax Slab</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="salary-component.html" title="Salary Component">Salary Component</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="salary-structure.html" title="Salary Structure">Salary Structure</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="salary-structure-assignment.html" title="Salary Structure Assignment">Salary Structure Assignment</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="salary-structure-assignment-tool.html" title="Salary Structure Assignment Tool">Salary Structure Assignment Tool</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="salary-slip.html" title="Salary Slip">Salary Slip</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="payroll-entry.html" title="Payroll Entry">Payroll Entry</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="additional-salary.html" title="Additional Salary">Additional Salary</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="retention-bonus.html" title="Retention Bonus">Retention Bonus</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="employee-incentive.html" title="Employee Incentive">Employee Incentive</a></li><li class="wiki-item"><details data-node-id="5fobq91oa4">
+                            <summary class="wiki-row" title="Help Articles">Help Articles</summary><ul class="wiki-children"><li class="wiki-item"><a class="wiki-row wiki-link" href="salary-payouts/help-articles/can-i-run-more-than-one-salary-slip-or-payroll-entry-in-a-month.html" title="Can I run more than one salary slip or payroll entry in a month?">Can I run more than one salary slip or payroll entry in a month?</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="salary-payouts/help-articles/how-do-i-cancel-or-delete-a-payroll-entry.html" title="How do I cancel or delete a Payroll Entry?">How do I cancel or delete a Payroll Entry?</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="salary-payouts/help-articles/how-do-i-write-formulas-for-slab-based-tax-seniority-and-other-salary-components.html" title="How to write a Formula and Condition for a Salary Component">How to write a Formula and Condition for a Salary Component</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="salary-payouts/help-articles/why-are-statistical-salary-components-showing-in-payroll-accounting-entries.html" title="Why are Statistical Salary Components included in payroll accounting entries?">Why are Statistical Salary Components included in payroll accounting entries?</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="salary-payouts/help-articles/why-doesnt-payroll-entry-fetch-all-my-employees.html" title="Why doesn&#39;t Payroll Entry fetch all Employees?">Why doesn&#39;t Payroll Entry fetch all Employees?</a></li></ul></details></li></ul></details></li><li class="wiki-item"><details data-node-id="0vng0sbfti" open>
+                            <summary class="wiki-row" title="Employee Tax and Benefits">Employee Tax and Benefits</summary><ul class="wiki-children"><li class="wiki-item"><a class="wiki-row wiki-link" href="setting-up-income-tax-deduction.html" title="Setting Up Income Tax Deduction">Setting Up Income Tax Deduction</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="employee-tax-exemption-declaration.html" title="Employee Tax Exemption Declaration" aria-current="page">Employee Tax Exemption Declaration</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="employee-tax-exemption-proof-submission.html" title="Employee Tax Exemption Proof Submission">Employee Tax Exemption Proof Submission</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="employee-other-income.html" title="Employee Other Income">Employee Other Income</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="employee-benefit-application.html" title="Employee Benefit Application">Employee Benefit Application</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="employee-benefit-claim.html" title="Employee Benefit Claim">Employee Benefit Claim</a></li></ul></details></li><li class="wiki-item"><details data-node-id="0vnmi7g5n3">
+                            <summary class="wiki-row" title="Gratuity">Gratuity</summary><ul class="wiki-children"><li class="wiki-item"><a class="wiki-row wiki-link" href="gratuity.html" title="Gratuity">Gratuity</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="gratuity-rule" title="Gratuity Rule">Gratuity Rule</a></li></ul></details></li><li class="wiki-item"><details data-node-id="0vos2om4qb">
+                            <summary class="wiki-row" title="Loans">Loans</summary><ul class="wiki-children"><li class="wiki-item"><a class="wiki-row wiki-link" href="loan-type" title="Loan Type">Loan Type</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="loan-application.html" title="Loan Application">Loan Application</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="loan.html" title="Loan">Loan</a></li></ul></details></li><li class="wiki-item"><details data-node-id="0vrk4hklre">
+                            <summary class="wiki-row" title="Overtime">Overtime</summary><ul class="wiki-children"><li class="wiki-item"><a class="wiki-row wiki-link" href="overtime.html" title="Overtime">Overtime</a></li></ul></details></li><li class="wiki-item"><details data-node-id="0vr84g8or7">
+                            <summary class="wiki-row" title="Flexible Benefits">Flexible Benefits</summary><ul class="wiki-children"><li class="wiki-item"><a class="wiki-row wiki-link" href="employee-flexible-benefits.html" title="Flexible Benefits">Flexible Benefits</a></li></ul></details></li><li class="wiki-item"><details data-node-id="0vrbs65hrl">
+                            <summary class="wiki-row" title="Payroll Correction">Payroll Correction</summary><ul class="wiki-children"><li class="wiki-item"><a class="wiki-row wiki-link" href="payroll-correction.html" title="Payroll Correction">Payroll Correction</a></li></ul></details></li><li class="wiki-item"><details data-node-id="0vr64740m1">
+                            <summary class="wiki-row" title="Arrears">Arrears</summary><ul class="wiki-children"><li class="wiki-item"><a class="wiki-row wiki-link" href="arrears.html" title="Arrears">Arrears</a></li></ul></details></li><li class="wiki-item"><details data-node-id="0voikogvfo">
+                            <summary class="wiki-row" title="Setup">Setup</summary><ul class="wiki-children"><li class="wiki-item"><a class="wiki-row wiki-link" href="human-resource-setup.html" title="Human Resource Setup">Human Resource Setup</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="hr-settings.html" title="HR Settings">HR Settings</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="payroll-settings.html" title="Payroll Settings">Payroll Settings</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="daily-work-summary-group.html" title="Daily Work Summary Group">Daily Work Summary Group</a></li></ul></details></li><li class="wiki-item"><details data-node-id="0vp0mpmllp">
+                            <summary class="wiki-row" title="Reports">Reports</summary><ul class="wiki-children"><li class="wiki-item"><a class="wiki-row wiki-link" href="human-resources-reports.html" title="Human Resources Reports">Human Resources Reports</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="project-profitability-report.html" title="Project Profitability Report
+">Project Profitability Report
+</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="reports/employee-ctc-break-up.html" title="Employee CTC Break-Up">Employee CTC Break-Up</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="reports/income-tax-computation-report.html" title="Income Tax Computation">Income Tax Computation</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="reports/income-tax-deductions.html" title="Income Tax Deductions">Income Tax Deductions</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="reports/employee-advance-summary.html" title="Employee Advance Summary">Employee Advance Summary</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="reports/recruitment-analytics.html" title="Recruitment Analytics">Recruitment Analytics</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="reports/employee-analytics.html" title="Employee Analytics">Employee Analytics</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="reports/employee-hours-utilization-based-on-timesheet.html" title="Employee Hours Utilization Based On Timesheet">Employee Hours Utilization Based On Timesheet</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="reports/employee-leave-balance-summary.html" title="Employee Leave Balance Summary">Employee Leave Balance Summary</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="reports/salary-payments-based-on-payment-mode.html" title="Salary Payments Based On Payment Mode">Salary Payments Based On Payment Mode</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="reports/salary-payments-via-ecs.html" title="Salary Payments via ECS">Salary Payments via ECS</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="reports/employee-information.html" title="Employee Information">Employee Information</a></li></ul></details></li><li class="wiki-item"><details data-node-id="0vpgsb67f3">
+                            <summary class="wiki-row" title="HR Articles">HR Articles</summary><ul class="wiki-children"><li class="wiki-item"><a class="wiki-row wiki-link" href="user-permission-based-on-hierarchy.html" title="User Permission based on Hierarchy">User Permission based on Hierarchy</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="setting-employee-wise-leave-approver.html" title="Setting Employee-wise Leave Approver">Setting Employee-wise Leave Approver</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="department-wise-leave-approval-in-erpnext.html" title="Department-wise Leave Approval in ERPNext">Department-wise Leave Approval in ERPNext</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="leave-calculation-in-salary-slip.html" title="Leave Calculation In Salary Slip">Leave Calculation In Salary Slip</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="how-to-encash-unused-leaves-using-salary-slips.html" title="How to encash unused leaves using Salary Slips">How to encash unused leaves using Salary Slips</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="leave-allocation-after-compensatory-leave-request.html" title="Leave allocation after Compensatory Leave Request">Leave allocation after Compensatory Leave Request</a></li></ul></details></li><li class="wiki-item"><details data-node-id="0vqhi495a6">
+                            <summary class="wiki-row" title="Payroll Articles">Payroll Articles</summary><ul class="wiki-children"><li class="wiki-item"><a class="wiki-row wiki-link" href="how-to-process-payroll-in-frappehr.html" title="How to process Payroll in Frappe HR">How to process Payroll in Frappe HR</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="create-payroll-entry-with-timesheets.html" title="Create Payroll Entry with Timesheets">Create Payroll Entry with Timesheets</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="working-days-calculation-in-the-salary-slip.html" title="Working Days Calculation in the Salary Slip">Working Days Calculation in the Salary Slip</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="payroll-articles/make-bank-entry-from-payroll-entry.html" title="Make Bank Entry from Payroll Entry">Make Bank Entry from Payroll Entry</a></li></ul></details></li><li class="wiki-item"><details data-node-id="0naj37c904">
+                            <summary class="wiki-row" title="India Payroll">India Payroll</summary><ul class="wiki-children"><li class="wiki-item"><a class="wiki-row wiki-link" href="india-payroll/introduction.html" title="Introduction">Introduction</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="india-payroll/professional-tax.html" title="Professional Tax">Professional Tax</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="india-payroll/employee-state-insurance.html" title="Employee State Insurance">Employee State Insurance</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="india-payroll/labour-welfare-fund.html" title="Labour Welfare Fund (LWF)">Labour Welfare Fund (LWF)</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="india-payroll/employee-provident-fund.html" title="Employee Provident Fund (EPF)">Employee Provident Fund (EPF)</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="india-payroll/tax-regime-selector.html" title="Tax Regime Selector">Tax Regime Selector</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="india-payroll/reports.html" title="Reports">Reports</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="india-payroll/multi-company-settings.html" title="Multi-Company Settings">Multi-Company Settings</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="india-payroll/tds-filing.html" title="TDS Filing">TDS Filing</a></li><li class="wiki-item"><a class="wiki-row wiki-link" href="india-payroll/syncing-tds-challans.html" title="Syncing TDS Challans">Syncing TDS Challans</a></li></ul></details></li></ul>
+    </nav>
+</div>
+
+<div x-data="{ hovered: false }"
+     class="wiki-sidebar-toggle hidden lg:flex items-center fixed z-40 top-[var(--wiki-chrome-h)] h-[calc(100vh-var(--wiki-chrome-h))] transition-[left,right] duration-300 ease-in-out"
+     :style="$store.sidebar.isCollapsed ? 'inset-inline-start: 0.5rem;' : 'inset-inline-start: calc(18rem - 0.25rem);'"
+     @mouseenter="hovered = true"
+     @mouseleave="hovered = false">
+    <div class="w-8 h-full flex items-center justify-center">
+        <button @click="$store.sidebar.toggle()"
+                class="inline-flex items-center justify-center p-1 transition-all duration-200 cursor-pointer focus:outline-none"
+                :class="$store.sidebar.isCollapsed ? 'opacity-100' : (hovered ? 'opacity-100 scale-100' : 'opacity-0 scale-75')">
+            <svg class="w-4 h-4 text-[var(--ink-gray-4)] hover:text-[var(--ink-gray-6)] transition-colors duration-200 rtl:-scale-x-100"
+                 :class="$store.sidebar.isCollapsed ? '' : 'rotate-180'"
+                 xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m6 17 5-5-5-5"/>
+                <path d="m13 17 5-5-5-5"/>
+            </svg>
+        </button>
+    </div>
+</div>
+
+<script>
+    document.addEventListener('alpine:init', () => {
+        // Read the painted theme so a stored 'system' can't disagree with the page.
+        const initialIsDark =
+            document.documentElement.getAttribute('data-theme') === 'dark';
+
+        Alpine.store('theme', {
+            isDark: initialIsDark,
+            toggle() {
+                this.set(this.isDark ? 'light' : 'dark');
+            },
+            set(newTheme) {
+                this.isDark = newTheme === 'dark';
+                const root = document.documentElement;
+                // Two rAFs so no-transition outlives the swap's style and paint, else the page flashes.
+                root.classList.add('no-transition');
+                root.setAttribute('data-theme', newTheme);
+                // frappe-ui's key, so this toggle and the editor SPA agree.
+                try {
+                    localStorage.setItem('theme', newTheme);
+                } catch (e) {}
+                requestAnimationFrame(() => {
+                    requestAnimationFrame(() => {
+                        root.classList.remove('no-transition');
+                    });
+                });
+            }
+        });
+
+        Alpine.store('sidebar', {
+            isCollapsed: Alpine.$persist(false).as('sidebar.isCollapsed'),
+            init() {
+                // Alpine's :style takes over from the pre-paint attribute.
+                document.documentElement.removeAttribute('data-sidebar-collapsed');
+            },
+            toggle() {
+                this.isCollapsed = !this.isCollapsed;
+            }
+        });
+
+        document.addEventListener('keydown', (e) => {
+            const target = e.target;
+            const isInput = target.tagName === 'INPUT' ||
+                           target.tagName === 'TEXTAREA' ||
+                           target.isContentEditable;
+
+            if (!isInput && e.key.toLowerCase() === 's' && !e.metaKey && !e.ctrlKey && !e.altKey) {
+                Alpine.store('sidebar').toggle();
+            }
+        });
+
+        Alpine.store('navigation', {
+            loading: false,
+            currentRoute: 'hr/employee-tax-exemption-declaration',
+            prefetchCache: {},
+            prefetchTimer: null,
+
+            init() {
+                window.addEventListener('popstate', (event) => {
+                    if (event.state?.route) {
+                        this.navigateTo(event.state.route, false);
+                    }
+                });
+                // Keep the hash for TOC anchor links.
+                history.replaceState({ route: this.currentRoute }, '', window.location.pathname + window.location.hash);
+            },
+
+            prefetch(route) {
+                clearTimeout(this.prefetchTimer);
+                this.prefetchTimer = setTimeout(() => this.fetchIntoCache(route), 100);
+            },
+
+            cancelPrefetch() {
+                clearTimeout(this.prefetchTimer);
+            },
+
+            async fetchIntoCache(route) {
+                if (route === this.currentRoute || this.prefetchCache[route]) return;
+
+                try {
+                    const response = await fetch('/api/method/wiki.frappe_wiki.doctype.wiki_document.wiki_document.get_page_data', {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json',
+                            'X-Frappe-CSRF-Token': window.CSRF_TOKEN
+                        },
+                        body: JSON.stringify({ route })
+                    });
+                    const data = await response.json();
+                    if (data.message) {
+                        this.prefetchCache[route] = data.message;
+                    }
+                } catch (e) {
+                    // Prefetch is only an optimization.
+                }
+            },
+
+            async navigateTo(route, pushState = true) {
+                if (route === this.currentRoute) return;
+
+                if (this.prefetchCache[route]) {
+                    this.showPage(route, this.prefetchCache[route], pushState);
+                    return;
+                }
+
+                this.loading = true;
+
+                try {
+                    const response = await fetch('/api/method/wiki.frappe_wiki.doctype.wiki_document.wiki_document.get_page_data', {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json',
+                            'X-Frappe-CSRF-Token': window.CSRF_TOKEN
+                        },
+                        body: JSON.stringify({ route })
+                    });
+                    const data = await response.json();
+
+                    if (data.message) {
+                        this.showPage(route, data.message, pushState);
+                    } else {
+                        throw new Error('Invalid response');
+                    }
+                } catch (error) {
+                    window.location.href = '/' + route;
+                } finally {
+                    this.loading = false;
+                }
+            },
+
+            showPage(route, data, pushState) {
+                const previousUrl = window.location.origin + '/' + this.currentRoute;
+                this.updateContent(data);
+                this.currentRoute = route;
+                if (pushState) {
+                    history.pushState({ route }, '', '/' + route);
+                }
+                // After the URL changes: the view log reads the page path from the Referer header.
+                window.wikiLogView?.(previousUrl);
+            },
+
+            updateContent(data) {
+                document.title = data.title;
+                const titleEl = document.getElementById('wiki-page-title');
+                if (titleEl) titleEl.textContent = data.title;
+
+                // Only the page's own tag: head HTML may carry a site-wide one.
+                let robotsEl = document.querySelector('meta[data-page-robots]');
+                if (data.disable_indexing && !robotsEl) {
+                    robotsEl = document.createElement('meta');
+                    robotsEl.name = 'robots';
+                    robotsEl.content = 'noindex';
+                    robotsEl.dataset.pageRobots = '';
+                    document.head.appendChild(robotsEl);
+                } else if (!data.disable_indexing) {
+                    robotsEl?.remove();
+                }
+
+                const contentEl = document.getElementById('wiki-content');
+                if (contentEl) contentEl.innerHTML = data.rendered_content;
+
+                this.updateNavButtons(data.prev_doc, data.next_doc);
+                this.updateFolderName(data.folder_name);
+
+                if (Alpine.store('pageContent')) {
+                    Alpine.store('pageContent').markdown = data.raw_markdown;
+                }
+
+                const editLinks = document.querySelectorAll('.wiki-edit-link');
+                if (editLinks) {
+                    editLinks.forEach(link => link.setAttribute('href', data.edit_link));
+                }
+
+                const lastUpdatedEl = document.getElementById('wiki-last-updated');
+                if (lastUpdatedEl) {
+                    lastUpdatedEl.textContent = "Last updated {0}".replace('{0}', data.last_updated);
+                    if (data.last_updated_on) {
+                        lastUpdatedEl.setAttribute('title', data.last_updated_on);
+                        lastUpdatedEl.setAttribute('data-timestamp', data.last_updated_on);
+                    }
+                }
+
+                this.updateToc(data.toc_headings || []);
+                if (Alpine.store('toc')) {
+                    Alpine.store('toc').refresh();
+                }
+
+                if (Alpine.store('feedback')) {
+                    Alpine.store('feedback').refresh();
+                }
+
+                window.wikiEnhanceContent?.();
+
+                window.scrollTo(0, 0);
+            },
+
+            updateToc(headings) {
+                const tocContainer = document.getElementById('wiki-toc');
+                if (!tocContainer) return;
+
+                if (!headings || headings.length === 0) {
+                    tocContainer.innerHTML = '';
+                    return;
+                }
+
+                const escapeHtml = (str) => {
+                    const div = document.createElement('div');
+                    div.textContent = str;
+                    return div.innerHTML;
+                };
+
+                // Keep in sync with includes/toc.html.
+                let html = '<nav class="sticky top-[calc(var(--wiki-chrome-h)+24px)] max-h-[calc(100vh-var(--wiki-chrome-h)-4rem)] overflow-y-auto no-scrollbar flex flex-col leading-relaxed">';
+                html += '<span class="font-medium whitespace-nowrap ps-4 pb-1 border-s border-transparent">' + escapeHtml("On this page") + '</span>';
+                const hasH2 = headings.some(heading => heading.level === 2);
+                headings.forEach(heading => {
+                    const safeId = escapeHtml(heading.id);
+                    const safeText = escapeHtml(heading.text);
+                    const indent = heading.level >= 3 && hasH2 ? 'ps-7' : 'ps-4';
+                    html += `<a href="#${safeId}" data-toc-link="${safeId}" class="toc-link ${indent} py-1 border-s border-[var(--outline-gray-1)] text-[var(--ink-gray-6)] hover:text-[var(--ink-gray-9)]">${safeText}</a>`;
+                });
+                html += '</nav>';
+                tocContainer.innerHTML = html;
+            },
+
+            updateFolderName(folderName) {
+                document.querySelectorAll('[data-wiki-folder-eyebrow]').forEach((el) => {
+                    el.textContent = folderName || '';
+                    el.hidden = !folderName;
+                });
+            },
+
+            updateNavButtons(prevDoc, nextDoc) {
+                const navContainer = document.getElementById('wiki-nav-buttons');
+                if (!navContainer) return;
+
+                let html = '';
+
+                if (prevDoc || nextDoc) {
+                    // Keep in sync with document.html. Route and title are editor-set, so escape every value (stored XSS).
+                    const esc = (str) => String(str ?? '')
+                        .replaceAll('&', '&amp;')
+                        .replaceAll('<', '&lt;')
+                        .replaceAll('>', '&gt;')
+                        .replaceAll('"', '&quot;')
+                        .replaceAll("'", '&#39;');
+                    const jsRoute = (route) => esc(JSON.stringify(route));
+                    const navLinkClasses = "group inline-flex min-w-0 max-w-[48%] items-center gap-2 h-8 px-2.5 rounded-4 text-base font-medium text-[var(--ink-gray-8)] bg-[var(--surface-gray-2)] hover:bg-[var(--surface-gray-3)] active:bg-[var(--surface-gray-4)] transition-colors no-underline";
+                    const arrowLeft = '<svg class="h-4 w-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"></path><path d="m12 19-7-7 7-7"></path></svg>';
+                    const arrowRight = '<svg class="h-4 w-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>';
+                    html = '<div class="flex justify-between gap-5">';
+
+                    if (prevDoc) {
+                        html += `
+                            <a href="/${esc(prevDoc.route)}"
+                               @click.prevent="$store.navigation.navigateTo(${jsRoute(prevDoc.route)})"
+                               @mouseenter="$store.navigation.prefetch(${jsRoute(prevDoc.route)})"
+                               @mouseleave="$store.navigation.cancelPrefetch()"
+                               class="${navLinkClasses}">
+                                ${arrowLeft}
+                                <span class="truncate">${esc(prevDoc.title)}</span>
+                            </a>`;
+                    }
+
+                    if (nextDoc) {
+                        html += `
+                            <a href="/${esc(nextDoc.route)}"
+                               @click.prevent="$store.navigation.navigateTo(${jsRoute(nextDoc.route)})"
+                               @mouseenter="$store.navigation.prefetch(${jsRoute(nextDoc.route)})"
+                               @mouseleave="$store.navigation.cancelPrefetch()"
+                               class="${navLinkClasses}">
+                                <span class="truncate">${esc(nextDoc.title)}</span>
+                                ${arrowRight}
+                            </a>`;
+                    }
+
+                    html += '</div>';
+                }
+
+                navContainer.innerHTML = html;
+            }
+        });
+    });
+
+    function wikiSidebar() {
+        return {
+            get isCollapsed() {
+                return this.$store.sidebar.isCollapsed;
+            },
+
+            init() {
+                const tree = this.$refs.nav.querySelector('.wiki-tree');
+                if (!tree) return;
+
+                initWikiTree(tree);
+                revealWikiPage(tree, this.$store.navigation.currentRoute);
+                this.$watch('$store.navigation.currentRoute', (route) => revealWikiPage(tree, route));
+            },
+        }
+    }
+
+    // Alpine $persist's key from before the tree dropped Alpine, so saved state carries over.
+    const WIKI_TREE_EXPANDED_KEY = '_x_expandedStates';
+
+    function initWikiTree(tree) {
+        let expanded = {};
+        try {
+            expanded = JSON.parse(localStorage.getItem(WIKI_TREE_EXPANDED_KEY)) || {};
+        } catch (e) {}
+        tree.querySelectorAll('details[data-node-id]').forEach((group) => {
+            if (expanded[group.dataset.nodeId]) group.open = true;
+        });
+
+        // `toggle` does not bubble, so listen in the capture phase.
+        tree.addEventListener('toggle', (event) => {
+            expanded[event.target.dataset.nodeId] = event.target.open;
+            try {
+                localStorage.setItem(WIKI_TREE_EXPANDED_KEY, JSON.stringify(expanded));
+            } catch (e) {}
+        }, true);
+
+        const pageLink = (event) => event.target.closest('a.wiki-link:not(.wiki-external-link)');
+        const routeOf = (link) => link.getAttribute('href').slice(1);
+
+        tree.addEventListener('click', (event) => {
+            const link = pageLink(event);
+            if (!link || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+            event.preventDefault();
+            Alpine.store('navigation').navigateTo(routeOf(link));
+        });
+        tree.addEventListener('mouseover', (event) => {
+            const link = pageLink(event);
+            if (link && !link.contains(event.relatedTarget)) Alpine.store('navigation').prefetch(routeOf(link));
+        });
+        tree.addEventListener('mouseout', (event) => {
+            const link = pageLink(event);
+            if (link && !link.contains(event.relatedTarget)) Alpine.store('navigation').cancelPrefetch();
+        });
+    }
+
+    function revealWikiPage(tree, route) {
+        tree.querySelector('[aria-current]')?.removeAttribute('aria-current');
+        const link = Array.from(tree.querySelectorAll('a.wiki-link'))
+            .find((candidate) => candidate.getAttribute('href') === '/' + route);
+        if (!link) return;
+
+        link.setAttribute('aria-current', 'page');
+        const closedGroups = [];
+        for (let group = link.closest('details'); group; group = group.parentElement.closest('details')) {
+            if (!group.open) closedGroups.push(group);
+        }
+        closedGroups.forEach((group) => { group.open = true; });
+
+        const scrollToLink = () => link.scrollIntoView({ block: 'nearest' });
+        if (closedGroups.length) setTimeout(scrollToLink, 250);
+        else scrollToLink();
+    }
+</script>
+        
+
+        <!-- Content column: main + TOC -->
+        <div class="flex-1 min-w-0 flex flex-col">
+            
+<div x-data="wikiPage" class="flex-1 min-w-0 flex">
+    <!-- Main Content Area -->
+    <main class="flex-1 min-w-0 px-4 py-6 lg:px-6 lg:py-8 xl:px-12 flex justify-center">
+        <article class="min-w-0 w-full transition-opacity duration-300 xl:max-w-[85ch]"
+             :class="{ 'opacity-50': $store.navigation.loading, 'xl:!max-w-[100ch]': $store.sidebar?.isCollapsed }">
+        <!-- Page Header -->
+        <header class="py-6 mb-6 border-b border-[var(--outline-gray-1)]">
+            <div class="flex items-center gap-3 min-h-7 pb-2">
+                <span data-wiki-folder-eyebrow class="text-base-medium text-[var(--ink-gray-6)] truncate" >Employee Tax and Benefits</span>
+                <div class="ms-auto flex items-center gap-0.5 -me-1.5" data-testid="page-actions">
+                    
+                    <a href="../wiki-app/spaces/bigddlc4fr/page/0vn0bubgek9895.html?edit=1"
+                       
+                       title="Edit page" aria-label="Edit page"
+                       class="wiki-edit-link inline-flex items-center justify-center shrink-0 h-7 w-7 rounded-4 text-[var(--ink-gray-6)] hover:text-[var(--ink-gray-9)] hover:bg-[var(--surface-gray-2)] active:bg-[var(--surface-gray-3)] transition-colors cursor-pointer">
+                        
+    
+    
+    
+
+    
+    <svg class="w-4 h-4 " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z" /> <path d="m15 5 4 4" /></svg>
+    
+
+                    </a>
+                    
+                    <button @click="copyMarkdown()" title="Copy page as Markdown" aria-label="Copy page as Markdown" class="inline-flex items-center justify-center shrink-0 h-7 w-7 rounded-4 text-[var(--ink-gray-6)] hover:text-[var(--ink-gray-9)] hover:bg-[var(--surface-gray-2)] active:bg-[var(--surface-gray-3)] transition-colors cursor-pointer">
+                        <template x-if="!copied">
+    
+    
+    
+
+    
+    <svg class="w-4 h-4 " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2" /> <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" /></svg>
+    
+</template>
+                        <template x-if="copied">
+    
+        
+    
+    
+    
+
+    
+    <svg class="w-4 h-4 text-[var(--ink-green-7)]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+    
+</template>
+                    </button>
+                    
+                    
+<div class="relative inline-flex" x-data="{ open: false }" @click.outside="open = false" @keydown.escape.window="open = false">
+    <button @click="open = !open" aria-label="More page actions" title="More page actions" :aria-expanded="open" class="inline-flex items-center justify-center shrink-0 h-7 w-7 rounded-4 text-[var(--ink-gray-6)] hover:text-[var(--ink-gray-9)] hover:bg-[var(--surface-gray-2)] active:bg-[var(--surface-gray-3)] transition-colors cursor-pointer">
+        
+    
+    
+    
+
+    
+    <svg class="w-4 h-4 " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="1" /> <circle cx="19" cy="12" r="1" /> <circle cx="5" cy="12" r="1" /></svg>
+    
+
+    </button>
+    <div x-show="open"
+         x-cloak
+         x-transition:enter="transition ease-out duration-100"
+         x-transition:enter-start="opacity-0 scale-95"
+         x-transition:enter-end="opacity-100 scale-100"
+         x-transition:leave="transition ease-in duration-75"
+         x-transition:leave-start="opacity-100 scale-100"
+         x-transition:leave-end="opacity-0 scale-95"
+         class="absolute end-0 top-full mt-1 origin-top-right rtl:origin-top-left w-72 bg-[var(--surface-elevation-2)] rounded-6 shadow-2xl ring-1 ring-black/5 z-50 p-1.5">
+        
+                        
+                        
+<button @click="downloadPage().finally(() => open = false)"
+        :disabled="downloadInProgress"
+        :aria-busy="downloadInProgress"
+        class="w-full flex items-center gap-2 min-h-7 px-2 py-1.5 rounded-4 text-base text-start text-[var(--ink-gray-7)] hover:bg-[var(--surface-alpha-gray-2)] transition-colors cursor-pointer disabled:cursor-wait disabled:opacity-70">
+    <span class="flex shrink-0 items-center justify-center">
+        <template x-if="!downloadInProgress">
+            
+    
+        
+    
+    
+    
+
+    
+    <svg class="w-4 h-4 text-[var(--ink-gray-5)]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3" /> <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /> <path d="m7 10 5 5 5-5" /></svg>
+    
+
+        </template>
+        <template x-if="downloadInProgress">
+            
+    
+        
+    
+        
+    
+    
+    
+
+    
+    <svg class="w-4 h-4 text-[var(--ink-gray-5)] animate-spin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v4" /> <path d="m16.2 7.8 2.9-2.9" /> <path d="M18 12h4" /> <path d="m16.2 16.2 2.9 2.9" /> <path d="M12 18v4" /> <path d="m4.9 19.1 2.9-2.9" /> <path d="M2 12h4" /> <path d="m4.9 4.9 2.9 2.9" /></svg>
+    
+
+        </template>
+    </span>
+    <div class="flex-1 min-w-0">
+        <div class="truncate" x-text='downloadInProgress ? "Preparing\u2026" : "Download"'></div>
+        <div class="truncate text-p-sm text-[var(--ink-gray-5)]">Download this page as a PDF</div>
+    </div>
+</button>
+
+                        
+                        
+                        
+    
+    
+    <a :href="getAIUrl('openai')" @click="$el.href = getAIUrl('openai'); capturePageAction('chatgpt')"
+       target="_blank" rel="noopener noreferrer"
+       class="w-full flex items-center gap-2 min-h-7 px-2 py-1.5 rounded-4 text-base text-start text-[var(--ink-gray-7)] hover:bg-[var(--surface-alpha-gray-2)] transition-colors no-underline">
+        
+        <span class="flex shrink-0 items-center justify-center">
+    
+        
+    
+    
+    
+
+    
+    <svg class="w-4 h-4 text-[var(--ink-gray-5)]" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M22.282 9.821a5.985 5.985 0 0 0-.516-4.91 6.046 6.046 0 0 0-6.51-2.9A6.065 6.065 0 0 0 4.981 4.18a5.985 5.985 0 0 0-3.998 2.9 6.046 6.046 0 0 0 .743 7.097 5.98 5.98 0 0 0 .51 4.911 6.051 6.051 0 0 0 6.515 2.9A5.985 5.985 0 0 0 13.26 24a6.056 6.056 0 0 0 5.772-4.206 5.99 5.99 0 0 0 3.997-2.9 6.056 6.056 0 0 0-.747-7.073zM13.26 22.43a4.476 4.476 0 0 1-2.876-1.04l.141-.081 4.779-2.758a.795.795 0 0 0 .392-.681v-6.737l2.02 1.168a.071.071 0 0 1 .038.052v5.583a4.504 4.504 0 0 1-4.494 4.494zM3.6 18.304a4.47 4.47 0 0 1-.535-3.014l.142.085 4.783 2.759a.771.771 0 0 0 .78 0l5.843-3.369v2.332a.08.08 0 0 1-.033.062L9.74 19.95a4.5 4.5 0 0 1-6.14-1.646zM2.34 7.896a4.485 4.485 0 0 1 2.366-1.973V11.6a.766.766 0 0 0 .388.676l5.815 3.355-2.02 1.168a.076.076 0 0 1-.071 0l-4.83-2.786A4.504 4.504 0 0 1 2.34 7.872zm16.597 3.855l-5.833-3.387L15.119 7.2a.076.076 0 0 1 .071 0l4.83 2.791a4.494 4.494 0 0 1-.676 8.105v-5.678a.79.79 0 0 0-.407-.667zm2.01-3.023l-.141-.085-4.774-2.782a.776.776 0 0 0-.785 0L9.409 9.23V6.897a.066.066 0 0 1 .028-.061l4.83-2.787a4.5 4.5 0 0 1 6.68 4.66zm-12.64 4.135l-2.02-1.164a.08.08 0 0 1-.038-.057V6.075a4.5 4.5 0 0 1 7.375-3.453l-.142.08L8.704 5.46a.795.795 0 0 0-.393.681zm1.097-2.365l2.602-1.5 2.607 1.5v2.999l-2.597 1.5-2.607-1.5z"/>
+    </svg>
+    
+</span>
+        
+        <div class="flex-1 min-w-0">
+            <div class="flex items-center gap-1">
+                <span class="truncate">Open in ChatGPT</span>
+                
+                
+    
+        
+            
+        
+    
+        
+            
+        
+    
+        
+    
+        
+    
+    
+    
+
+    
+    <svg class="w-3 h-3 shrink-0 text-[var(--ink-gray-4)]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6" /> <path d="M10 14 21 3" /> <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" /></svg>
+    
+
+                
+            </div>
+            
+            <div class="truncate text-p-sm text-[var(--ink-gray-5)]">Ask ChatGPT about this page</div>
+            
+        </div>
+    </a>
+    
+
+                        
+    
+    
+    <a :href="getAIUrl('claude')" @click="$el.href = getAIUrl('claude'); capturePageAction('claude')"
+       target="_blank" rel="noopener noreferrer"
+       class="w-full flex items-center gap-2 min-h-7 px-2 py-1.5 rounded-4 text-base text-start text-[var(--ink-gray-7)] hover:bg-[var(--surface-alpha-gray-2)] transition-colors no-underline">
+        
+        <span class="flex shrink-0 items-center justify-center">
+    
+        
+    
+    
+    
+
+    
+    <svg class="w-4 h-4 text-[var(--ink-gray-5)]" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M4.709 15.955l4.72-2.647.08-.23-.08-.128H9.2l-.79-.048-2.698-.165-2.263-.134-.86-.06.144-.472.384-.124 1.116.068 2.01.128 2.322.152.986.062h.222l.058-.2-.238-.2-.632-.472-1.89-1.426-1.963-1.486-.663-.525.35-.36.426.074.636.496 1.58 1.21 1.89 1.436.695.516.174.058.082-.14-.066-.258-.324-1.142-.85-2.96-.42-1.418-.227-.81.465-.227.28.282.29.964.676 2.378.622 2.166.14.482.15.07.15-.14.014-.174-.07-.728-.228-2.47-.174-2.05-.072-.986.502-.035.238.366.086 1.332.106 1.578.15 2.324.12 1.31.032.174.168.08.14-.14.342-.59.884-1.546 1.22-2.11.46-.79.488.2.012.406-.354.638-1.01 1.79-1.17 2.086-.24.434-.008.182.214.104.166-.034.728-.298 2.286-.96 1.616-.676.614-.246.286.42-.12.402-.606.288-1.82.776-2.2.932-.566.244-.08.188.066.164.596.242 2.102.82 1.866.752.55.252-.09.494-.446.14-.744-.282-1.75-.686-2.052-.816-.506-.202-.198.002-.102.192.044.2.366.75 1.082 2.198.794 1.664.186.448-.33.338-.392-.068-.252-.504-.868-1.748-1.03-2.11-.216-.432-.128-.138-.186.034-.08.15.018.36.048.986.098 2.424.034 1.574-.006.446-.486.106-.256-.298-.06-.752-.128-2.33-.084-2.016-.026-.606-.012-.182-.17-.068-.14.128-.37.402-1.55 1.696-1.334 1.428-.658.69-.458-.172-.024-.446.51-.552 1.328-1.452 1.546-1.686.306-.336.048-.204-.166-.112-.238.054-.69.252-2.334.862-1.602.578-.612.202-.33-.372.11-.41.612-.252 2.126-.79 2.178-.804.366-.126.112-.172-.064-.172-.174-.06-.756-.156-2.358-.494-1.632-.35-.586-.144.054-.505.472-.09.786.148 2.08.416 1.958.396.538.11.186-.022.102-.17-.05-.212-.224-.504-.868-1.87-1.11-2.41-.28-.674.396-.282.384.128.21.44.948 2.022 1.088 2.362.21.456.124.154.17-.004.088-.122.058-.396.142-2.382.09-1.666.054-.62.495-.046.262.32.026.82.022 2.164-.006 2.146-.02.412.06.19.178.066.132-.112.268-.304 1.258-1.434 1.598-1.852.38-.44.466.14.064.416z"/>
+    </svg>
+    
+</span>
+        
+        <div class="flex-1 min-w-0">
+            <div class="flex items-center gap-1">
+                <span class="truncate">Open in Claude</span>
+                
+                
+    
+        
+            
+        
+    
+        
+            
+        
+    
+        
+    
+        
+    
+    
+    
+
+    
+    <svg class="w-3 h-3 shrink-0 text-[var(--ink-gray-4)]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6" /> <path d="M10 14 21 3" /> <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" /></svg>
+    
+
+                
+            </div>
+            
+            <div class="truncate text-p-sm text-[var(--ink-gray-5)]">Ask Claude about this page</div>
+            
+        </div>
+    </a>
+    
+
+                        
+                    
+    </div>
+</div>
+
+                    
+                </div>
+            </div>
+            <h1 id="wiki-page-title" class="text-4xl-semibold text-[var(--ink-gray-9)]">Employee Tax Exemption Declaration</h1>
+            
+        </header>
+
+
+        <!-- Page Content -->
+        <!-- prose prose-v3 mirrors the SPA editor's EditorContent defaults -->
+        <div class="wiki-rendered prose prose-v3 !max-w-none text-[15px] [&>*:first-child]:mt-0" id="wiki-content">
+            <p><strong>Tax exemption is the monetary exemption of income, property or transactions from taxes that would otherwise be levied on an Employee.</strong></p>
+<p>At the beginning of a Payroll Period, employees can declare the amount of exemption they will be claiming from their taxable salary. Frappe HR allows you to specify tax exemption category/sub-category, tax exemption amount and other related information in the Employee Tax Exemption Declaration form.</p>
+<p>To access Employee Tax Exemption Declaration, go to:</p>
+<blockquote>
+<p>Home &gt; Human resources &gt; Employee Tax and Benefits &gt; Employee Tax Exemption Declaration</p>
+</blockquote>
+<h2 id="1-prerequisites"><strong>1. Prerequisites</strong></h2>
+<p>Before creating an Employee Tax Exemption Declaration, it is advisable you create the following:</p>
+<ul>
+<li><a href="employee.html">Employee</a></li>
+<li><a href="employee-tax-exemption-declaration.html#31-employee-tax-exemption-category">Employee Tax Exemption Category</a></li>
+<li><a href="employee-tax-exemption-declaration.html#32-employee-tax-exemption-category">Employee Tax Exemption Sub Category</a></li>
+</ul>
+<h2 id="2-how-to-create-employee-tax-exemption-declaration"><strong>2. How to create Employee Tax Exemption Declaration</strong></h2>
+<p>To create a new Employee Tax Exemption Declaration:</p>
+<ol>
+<li>Go to: Employee Tax Exemption Declaration &gt; New.</li>
+<li>Select the Exemption Sub Category and Exemption Category.</li>
+<li>Enter the Maximum Exemption Amount and Declared Amount.</li>
+<li>Save and Submit.</li>
+</ol>
+<p><img src="https://frappehr.com/files/employee-tax-exemption-declaration.png" alt="Employee Tax Exemption Declaration" /></p>
+<p>The Total Exemption Amount will be exempted from annual taxable earnings of the employee while calculating the tax deductions in Payroll.</p>
+<blockquote>
+<p><strong>Note:</strong> Employees can only submit one Employee Tax Exemption Declaration for a Payroll Period.</p>
+</blockquote>
+<h2 id="3-features"><strong>3. Features</strong></h2>
+<h3 id="31-employee-tax-exemption-category"><strong>3.1 Employee Tax Exemption Category</strong></h3>
+<p>Exemptions from taxable salary are usually restricted to spendings on particular categories decided by the Government or regulatory agencies. Frappe HR allows you to configure various categories which are allowed to be exempted. Examples of these (for India) could be, 80G, 80C, B0CC etc.</p>
+<p>You can configure Employee Tax Exemption Category by going to, <strong>Employee Tax and Benefits &gt; Employee Tax Exemption Category</strong></p>
+<p><img src="https://frappehr.com/files/employee-tax-exemption-sub-category1.png" alt="Employee Tax Exemption Category" /></p>
+<h3 id="32-employee-tax-exemption-sub-category"><strong>3.2 Employee Tax Exemption Sub-Category</strong></h3>
+<p>Under each category, there could be many heads for which the exemptions are allowed. For example, in India, sub categories under 80C could be Life Insurance Premium</p>
+<p>You can configure Employee Tax Exemption Category by going to, <strong>Employee Tax and Benefits &gt; Employee Tax Exemption Sub-Category</strong></p>
+<p><img src="https://frappehr.com/files/employee-tax-exemption-category1.png" alt="Employee Tax Exemption Category" /></p>
+<h3 id="33-hra-exemption-regional-india"><strong>3.3 HRA Exemption (Regional - India)</strong></h3>
+<p>For the current fiscal year, in India, House Rent Allowance (HRA) exemption from taxable earnings is the minimum of:</p>
+<ul>
+<li>The actual amount allotted by the employer as the HRA.</li>
+<li>Actual rent paid less 10% of the basic salary.</li>
+<li>50% of the basic salary, if the employee is staying in a metro city (40% for a non-metro city).</li>
+</ul>
+<p>As part of the Employee Tax Exemption Declaration, employees can also fill out the HRA Exemption. Frappe HR calculates the exemption eligible for HRA and exempts it while calculating the taxable earnings.</p>
+<p>Enter the Monthly House Rent and check the 'Rented in Metro City' checkbox if applicable and submit the form. The Annual and Monthly HRA Exemption will be automatically calculated.</p>
+<p>Once the declaration is submitted, you can submit the proof of your tax exemption by clicking on the <em>Submit Proof</em> button.</p>
+<p><img src="https://frappehr.com/files/hra-exemption.png" alt="Employee Tax Exemption Declaration" /></p>
+<blockquote>
+<p>Note: HRA component needs to be configured in Company master under HRA Settings sections for the HRA exemption to work.</p>
+</blockquote>
+<h2 id="4-related-topics"><strong>4. Related Topics</strong></h2>
+<ol>
+<li><a href="employee-tax-exemption-proof-submission.html">Employee Tax Exemption Proof Submission</a></li>
+<li><a href="employee-benefit-application.html">Employee Benefit Application</a></li>
+<li><a href="employee-benefit-claim.html">Employee Benefit Claim</a></li>
+</ol>
+
+        </div>
+
+        <!-- Previous/Next Navigation — frappe-ui docs PrevNextBtns (subtle/md pills) -->
+        <nav id="wiki-nav-buttons" class="mt-10">
+            
+            <div class="flex justify-between gap-5">
+                
+                <a href="setting-up-income-tax-deduction.html"
+                   @click.prevent="$store.navigation.navigateTo(&#34;hr/setting-up-income-tax-deduction&#34;)"
+                   @mouseenter="$store.navigation.prefetch(&#34;hr/setting-up-income-tax-deduction&#34;)"
+                   @mouseleave="$store.navigation.cancelPrefetch()"
+                   class="group inline-flex min-w-0 max-w-[48%] items-center gap-2 h-8 px-2.5 rounded-4 text-base font-medium text-[var(--ink-gray-8)] bg-[var(--surface-gray-2)] hover:bg-[var(--surface-gray-3)] active:bg-[var(--surface-gray-4)] transition-colors no-underline">
+                    
+    
+        
+            
+        
+    
+        
+            
+        
+    
+        
+    
+        
+    
+    
+    
+
+    
+    <svg class="h-4 w-4 shrink-0 rtl:-scale-x-100" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7" /> <path d="M19 12H5" /></svg>
+    
+
+                    <span class="truncate">Setting Up Income Tax Deduction</span>
+                </a>
+                
+
+                
+                <a href="employee-tax-exemption-proof-submission.html"
+                   @click.prevent="$store.navigation.navigateTo(&#34;hr/employee-tax-exemption-proof-submission&#34;)"
+                   @mouseenter="$store.navigation.prefetch(&#34;hr/employee-tax-exemption-proof-submission&#34;)"
+                   @mouseleave="$store.navigation.cancelPrefetch()"
+                   class="group inline-flex min-w-0 max-w-[48%] items-center gap-2 h-8 px-2.5 rounded-4 text-base font-medium text-[var(--ink-gray-8)] bg-[var(--surface-gray-2)] hover:bg-[var(--surface-gray-3)] active:bg-[var(--surface-gray-4)] transition-colors no-underline">
+                    <span class="truncate">Employee Tax Exemption Proof Submission</span>
+                    
+    
+        
+            
+        
+    
+        
+            
+        
+    
+        
+    
+        
+    
+    
+    
+
+    
+    <svg class="h-4 w-4 shrink-0 rtl:-scale-x-100" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /></svg>
+    
+
+                </a>
+                
+            </div>
+            
+        </nav>
+
+        <!-- Last Updated & Feedback Widget -->
+        <div class="mt-8 flex flex-col sm:flex-row sm:items-start sm:justify-between gap-4">
+            <div id="wiki-last-updated" class="text-sm text-[var(--ink-gray-5)]" title="04-02-2026 14:54:33" data-timestamp="04-02-2026 14:54:33">
+                Last updated 10 months ago
+            </div>
+            
+            <!-- Feedback Widget -->
+<div x-data="feedbackWidget('0vn0bubgek')" class="flex flex-col items-start sm:items-end">
+    <div class="flex flex-col items-start sm:items-center gap-2">
+        <span class="text-sm text-[var(--ink-gray-5)]">Was this helpful?</span>
+
+        <!-- Reaction Buttons (pill-shaped toggle group) -->
+        
+        <fieldset class="inline-flex rounded-full bg-[var(--surface-gray-2)] p-0.5" role="radiogroup" aria-label="Feedback rating">
+            
+            <button type="button"
+                    @click="selectFeedback('Bad')"
+                    :disabled="submitted"
+                    :class="feedbackType === 'Bad' ? 'bg-[var(--surface-base)] shadow-sm' : 'hover:bg-[var(--surface-gray-4)]'"
+                    class="p-1.5 rounded-full transition-all duration-200 cursor-pointer disabled:cursor-not-allowed disabled:opacity-60"
+                    role="radio"
+                    :aria-checked="feedbackType === 'Bad'"
+                    aria-label="Bad">
+                <svg class="w-4 h-4" :class="feedbackType === 'Bad' ? 'text-[var(--ink-gray-9)]' : 'text-[var(--ink-gray-5)]'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"/>
+                    <path d="M16 16s-1.5-2-4-2-4 2-4 2"/>
+                    <line x1="9" y1="9" x2="9.01" y2="9"/>
+                    <line x1="15" y1="9" x2="15.01" y2="9"/>
+                </svg>
+            </button>
+            
+            <button type="button"
+                    @click="selectFeedback('Ok')"
+                    :disabled="submitted"
+                    :class="feedbackType === 'Ok' ? 'bg-[var(--surface-base)] shadow-sm' : 'hover:bg-[var(--surface-gray-4)]'"
+                    class="p-1.5 rounded-full transition-all duration-200 cursor-pointer disabled:cursor-not-allowed disabled:opacity-60"
+                    role="radio"
+                    :aria-checked="feedbackType === 'Ok'"
+                    aria-label="Ok">
+                <svg class="w-4 h-4" :class="feedbackType === 'Ok' ? 'text-[var(--ink-gray-9)]' : 'text-[var(--ink-gray-5)]'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"/>
+                    <line x1="8" y1="15" x2="16" y2="15"/>
+                    <line x1="9" y1="9" x2="9.01" y2="9"/>
+                    <line x1="15" y1="9" x2="15.01" y2="9"/>
+                </svg>
+            </button>
+            
+            <button type="button"
+                    @click="selectFeedback('Good')"
+                    :disabled="submitted"
+                    :class="feedbackType === 'Good' ? 'bg-[var(--surface-base)] shadow-sm' : 'hover:bg-[var(--surface-gray-4)]'"
+                    class="p-1.5 rounded-full transition-all duration-200 cursor-pointer disabled:cursor-not-allowed disabled:opacity-60"
+                    role="radio"
+                    :aria-checked="feedbackType === 'Good'"
+                    aria-label="Good">
+                <svg class="w-4 h-4" :class="feedbackType === 'Good' ? 'text-[var(--ink-gray-9)]' : 'text-[var(--ink-gray-5)]'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"/>
+                    <path d="M8 14s1.5 2 4 2 4-2 4-2"/>
+                    <line x1="9" y1="9" x2="9.01" y2="9"/>
+                    <line x1="15" y1="9" x2="15.01" y2="9"/>
+                </svg>
+            </button>
+            
+        </fieldset>
+    </div>
+
+    <!-- Optional text + Submit (shown after type selected) -->
+    <div x-show="feedbackType" x-cloak
+         x-transition:enter="transition ease-out duration-200"
+         x-transition:enter-start="opacity-0 -translate-y-1"
+         x-transition:enter-end="opacity-100 translate-y-0"
+         class="mt-2 w-72">
+        <form @submit.prevent="submit()" class="relative">
+            <textarea x-ref="feedbackInput"
+                      x-model="comment"
+                      name="feedback"
+                      :disabled="submitted"
+                      placeholder="Anything you'd like to add?"
+                      rows="3"
+                      class="w-full px-4 py-3 pe-20 text-sm rounded-7 border border-[var(--outline-gray-2)] bg-[var(--surface-base)] text-[var(--ink-gray-9)] placeholder-[var(--ink-gray-4)] focus:outline-none focus:ring-2 focus:ring-[var(--outline-gray-3)] resize-none disabled:opacity-60"></textarea>
+
+            <!-- Submit button OR Thank you message -->
+            <div class="absolute bottom-3 end-3">
+                <button x-show="!submitted"
+                        type="submit"
+                        :disabled="submitting"
+                        class="px-2.5 py-1 text-xs-medium rounded-1 bg-[var(--surface-gray-3)] text-[var(--ink-gray-7)] hover:bg-[var(--surface-gray-4)] hover:text-[var(--ink-gray-9)] transition-colors duration-200 cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed">
+                    <span x-show="!submitting">Submit</span>
+                    <span x-show="submitting" class="flex items-center gap-1">
+                        <svg class="animate-spin h-3 w-3" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                            <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                            <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                        </svg>
+                    </span>
+                </button>
+                <span x-show="submitted" class="flex items-center gap-1 text-xs-medium text-green-600">
+                    <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="10"/>
+                        <path d="M9 12l2 2 4-4"/>
+                    </svg>
+                    Thanks!
+                </span>
+            </div>
+        </form>
+    </div>
+</div>
+
+<script>
+    // Initialize feedback store for external reset capability
+    document.addEventListener('alpine:init', () => {
+        Alpine.store('feedback', {
+            refreshCallback: null,
+
+            setRefreshCallback(callback) {
+                this.refreshCallback = callback;
+            },
+
+            refresh() {
+                if (this.refreshCallback) {
+                    this.refreshCallback();
+                }
+            }
+        });
+    });
+
+    function feedbackWidget(docName) {
+        return {
+            docName: docName,
+            feedbackType: null,
+            comment: '',
+            submitting: false,
+            submitted: false,
+
+            init() {
+                // Register refresh callback with store
+                Alpine.store('feedback').setRefreshCallback(() => {
+                    this.reset();
+                });
+            },
+
+            reset() {
+                this.feedbackType = null;
+                this.comment = '';
+                this.submitting = false;
+                this.submitted = false;
+            },
+
+            selectFeedback(type) {
+                this.feedbackType = type;
+                // Focus the textarea after it renders
+                this.$nextTick(() => {
+                    if (this.$refs.feedbackInput) {
+                        this.$refs.feedbackInput.focus();
+                    }
+                });
+            },
+
+            async submit() {
+                if (!this.feedbackType || this.submitting || this.submitted) return;
+
+                this.submitting = true;
+
+                try {
+                    const response = await fetch('/api/method/wiki.wiki.doctype.wiki_feedback.wiki_feedback.submit_feedback', {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json',
+                            'Accept': 'application/json',
+                            'X-Frappe-CSRF-Token': window.CSRF_TOKEN
+                        },
+                        body: JSON.stringify({
+                            wiki_document: this.docName,
+                            type: this.feedbackType,
+                            feedback: this.comment || null
+                        })
+                    });
+
+                    const data = await response.json();
+
+                    if (response.ok && !data.exc_type) {
+                        this.submitted = true;
+                    } else if (data.exc_type === 'RateLimitExceededError') {
+                        alert('You have submitted too many feedbacks. Please try again later.');
+                    } else {
+                        console.error('Feedback submission failed:', data);
+                    }
+                } catch (error) {
+                    console.error('Error submitting feedback:', error);
+                } finally {
+                    this.submitting = false;
+                }
+            }
+        }
+    }
+</script>
+            
+        </div>
+    </article>
+    </main>
+
+    
+    <!-- Table of Contents (Right Sidebar) - Server-rendered for reliability -->
+<aside id="wiki-toc" class="hidden lg:block flex-shrink-0 py-6 pe-6 w-[300px]">
+
+    
+    <nav class="sticky top-[calc(var(--wiki-chrome-h)+24px)] max-h-[calc(100vh-var(--wiki-chrome-h)-4rem)] overflow-y-auto no-scrollbar flex flex-col leading-relaxed">
+        <!-- Transparent border keeps the label on the same start edge as the links. -->
+        <span class="font-medium whitespace-nowrap ps-4 pb-1 border-s border-transparent">On this page</span>
+        
+        <a href="#1-prerequisites"
+           data-toc-link="1-prerequisites"
+           class="toc-link ps-4 py-1 border-s border-[var(--outline-gray-1)] text-[var(--ink-gray-6)] hover:text-[var(--ink-gray-9)]">
+            1. Prerequisites
+        </a>
+        
+        <a href="#2-how-to-create-employee-tax-exemption-declaration"
+           data-toc-link="2-how-to-create-employee-tax-exemption-declaration"
+           class="toc-link ps-4 py-1 border-s border-[var(--outline-gray-1)] text-[var(--ink-gray-6)] hover:text-[var(--ink-gray-9)]">
+            2. How to create Employee Tax Exemption Declaration
+        </a>
+        
+        <a href="#3-features"
+           data-toc-link="3-features"
+           class="toc-link ps-4 py-1 border-s border-[var(--outline-gray-1)] text-[var(--ink-gray-6)] hover:text-[var(--ink-gray-9)]">
+            3. Features
+        </a>
+        
+        <a href="#31-employee-tax-exemption-category"
+           data-toc-link="31-employee-tax-exemption-category"
+           class="toc-link ps-7 py-1 border-s border-[var(--outline-gray-1)] text-[var(--ink-gray-6)] hover:text-[var(--ink-gray-9)]">
+            3.1 Employee Tax Exemption Category
+        </a>
+        
+        <a href="#32-employee-tax-exemption-sub-category"
+           data-toc-link="32-employee-tax-exemption-sub-category"
+           class="toc-link ps-7 py-1 border-s border-[var(--outline-gray-1)] text-[var(--ink-gray-6)] hover:text-[var(--ink-gray-9)]">
+            3.2 Employee Tax Exemption Sub-Category
+        </a>
+        
+        <a href="#33-hra-exemption-regional-india"
+           data-toc-link="33-hra-exemption-regional-india"
+           class="toc-link ps-7 py-1 border-s border-[var(--outline-gray-1)] text-[var(--ink-gray-6)] hover:text-[var(--ink-gray-9)]">
+            3.3 HRA Exemption (Regional - India)
+        </a>
+        
+        <a href="#4-related-topics"
+           data-toc-link="4-related-topics"
+           class="toc-link ps-4 py-1 border-s border-[var(--outline-gray-1)] text-[var(--ink-gray-6)] hover:text-[var(--ink-gray-9)]">
+            4. Related Topics
+        </a>
+        
+    </nav>
+
+</aside>
+
+<style>
+    /* Active TOC link: darken its rail segment + text (frappe-ui outline-gray-7). */
+    .toc-link.active {
+        border-color: var(--outline-gray-7) !important;
+        color: var(--ink-gray-9) !important;
+    }
+</style>
+
+<script>
+    // Initialize TOC store for external refresh capability
+    document.addEventListener('alpine:init', () => {
+        Alpine.store('toc', {
+            refreshCallback: null,
+
+            setRefreshCallback(callback) {
+                this.refreshCallback = callback;
+            },
+
+            refresh() {
+                if (this.refreshCallback) {
+                    this.refreshCallback();
+                }
+            }
+        });
+    });
+</script>
+    
+</div>
+
+<script>
+    const readerTelemetry = {"app_version": "3.5.0", "client_url": "https://pulse.m.frappe.cloud/assets/pulse/js/pulse_client.js", "enabled": true, "host": "https://pulse.m.frappe.cloud", "key": "OAN1ZcaC8vsgslu7QXQrUPDTuUgk4Pxl", "site": "frappedocs.frappe.cloud", "site_age": 975, "team": null, "user": null};
+    let readerPulse;
+
+    // Loaded on first use, so a reader who never opens the page actions menu pays nothing.
+    function capturePageAction(action) {
+        if (!readerTelemetry.enabled) return;
+        readerPulse ||= import(readerTelemetry.client_url).then(({ PulseClient }) => new PulseClient({
+            host: readerTelemetry.host,
+            apiKey: readerTelemetry.key,
+            site: readerTelemetry.site,
+            user: readerTelemetry.user,
+            team: readerTelemetry.team,
+            enabled: true,
+        }));
+        readerPulse
+            .then((client) => client.capture('page_action_used', 'wiki', { action, app_version: readerTelemetry.app_version }))
+            .catch(() => { readerPulse = undefined; });
+    }
+
+    // Initialize page content store and wikiPage component for reactive updates during navigation
+    document.addEventListener('alpine:init', () => {
+        Alpine.store('pageContent', {markdown: "**Tax exemption is the monetary exemption of income, property or transactions from taxes that would otherwise be levied on an Employee.**\n\nAt the beginning of a Payroll Period, employees can declare the amount of exemption they will be claiming from their taxable salary. Frappe HR allows you to specify tax exemption category/sub-category, tax exemption amount and other related information in the Employee Tax Exemption Declaration form.\n\nTo access Employee Tax Exemption Declaration, go to:\n\n\u003e Home \u003e Human resources \u003e Employee Tax and Benefits \u003e Employee Tax Exemption Declaration\n\n**1. Prerequisites**\n--------------------\n\nBefore creating an Employee Tax Exemption Declaration, it is advisable you create the following:\n\n* [Employee](https://docs.frappe.io/hr/employee)\n* [Employee Tax Exemption Category](https://docs.frappe.io/hr/employee-tax-exemption-declaration#31-employee-tax-exemption-category)\n* [Employee Tax Exemption Sub Category](https://docs.frappe.io/hr/employee-tax-exemption-declaration#32-employee-tax-exemption-category)\n\n**2. How to create Employee Tax Exemption Declaration**\n-------------------------------------------------------\n\nTo create a new Employee Tax Exemption Declaration:\n\n1. Go to: Employee Tax Exemption Declaration \u003e New.\n2. Select the Exemption Sub Category and Exemption Category.\n3. Enter the Maximum Exemption Amount and Declared Amount.\n4. Save and Submit.\n\n![Employee Tax Exemption Declaration](https://frappehr.com/files/employee-tax-exemption-declaration.png)\n\nThe Total Exemption Amount will be exempted from annual taxable earnings of the employee while calculating the tax deductions in Payroll.\n\n\u003e **Note:** Employees can only submit one Employee Tax Exemption Declaration for a Payroll Period.\n\n**3. Features**\n---------------\n\n### **3.1 Employee Tax Exemption Category**\n\nExemptions from taxable salary are usually restricted to spendings on particular categories decided by the Government or regulatory agencies. Frappe HR allows you to configure various categories which are allowed to be exempted. Examples of these (for India) could be, 80G, 80C, B0CC etc.\n\nYou can configure Employee Tax Exemption Category by going to, **Employee Tax and Benefits \u003e Employee Tax Exemption Category**\n\n![Employee Tax Exemption Category](https://frappehr.com/files/employee-tax-exemption-sub-category1.png)  \n\n\n### **3.2 Employee Tax Exemption Sub-Category**\n\nUnder each category, there could be many heads for which the exemptions are allowed. For example, in India, sub categories under 80C could be Life Insurance Premium\n\nYou can configure Employee Tax Exemption Category by going to, **Employee Tax and Benefits \u003e Employee Tax Exemption Sub-Category**\n\n![Employee Tax Exemption Category](https://frappehr.com/files/employee-tax-exemption-category1.png)  \n\n\n### **3.3 HRA Exemption (Regional - India)**\n\nFor the current fiscal year, in India, House Rent Allowance (HRA) exemption from taxable earnings is the minimum of:\n\n* The actual amount allotted by the employer as the HRA.\n* Actual rent paid less 10% of the basic salary.\n* 50% of the basic salary, if the employee is staying in a metro city (40% for a non-metro city).\n\nAs part of the Employee Tax Exemption Declaration, employees can also fill out the HRA Exemption. Frappe HR calculates the exemption eligible for HRA and exempts it while calculating the taxable earnings.\n\nEnter the Monthly House Rent and check the \u0027Rented in Metro City\u0027 checkbox if applicable and submit the form. The Annual and Monthly HRA Exemption will be automatically calculated.\n\nOnce the declaration is submitted, you can submit the proof of your tax exemption by clicking on the *Submit Proof* button.\n\n![Employee Tax Exemption Declaration](https://frappehr.com/files/hra-exemption.png)  \n\n\n\u003e Note: HRA component needs to be configured in Company master under HRA Settings sections for the HRA exemption to work.\n\n**4. Related Topics**\n---------------------\n\n1. [Employee Tax Exemption Proof Submission](https://docs.frappe.io/hr/employee-tax-exemption-proof-submission)\n2. [Employee Benefit Application](https://docs.frappe.io/hr/employee-benefit-application)\n3. [Employee Benefit Claim](https://docs.frappe.io/hr/employee-benefit-claim)\n\n  \n\n\n"
+        });
+
+        // Combined component for wiki document page (wikiDocument + tocScrollSpy)
+        Alpine.data('wikiPage', () => ({
+            // wikiDocument properties
+            copied: false,
+            downloadInProgress: false,
+
+            get markdown() {
+                return this.$store.pageContent?.markdown || '';
+            },
+
+            copyMarkdown() {
+                navigator.clipboard.writeText(this.markdown).then(() => {
+                    capturePageAction('copy');
+                    this.copied = true;
+                    setTimeout(() => {
+                        this.copied = false;
+                    }, 2000);
+                }).catch(err => {
+                    console.error('Failed to copy markdown:', err);
+                });
+            },
+
+            async downloadPage() {
+                if (this.downloadInProgress) return;
+                this.downloadInProgress = true;
+
+                // Read the route fresh each click — SPA navigation updates window.location
+                // via history.pushState, so this stays in sync with the visible page.
+                const route = window.location.pathname.replace(/^\/+/, '');
+                const url = `/api/method/wiki.frappe_wiki.doctype.wiki_document.wiki_document.download_pdf?route=${encodeURIComponent(route)}`;
+
+                try {
+                    const response = await fetch(url, { credentials: 'same-origin' });
+                    if (!response.ok) {
+                        throw new Error(`Failed to download PDF: ${response.status}`);
+                    }
+
+                    const objectUrl = URL.createObjectURL(await response.blob());
+                    const link = document.createElement('a');
+                    link.href = objectUrl;
+                    link.download = `${route.split('../index.html').pop() || 'wiki-document'}.pdf`;
+                    document.body.appendChild(link);
+                    link.click();
+                    link.remove();
+                    URL.revokeObjectURL(objectUrl);
+                    capturePageAction('download');
+                } catch (err) {
+                    console.error('Failed to download PDF:', err);
+                    window.frappe?.show_alert?.({
+                        message: __('Unable to download this page right now.'),
+                        indicator: 'red'
+                    });
+                } finally {
+                    this.downloadInProgress = false;
+                }
+            },
+
+            getAIUrl(provider) {
+                const pageUrl = window.location.href;
+                const prompt = `I'm currently browsing this web page: ${pageUrl}\n\nPlease answer any questions I have based on the content of this page.`;
+                const encodedPrompt = encodeURIComponent(prompt);
+                const urls = {
+                    'claude': `https://claude.ai/new?q=${encodedPrompt}`,
+                    'openai': `https://chatgpt.com/?q=${encodedPrompt}`,
+                    't3': `https://t3.chat/new?q=${encodedPrompt}`,
+                    'perplexity': `https://www.perplexity.ai/search?q=${encodedPrompt}`
+                };
+                return urls[provider] || '#';
+            },
+
+            // tocScrollSpy properties - works with server-rendered TOC
+            headingIds: [],
+            activeId: '',
+            observer: null,
+            resizeHandler: null,
+            scrollHandler: null,
+            visibleHeadings: new Set(),
+
+            init() {
+                this.initScrollSpy();
+
+                // Register refresh callback with store for SPA navigation
+                Alpine.store('toc').setRefreshCallback(() => {
+                    this.refresh();
+                });
+            },
+
+            refresh() {
+                // Disconnect existing observer and listeners
+                if (this.observer) {
+                    this.observer.disconnect();
+                }
+                if (this.resizeHandler) {
+                    window.removeEventListener('resize', this.resizeHandler);
+                }
+                if (this.scrollHandler) {
+                    window.removeEventListener('scroll', this.scrollHandler);
+                }
+                this.visibleHeadings.clear();
+
+                // Re-initialize scroll spy
+                this.initScrollSpy();
+            },
+
+            initScrollSpy() {
+                // Get heading IDs from server-rendered TOC links
+                const tocLinks = document.querySelectorAll('[data-toc-link]');
+                this.headingIds = Array.from(tocLinks).map(link => link.dataset.tocLink);
+
+                // Add anchor links to headings in content (even if TOC is empty)
+                document
+                    .querySelectorAll(
+                        '#wiki-content h1[id], #wiki-content h2[id], #wiki-content h3[id], #wiki-content h4[id], #wiki-content h5[id], #wiki-content h6[id]',
+                    )
+                    .forEach(heading => {
+                        this.addAnchorLink(heading);
+                    });
+
+                if (this.headingIds.length === 0) return;
+
+                // Set initial active heading
+                this.activeId = this.headingIds[0];
+                this.updateTocLinkStyles();
+
+                this.setupScrollSpy();
+            },
+
+            setupScrollSpy() {
+                if (this.headingIds.length === 0) return;
+
+                this.createObserver();
+
+                // Handle scroll - needed to detect top-of-page state
+                this.scrollHandler = () => {
+                    this.updateActiveHeading();
+                };
+                window.addEventListener('scroll', this.scrollHandler, { passive: true });
+
+                // Handle resize - need to recreate observer with new document height
+                let resizeTimeout;
+                this.resizeHandler = () => {
+                    clearTimeout(resizeTimeout);
+                    resizeTimeout = setTimeout(() => {
+                        if (this.observer) {
+                            this.observer.disconnect();
+                        }
+                        this.visibleHeadings.clear();
+                        this.createObserver();
+                    }, 100);
+                };
+                window.addEventListener('resize', this.resizeHandler, { passive: true });
+            },
+
+            createObserver() {
+                // Use document height as top margin so headings STAY intersecting after scrolling past
+                // Use -66% bottom margin so headings only START intersecting in top 33% of viewport
+                const docHeight = document.documentElement.scrollHeight;
+                const options = {
+                    root: null,
+                    rootMargin: `${docHeight}px 0px -66% 0px`,
+                    threshold: 0
+                };
+
+                this.observer = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            this.visibleHeadings.add(entry.target.id);
+                        } else {
+                            this.visibleHeadings.delete(entry.target.id);
+                        }
+                    });
+
+                    this.updateActiveHeading();
+                }, options);
+
+                this.headingIds.forEach(id => {
+                    const element = document.getElementById(id);
+                    if (element) {
+                        this.observer.observe(element);
+                    }
+                });
+            },
+
+            updateActiveHeading() {
+                if (this.headingIds.length === 0) return;
+
+                let newActiveId = this.activeId;
+
+                // When at the top of the page, always highlight the first heading
+                if (window.scrollY < 100) {
+                    newActiveId = this.headingIds[0];
+                } else if (this.visibleHeadings.size === 0) {
+                    // No headings visible - keep current or set to first
+                    if (!this.activeId) {
+                        newActiveId = this.headingIds[0];
+                    }
+                } else {
+                    // Find the last visible heading in DOM order (most recently scrolled past)
+                    const visibleInOrder = this.headingIds.filter(id => this.visibleHeadings.has(id));
+                    if (visibleInOrder.length > 0) {
+                        newActiveId = visibleInOrder[visibleInOrder.length - 1];
+                    }
+                }
+
+                // Only update DOM if active heading changed
+                if (newActiveId !== this.activeId) {
+                    this.activeId = newActiveId;
+                    this.updateTocLinkStyles();
+                }
+            },
+
+            updateTocLinkStyles() {
+                // Update the active class on server-rendered TOC links
+                document.querySelectorAll('[data-toc-link]').forEach(link => {
+                    if (link.dataset.tocLink === this.activeId) {
+                        link.classList.add('active');
+                        this.keepTocLinkInView(link);
+                    } else {
+                        link.classList.remove('active');
+                    }
+                });
+            },
+
+            // A long TOC overflows its sticky nav, so keep the active link in view.
+            // Scrolled by hand: scrollIntoView would also move the page.
+            keepTocLinkInView(link) {
+                const nav = link.closest('nav');
+                if (!nav) return;
+                if (link.offsetTop < nav.scrollTop) {
+                    nav.scrollTop = link.offsetTop;
+                } else if (link.offsetTop + link.offsetHeight > nav.scrollTop + nav.clientHeight) {
+                    nav.scrollTop = link.offsetTop + link.offsetHeight - nav.clientHeight;
+                }
+            },
+
+            addAnchorLink(heading) {
+                // Skip if anchor already exists
+                if (heading.querySelector('.heading-anchor')) return;
+
+                const anchor = document.createElement('a');
+                anchor.href = `#${heading.id}`;
+                anchor.className = 'heading-anchor';
+                anchor.setAttribute('aria-label', `Link to ${heading.textContent.trim()}`);
+                anchor.textContent = '#';
+                heading.insertBefore(anchor, heading.firstChild);
+            },
+
+            destroy() {
+                if (this.observer) {
+                    this.observer.disconnect();
+                }
+                if (this.resizeHandler) {
+                    window.removeEventListener('resize', this.resizeHandler);
+                }
+                if (this.scrollHandler) {
+                    window.removeEventListener('scroll', this.scrollHandler);
+                }
+                this.visibleHeadings.clear();
+            }
+        }));
+    });
+</script>
+
+        </div>
+    </div>
+    
+    <!-- Wiki-owned highlight.js (highlight.js/lib/common — same language set as
+         the frappe-ui editor), so the public reader tokenises 1-1 with the
+         editor and the shared frappe-ui-code.css theme. -->
+    <script src="../assets/wiki/js/wiki-highlight.bundleb61a.js?v=e5b8d4e5cf44eddc3320f15f154bcb59"></script>
+    <script src="../assets/wiki/js/mermaid-loader0631.js?v=6a626addb5568f99a5bd7c697e9e8c0e"></script>
+    <!-- The app's read mode imports these modules too. -->
+    <script type="module">
+        import { enhanceCodeBlocks } from "/assets/wiki/js/code-blocks.js?v=521614b251bfa8e24172ff14e70bb309";
+        import { bindImageViewer } from "/assets/wiki/js/image-viewer.js?v=1ce4b2fbd5caa9e9ff34a07fbc73eed8";
+        import { renderMermaid } from "/assets/wiki/js/mermaid-renderer.js?v=7b8afe30d3c28e1ccc362a752f740bdd";
+        import { bindPdfEmbeds } from "/assets/wiki/js/pdf-viewer.js?v=24885733b99c60f2162921b0f7169e34";
+        import { bindThemeImages } from "/assets/wiki/js/theme-images.js?v=f73bd73a2b0ae41dea1be5807f8c7fe2";
+
+        const content = document.getElementById('wiki-content');
+        if (content) {
+            bindImageViewer(content);
+            bindPdfEmbeds(content);
+            bindThemeImages(content);
+            // sidebar.html calls this after client-side navigation.
+            window.wikiEnhanceContent = () => {
+                enhanceCodeBlocks(content, window.hljs);
+                renderMermaid(content, window.wikiGetMermaid);
+            };
+            window.wikiEnhanceContent();
+        }
+    </script>
+    <script>
+    (function() {
+        let visitorId;
+
+        function getVisitorId() {
+            visitorId ||= import("../assets/frappe/js/lib/fingerprintjs.js")
+                .then((fingerprint) => fingerprint.load())
+                .then((agent) => agent.get())
+                .then((result) => result.visitorId);
+            return visitorId;
+        }
+
+        // make_view_log reads the page path from the Referer header. Pin it to
+        // the page viewed now, since the reader may have moved on by the time
+        // the visitor id resolves.
+        window.wikiLogView = async function(referrer) {
+            if (navigator.doNotTrack == 1) return;
+            const pageUrl = window.location.href;
+            const params = new URLSearchParams(window.location.search);
+            fetch('/api/method/frappe.website.doctype.web_page_view.web_page_view.make_view_log', {
+                method: 'POST',
+                keepalive: true,
+                referrer: pageUrl,
+                headers: {
+                    'Content-Type': 'application/json',
+                    'X-Frappe-CSRF-Token': window.CSRF_TOKEN
+                },
+                body: JSON.stringify({
+                    referrer: referrer,
+                    user_tz: Intl.DateTimeFormat().resolvedOptions().timeZone,
+                    source: params.get('utm_source'),
+                    medium: params.get('utm_medium'),
+                    campaign: params.get('utm_campaign'),
+                    content: params.get('utm_content'),
+                    visitor_id: await getVisitorId()
+                })
+            });
+        };
+
+        window.wikiLogView(document.referrer);
+    })();
+</script>
+    
+</body>
+ 
+
+<!-- Mirrored from docs.frappe.io/hr/employee-tax-exemption-declaration by HTTrack Website Copier/3.x [XR&CO'2014], Sat, 28 Nov 2026 20:35:49 GMT -->
+</html>

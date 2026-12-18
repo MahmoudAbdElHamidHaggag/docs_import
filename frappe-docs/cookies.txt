@@ -1,0 +1,10 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+docs.frappe.io	TRUE	/	FALSE	1999999999	system_user	yes
+docs.frappe.io	TRUE	/	FALSE	1999999999	full_name	Guest
+docs.frappe.io	TRUE	/	FALSE	1999999999	user_id	Guest
+docs.frappe.io	TRUE	/	FALSE	1999999999	user_lang	en
+docs.frappe.io	TRUE	/	FALSE	1999999999	oauth_login_binding	aa8e59189da416525b4d5f7f04412bac
+docs.frappe.io	TRUE	/	FALSE	1999999999	sid	Guest
+docs.frappe.io	TRUE	/	FALSE	1999999999	SameSite	Lax
+
