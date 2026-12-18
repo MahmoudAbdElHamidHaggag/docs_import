@@ -1,0 +1,1 @@
+frappe-docs-translator/ct2_opus_en_ar_int8/model.bin filter=lfs diff=lfs merge=lfs -text
