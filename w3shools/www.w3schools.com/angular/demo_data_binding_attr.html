@@ -1,0 +1,41 @@
+<h3>Attribute Binding (attr.*)</h3>
+<p>Bind to attributes like <code>colspan</code> or <code>title</code> using <code>[attr.*]</code>.</p>
+<div class="toolbar" style="display:flex;gap:10px;align-items:center;">
+  <label>Colspan: <input id="span" type="range" min="1" max="3" value="1"> <span id="spanVal">1</span></label>
+  <label>Title: <input id="title" value="Data table"></label>
+</div>
+<table id="table" title="Data table" style="border-collapse:collapse;margin-top:10px;">
+  <thead>
+    <tr><th style="border:1px solid #ccc;padding:8px 10px;">A</th><th style="border:1px solid #ccc;padding:8px 10px;">B</th><th style="border:1px solid #ccc;padding:8px 10px;">C</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td id="cellA" colspan="1" style="border:1px solid #ccc;padding:8px 10px;background:#f9fbff">colspan=1</td>
+      <td id="cellB" style="border:1px solid #ccc;padding:8px 10px;">B</td>
+      <td id="cellC" style="border:1px solid #ccc;padding:8px 10px;">C</td>
+    </tr>
+  </tbody>
+</table>
+<script>
+  (function(){
+    var span = document.getElementById('span');
+    var spanVal = document.getElementById('spanVal');
+    var title = document.getElementById('title');
+    var table = document.getElementById('table');
+    var cellA = document.getElementById('cellA');
+    var cellB = document.getElementById('cellB');
+    var cellC = document.getElementById('cellC');
+    function render(){
+      var s = +span.value || 1;
+      spanVal.textContent = String(s);
+      cellA.colSpan = s;
+      cellA.textContent = 'colspan=' + s;
+      cellB.style.display = s < 2 ? '' : 'none';
+      cellC.style.display = s < 3 ? '' : 'none';
+      table.title = title.value || '';
+    }
+    span.addEventListener('input', render);
+    title.addEventListener('input', render);
+    render();
+  })();
+  </script>

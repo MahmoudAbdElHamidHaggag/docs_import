@@ -1,0 +1,22 @@
+<div id="root">
+  <form>
+    <label>My name is:<input type="text" name="firstname"></label>
+    <p>I want a burger with:</p>
+    <label>Tomato:<input type="checkbox" name="tomato"></label>
+    <label>Onion:<input type="checkbox" name="onion"></label>
+    <button type="button" onclick="handleSubmit()">Submit</button>
+  </form>
+</div>
+
+<script>
+function handleSubmit() {
+  let fillings = '';
+    if (document.forms[0].tomato.checked) fillings += 'tomato';
+    if (document.forms[0].onion.checked) {
+      if (document.forms[0].tomato.checked) fillings += ' and ';
+      fillings += 'onion';
+    }
+    if (fillings == '') fillings = 'no fillings';
+    alert(`${document.forms[0].firstname.value} wants a burger with ${fillings}`);
+}
+</script>

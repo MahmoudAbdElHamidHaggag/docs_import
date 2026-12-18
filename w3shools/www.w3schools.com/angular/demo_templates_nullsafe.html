@@ -1,0 +1,18 @@
+<h3>Null-Safe Navigation (?.) concept</h3>
+<button id="toggle">Toggle user</button>
+<p id="email">Email: (none)</p>
+<script>
+(function(){
+  let user = undefined;
+  const email = document.getElementById('email');
+  function render(){
+    const value = user && user.profile && user.profile.email ? user.profile.email : '(none)';
+    email.textContent = `Email: ${value}`;
+  }
+  document.getElementById('toggle').addEventListener('click', ()=>{
+    user = user ? undefined : { profile: { email: 'a@example.com' } };
+    render();
+  });
+  render();
+})();
+</script>

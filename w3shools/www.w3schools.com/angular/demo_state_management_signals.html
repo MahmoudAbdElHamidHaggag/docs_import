@@ -1,0 +1,18 @@
+<h3>Service with Signals</h3>
+<p id="svcSigA">Count (View A): 0</p>
+<p id="svcSigB">Count (View B): 0</p>
+<button id="svcSigInc">Increment</button>
+<script>
+  (function(){
+    // Simulated service with a single reactive value
+    const service = { value: 0 };
+    const a = document.getElementById('svcSigA');
+    const b = document.getElementById('svcSigB');
+    function render(){
+      a.textContent = `Count (View A): ${service.value}`;
+      b.textContent = `Count (View B): ${service.value}`;
+    }
+    document.getElementById('svcSigInc').addEventListener('click', ()=>{ service.value++; render(); });
+    render();
+  })();
+</script>

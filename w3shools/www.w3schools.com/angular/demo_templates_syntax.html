@@ -1,0 +1,11 @@
+<h3 id="title">Hello World</h3>
+<button id="reset" type="button">Reset</button>
+<script>
+  (function(){
+    var title = document.getElementById('title');
+    var btn = document.getElementById('reset');
+    btn.addEventListener('click', function(){
+      title.textContent = 'Hello Angular';
+    });
+  })();
+</script>

@@ -1,0 +1,39 @@
+<h3>Pipes</h3>
+<div style="display:flex;gap:10px;align-items:center;margin-bottom:8px;">
+  <label>Title: <input id="title" value="Angular"></label>
+  <label>Price: <input id="price" type="number" step="0.01" value="1234.5" style="width:110px"></label>
+  <label>Percent: <input id="percent" type="number" step="0.0001" value="0.3495" style="width:110px"></label>
+  <button id="apply">Format</button>
+</div>
+<p id="upper">ANGULAR</p>
+<p id="money">$1,234.50</p>
+<p id="date">...</p>
+<p id="pct">34.95%</p>
+<script>
+  (function(){
+    var title = document.getElementById('title');
+    var price = document.getElementById('price');
+    var percent = document.getElementById('percent');
+    var upper = document.getElementById('upper');
+    var money = document.getElementById('money');
+    var date = document.getElementById('date');
+    var pct = document.getElementById('pct');
+    var fmtMoney = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' });
+    function fmtDate(d){ return d.toLocaleDateString('en-US', { dateStyle: 'medium' }); }
+    function fmtPercent(v){
+      var n = Number(v);
+      if (!isFinite(n)) n = 0;
+      var p = n * 100;
+      return (Math.round(p * 100) / 100).toFixed(p % 1 === 0 ? 0 : 2) + '%';
+    }
+    function render(){
+      upper.textContent = String(title.value || '').toUpperCase();
+      var n = Number(price.value);
+      money.textContent = fmtMoney.format(isFinite(n) ? n : 0);
+      date.textContent = fmtDate(new Date());
+      pct.textContent = fmtPercent(percent.value);
+    }
+    document.getElementById('apply').addEventListener('click', render);
+    render();
+  })();
+  </script>

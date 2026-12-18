@@ -1,0 +1,18 @@
+<h3>Component Output</h3>
+<div style="display:flex;gap:8px;align-items:center;">
+  <button id="inc">Clicked 0 times</button>
+</div>
+<p>Parent received: <strong id="parentCount">0</strong></p>
+<script>
+  (function(){
+    var count = 0;
+    var incBtn = document.getElementById('inc');
+    var parentCount = document.getElementById('parentCount');
+    incBtn.addEventListener('click', function(){
+      count += 2; // mirrors [step]="2" in the Angular demo
+      incBtn.textContent = 'Clicked ' + count + ' times';
+      // emit to parent (simulated)
+      parentCount.textContent = String(count);
+    });
+  })();
+  </script>

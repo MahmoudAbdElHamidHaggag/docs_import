@@ -1,0 +1,27 @@
+<h3>Template Reference Variables (#var)</h3>
+<p>Use <code>#box</code> to reference the input from the template and read or focus it from events.</p>
+<div class="toolbar" style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+  <input id="box" placeholder="Type something">
+  <button id="btnRead">Read value</button>
+  <button id="btnFocus">Focus input</button>
+  <span id="len" style="margin-left:8px;color:#666">length=0</span>
+</div>
+<p id="current">Current: (empty)</p>
+<script>
+  (function(){
+    const box = document.getElementById('box');
+    const len = document.getElementById('len');
+    const current = document.getElementById('current');
+    function render(){
+      len.textContent = `length=${box.value.length}`;
+    }
+    document.getElementById('btnRead').addEventListener('click', ()=>{
+      current.textContent = `Current: ${box.value || '(empty)'}`;
+    });
+    document.getElementById('btnFocus').addEventListener('click', ()=>{
+      box.focus();
+    });
+    box.addEventListener('input', render);
+    render();
+  })();
+</script>

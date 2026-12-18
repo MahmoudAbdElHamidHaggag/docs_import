@@ -1,0 +1,38 @@
+<h3>Templates &amp; Interpolation</h3>
+<div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:6px 0;">
+  <label for="nameInput">Name:</label>
+  <input id="nameInput" placeholder="Type your name" value="Angular">
+  <button id="resetName" type="button">Reset</button>
+  <span id="lenInfo" style="color:#666;margin-left:8px;">length=7</span>
+  <style>
+    .pill{display:inline-block;padding:2px 6px;border:1px solid #ddd;border-radius:12px;background:#fafafa}
+  </style>
+</div>
+<p id="greet">Hello Angular!</p>
+<p id="math">2 + 3 = 5</p>
+<p id="upper">Upper: ANGULAR</p>
+<p>Flags: <span class="pill" id="isLong">long-name=false</span></p>
+<script>
+  (function(){
+    const input = document.getElementById('nameInput');
+    const greet = document.getElementById('greet');
+    const math = document.getElementById('math');
+    const upper = document.getElementById('upper');
+    const lenInfo = document.getElementById('lenInfo');
+    const isLong = document.getElementById('isLong');
+    const reset = document.getElementById('resetName');
+
+    function render(){
+      const name = input.value || '';
+      greet.textContent = `Hello ${name}!`;
+      const a = 2, b = 3; // example expression
+      math.textContent = `${a} + ${b} = ${a+b}`;
+      upper.textContent = `Upper: ${name.toUpperCase()}`;
+      lenInfo.textContent = `length=${name.length}`;
+      isLong.textContent = `long-name=${name.length>=10}`;
+    }
+    input.addEventListener('input', render);
+    reset.addEventListener('click', ()=>{ input.value = 'Angular'; render(); });
+    render();
+  })();
+</script>

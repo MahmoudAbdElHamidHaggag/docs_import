@@ -1,0 +1,14 @@
+<h3>*ngIf with as (concept)</h3>
+<button id="toggle">Toggle user</button>
+<p id="out">Hello Ada!</p>
+<script>
+(function(){
+  let user = { name: 'Ada' };
+  const out = document.getElementById('out');
+  function render(){
+    out.textContent = user ? `Hello ${user.name}!` : 'No user';
+  }
+  document.getElementById('toggle').addEventListener('click', ()=>{ user = user ? null : { name: 'Ada' }; render(); });
+  render();
+})();
+</script>

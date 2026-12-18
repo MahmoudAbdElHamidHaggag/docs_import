@@ -1,0 +1,29 @@
+<h3>Async Pipe</h3>
+<p>Displays an updating clock and a delayed list of users using the <code>async</code> pipe.</p>
+<p><strong>Time:</strong> <span id="time">--:--:--</span></p>
+<h4>Users (delayed)</h4>
+<div id="users">Loading...</div>
+<script>
+  (function(){
+    var timeEl = document.getElementById('time');
+    function tick(){ timeEl.textContent = new Date().toLocaleTimeString(); }
+    tick();
+    setInterval(tick, 1000);
+    var usersEl = document.getElementById('users');
+    setTimeout(function(){
+      var list = [
+        { id: 1, name: 'Alice' },
+        { id: 2, name: 'Bob' },
+        { id: 3, name: 'Carol' }
+      ];
+      var ul = document.createElement('ul');
+      list.forEach(function(u){
+        var li = document.createElement('li');
+        li.textContent = u.id + ': ' + u.name;
+        ul.appendChild(li);
+      });
+      usersEl.innerHTML = '';
+      usersEl.appendChild(ul);
+    }, 1200);
+  })();
+  </script>

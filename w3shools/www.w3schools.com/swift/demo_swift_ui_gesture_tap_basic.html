@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_gesture_tap_basic.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+<head>
+<meta charset="utf-8" />
+<title>Tap Gesture (Result)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+  :root { --system-green:#34c759; --system-gray:#8e8e93; --system-blue:#0a84ff; }
+  body { font-family: -apple-system, system-ui, Segoe UI, Roboto, Arial, sans-serif; margin:0; min-height:100vh; background:#fff; color:#000; display:flex; align-items:center; justify-content:center; }
+  .stack { display:flex; flex-direction:column; align-items:center; gap:12px; }
+  .dot { width:80px; height:80px; border-radius:50%; background:var(--system-gray); transition: background .25s ease; }
+  .dot.on { background:var(--system-green); }
+  .label { font-size:15px; color:#111; }
+  .hint { color:var(--system-blue); font-size:13px; }
+</style>
+</head>
+<body>
+  <div class="stack">
+    <div id="dot" class="dot" role="button" aria-pressed="false" tabindex="0"></div>
+    <div id="status" class="label">Off</div>
+    <div class="hint">Tap the circle</div>
+  </div>
+<script>
+(function(){
+  const dot = document.getElementById('dot');
+  const status = document.getElementById('status');
+  let on = false;
+  function update(){
+    dot.classList.toggle('on', on);
+    dot.setAttribute('aria-pressed', String(on));
+    status.textContent = on ? 'On' : 'Off';
+  }
+  function toggle(){ on = !on; update(); }
+  dot.addEventListener('click', toggle);
+  dot.addEventListener('keydown', (e)=>{ if(e.key==='Enter' || e.key===' ') { e.preventDefault(); toggle(); } });
+  update();
+})();
+</script>
+</body>
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_gesture_tap_basic.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+</html>

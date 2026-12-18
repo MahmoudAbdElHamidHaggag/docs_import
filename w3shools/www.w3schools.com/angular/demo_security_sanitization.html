@@ -1,0 +1,56 @@
+<h3>Sanitized HTML</h3>
+<div class="toolbar" style="margin:8px 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
+  <label><input id="toggleSanitize" type="checkbox" checked> Sanitize</label>
+  <span style="color:#666">Toggle to see the effect of sanitization</span>
+  <button id="resetEx" type="button" style="margin-left:auto">Reset example</button>
+  <style>
+    .preview{border:1px solid #ddd;padding:8px;border-radius:4px;background:#fafafa;min-height:40px}
+    textarea{width:100%;min-height:70px}
+    .warn{color:#b45309}
+  </style>
+</div>
+<div style="margin:8px 0 4px;">
+  <label for="srcHtml"><b>Enter HTML:</b></label>
+</div>
+<textarea id="srcHtml"><b>Hello</b> <i>World</i> <script>console.log('blocked')</script></textarea>
+<p class="warn" style="margin:6px 0 4px;">Note: When "Sanitize" is off, scripts are stripped for safety in this demo.</p>
+<div id="out" class="preview"></div>
+<script>
+  (function(){
+    const src = document.getElementById('srcHtml');
+    const out = document.getElementById('out');
+    const sanitizeToggle = document.getElementById('toggleSanitize');
+    const resetBtn = document.getElementById('resetEx');
+
+    function stripScripts(html){
+      // Very basic strip for demo safety (do not use as production sanitizer)
+      return html.replace(/<script[\s\S]*?>[\s\S]*?<\/script>/gi, '');
+    }
+
+    function escapeHtml(text){
+      const span = document.createElement('span');
+      span.textContent = text;
+      return span.innerHTML;
+    }
+
+    function render(){
+      const val = src.value;
+      if (sanitizeToggle.checked){
+        // Sanitized: render as text
+        out.innerHTML = escapeHtml(val);
+      } else {
+        // Unsafe render: scripts stripped for safety in this demo
+        out.innerHTML = stripScripts(val);
+      }
+    }
+
+    src.addEventListener('input', render);
+    sanitizeToggle.addEventListener('change', render);
+    resetBtn.addEventListener('click', () => {
+      src.value = "<b>Hello</b> <i>World</i> <script>console.log('blocked')</script>";
+      sanitizeToggle.checked = true;
+      render();
+    });
+    render();
+  })();
+</script>

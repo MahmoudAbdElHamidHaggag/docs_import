@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_anim_spring_tuned.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+<head>
+<meta charset="utf-8" />
+<title>Spring: Tuned Parameters (Result)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+  body{font-family:-apple-system,system-ui,Segoe UI,Roboto,Arial,sans-serif;margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center}
+  .wrap{display:flex;flex-direction:column;gap:16px;align-items:center}
+  .bar{width:140px;height:40px;border-radius:12px;background:rgba(10,132,255,.2);transition:width .25s cubic-bezier(.2,.9,.2,1)}
+  .bar.on{width:220px}
+  .ball{width:40px;height:40px;border-radius:50%;background:rgba(255,159,10,.4);transition:transform .5s cubic-bezier(.2,.9,.2,1)}
+  .ball.on{transform:scale(2)}
+  button{appearance:none;border:none;background:#0a84ff;color:#fff;border-radius:8px;padding:8px 12px;cursor:pointer}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div id="bar" class="bar"></div>
+    <div id="ball" class="ball"></div>
+    <button id="btn">Bounce</button>
+  </div>
+<script>
+(function(){
+  const bar=document.getElementById('bar');
+  const ball=document.getElementById('ball');
+  const btn=document.getElementById('btn');
+  let on=false; function render(){ bar.classList.toggle('on', on); ball.classList.toggle('on', on); btn.textContent=on?'Reset':'Bounce'; }
+  btn.onclick=()=>{ on=!on; render(); };
+  render();
+})();
+</script>
+</body>
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_anim_spring_tuned.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+</html>

@@ -1,0 +1,30 @@
+<h3>HTTPClient</h3>
+<button id="btn">Load Users</button>
+<p id="status" hidden>Loading...</p>
+<ul id="list"></ul>
+<script>
+  (function() {
+    var btn = document.getElementById('btn');
+    var statusEl = document.getElementById('status');
+    var list = document.getElementById('list');
+    var mockUsers = [
+      { name: 'Leanne Graham', email: 'leanne@example.com' },
+      { name: 'Ervin Howell', email: 'ervin@example.com' },
+      { name: 'Clementine Bauch', email: 'clementine@example.com' }
+    ];
+    btn.addEventListener('click', function() {
+      btn.disabled = true;
+      list.innerHTML = '';
+      statusEl.hidden = false;
+      setTimeout(function() {
+        statusEl.hidden = true;
+        mockUsers.forEach(function(u) {
+          var li = document.createElement('li');
+          li.textContent = u.name + ' (' + u.email + ')';
+          list.appendChild(li);
+        });
+        btn.disabled = false;
+      }, 400);
+    });
+  })();
+  </script>

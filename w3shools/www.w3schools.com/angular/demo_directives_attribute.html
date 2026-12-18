@@ -1,0 +1,15 @@
+<h3>Attribute Directive (highlight)</h3>
+<p>Hover the first box to see the highlight effect:</p>
+<div id="box1" class="box" style="padding:10px;border:1px dashed #bbb;border-radius:6px;">I get highlighted on hover</div>
+<div class="box" style="padding:10px;border:1px dashed #bbb;border-radius:6px;margin-top:8px;">I do not</div>
+<style>
+  .highlight { background: #fff9c4; border-color: #f4d03f; transition: background .15s ease-in-out, border-color .15s ease-in-out; }
+  .box { transition: background .15s ease-in-out, border-color .15s ease-in-out; }
+  </style>
+<script>
+  (function(){
+    var el = document.getElementById('box1');
+    el.addEventListener('mouseenter', function(){ el.classList.add('highlight'); });
+    el.addEventListener('mouseleave', function(){ el.classList.remove('highlight'); });
+  })();
+  </script>

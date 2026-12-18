@@ -1,0 +1,1 @@
+.entering{background-color:#90ee90;animation:added 1s}.v-leave-active{background-color:#f08080;animation:added 1s reverse}@keyframes added{0%{opacity:0;translate:-100px 0}to{opacity:1;translate:0 0}}p{display:inline-block;padding:10px;border:dashed black 1px}

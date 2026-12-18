@@ -1,0 +1,19 @@
+<h3>Control Flow</h3>
+<button id="btn">Toggle</button>
+<p id="state">Visible</p>
+<ul>
+  <li>One</li>
+  <li>Two</li>
+  <li>Three</li>
+</ul>
+<script>
+  (function(){
+    var btn = document.getElementById('btn');
+    var state = document.getElementById('state');
+    var show = true;
+    btn.addEventListener('click', function(){
+      show = !show;
+      state.textContent = show ? 'Visible' : 'Hidden';
+    });
+  })();
+  </script>

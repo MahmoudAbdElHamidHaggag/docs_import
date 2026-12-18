@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_anim_implicit_basic.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+<head>
+<meta charset="utf-8" />
+<title>Implicit Animation (Result)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+  :root { --system-green:#34c759; --system-gray:#8e8e93; --system-blue:#0a84ff; }
+  body { font-family: -apple-system, system-ui, Segoe UI, Roboto, Arial, sans-serif; margin:0; min-height:100vh; background:#fff; color:#000; display:flex; align-items:center; justify-content:center; }
+  .stack { display:flex; flex-direction:column; align-items:center; gap:12px; }
+  .dot { width:60px; height:60px; border-radius:50%; background:var(--system-gray); transition: all .5s ease; }
+  .dot.on { width:120px; height:120px; background:var(--system-green); }
+  .btn { appearance:none; background:transparent; border:none; color:var(--system-blue); font-size:17px; padding:8px 12px; border-radius:8px; cursor:pointer; }
+  .btn:active { opacity:.6; }
+</style>
+</head>
+<body>
+  <div class="stack">
+    <div id="dot" class="dot"></div>
+    <button id="toggle" class="btn">Grow</button>
+  </div>
+<script>
+(function(){
+  const dot = document.getElementById('dot');
+  const btn = document.getElementById('toggle');
+  let on = false;
+  btn.addEventListener('click', ()=>{
+    on = !on;
+    dot.classList.toggle('on', on);
+    btn.textContent = on ? 'Reset' : 'Grow';
+  });
+})();
+</script>
+</body>
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_anim_implicit_basic.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+</html>

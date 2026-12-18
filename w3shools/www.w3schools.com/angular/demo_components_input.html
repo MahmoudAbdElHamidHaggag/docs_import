@@ -1,0 +1,24 @@
+<h3>Parent Component</h3>
+<div class="controls" style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+  <label>Child name: <input id="name" type="text" value="Angular" placeholder="Enter name"></label>
+  <button id="reset">Reset</button>
+  <span style="color:#666">(Typing simulates @Input changes)</span>
+</div>
+<div class="child" style="margin-top:10px;padding:12px;border:1px solid #ccc;border-radius:6px;">
+  <strong>Child component:</strong>
+  <p id="msg" style="margin:6px 0 0">Hello Angular from child!</p>
+</div>
+<script>
+  (function(){
+    var input = document.getElementById('name');
+    var msg = document.getElementById('msg');
+    var reset = document.getElementById('reset');
+    function render(){
+      var v = (input.value || '').trim();
+      msg.textContent = 'Hello ' + (v || 'friend') + ' from child!';
+    }
+    input.addEventListener('input', render);
+    reset.addEventListener('click', function(){ input.value = 'Angular'; render(); });
+    render();
+  })();
+  </script>

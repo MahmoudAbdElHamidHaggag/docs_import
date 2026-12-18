@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_gesture_rotation_basic.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+<head>
+<meta charset="utf-8" />
+<title>Rotate and Reset (Result)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+  body{font-family:-apple-system,system-ui,Segoe UI,Roboto,Arial,sans-serif;margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center}
+  .icon{font-size:48px;display:inline-block;transition:transform .35s ease-in-out;user-select:none;cursor:grab}
+</style>
+</head>
+<body>
+  <div id="icon" class="icon">🔄</div>
+<script>
+(function(){
+  const icon=document.getElementById('icon');
+  let angle=0, dragging=false, startAngle=0, base=0;
+  function getAngle(e){
+    const rect=icon.getBoundingClientRect();
+    const cx=rect.left+rect.width/2, cy=rect.top+rect.height/2;
+    const p=e.touches?e.touches[0]:e;
+    return Math.atan2(p.clientY-cy, p.clientX-cx)*180/Math.PI;
+  }
+  function down(e){ dragging=true; icon.style.cursor='grabbing'; icon.style.transition='none'; startAngle=getAngle(e); base=angle; e.preventDefault(); }
+  function move(e){ if(!dragging) return; const a=getAngle(e); angle=base+(a-startAngle); icon.style.transform=`rotate(${angle}deg)`; }
+  function up(){ if(!dragging) return; dragging=false; icon.style.cursor='grab'; icon.style.transition='transform .35s ease-in-out'; angle=0; icon.style.transform='rotate(0deg)'; }
+  icon.addEventListener('mousedown',down); window.addEventListener('mousemove',move); window.addEventListener('mouseup',up);
+  icon.addEventListener('touchstart',down,{passive:false}); window.addEventListener('touchmove',move,{passive:false}); window.addEventListener('touchend',up);
+})();
+</script>
+</body>
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_gesture_rotation_basic.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+</html>

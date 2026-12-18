@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<title>W3.CSS</title>
+
+<!-- Mirrored from www.w3schools.com/w3css/tryw3css_tabulators_row_ifr.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 11:25:23 GMT -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="6/w3.css">
+<style>
+.city {display:none;}
+</style>
+<body>
+
+<div class="w3-row">
+<a href="javascript:void(0)" onclick="openCity('London');"
+class="w3-third tablink w3-button w3-hover-green w3-padding w3-black">London</a>
+<a href="javascript:void(0)" onclick="openCity('Paris');"
+class="w3-third tablink w3-button w3-hover-green w3-padding w3-black">Paris</a>
+<a href="javascript:void(0)" onclick="openCity('Tokyo');"
+class="w3-third tablink w3-button w3-hover-green w3-padding w3-black">Tokyo</a>
+</div>
+
+<div id="London" class="w3-container city">
+  <h2>London</h2>
+  <p>London is the capital city of England.</p>
+</div>
+
+<div id="Paris" class="w3-container city">
+  <h2>Paris</h2>
+  <p>Paris is the capital of France.</p> 
+</div>
+
+<div id="Tokyo" class="w3-container city">
+  <h2>Tokyo</h2>
+  <p>Tokyo is the capital of Japan.</p>
+</div>
+
+<script>
+function openCity(cityName) {
+  const cities = document.querySelectorAll(".city");
+
+  cities.forEach(city => {
+    city.style.display = "none";
+  });
+
+  document.getElementById(cityName).style.display = "block";
+}
+</script>
+
+</body>
+
+<!-- Mirrored from www.w3schools.com/w3css/tryw3css_tabulators_row_ifr.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 11:25:23 GMT -->
+</html> 

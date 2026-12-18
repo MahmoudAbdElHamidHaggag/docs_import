@@ -1,0 +1,27 @@
+<h3>Custom Pipe</h3>
+<label>
+  Text: <input id="txt" value="hello angular pipes" />
+  </label>
+<p id="orig">Original: hello angular pipes</p>
+<p id="tc">TitleCase2: Hello Angular Pipes</p>
+<script>
+  (function(){
+    var inp = document.getElementById('txt');
+    var orig = document.getElementById('orig');
+    var tc = document.getElementById('tc');
+    function titleCase2(str){
+      return String(str||'')
+        .toLowerCase()
+        .trim()
+        .replace(/\s+/g,' ')
+        .replace(/(?:^|\s)([a-z])/g, function(m, g1){ return m.replace(g1, g1.toUpperCase()); });
+    }
+    function render(){
+      var v = inp.value || '';
+      orig.textContent = 'Original: ' + v;
+      tc.textContent = 'TitleCase2: ' + titleCase2(v);
+    }
+    inp.addEventListener('input', render);
+    render();
+  })();
+  </script>

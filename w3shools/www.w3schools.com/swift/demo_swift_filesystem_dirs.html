@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_filesystem_dirs.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+<head>
+<meta charset="utf-8" />
+<title>File System: Locate Directories (Result)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; margin: 0; padding: 16px; }
+  button { padding:8px 12px; border:1px solid #ccc; background:#fff; cursor:pointer; border-radius:6px; }
+  .out { margin-top:12px; padding:12px; background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; white-space: pre-wrap; }
+</style>
+</head>
+<body>
+<h2>Locate Directories (simulated)</h2>
+<button id="show">Show Paths</button>
+<div id="out" class="out"></div>
+<script>
+(function(){
+  const out = document.getElementById('out');
+  document.getElementById('show').addEventListener('click', ()=>{
+    const docs = 'file:///AppSandbox/Documents/';
+    const caches = 'file:///AppSandbox/Library/Caches/';
+    out.textContent = 'Docs:  ' + docs + '\n' + 'Caches: ' + caches;
+  });
+})();
+</script>
+</body>
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_filesystem_dirs.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+</html>

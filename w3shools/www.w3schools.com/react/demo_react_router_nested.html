@@ -1,0 +1,29 @@
+<div id="root">
+  <nav>
+    <a href="#" onclick="navigate('home')" data-discover="true">Home</a> |
+    <a href="#" onclick="navigate('products')" data-discover="true">Products</a> |
+    <a href="#" onclick="navigate('contact')" data-discover="true">Contact</a>
+  </nav>
+  <div id="content">
+    <h1>Home Page</h1>
+  </div>
+</div>  
+
+<script>
+function navigate(page) {
+  const content = document.getElementById('content');
+  if (page === 'home') {
+    content.innerHTML = '<h1>Home Page</h1>';
+  } else if (page === 'products') {
+    content.innerHTML = '<h1>Products Page</h1><nav style="margin-bottom: 20px;"><a href="#" onclick="navigate(`products/car`)" data-discover="true">Cars</a> | <a href="#" onclick="navigate(`products/bike`)" data-discover="true">Bikes</a></nav><div id="outlet"></div>'; 
+  } else if (page === 'contact') {
+    content.innerHTML = '<h1>Contact Page</h1>';
+  } else if (page === 'products/car') {
+    const outlet = document.getElementById('outlet');
+    outlet.innerHTML = '<h2>Cars</h2><ul><li>Audi</li><li>BMW</li><li>Volvo</li></ul>';
+  } else if (page === 'products/bike') {
+    const outlet = document.getElementById('outlet');
+    outlet.innerHTML = '<h2>Bikes</h2><ul><li>Yamaha</li><li>Suzuki</li><li>Honda</li></ul>';
+  }
+}
+</script>

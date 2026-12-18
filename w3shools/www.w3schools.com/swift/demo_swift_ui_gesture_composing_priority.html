@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_gesture_composing_priority.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+<head>
+<meta charset="utf-8" />
+<title>High Priority Drag Over Tap (Result)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+  body{font-family:-apple-system,system-ui,Segoe UI,Roboto,Arial,sans-serif;margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center}
+  .card{width:260px;height:120px;border-radius:12px;background:#8e44ad22;display:flex;align-items:center;justify-content:center;user-select:none;cursor:grab;transition:background .2s ease}
+  .drag{background:#f39c1222}
+</style>
+</head>
+<body>
+  <div id="card" class="card">taps: <span id="count">0</span></div>
+<script>
+(function(){
+  const card=document.getElementById('card');
+  const label=document.getElementById('count');
+  let taps=0, dragging=false, sx=0, sy=0;
+  function inc(){ if(!dragging){ taps+=1; label.textContent=String(taps); } }
+  function down(e){ dragging=true; card.classList.add('drag'); card.style.cursor='grabbing'; const p=e.touches?e.touches[0]:e; sx=p.clientX; sy=p.clientY; }
+  function move(e){ if(!dragging) return; const p=e.touches?e.touches[0]:e; const dx=p.clientX-sx, dy=p.clientY-sy; card.style.transform=`translate(${dx}px, ${dy}px)`; }
+  function up(){ if(!dragging) return; dragging=false; card.classList.remove('drag'); card.style.cursor='grab'; card.style.transition='transform .25s ease, background .2s ease'; card.style.transform='translate(0,0)'; setTimeout(()=>{ card.style.transition='background .2s ease'; }, 260); }
+  // High priority drag: while dragging, clicks do not increment
+  card.addEventListener('click', (e)=>{ inc(); });
+  card.addEventListener('mousedown', down); window.addEventListener('mousemove', move); window.addEventListener('mouseup', up);
+  card.addEventListener('touchstart', (e)=>{ down(e); }, {passive:false}); window.addEventListener('touchmove', move, {passive:false}); window.addEventListener('touchend', up);
+})();
+</script>
+</body>
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_gesture_composing_priority.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+</html>

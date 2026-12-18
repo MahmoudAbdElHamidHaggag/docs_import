@@ -1,0 +1,39 @@
+<style>
+.activeclass {
+color: rgb(0, 123, 255); text-decoration: none; font-weight: bold; padding: 5px 10px;
+}
+</style>
+
+
+<div id="root">
+  <nav>
+    <a id="home" href="#" onclick="navigate('home')" class="activeclass" data-discover="true">Home</a> |
+    <a id="about" href="#" onclick="navigate('about')" data-discover="true">About</a> |
+    <a id="contact" href="#" onclick="navigate('contact')" data-discover="true">Contact</a>
+  </nav>
+  <div id="content">
+    <h1>Home Page</h1>
+  </div>
+</div>  
+
+<script>
+function navigate(page) {
+  const content = document.getElementById('content');
+  if (page === 'home') {
+    content.innerHTML = '<h1>Home Page</h1>';
+    document.getElementById('home').classList.add('activeclass');
+    document.getElementById('about').classList.remove('activeclass');
+    document.getElementById('contact').classList.remove('activeclass');
+  } else if (page === 'about') {
+    content.innerHTML = '<h1>About Page</h1>'; 
+    document.getElementById('home').classList.remove('activeclass');
+    document.getElementById('about').classList.add('activeclass');
+    document.getElementById('contact').classList.remove('activeclass');
+  } else if (page === 'contact') {
+    content.innerHTML = '<h1>Contact Page</h1>';
+    document.getElementById('home').classList.remove('activeclass');
+    document.getElementById('about').classList.remove('activeclass');
+    document.getElementById('contact').classList.add('activeclass');
+  }
+}
+</script>

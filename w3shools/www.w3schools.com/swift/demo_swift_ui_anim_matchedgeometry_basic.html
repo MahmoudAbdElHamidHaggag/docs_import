@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_anim_matchedgeometry_basic.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+<head>
+<meta charset="utf-8" />
+<title>Matched Geometry: Dot (Result)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+  body{font-family:-apple-system,system-ui,Segoe UI,Roboto,Arial,sans-serif;margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center}
+  .wrap{display:flex;flex-direction:column;gap:12px;align-items:center}
+  .dot{border-radius:50%; background:#0a84ff; transition: all .4s cubic-bezier(.2,.8,.2,1)}
+  .dot.small{width:40px;height:40px}
+  .dot.large{width:120px;height:120px}
+  button{appearance:none;border:none;background:#0a84ff;color:#fff;border-radius:8px;padding:8px 12px;cursor:pointer}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div id="dot" class="dot small"></div>
+    <button id="btn">Toggle</button>
+  </div>
+<script>
+(function(){
+  const dot=document.getElementById('dot');
+  const btn=document.getElementById('btn');
+  let big=false; function render(){ dot.className='dot ' + (big?'large':'small'); }
+  btn.onclick=()=>{ big=!big; render(); };
+  render();
+})();
+</script>
+</body>
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_anim_matchedgeometry_basic.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+</html>

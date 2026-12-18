@@ -1,0 +1,24 @@
+<h3>Active Links (routerLinkActive)</h3>
+<nav>
+  <a href="#" id="home" class="active">Home</a>
+  <a href="#" id="about">About</a>
+</nav>
+<hr>
+<p>This snippet shows how active links can be styled. Click the links to toggle the active class.</p>
+<style>
+  nav a { text-decoration:none; padding:2px 6px; border-radius:4px; }
+  nav a.active { color:#fff; background:#10b981; }
+  </style>
+<script>
+  (function(){
+    var home = document.getElementById('home');
+    var about = document.getElementById('about');
+    function set(route){
+      home.classList.toggle('active', route==='home');
+      about.classList.toggle('active', route==='about');
+    }
+    home.addEventListener('click', function(e){ e.preventDefault(); set('home'); });
+    about.addEventListener('click', function(e){ e.preventDefault(); set('about'); });
+    set('home');
+  })();
+  </script>

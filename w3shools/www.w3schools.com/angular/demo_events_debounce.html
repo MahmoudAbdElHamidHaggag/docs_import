@@ -1,0 +1,19 @@
+<h3>Debounced Input</h3>
+<p>Shows the difference between immediate value and a debounced value updated after 400ms.</p>
+<input id="inp" type="text" placeholder="Type here">
+<p>Immediate: <span id="immediate"></span></p>
+<p>Debounced (400ms): <span id="debounced"></span></p>
+<script>
+  (function(){
+    var inp = document.getElementById('inp');
+    var immediate = document.getElementById('immediate');
+    var debounced = document.getElementById('debounced');
+    var handle = 0;
+    inp.addEventListener('input', function(e){
+      var v = (e && e.target) ? e.target.value : '';
+      immediate.textContent = v;
+      clearTimeout(handle);
+      handle = setTimeout(function(){ debounced.textContent = v; }, 400);
+    });
+  })();
+  </script>

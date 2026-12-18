@@ -1,0 +1,21 @@
+<h3>Services</h3>
+<p id="svcCounter">Counter: 0</p>
+<button id="btnPlus">+</button>
+<button id="btnMinus">-</button>
+<button id="btnReset">Reset</button>
+<script>
+  (function(){
+    // Simulate a simple counter service
+    let value = 0;
+    const out = document.getElementById('svcCounter');
+    const plus = document.getElementById('btnPlus');
+    const minus = document.getElementById('btnMinus');
+    const reset = document.getElementById('btnReset');
+
+    function render(){ out.textContent = `Counter: ${value}`; }
+    plus.addEventListener('click', ()=>{ value++; render(); });
+    minus.addEventListener('click', ()=>{ value--; render(); });
+    reset.addEventListener('click', ()=>{ value = 0; render(); });
+    render();
+  })();
+</script>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_persistence_userdefaults_appgroup.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+<head>
+<meta charset="utf-8" />
+<title>App Group UserDefaults (Result)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+  body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;margin:0;padding:16px}
+  button{appearance:none;background:transparent;border:1px solid #d1d5db;padding:8px 12px;border-radius:8px;cursor:pointer}
+  .row{display:flex;gap:8px;margin-top:8px}
+</style>
+</head>
+<body>
+<div id="label">Notes count: 0</div>
+<div class="row">
+  <button id="inc">Increment</button>
+  <button id="load">Load</button>
+  <button id="clear">Clear</button>
+</div>
+<script>
+(function(){
+  const KEY = 'notesCount';
+  const label = document.getElementById('label');
+  function render(n){ label.textContent = 'Notes count: ' + n; }
+  function load(){ return parseInt(localStorage.getItem(KEY) || '0', 10); }
+  function save(n){ localStorage.setItem(KEY, String(n)); }
+  document.getElementById('inc').addEventListener('click', ()=>{ const n = load()+1; save(n); render(n); });
+  document.getElementById('load').addEventListener('click', ()=>{ render(load()); });
+  document.getElementById('clear').addEventListener('click', ()=>{ localStorage.removeItem(KEY); render(0); });
+  render(load());
+})();
+</script>
+</body>
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_persistence_userdefaults_appgroup.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+</html>

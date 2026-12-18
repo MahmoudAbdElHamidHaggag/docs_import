@@ -1,0 +1,1811 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<!-- Mirrored from www.w3schools.com/bash/trybash.php?filename=demo_bash_man_grep by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 12:34:19 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<head>
+<title>W3Schools Tryit Editor</title>
+<meta name="viewport" content="width=device-width">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script data-cfasync=false data-no-optimize=1 data-wpmeteor-nooptimize=true nowprocket>window.FAST_CMP_OPTIONS={domainUid:"849c868d-5fd6-58f9-8963-b1468ae3b279",countryCode:"NO",jurisdiction:"tcfeuv2",customOpener: true,policyUrl:"https://www.w3schools.com/about/about_privacy.asp",displaySynchronous:!1,publisherName:"W3Schools",publisherLogo:function(r){return r.createElement("img",{src:"https://www.w3schools.com/images/w3schools_logo_500_04AA6D.webp",height:"40"})},bootstrap:{excludedIABVendors:[],excludedGoogleVendors:[]},custom:{vendors:[]},},function(){var o={484:function(r){window.FAST_CMP_T0=Date.now(),window.FAST_CMP_QUEUE={},window.FAST_CMP_QUEUE_ID=0,r.exports={name:"light",handler:function(){var r=Array.prototype.slice.call(arguments);if(!r.length)return Object.values(window.FAST_CMP_QUEUE);"ping"===r[0]?"function"==typeof r[2]&&r[2]({cmpLoaded:!1,cmpStatus:"stub",apiVersion:"2.0",cmpId:parseInt("388",10)}):window.FAST_CMP_QUEUE[window.FAST_CMP_QUEUE_ID++]=r}}}},n={};function e(r){return(e="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(r){return typeof r}:function(r){return r&&"function"==typeof Symbol&&r.constructor===Symbol&&r!==Symbol.prototype?"symbol":typeof r})(r)}var r,a=function r(e){var a=n[e];if(void 0!==a)return a.exports;var t=n[e]={exports:{}};return o[e](t,t.exports,r),t.exports}(484),i="__tcfapiLocator",c=window,t=c;for(;t;){try{if(t.frames[i]){r=t;break}}catch(o){}if(t===c.top)break;t=t.parent}if("custom"!==c.FAST_CMP_HANDLER)for(var s in r?(c.__tcfapi=a.handler,c.FAST_CMP_HANDLER=a.name):(function r(){var e=c.document,a=!!c.frames[i];if(!a)if(e.body){var t=e.createElement("iframe");t.style.cssText="display:none",t.name=i,e.body.appendChild(t)}else setTimeout(r,5);return!a}(),c.__tcfapi=a.handler,c.FAST_CMP_HANDLER=a.name,c.addEventListener("message",function(t){var o="string"==typeof t.data,r={};if(o)try{r=JSON.parse(t.data)}catch(t){}else r=t.data;var n="object"===e(r)?r.__tcfapiCall:null;n&&window.__tcfapi(n.command,n.version,function(r,e){var a={__tcfapiReturn:{returnValue:r,success:e,callId:n.callId}};t&&t.source&&t.source.postMessage&&t.source.postMessage(o?JSON.stringify(a):a,"*")},n.parameter)},!1)),window.FAST_CMP_QUEUE||{})c.__tcfapi.apply(null,window.FAST_CMP_QUEUE[s])}()</script>
+<script data-cfasync=false data-no-optimize=1 data-wpmeteor-nooptimize=true nowprocket async charset=UTF-8 src=https://static.fastcmp.com/fast-cmp-stub.js></script><script src="../lib/uic6421.js?v=1.0.12"></script>
+<script data-cfasync="false" type="text/javascript">
+var subjectFolder = location.pathname;
+subjectFolder = subjectFolder.replace("../index.html", "");
+if (subjectFolder.startsWith("python/index.html") == true ) {
+  if (subjectFolder.includes("../numpy/index.html") == true ) {
+    subjectFolder = "numpy/index.html"
+  } else if (subjectFolder.includes("../pandas/index.html") == true ) {
+      subjectFolder = "pandas/index.html"
+  } else if (subjectFolder.includes("../scipy/index.html") == true ) {
+      subjectFolder = "scipy/index.html"
+  }
+}
+subjectFolder = subjectFolder.substr(0, subjectFolder.indexOf("../index.html"));
+</script>
+<script src="../lib/uic_prov.v1.5.6.js"></script>
+<script data-cfasync="false" type="text/javascript">
+uic_prov_pre("tryit","",subjectFolder);
+</script>
+<meta property="og:image" content="https://www.w3schools.com/images/w3schools_logo_436_2.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="436">
+<meta property="og:image:height" content="228">
+<meta property="og:title" content="W3Schools online Bash editor">
+<meta property="og:description" content="The W3Schools online code editor allows you to edit code and view the result in your browser">
+<link rel="icon" href="../favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
+<link rel="manifest" href="../site.webmanifest" crossorigin="use-credentials">
+<link rel="mask-icon" href="../safari-pinned-tab.svg" color="#04aa6d">
+<meta name="msapplication-TileColor" content="#00a300">
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="../lib/w3css/w3css.v6.0.5.css">
+<link rel="stylesheet" href="../lib/w3schools/main.v1.0.8.css">
+<link rel="stylesheet" href="../lib/tryit_langs4358.css?v=1.4.2">
+<script src="../lib/tryit_langs62b4.js?v=1.4.3"></script>
+<link rel='stylesheet' href='../lib/codemirror_multi.css'><script src='../lib/codemirror_multi.js'></script><script src='../lib/codemirror_shell.js'></script><link rel="stylesheet" href="../lib/sparteoc924.css?v=1.0.6">
+<!-- Google Tag Manager -->
+<script>
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KTCFC3S');
+</script>
+<!-- End Google Tag Manager -->
+<script data-cfasync="false" type="text/javascript">
+if (window.addEventListener) {              
+    window.addEventListener("resize", browserResize);
+} else if (window.attachEvent) {                 
+    window.attachEvent("onresize", browserResize);
+}
+var xbeforeResize = window.innerWidth;
+
+function browserResize() {
+    var afterResize = window.innerWidth;
+    if ((xbeforeResize < (970) && afterResize >= (970)) || (xbeforeResize >= (970) && afterResize < (970)) ||
+        (xbeforeResize < (728) && afterResize >= (728)) || (xbeforeResize >= (728) && afterResize < (728)) ||
+        (xbeforeResize < (468) && afterResize >= (468)) ||(xbeforeResize >= (468) && afterResize < (468))) {
+        xbeforeResize = afterResize;
+        uic_prov_run();
+    }
+    if (window.screen.availWidth <= 768) {
+      restack(window.innerHeight > window.innerWidth);
+    }
+    fixDragBtn();
+    showFrameSize();    
+    
+}
+var fileID = "";
+</script>
+<style>
+* {
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+}
+body {
+  color:#000000;
+  margin:0px;
+  font-size:100%;
+}
+.trytopnav {
+  height:48px;
+  overflow:hidden;
+  min-width:380px;
+  position:absolute;
+  width:100%;
+  top:99px;
+  background-color:#E7E9EB;
+}
+.topnav-icons {
+  margin-right:8px;
+}
+.trytopnav a,.trytopnav button {
+  color:#999999;
+}
+.w3-bar .w3-bar-item:hover {
+  color:#757575 !important;
+}
+a.w3schoolslink {
+  padding:0 !important;
+  display:inline !important;
+}
+a.w3schoolslink:hover,a.w3schoolslink:active {
+  text-decoration:underline !important;
+  background-color:transparent !important;
+}
+#dragbar{
+  position:absolute;
+  cursor: col-resize;
+  z-index:3;
+  padding:5px;
+}
+#shield {
+  display:none;
+  top:0;
+  left:0;
+  width:100%;
+  position:absolute;
+  height:100%;
+  z-index:4;
+}
+#framesize {
+  font-family: 'Montserrat', 'Source Sans Pro', sans-serif;
+  font-size: 14px;
+}
+#container {
+  background-color:#E7E9EB;
+  width:100%;
+  overflow:auto;
+  position:absolute;
+  top:144px;
+  bottom:0;
+  height:auto;
+}
+#textareacontainer, #iframecontainer {
+  float:left;
+  height:100%;
+  width:50%;
+}
+#textarea, #textarea2, #iframe {
+  height:100%;
+  width:100%;
+  padding-bottom:10px;
+  padding-top:1px;
+}
+#textarea {
+  padding-left:10px;
+  padding-right:5px;  
+}
+#iframe {
+  padding-left:5px;
+  padding-right:10px;  
+  position:relative;
+    
+    color:#ffffff;
+    font-family: consolas,"courier new",monospace;    
+  }
+#textareawrapper {
+  width:100%;
+  height:100%;
+  overflow:auto;
+    background-color: #ffffff;
+  position:relative;
+        box-shadow:0 1px 3px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.24);
+      
+}
+#iframewrapper {
+  width:100%;
+  height:100%;
+  -webkit-overflow-scrolling: touch;
+  background-color: #ffffff;
+      box-shadow:0 1px 3px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.24);
+        color:#ffffff;
+    font-family: consolas,"courier new",monospace;  
+  <? }
+  if ($tryit_type == "PHP") {?>
+    color:#ffffff;
+    font-family: "Times New Roman";
+    font-size: 16px;
+  }
+#textareaCode, #textareaCode2 {
+  background-color: #ffffff;
+  font-family: consolas,Menlo,"courier new",monospace;
+  font-size:15px;
+  height:100%;
+  width:100%;
+  padding:8px;
+  resize: none;
+  border:none;
+  line-height:normal;    
+}
+/*
+  .localhostcontainer {
+    position:absolute;
+    width:auto;
+    right:0;
+    left:0;
+    z-index:2;
+    padding:4px 12px;
+    border-bottom:1px solid #d9d9d9;
+    background-color:#E7E9EB;
+  }
+  .localhostdiv {
+    overflow:hidden;
+    font-family:arial;
+    border:1px solid #d9d9d9;
+    background-color:#fff;
+    font-size:14px;
+    padding-left:10px;
+  }
+*/
+.localhostoutercontainer {
+  position: absolute;
+  width: auto;
+  left:5px;
+  right:10px;
+  background-color: #E7E9EB;
+  height: 30px;
+  z-index: 9;
+}
+.localhostoutercontainer.horizontal {
+  left:10px;
+}
+.localhostcontainer {
+  position:relative;
+  width:auto;
+  right:0;
+  left:0;
+  z-index:2;
+  xpadding:6px 12px;
+  xxborder-bottom:1px solid #d9d9d9;
+  background-color:#F1F1F1;
+  background-color:#38444d;
+  border-top-right-radius:10px;
+  border-top-left-radius:10px;
+  overflow:hidden;
+  padding-top:4px;
+}
+.localhostdiv {
+  overflow:hidden;
+  font-family:arial;
+  color:#000;
+  background-color:#fff;
+  font-size:15px;
+  padding-left:10px;
+  border-radius:20px;
+  width:60%;
+  float:left;
+  font-family: consolas,Menlo,"courier new",monospace;  
+}
+.localhostbuttoncontainer {
+  width:20%;
+  min-width:100px;
+  color:#ffc107;
+  float:left;  
+  font-size:16px;
+  overflow:auto;
+}
+div.localhostbuttoncontainer span{
+  display:inline-block;
+  color:#ffc107;
+  position:relative;
+  padding-bottom:4px;
+  padding-left:2px;  
+}
+
+div.localhostbuttoncontainer span:first-child{
+  color:#dc3545;
+  padding-left:12px;
+
+}
+div.localhostbuttoncontainer span:last-child{
+  color:#04AA6D;
+  padding-left:2px;    
+}
+
+body.darktheme .localhostoutercontainer {
+  background-color: #38444d;
+}
+body.darktheme .localhostcontainer {
+  background-color:rgb(21,32,43)
+}
+
+body.darktheme .localhostdiv {
+  border:1px solid #595959;
+  background-color:#ffffff;
+}
+
+/**/
+
+
+
+
+
+  #filenamecontainer {
+    position:absolute;
+    text-align:center;
+    z-index:4;
+    width:100%;
+  }
+  #filenamecontainer span {
+    opacity:0.9;
+    padding:1px 6px;
+    font-family:Consolas;
+    background-color:#E7E9EB;
+    font-size:16px;
+  }
+  body.darktheme #filenamecontainer span {
+    background-color:#555555;
+    color:#E7E9EB;
+  }
+.CodeMirror.cm-s-default {
+  line-height:normal;
+  padding: 4px;
+    height:100%;
+  width:100%;
+}
+.iframeResult, #iframeSource {
+  background-color: #ffffff;
+      background-color: #000000;
+    color:#ffffff;
+    font-family: consolas,"courier new",monospace!important;      
+        height:100%;
+  width:100%;  
+}
+  iframe.iframeResult {
+    padding:0!important;
+  }
+  div.iframeResult {
+    padding:8px;
+  }
+  .iframeResult * {
+    font-family: consolas,"courier new",monospace!important;  
+  }
+#stackV {background-color:#999999;}
+#stackV:hover {background-color:#BBBBBB !important;}
+#stackV.horizontal {background-color:transparent;}
+#stackV.horizontal:hover {background-color:#BBBBBB !important;}
+#stackH.horizontal {background-color:#999999;}
+#stackH.horizontal:hover {background-color:#999999 !important;}
+#textareacontainer.horizontal,#iframecontainer.horizontal{
+  height:50%;
+  float:none;
+  width:100%;
+}
+
+#textarea.horizontal{
+  height:100%;
+  padding-left:10px;
+  padding-right:10px;
+}
+#iframe.horizontal{
+  height:100%;
+  padding-right:10px;
+  padding-bottom:10px;
+  padding-left:10px;  
+}
+#container.horizontal{
+  min-height:200px;
+  margin-left:0;
+}
+#tryitLeaderboard {
+  overflow:hidden;
+  text-align:center;
+  margin-top:5px;
+  height:90px;
+}
+.w3-dropdown-content {width:350px}
+
+#breadcrumb ul {
+  font-family:'Montserrat', 'Source Sans Pro', sans-serif;
+  list-style: none;
+  display: inline-table;
+  padding-inline-start: 1px;
+  font-size: 12px;
+  margin-block-start: 6px;
+  margin-block-end: 6px;	
+}
+#breadcrumb li {
+  display: inline;
+}
+#breadcrumb a {
+  float: left;
+  background: #E7E9EB;
+  padding: 3px 10px 3px 20px;
+  position: relative;
+  margin: 0 5px 0 0; 
+  text-decoration: none;
+  color: #555;
+}
+#breadcrumb a:after {
+  content: "";  
+  border-top: 12px solid transparent;
+  border-bottom: 12px solid transparent;
+  border-left: 12px solid #E7E9EB;
+  position: absolute; 
+  right: -12px;
+  top: 0;
+  z-index: 1;
+}
+#breadcrumb a:before {
+  content: "";  
+  border-top: 12px solid transparent;
+  border-bottom: 12px solid transparent;
+  border-left: 12px solid #fff;
+  position: absolute; 
+  left: 0; 
+  top: 0;
+}
+#breadcrumb ul li:first-child a:before {
+  display: none; 
+}
+#breadcrumb ul:last-child li{
+  padding-right: 5px;
+}
+#breadcrumb ul li a:hover {
+  background: #04AA6D;
+  color:#fff;
+}
+#breadcrumb ul li a:hover:after {
+  border-left-color: #04AA6D;
+  color:#fff;
+}
+#breadcrumb li:last-child {
+  display: inline-block!important;
+  margin-top: 3px!important;
+}
+#runbtn {
+  background-color:#04AA6D;
+  color:white;
+  font-family: 'Source Sans Pro', sans-serif;
+  font-size:18px;
+  padding:6px 25px;
+  margin-top:3px;
+  border-radius:5px;
+  word-spacing:10px;
+}
+#runbtn:hover {
+  background-color: #059862 !important;
+  color:white!important;
+}
+#getwebsitebtn {
+  background-color:#04AA6D;
+  font-family: 'Source Sans Pro', sans-serif;  
+  color: white;
+  font-size: 18px;
+  padding:6px 15px;
+  margin-top:3px;
+  margin-right: 10px;
+  display: block;
+  float: right;
+  border-radius: 5px;
+}
+#getwebsitebtn:hover {
+  background-color: #059862 !important;
+  color:white!important;
+}
+@media screen and (max-width: 727px) {
+  .trytopnav {top:70px;}
+  #container {top:116px;}
+  #breadcrumb {display:none;}
+  #tryhome  {display:block;}
+}
+@media screen and (max-width: 467px) {
+  .trytopnav {top:60px;}
+  #container {top:106px;}
+  .w3-dropdown-content {width:100%}
+}
+@media only screen and (max-device-width: 768px) {
+  #iframewrapper {overflow: auto;}
+  #container     {min-width:310px;}
+  .stack         {display:none;}
+  #tryhome       {display:block;}
+  .trytopnav     {min-width:310px;}  
+}
+  #runloadercontainer{
+    display:none;
+    position:absolute;
+    background-color:#000;
+    z-index:9;
+  }
+  #runloader{
+    margin:auto;
+    border: 10px solid #333;
+    border-top: 10px solid #04AA6D;
+    border-radius: 50%;
+    max-width: 150px;
+    max-height: 150px;
+    animation: spin 2s linear infinite;
+    position:relative;
+  }
+  @keyframes spin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+  }
+#iframewrapper {
+}
+
+/*
+  .tabs-container {
+  height:100%;
+  overflow:auto;
+  }
+  .tabs {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    background-color:#E7E9EB;
+    
+  }
+  .tab {
+    padding: 5px 10px;
+    background: #ddd;
+    width: fit-content;
+    display: inline-block;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;            
+  
+    }
+  .tab.active {
+    background: #fff;
+  }
+  
+  .tab-pane {
+    display: none;
+  }
+  .tab-pane.active { 
+    display: block;
+  }
+*/
+
+.tabitem, #resttab {
+  position:absolute;
+  z-index:2;
+  font-family: Consolas, 'Source Code Pro', Menlo, Monaco, 'Andale Mono', 'Ubuntu Mono', monospace;
+  padding:4px 15px;  
+  width:70px;
+  cursor:pointer;
+}
+/*  
+#progqcstab {
+  width:120px;
+  left:0;
+}
+#prog2qcstab {
+  width:100px;
+  left:120px;
+}
+#childtemplatetab {
+  width:150px;
+  left:220px;
+}
+*/
+.tabitem {
+  background-color:lightgray;  
+  color:#000;
+  border-top-left-radius:5px;
+  border-top-right-radius:5px;
+  border: 1px solid #E7E9EB;
+  border-bottom:none;
+}
+#resttab {
+  cursor:default;
+  z-index:1;
+  background-color:#E7E9EB;
+  border-bottom: 1px solid #E7E9EB;
+  width:100%;
+  left:0px;
+}
+.tabitem.tabselected{
+  background-color:#ffffff;  
+  border: 1px solid #ffffff;
+}
+.tabitem:hover {
+  background-color:#bfbfbf;;
+}
+.tabitem.tabselected:hover {
+  background-color:#ffffff;;
+}
+
+.darktheme .tabitem {
+  background-color: #4b5b68;
+  color: #ffffff !important;
+  border: 1px solid #444;
+  border-bottom-color:rgb(21,32,43);
+}
+.darktheme .tabitem.tabselected{
+  background-color:rgb(21,32,43);  
+  border: 1px solid rgb(21,32,43);
+}
+.darktheme .tabitem:hover {
+  background-color: #404e59;
+}
+.darktheme .tabitem.tabselected:hover{
+  background-color:rgb(21,32,43);  
+}
+.darktheme #resttab {
+  background-color:#38444d;
+  border-bottom: 1px solid #38444d;  
+}
+
+
+/**/
+
+
+.fa {
+  padding: 10px 10px!important;
+}
+a.topnav-icons, a.topnav-icons.fa-home, a.topnav-icons.fa-menu, button.topnav-icons.fa-adjust {
+    font-size: 28px!important;
+}
+.darktheme #breadcrumb li {
+  color:#fff;
+}
+.darktheme #breadcrumb a {
+  background:#616161;
+  background-color:#38444d;  
+  color: #ddd;
+}	
+.darktheme #breadcrumb a:after {
+  border-left: 12px solid #616161;
+  border-left: 12px solid #38444d; 
+}
+.darktheme #breadcrumb a:before {
+  border-left: 12px solid rgb(40, 44, 52);
+  border-left: 12px solid #1d2a35;  
+}
+.darktheme .currentcrumb {
+  color:#ddd;
+}
+
+body.darktheme {
+  background-color:rgb(40, 44, 52);
+  background-color:#1d2a35;
+}
+body.darktheme #tryitLeaderboard{
+  background-color:rgb(40, 44, 52);
+  background-color:#1d2a35;  
+}
+body.darktheme .trytopnav{
+  background-color:#616161;
+  background-color:#38444d;
+  color:#dddddd;
+}
+body.darktheme #container {
+  background-color:#616161;
+  background-color:#38444d;
+}
+body.darktheme .trytopnav a {
+  color:#dddddd;
+}
+body.darktheme #textareaCode {
+  background-color:rgb(40, 44, 52);
+  color:#fff;
+}
+
+body.darktheme #textareawrapper {
+  background-color:rgb(21,32,43);
+}
+body.darktheme .tabs {
+    background-color:#38444d;
+  }
+body.darktheme .tab {
+    background: rgb(21,32,43);
+    color:#fff;
+    opacity:0.5;
+    }
+body.darktheme .tab.active {
+    background: rgb(21,32,43);
+    color:#fff;    
+    opacity:1;
+  }
+
+body.darktheme ::-webkit-scrollbar {width:12px;height:3px;}
+body.darktheme ::-webkit-scrollbar-track-piece {background-color:#000;}
+body.darktheme ::-webkit-scrollbar-thumb {height:50px;background-color: #616161; background-color:#38444d;}
+body.darktheme ::-webkit-scrollbar-thumb:hover {background-color: #aaaaaa;background-color: #4b5b68}
+
+/*
+#file1filetab, #resttab {
+  position:absolute;
+  z-index:2;
+  font-family:arial;
+  padding:4px 12px;
+}
+#file1filetab {
+  width:auto;
+  left:0;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;            
+}
+#resttab {
+  z-index:1;
+  background-color:#E7E9EB;
+  width:100%;
+  left:0px;
+}
+*/
+/*
+.tabitem {
+  background-color:#eaeaea;
+}
+
+.tabitem.tabselected{ 
+  background-color:#fff;
+.darktheme .tabitem {
+  background-color:#444;
+}
+.darktheme .tabitem.tabselected{
+  background-color:rgb(21,32,43);
+}
+.darktheme #resttab {
+  background-color:#38444d;
+}
+}*/
+.darktheme #file1filetab {
+  border-right:1px solid rgb(21,32,43);
+}
+.resultdiv {
+  display:none;
+}
+.resultheader {
+  display:none;
+  position:absolute;
+  top:-30px;
+  background:#000;
+  color:#ddd;
+  padding:5px 10px;
+  border-top-left-radius:10px;
+  border-top-right-radius:10px; 
+  font-family: Verdana, sans serif;
+}
+</style>
+<!--[if lt IE 8]>
+<style>
+#textareacontainer, #iframecontainer {width:48%;}
+#container {height:500px;}
+#textarea, #iframe {width:90%;height:450px;}
+#textareaCode, #textareaCode2, .iframeResult, .codewindow {height:450px;}
+.stack {display:none;}
+</style>
+<![endif]-->
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KTCFC3S"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div id='tryitLeaderboard'>
+<!-- TryitLeaderboard -->
+</div>
+<div class="trytopnav">
+<div class="w3-bar" style="overflow:auto">
+  <a id="tryhome" href="../index.html" target="_blank" title="w3schools.com Home" class="w3-button w3-bar-item topnav-icons fa fa-home ga-tryit" style="margin-top:-2px;"></a>
+  <a href="javascript:void(0);" onclick="openMenu()" id="menuButton" title="Open Menu" class="w3-dropdown-click w3-button w3-bar-item topnav-icons fa fa-menu ga-tryit" style="margin-top:-2px;"></a>
+  <a href="javascript:void(0);" onclick="restack(currentStack)" title="Change Orientation" class="w3-button w3-bar-item w3-hide-small topnav-icons fa fa-rotate ga-tryit" style="margin-top:-2px;"></a>
+  <a href="javascript:void(0);" onclick="retheme()" title="Change Theme" class="w3-button w3-bar-item topnav-icons fa fa-adjust ga-tryit" style="margin-top:-2px;"></a>
+  <button id="runbtn" class="w3-button w3-bar-item w3-hover-white w3-hover-text-green ga-tryit" onclick="submitTryit(1);uic_prov_run();">Run &#10095;</button>
+  <a id="getwebsitebtn" class="w3-button w3-bar-item w3-hover-white w3-hover-text-green w3-hide-small ga-tryit" href="../spaces/index-2.html" target="_blank">Get your<span class='w3-hide-medium'> own</span> website</a>
+  <!--<span class="w3-right w3-hide-small xxw3-hide-medium" style="padding:8px 8px 8px 8px;display:block"></span>-->
+  <span class="w3-right w3-hide-small" style="padding:8px 16px 8px 0;display:block;float:right;font-size:16px;margin-top:4px"><span id="framesize"></span></span>
+</div>
+
+</div>
+
+<div id="shield"></div>
+
+<a href="javascript:void(0)" id="dragbar"></a>
+<div id="container">
+<div id="navbarDropMenu" class="w3-dropdown-content w3-bar-block w3-border" style="z-index:5">
+<!--<span onclick="openMenu()" class="w3-button w3-display-topright w3-transparent ws-hover-black" title="Close Menu" style="font-weight:bold;padding-top:10px;padding-bottom:11px;">&times;</span>-->
+  <div class="w3-bar-block">
+    <a class="w3-bar-item w3-button ga-tryit" href='javascript:void(0);' title="Run Code" onclick="openMenu();submitTryit(1);uic_prov_run();"><span style="display:inline-block;font-size:26px;margin-left:15px;margin-right:22px">&#10095;</span><span style="position:relative;top:-4px;left:2px;">Run Code <span style="float:right;font-size:10px;color:#333;margin-top:18px;">Ctrl+Alt+R</span></span></a>  
+    <a class="w3-bar-item w3-button ga-tryit" href='javascript:void(0);' title="Change Orientaton" onclick="openMenu();restack(currentStack)"><i class="fa fa-rotate" style="font-size:26px;margin-left:-4px;margin-right:8px"></i><span style="position:relative;top:-4px;left:2px;">Change Orientation  <span style="float:right;font-size:10px;color:#333;margin-top:18px;">Ctrl+Alt+O</span></span></a>
+    <a class="w3-bar-item w3-button ga-tryit" href='javascript:void(0);' title="Change Theme" onclick="openMenu();retheme()"><i class="fa fa-adjust" style="font-size:26px;margin-right:8px"></i><span style="position:relative;top:-4px;left:2px;">Change Theme  <span style="float:right;font-size:10px;color:#333;margin-top:18px;">Ctrl+Alt+D</span></span></a>
+    <a id="langMenuItem" class="w3-bar-item w3-button ga-tryit" style="display:none" href="javascript:void(0);" title="Change Language" aria-haspopup="true" aria-expanded="false" onclick="w3TryitLangOpen();"><span id="langMenuItemIcon"></span><span id="langMenuItemLabel">Change Language</span></a>
+    <a class="w3-bar-item w3-button ga-tryit" style="height: 62px;padding-top: 18px;" href='https://spaces.w3schools.com/' target="_blank" title="Go to Spaces"><img style="margin-left:9px;margin-right:15px;margin-bottom: 8px;" src="../images/spaces-icon-tryit.svg" loading="lazy" /><span style="position:relative;top:-4px;left:2px;">Go to Spaces <span style="float:right;font-size:10px;color:#333;margin-top:8px;">Ctrl+Alt+P</span></span></a>    
+  </div>
+  <footer class="w3-container w3-small ws-grey">
+  <p><a style="display:inline;padding:0;" href="../about/about_privacy.html" target="_blank" onclick="openMenu();" class="w3-hover-none ws-hover-text-green ga-tryit">Privacy policy</a> and 
+  <a style="display:inline;padding:0;" href="../about/about_copyright.html" target="_blank" onclick="openMenu();" class="w3-hover-none ws-hover-text-green ga-tryit">Copyright 1999-2026</a></p>
+  </footer>
+</div>
+<div id="menuOverlay" class="w3-overlay w3-transparent" style="cursor:pointer;z-index:4"></div>
+  <div id="textareacontainer">
+    <div id="textarea">
+      <div id="textareawrapper">
+                                          <textarea autocomplete="off" id="textareaCode" wrap="logical" spellcheck="false">man grep</textarea>
+              <form id="codeForm" autocomplete="off" style="margin:0px;display:none;">
+                <input type="hidden" name="code" id="code" />
+              </form>
+                            
+                
+       </div>
+    </div>
+  </div>
+  <div id="iframecontainer">
+    <div id="iframe">
+              <div id="runloadercontainer"><div id="runloader"></div></div>
+                        <div id="iframewrapper">
+          
+              
+          
+            <div class='iframeResult' style='position:relative;white-space:nowrap;overflow:auto;' id='resultdiv_0'><div>GREP(1)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;User&nbsp;Commands&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;GREP(1)<br>
+<br>
+NAME<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;grep,&nbsp;egrep,&nbsp;fgrep,&nbsp;rgrep&nbsp;-&nbsp;print&nbsp;lines&nbsp;that&nbsp;match&nbsp;patterns<br>
+<br>
+SYNOPSIS<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;grep&nbsp;[OPTION...]&nbsp;PATTERNS&nbsp;[FILE...]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;grep&nbsp;[OPTION...]&nbsp;-e&nbsp;PATTERNS&nbsp;...&nbsp;[FILE...]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;grep&nbsp;[OPTION...]&nbsp;-f&nbsp;PATTERN_FILE&nbsp;...&nbsp;[FILE...]<br>
+<br>
+DESCRIPTION<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;grep&nbsp;&nbsp;searches&nbsp;&nbsp;for&nbsp;&nbsp;PATTERNS&nbsp;&nbsp;in&nbsp;&nbsp;each&nbsp;&nbsp;FILE.&nbsp;&nbsp;PATTERNS&nbsp;is&nbsp;one&nbsp;or&nbsp;more<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;patterns&nbsp;separated&nbsp;by&nbsp;newline&nbsp;characters,&nbsp;and&nbsp;&nbsp;grep&nbsp;&nbsp;prints&nbsp;&nbsp;each&nbsp;&nbsp;line<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;that&nbsp;&nbsp;matches&nbsp;a&nbsp;pattern.&nbsp;&nbsp;Typically&nbsp;PATTERNS&nbsp;should&nbsp;be&nbsp;quoted&nbsp;when&nbsp;grep<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;is&nbsp;used&nbsp;in&nbsp;a&nbsp;shell&nbsp;command.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A&nbsp;FILE&nbsp;of&nbsp;“-”&nbsp;&nbsp;stands&nbsp;&nbsp;for&nbsp;&nbsp;standard&nbsp;&nbsp;input.&nbsp;&nbsp;&nbsp;If&nbsp;&nbsp;no&nbsp;&nbsp;FILE&nbsp;&nbsp;is&nbsp;&nbsp;given,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;recursive&nbsp;&nbsp;searches&nbsp;&nbsp;examine&nbsp;&nbsp;the&nbsp;&nbsp;working&nbsp;&nbsp;directory,&nbsp;and&nbsp;nonrecursive<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;searches&nbsp;read&nbsp;standard&nbsp;input.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Debian&nbsp;also&nbsp;includes&nbsp;the&nbsp;&nbsp;variant&nbsp;&nbsp;programs&nbsp;&nbsp;egrep,&nbsp;&nbsp;fgrep&nbsp;&nbsp;and&nbsp;&nbsp;rgrep.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;These&nbsp;&nbsp;&nbsp;programs&nbsp;&nbsp;are&nbsp;&nbsp;the&nbsp;&nbsp;same&nbsp;&nbsp;as&nbsp;&nbsp;grep&nbsp;-E,&nbsp;&nbsp;grep&nbsp;-F,&nbsp;&nbsp;and&nbsp;&nbsp;grep&nbsp;-r,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;respectively.&nbsp;&nbsp;These&nbsp;&nbsp;variants&nbsp;&nbsp;are&nbsp;&nbsp;deprecated&nbsp;&nbsp;upstream,&nbsp;&nbsp;but&nbsp;&nbsp;Debian<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;provides&nbsp;&nbsp;for&nbsp;&nbsp;backward&nbsp;&nbsp;compatibility.&nbsp;&nbsp;For&nbsp;portability&nbsp;reasons,&nbsp;it&nbsp;is<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;recommended&nbsp;to&nbsp;avoid&nbsp;the&nbsp;&nbsp;variant&nbsp;&nbsp;programs,&nbsp;&nbsp;and&nbsp;&nbsp;use&nbsp;&nbsp;grep&nbsp;&nbsp;with&nbsp;&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;related&nbsp;option&nbsp;instead.<br>
+<br>
+OPTIONS<br>
+&nbsp;&nbsp;&nbsp;Generic&nbsp;Program&nbsp;Information<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;--help&nbsp;Output&nbsp;a&nbsp;usage&nbsp;message&nbsp;and&nbsp;exit.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-V,&nbsp;--version<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Output&nbsp;the&nbsp;version&nbsp;number&nbsp;of&nbsp;grep&nbsp;and&nbsp;exit.<br>
+<br>
+&nbsp;&nbsp;&nbsp;Pattern&nbsp;Syntax<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-E,&nbsp;--extended-regexp<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Interpret&nbsp;&nbsp;PATTERNS&nbsp;&nbsp;as&nbsp;&nbsp;extended&nbsp;regular&nbsp;expressions&nbsp;(EREs,&nbsp;see<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;below).<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-F,&nbsp;--fixed-strings<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Interpret&nbsp;PATTERNS&nbsp;as&nbsp;fixed&nbsp;strings,&nbsp;not&nbsp;regular&nbsp;expressions.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-G,&nbsp;--basic-regexp<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Interpret&nbsp;PATTERNS&nbsp;&nbsp;as&nbsp;&nbsp;basic&nbsp;&nbsp;regular&nbsp;&nbsp;expressions&nbsp;&nbsp;(BREs,&nbsp;&nbsp;see<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;below).&nbsp;&nbsp;This&nbsp;is&nbsp;the&nbsp;default.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-P,&nbsp;--perl-regexp<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Interpret&nbsp;&nbsp;&nbsp;PATTERNS&nbsp;&nbsp;&nbsp;as&nbsp;&nbsp;Perl-compatible&nbsp;&nbsp;regular&nbsp;&nbsp;expressions<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(PCREs).&nbsp;&nbsp;This&nbsp;option&nbsp;is&nbsp;experimental&nbsp;when&nbsp;combined&nbsp;with&nbsp;the&nbsp;&nbsp;-z<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(--null-data)&nbsp;&nbsp;option,&nbsp;&nbsp;and&nbsp;&nbsp;grep&nbsp;&nbsp;-P&nbsp;&nbsp;may&nbsp;warn&nbsp;of&nbsp;unimplemented<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;features.<br>
+<br>
+&nbsp;&nbsp;&nbsp;Matching&nbsp;Control<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-e&nbsp;PATTERNS,&nbsp;--regexp=PATTERNS<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Use&nbsp;PATTERNS&nbsp;as&nbsp;the&nbsp;patterns.&nbsp;&nbsp;If&nbsp;this&nbsp;option&nbsp;is&nbsp;&nbsp;used&nbsp;&nbsp;multiple<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;times&nbsp;or&nbsp;is&nbsp;combined&nbsp;with&nbsp;the&nbsp;-f&nbsp;(--file)&nbsp;option,&nbsp;search&nbsp;for&nbsp;all<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;patterns&nbsp;&nbsp;given.&nbsp;&nbsp;&nbsp;This&nbsp;&nbsp;option&nbsp;can&nbsp;be&nbsp;used&nbsp;to&nbsp;protect&nbsp;a&nbsp;pattern<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;beginning&nbsp;with&nbsp;“-”.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-f&nbsp;FILE,&nbsp;--file=FILE<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Obtain&nbsp;patterns&nbsp;from&nbsp;FILE,&nbsp;one&nbsp;per&nbsp;line.&nbsp;&nbsp;If&nbsp;this&nbsp;option&nbsp;is&nbsp;used<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;multiple&nbsp;times&nbsp;or&nbsp;is&nbsp;combined&nbsp;with&nbsp;&nbsp;the&nbsp;&nbsp;-e&nbsp;&nbsp;(--regexp)&nbsp;&nbsp;option,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;search&nbsp;&nbsp;for&nbsp;&nbsp;all&nbsp;&nbsp;patterns&nbsp;&nbsp;given.&nbsp;&nbsp;The&nbsp;empty&nbsp;file&nbsp;contains&nbsp;zero<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;patterns,&nbsp;and&nbsp;therefore&nbsp;matches&nbsp;nothing.&nbsp;&nbsp;If&nbsp;FILE&nbsp;is&nbsp;&nbsp;-&nbsp;&nbsp;,&nbsp;&nbsp;read<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;patterns&nbsp;from&nbsp;standard&nbsp;input.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-i,&nbsp;--ignore-case<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ignore&nbsp;&nbsp;case&nbsp;&nbsp;distinctions&nbsp;&nbsp;in&nbsp;&nbsp;patterns&nbsp;and&nbsp;input&nbsp;data,&nbsp;so&nbsp;that<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;characters&nbsp;that&nbsp;differ&nbsp;only&nbsp;in&nbsp;case&nbsp;match&nbsp;each&nbsp;other.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;--no-ignore-case<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Do&nbsp;not&nbsp;ignore&nbsp;case&nbsp;distinctions&nbsp;&nbsp;in&nbsp;&nbsp;patterns&nbsp;&nbsp;and&nbsp;&nbsp;input&nbsp;&nbsp;data.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This&nbsp;is&nbsp;the&nbsp;default.&nbsp;&nbsp;This&nbsp;option&nbsp;is&nbsp;useful&nbsp;for&nbsp;passing&nbsp;to&nbsp;shell<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;scripts&nbsp;&nbsp;that&nbsp;&nbsp;already&nbsp;use&nbsp;-i,&nbsp;to&nbsp;cancel&nbsp;its&nbsp;effects&nbsp;because&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;two&nbsp;options&nbsp;override&nbsp;each&nbsp;other.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-v,&nbsp;--invert-match<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Invert&nbsp;the&nbsp;sense&nbsp;of&nbsp;matching,&nbsp;to&nbsp;select&nbsp;non-matching&nbsp;lines.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-w,&nbsp;--word-regexp<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Select&nbsp;only&nbsp;those&nbsp;&nbsp;lines&nbsp;&nbsp;containing&nbsp;&nbsp;matches&nbsp;&nbsp;that&nbsp;&nbsp;form&nbsp;&nbsp;whole<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;words.&nbsp;&nbsp;&nbsp;The&nbsp;&nbsp;test&nbsp;is&nbsp;that&nbsp;the&nbsp;matching&nbsp;substring&nbsp;must&nbsp;either&nbsp;be<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;at&nbsp;the&nbsp;&nbsp;beginning&nbsp;&nbsp;of&nbsp;&nbsp;the&nbsp;&nbsp;line,&nbsp;&nbsp;or&nbsp;&nbsp;preceded&nbsp;&nbsp;by&nbsp;&nbsp;a&nbsp;&nbsp;non-word<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;constituent&nbsp;&nbsp;character.&nbsp;&nbsp;Similarly,&nbsp;it&nbsp;must&nbsp;be&nbsp;either&nbsp;at&nbsp;the&nbsp;end<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;of&nbsp;the&nbsp;line&nbsp;or&nbsp;followed&nbsp;by&nbsp;&nbsp;a&nbsp;&nbsp;non-word&nbsp;&nbsp;constituent&nbsp;&nbsp;character.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Word-constituent&nbsp;&nbsp;&nbsp;characters&nbsp;&nbsp;&nbsp;are&nbsp;&nbsp;letters,&nbsp;&nbsp;digits,&nbsp;&nbsp;and&nbsp;&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;underscore.&nbsp;&nbsp;This&nbsp;option&nbsp;has&nbsp;no&nbsp;effect&nbsp;if&nbsp;-x&nbsp;is&nbsp;also&nbsp;specified.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-x,&nbsp;--line-regexp<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Select&nbsp;only&nbsp;those&nbsp;matches&nbsp;that&nbsp;exactly&nbsp;&nbsp;match&nbsp;&nbsp;the&nbsp;&nbsp;whole&nbsp;&nbsp;line.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;For&nbsp;&nbsp;a&nbsp;&nbsp;regular&nbsp;&nbsp;expression&nbsp;pattern,&nbsp;this&nbsp;is&nbsp;like&nbsp;parenthesizing<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;the&nbsp;pattern&nbsp;and&nbsp;then&nbsp;surrounding&nbsp;it&nbsp;with&nbsp;^&nbsp;and&nbsp;$.<br>
+<br>
+&nbsp;&nbsp;&nbsp;General&nbsp;Output&nbsp;Control<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-c,&nbsp;--count<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Suppress&nbsp;normal&nbsp;output;&nbsp;instead&nbsp;print&nbsp;a&nbsp;count&nbsp;of&nbsp;matching&nbsp;&nbsp;lines<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;for&nbsp;&nbsp;each&nbsp;&nbsp;input&nbsp;&nbsp;file.&nbsp;&nbsp;With&nbsp;the&nbsp;-v,&nbsp;--invert-match&nbsp;option&nbsp;(see<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;above),&nbsp;count&nbsp;non-matching&nbsp;lines.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;--color[=WHEN],&nbsp;--colour[=WHEN]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Surround&nbsp;&nbsp;the&nbsp;&nbsp;matched&nbsp;&nbsp;(non-empty)&nbsp;&nbsp;strings,&nbsp;&nbsp;matching&nbsp;&nbsp;&nbsp;lines,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;context&nbsp;&nbsp;lines,&nbsp;&nbsp;file&nbsp;&nbsp;names,&nbsp;&nbsp;line&nbsp;&nbsp;numbers,&nbsp;&nbsp;byte&nbsp;offsets,&nbsp;and<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;separators&nbsp;(for&nbsp;fields&nbsp;and&nbsp;groups&nbsp;of&nbsp;context&nbsp;lines)&nbsp;with&nbsp;&nbsp;escape<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;sequences&nbsp;&nbsp;to&nbsp;display&nbsp;them&nbsp;in&nbsp;color&nbsp;on&nbsp;the&nbsp;terminal.&nbsp;&nbsp;The&nbsp;colors<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;are&nbsp;defined&nbsp;by&nbsp;the&nbsp;environment&nbsp;variable&nbsp;&nbsp;GREP_COLORS.&nbsp;&nbsp;&nbsp;WHEN&nbsp;&nbsp;is<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;never,&nbsp;always,&nbsp;or&nbsp;auto.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-L,&nbsp;--files-without-match<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Suppress&nbsp;&nbsp;normal&nbsp;&nbsp;output;&nbsp;&nbsp;instead&nbsp;&nbsp;print&nbsp;the&nbsp;name&nbsp;of&nbsp;each&nbsp;input<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;file&nbsp;from&nbsp;which&nbsp;no&nbsp;output&nbsp;would&nbsp;normally&nbsp;have&nbsp;been&nbsp;printed.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-l,&nbsp;--files-with-matches<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Suppress&nbsp;normal&nbsp;output;&nbsp;instead&nbsp;print&nbsp;the&nbsp;&nbsp;name&nbsp;&nbsp;of&nbsp;&nbsp;each&nbsp;&nbsp;input<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;file&nbsp;&nbsp;from&nbsp;&nbsp;which&nbsp;&nbsp;output&nbsp;&nbsp;would&nbsp;&nbsp;normally&nbsp;&nbsp;have&nbsp;&nbsp;been&nbsp;&nbsp;printed.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Scanning&nbsp;each&nbsp;input&nbsp;file&nbsp;stops&nbsp;upon&nbsp;first&nbsp;match.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-m&nbsp;NUM,&nbsp;--max-count=NUM<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Stop&nbsp;reading&nbsp;a&nbsp;file&nbsp;after&nbsp;NUM&nbsp;matching&nbsp;lines.&nbsp;&nbsp;If&nbsp;NUM&nbsp;&nbsp;is&nbsp;&nbsp;zero,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;grep&nbsp;&nbsp;stops&nbsp;&nbsp;right&nbsp;&nbsp;away&nbsp;&nbsp;without&nbsp;reading&nbsp;input.&nbsp;&nbsp;A&nbsp;NUM&nbsp;of&nbsp;-1&nbsp;is<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;treated&nbsp;as&nbsp;infinity&nbsp;and&nbsp;grep&nbsp;does&nbsp;not&nbsp;stop;&nbsp;this&nbsp;is&nbsp;the&nbsp;default.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;If&nbsp;the&nbsp;input&nbsp;is&nbsp;standard&nbsp;input&nbsp;from&nbsp;&nbsp;a&nbsp;&nbsp;regular&nbsp;&nbsp;file,&nbsp;&nbsp;and&nbsp;&nbsp;NUM<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;matching&nbsp;&nbsp;lines&nbsp;are&nbsp;output,&nbsp;grep&nbsp;ensures&nbsp;that&nbsp;the&nbsp;standard&nbsp;input<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;is&nbsp;positioned&nbsp;to&nbsp;&nbsp;just&nbsp;&nbsp;after&nbsp;&nbsp;the&nbsp;&nbsp;last&nbsp;&nbsp;matching&nbsp;&nbsp;line&nbsp;&nbsp;before<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;exiting,&nbsp;&nbsp;regardless&nbsp;&nbsp;of&nbsp;the&nbsp;presence&nbsp;of&nbsp;trailing&nbsp;context&nbsp;lines.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This&nbsp;enables&nbsp;a&nbsp;calling&nbsp;process&nbsp;to&nbsp;resume&nbsp;a&nbsp;&nbsp;search.&nbsp;&nbsp;&nbsp;When&nbsp;&nbsp;grep<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;stops&nbsp;&nbsp;after&nbsp;NUM&nbsp;matching&nbsp;lines,&nbsp;it&nbsp;outputs&nbsp;any&nbsp;trailing&nbsp;context<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;lines.&nbsp;&nbsp;When&nbsp;the&nbsp;-c&nbsp;or&nbsp;--count&nbsp;option&nbsp;is&nbsp;also&nbsp;&nbsp;used,&nbsp;&nbsp;grep&nbsp;&nbsp;does<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;not&nbsp;&nbsp;&nbsp;output&nbsp;&nbsp;&nbsp;a&nbsp;&nbsp;count&nbsp;&nbsp;greater&nbsp;&nbsp;than&nbsp;&nbsp;NUM.&nbsp;&nbsp;&nbsp;When&nbsp;&nbsp;the&nbsp;&nbsp;-v&nbsp;&nbsp;or<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;--invert-match&nbsp;option&nbsp;is&nbsp;also&nbsp;used,&nbsp;grep&nbsp;stops&nbsp;after&nbsp;&nbsp;outputting<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;NUM&nbsp;non-matching&nbsp;lines.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-o,&nbsp;--only-matching<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Print&nbsp;&nbsp;only&nbsp;&nbsp;the&nbsp;&nbsp;matched&nbsp;&nbsp;(non-empty)&nbsp;parts&nbsp;of&nbsp;a&nbsp;matching&nbsp;line,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;with&nbsp;each&nbsp;such&nbsp;part&nbsp;on&nbsp;a&nbsp;separate&nbsp;output&nbsp;line.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-q,&nbsp;--quiet,&nbsp;--silent<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Quiet;&nbsp;&nbsp;do&nbsp;&nbsp;not&nbsp;&nbsp;write&nbsp;&nbsp;anything&nbsp;&nbsp;to&nbsp;&nbsp;standard&nbsp;&nbsp;&nbsp;output.&nbsp;&nbsp;&nbsp;&nbsp;Exit<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;immediately&nbsp;&nbsp;with&nbsp;&nbsp;zero&nbsp;status&nbsp;if&nbsp;any&nbsp;match&nbsp;is&nbsp;found,&nbsp;even&nbsp;if&nbsp;an<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;error&nbsp;was&nbsp;detected.&nbsp;&nbsp;Also&nbsp;see&nbsp;the&nbsp;-s&nbsp;or&nbsp;--no-messages&nbsp;option.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-s,&nbsp;--no-messages<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Suppress&nbsp;error&nbsp;messages&nbsp;about&nbsp;nonexistent&nbsp;or&nbsp;unreadable&nbsp;files.<br>
+<br>
+&nbsp;&nbsp;&nbsp;Output&nbsp;Line&nbsp;Prefix&nbsp;Control<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-b,&nbsp;--byte-offset<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Print&nbsp;the&nbsp;0-based&nbsp;byte&nbsp;offset&nbsp;within&nbsp;the&nbsp;input&nbsp;file&nbsp;before&nbsp;&nbsp;each<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;line&nbsp;of&nbsp;output.&nbsp;&nbsp;If&nbsp;-o&nbsp;(--only-matching)&nbsp;is&nbsp;specified,&nbsp;print&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;offset&nbsp;of&nbsp;the&nbsp;matching&nbsp;part&nbsp;itself.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-H,&nbsp;--with-filename<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Print&nbsp;&nbsp;the&nbsp;&nbsp;file&nbsp;&nbsp;name&nbsp;for&nbsp;each&nbsp;match.&nbsp;&nbsp;This&nbsp;is&nbsp;the&nbsp;default&nbsp;when<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;there&nbsp;is&nbsp;more&nbsp;than&nbsp;one&nbsp;file&nbsp;to&nbsp;search.&nbsp;&nbsp;This&nbsp;is&nbsp;a&nbsp;GNU&nbsp;extension.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-h,&nbsp;--no-filename<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Suppress&nbsp;the&nbsp;prefixing&nbsp;of&nbsp;file&nbsp;names&nbsp;on&nbsp;&nbsp;output.&nbsp;&nbsp;&nbsp;This&nbsp;&nbsp;is&nbsp;&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;default&nbsp;&nbsp;when&nbsp;there&nbsp;is&nbsp;only&nbsp;one&nbsp;file&nbsp;(or&nbsp;only&nbsp;standard&nbsp;input)&nbsp;to<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;search.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;--label=LABEL<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Display&nbsp;input&nbsp;actually&nbsp;&nbsp;coming&nbsp;&nbsp;from&nbsp;&nbsp;standard&nbsp;&nbsp;input&nbsp;&nbsp;as&nbsp;&nbsp;input<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;coming&nbsp;&nbsp;from&nbsp;&nbsp;file&nbsp;&nbsp;LABEL.&nbsp;&nbsp;This&nbsp;can&nbsp;be&nbsp;useful&nbsp;for&nbsp;commands&nbsp;that<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;transform&nbsp;a&nbsp;file's&nbsp;contents&nbsp;before&nbsp;&nbsp;searching,&nbsp;&nbsp;e.g.,&nbsp;&nbsp;gzip&nbsp;&nbsp;-cd<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;foo.gz&nbsp;&nbsp;|&nbsp;&nbsp;grep&nbsp;&nbsp;--label=foo&nbsp;-H&nbsp;'some&nbsp;pattern'.&nbsp;&nbsp;See&nbsp;also&nbsp;the&nbsp;-H<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;option.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-n,&nbsp;--line-number<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Prefix&nbsp;each&nbsp;line&nbsp;of&nbsp;output&nbsp;with&nbsp;the&nbsp;1-based&nbsp;line&nbsp;&nbsp;number&nbsp;&nbsp;within<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;its&nbsp;input&nbsp;file.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-T,&nbsp;--initial-tab<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Make&nbsp;&nbsp;sure&nbsp;&nbsp;that&nbsp;the&nbsp;first&nbsp;character&nbsp;of&nbsp;actual&nbsp;line&nbsp;content&nbsp;lies<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;on&nbsp;a&nbsp;tab&nbsp;stop,&nbsp;so&nbsp;that&nbsp;the&nbsp;alignment&nbsp;of&nbsp;tabs&nbsp;looks&nbsp;normal.&nbsp;&nbsp;This<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;is&nbsp;useful&nbsp;with&nbsp;options&nbsp;that&nbsp;prefix&nbsp;their&nbsp;output&nbsp;&nbsp;to&nbsp;&nbsp;the&nbsp;&nbsp;actual<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;content:&nbsp;&nbsp;-H,-n,&nbsp;&nbsp;and&nbsp;&nbsp;-b.&nbsp;&nbsp;&nbsp;In&nbsp;order&nbsp;to&nbsp;improve&nbsp;the&nbsp;probability<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;that&nbsp;lines&nbsp;from&nbsp;a&nbsp;single&nbsp;file&nbsp;will&nbsp;all&nbsp;start&nbsp;at&nbsp;the&nbsp;same&nbsp;column,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;this&nbsp;also&nbsp;causes&nbsp;the&nbsp;line&nbsp;number&nbsp;and&nbsp;byte&nbsp;offset&nbsp;(if&nbsp;present)&nbsp;to<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;be&nbsp;printed&nbsp;in&nbsp;a&nbsp;minimum&nbsp;size&nbsp;field&nbsp;width.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-Z,&nbsp;--null<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Output&nbsp;a&nbsp;zero&nbsp;byte&nbsp;(the&nbsp;ASCII&nbsp;&nbsp;NUL&nbsp;&nbsp;character)&nbsp;&nbsp;instead&nbsp;&nbsp;of&nbsp;&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;character&nbsp;&nbsp;that&nbsp;normally&nbsp;follows&nbsp;a&nbsp;file&nbsp;name.&nbsp;&nbsp;For&nbsp;example,&nbsp;grep<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-lZ&nbsp;outputs&nbsp;a&nbsp;zero&nbsp;byte&nbsp;after&nbsp;each&nbsp;&nbsp;file&nbsp;&nbsp;name&nbsp;&nbsp;instead&nbsp;&nbsp;of&nbsp;&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;usual&nbsp;&nbsp;newline.&nbsp;&nbsp;&nbsp;This&nbsp;option&nbsp;makes&nbsp;the&nbsp;output&nbsp;unambiguous,&nbsp;even<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;in&nbsp;the&nbsp;presence&nbsp;of&nbsp;file&nbsp;names&nbsp;containing&nbsp;unusual&nbsp;characters&nbsp;like<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;newlines.&nbsp;&nbsp;This&nbsp;option&nbsp;can&nbsp;&nbsp;be&nbsp;&nbsp;used&nbsp;&nbsp;with&nbsp;&nbsp;commands&nbsp;&nbsp;like&nbsp;&nbsp;find<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-print0,&nbsp;&nbsp;perl&nbsp;&nbsp;-0,&nbsp;&nbsp;sort&nbsp;&nbsp;-z,&nbsp;and&nbsp;xargs&nbsp;-0&nbsp;to&nbsp;process&nbsp;arbitrary<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;file&nbsp;names,&nbsp;even&nbsp;those&nbsp;that&nbsp;contain&nbsp;newline&nbsp;characters.<br>
+<br>
+&nbsp;&nbsp;&nbsp;Context&nbsp;Line&nbsp;Control<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-A&nbsp;NUM,&nbsp;--after-context=NUM<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Print&nbsp;NUM&nbsp;&nbsp;lines&nbsp;&nbsp;of&nbsp;&nbsp;trailing&nbsp;&nbsp;context&nbsp;&nbsp;after&nbsp;&nbsp;matching&nbsp;&nbsp;lines.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Places&nbsp;&nbsp;&nbsp;a&nbsp;&nbsp;line&nbsp;&nbsp;containing&nbsp;&nbsp;a&nbsp;&nbsp;group&nbsp;&nbsp;separator&nbsp;&nbsp;(--)&nbsp;&nbsp;between<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;contiguous&nbsp;groups&nbsp;of&nbsp;matches.&nbsp;&nbsp;With&nbsp;the&nbsp;&nbsp;-o&nbsp;&nbsp;or&nbsp;&nbsp;--only-matching<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;option,&nbsp;this&nbsp;has&nbsp;no&nbsp;effect&nbsp;and&nbsp;a&nbsp;warning&nbsp;is&nbsp;given.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-B&nbsp;NUM,&nbsp;--before-context=NUM<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Print&nbsp;&nbsp;NUM&nbsp;&nbsp;lines&nbsp;&nbsp;of&nbsp;&nbsp;leading&nbsp;&nbsp;context&nbsp;&nbsp;before&nbsp;&nbsp;matching&nbsp;lines.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Places&nbsp;&nbsp;a&nbsp;&nbsp;line&nbsp;&nbsp;containing&nbsp;&nbsp;a&nbsp;&nbsp;group&nbsp;&nbsp;separator&nbsp;&nbsp;(--)&nbsp;&nbsp;&nbsp;between<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;contiguous&nbsp;&nbsp;groups&nbsp;&nbsp;of&nbsp;&nbsp;matches.&nbsp;&nbsp;With&nbsp;the&nbsp;-o&nbsp;or&nbsp;--only-matching<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;option,&nbsp;this&nbsp;has&nbsp;no&nbsp;effect&nbsp;and&nbsp;a&nbsp;warning&nbsp;is&nbsp;given.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-C&nbsp;NUM,&nbsp;-NUM,&nbsp;--context=NUM<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Print&nbsp;NUM&nbsp;lines&nbsp;of&nbsp;output&nbsp;context.&nbsp;&nbsp;Places&nbsp;a&nbsp;line&nbsp;&nbsp;containing&nbsp;&nbsp;a<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;group&nbsp;separator&nbsp;(--)&nbsp;between&nbsp;contiguous&nbsp;groups&nbsp;of&nbsp;matches.&nbsp;&nbsp;With<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;the&nbsp;&nbsp;-o&nbsp;&nbsp;or&nbsp;&nbsp;--only-matching&nbsp;&nbsp;option,&nbsp;&nbsp;this&nbsp;&nbsp;has&nbsp;no&nbsp;effect&nbsp;and&nbsp;a<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;warning&nbsp;is&nbsp;given.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;--group-separator=SEP<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;When&nbsp;-A,&nbsp;-B,&nbsp;or&nbsp;-C&nbsp;are&nbsp;in&nbsp;use,&nbsp;print&nbsp;SEP&nbsp;instead&nbsp;of&nbsp;&nbsp;--&nbsp;&nbsp;between<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;groups&nbsp;of&nbsp;lines.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;--no-group-separator<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;When&nbsp;&nbsp;-A,&nbsp;-B,&nbsp;or&nbsp;-C&nbsp;are&nbsp;in&nbsp;use,&nbsp;do&nbsp;not&nbsp;print&nbsp;a&nbsp;separator&nbsp;between<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;groups&nbsp;of&nbsp;lines.<br>
+<br>
+&nbsp;&nbsp;&nbsp;File&nbsp;and&nbsp;Directory&nbsp;Selection<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-a,&nbsp;--text<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Process&nbsp;a&nbsp;binary&nbsp;file&nbsp;as&nbsp;if&nbsp;it&nbsp;were&nbsp;text;&nbsp;this&nbsp;is&nbsp;equivalent&nbsp;&nbsp;to<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;the&nbsp;--binary-files=text&nbsp;option.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;--binary-files=TYPE<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;If&nbsp;&nbsp;a&nbsp;&nbsp;file's&nbsp;&nbsp;data&nbsp;&nbsp;or&nbsp;metadata&nbsp;indicate&nbsp;that&nbsp;the&nbsp;file&nbsp;contains<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;binary&nbsp;data,&nbsp;assume&nbsp;that&nbsp;the&nbsp;file&nbsp;is&nbsp;&nbsp;of&nbsp;&nbsp;type&nbsp;&nbsp;TYPE.&nbsp;&nbsp;&nbsp;Non-text<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;bytes&nbsp;&nbsp;indicate&nbsp;&nbsp;binary&nbsp;data;&nbsp;these&nbsp;are&nbsp;either&nbsp;output&nbsp;bytes&nbsp;that<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;are&nbsp;improperly&nbsp;encoded&nbsp;for&nbsp;the&nbsp;current&nbsp;&nbsp;locale,&nbsp;&nbsp;or&nbsp;&nbsp;null&nbsp;&nbsp;input<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;bytes&nbsp;when&nbsp;the&nbsp;-z&nbsp;option&nbsp;is&nbsp;not&nbsp;given.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;By&nbsp;&nbsp;default,&nbsp;&nbsp;TYPE&nbsp;&nbsp;is&nbsp;&nbsp;binary,&nbsp;and&nbsp;grep&nbsp;suppresses&nbsp;output&nbsp;after<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;null&nbsp;input&nbsp;binary&nbsp;data&nbsp;&nbsp;is&nbsp;&nbsp;discovered,&nbsp;&nbsp;and&nbsp;&nbsp;suppresses&nbsp;&nbsp;output<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;lines&nbsp;that&nbsp;contain&nbsp;improperly&nbsp;encoded&nbsp;data.&nbsp;&nbsp;When&nbsp;some&nbsp;output&nbsp;is<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;suppressed,&nbsp;&nbsp;grep&nbsp;&nbsp;follows&nbsp;any&nbsp;output&nbsp;with&nbsp;a&nbsp;message&nbsp;to&nbsp;standard<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;error&nbsp;saying&nbsp;that&nbsp;a&nbsp;binary&nbsp;file&nbsp;matches.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;If&nbsp;TYPE&nbsp;is&nbsp;without-match,&nbsp;when&nbsp;grep&nbsp;discovers&nbsp;null&nbsp;input&nbsp;&nbsp;binary<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;data&nbsp;&nbsp;it&nbsp;&nbsp;assumes&nbsp;that&nbsp;the&nbsp;rest&nbsp;of&nbsp;the&nbsp;file&nbsp;does&nbsp;not&nbsp;match;&nbsp;this<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;is&nbsp;equivalent&nbsp;to&nbsp;the&nbsp;-I&nbsp;option.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;If&nbsp;TYPE&nbsp;is&nbsp;text,&nbsp;grep&nbsp;processes&nbsp;a&nbsp;binary&nbsp;&nbsp;file&nbsp;&nbsp;as&nbsp;&nbsp;if&nbsp;&nbsp;it&nbsp;&nbsp;were<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;text;&nbsp;this&nbsp;is&nbsp;equivalent&nbsp;to&nbsp;the&nbsp;-a&nbsp;option.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;When&nbsp;&nbsp;type&nbsp;&nbsp;is&nbsp;&nbsp;binary,&nbsp;&nbsp;grep&nbsp;&nbsp;may&nbsp;&nbsp;treat&nbsp;non-text&nbsp;bytes&nbsp;as&nbsp;line<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;terminators&nbsp;even&nbsp;without&nbsp;the&nbsp;-z&nbsp;&nbsp;option.&nbsp;&nbsp;&nbsp;This&nbsp;&nbsp;means&nbsp;&nbsp;choosing<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;binary&nbsp;&nbsp;versus&nbsp;text&nbsp;can&nbsp;affect&nbsp;whether&nbsp;a&nbsp;pattern&nbsp;matches&nbsp;a&nbsp;file.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;For&nbsp;example,&nbsp;when&nbsp;type&nbsp;is&nbsp;binary&nbsp;the&nbsp;pattern&nbsp;q$&nbsp;&nbsp;might&nbsp;&nbsp;match&nbsp;&nbsp;q<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;immediately&nbsp;&nbsp;followed&nbsp;&nbsp;by&nbsp;&nbsp;a&nbsp;&nbsp;null&nbsp;byte,&nbsp;even&nbsp;though&nbsp;this&nbsp;is&nbsp;not<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;matched&nbsp;when&nbsp;type&nbsp;is&nbsp;text.&nbsp;&nbsp;Conversely,&nbsp;when&nbsp;type&nbsp;is&nbsp;binary&nbsp;&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;pattern&nbsp;.&nbsp;(period)&nbsp;might&nbsp;not&nbsp;match&nbsp;a&nbsp;null&nbsp;byte.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Warning:&nbsp;&nbsp;The&nbsp;&nbsp;-a&nbsp;&nbsp;option&nbsp;might&nbsp;output&nbsp;binary&nbsp;garbage,&nbsp;which&nbsp;can<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;have&nbsp;nasty&nbsp;side&nbsp;effects&nbsp;if&nbsp;the&nbsp;output&nbsp;is&nbsp;a&nbsp;terminal&nbsp;and&nbsp;&nbsp;if&nbsp;&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;terminal&nbsp;driver&nbsp;interprets&nbsp;some&nbsp;of&nbsp;it&nbsp;as&nbsp;commands.&nbsp;&nbsp;On&nbsp;the&nbsp;other<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;hand,&nbsp;&nbsp;when&nbsp;&nbsp;reading&nbsp;&nbsp;files&nbsp;whose&nbsp;text&nbsp;encodings&nbsp;are&nbsp;unknown,&nbsp;it<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;can&nbsp;&nbsp;be&nbsp;&nbsp;helpful&nbsp;&nbsp;to&nbsp;&nbsp;use&nbsp;&nbsp;-a&nbsp;&nbsp;or&nbsp;&nbsp;to&nbsp;&nbsp;set&nbsp;&nbsp;LC_ALL='C'&nbsp;&nbsp;in&nbsp;&nbsp;&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;environment,&nbsp;&nbsp;in&nbsp;&nbsp;order&nbsp;to&nbsp;find&nbsp;more&nbsp;matches&nbsp;even&nbsp;if&nbsp;the&nbsp;matches<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;are&nbsp;unsafe&nbsp;for&nbsp;direct&nbsp;display.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-D&nbsp;ACTION,&nbsp;--devices=ACTION<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;If&nbsp;an&nbsp;input&nbsp;file&nbsp;is&nbsp;a&nbsp;device,&nbsp;FIFO&nbsp;&nbsp;or&nbsp;&nbsp;socket,&nbsp;&nbsp;use&nbsp;&nbsp;ACTION&nbsp;&nbsp;to<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;process&nbsp;&nbsp;it.&nbsp;&nbsp;&nbsp;By&nbsp;&nbsp;default,&nbsp;&nbsp;ACTION&nbsp;&nbsp;is&nbsp;&nbsp;read,&nbsp;&nbsp;which&nbsp;means&nbsp;that<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;devices&nbsp;are&nbsp;read&nbsp;just&nbsp;as&nbsp;if&nbsp;they&nbsp;were&nbsp;ordinary&nbsp;files.&nbsp;&nbsp;If&nbsp;ACTION<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;is&nbsp;skip,&nbsp;devices&nbsp;are&nbsp;silently&nbsp;skipped.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-d&nbsp;ACTION,&nbsp;--directories=ACTION<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;If&nbsp;an&nbsp;input&nbsp;file&nbsp;is&nbsp;a&nbsp;directory,&nbsp;use&nbsp;ACTION&nbsp;to&nbsp;process&nbsp;&nbsp;it.&nbsp;&nbsp;&nbsp;By<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;default,&nbsp;&nbsp;ACTION&nbsp;is&nbsp;read,&nbsp;i.e.,&nbsp;read&nbsp;directories&nbsp;just&nbsp;as&nbsp;if&nbsp;they<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;were&nbsp;&nbsp;ordinary&nbsp;&nbsp;files.&nbsp;&nbsp;&nbsp;If&nbsp;&nbsp;ACTION&nbsp;&nbsp;is&nbsp;&nbsp;skip,&nbsp;&nbsp;&nbsp;silently&nbsp;&nbsp;&nbsp;skip<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;directories.&nbsp;&nbsp;&nbsp;If&nbsp;&nbsp;ACTION&nbsp;&nbsp;is&nbsp;recurse,&nbsp;read&nbsp;all&nbsp;files&nbsp;under&nbsp;each<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;directory,&nbsp;recursively,&nbsp;following&nbsp;symbolic&nbsp;links&nbsp;&nbsp;only&nbsp;&nbsp;if&nbsp;&nbsp;they<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;are&nbsp;on&nbsp;the&nbsp;command&nbsp;line.&nbsp;&nbsp;This&nbsp;is&nbsp;equivalent&nbsp;to&nbsp;the&nbsp;-r&nbsp;option.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;--exclude=GLOB<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Skip&nbsp;&nbsp;any&nbsp;&nbsp;command-line&nbsp;file&nbsp;with&nbsp;a&nbsp;name&nbsp;suffix&nbsp;that&nbsp;matches&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;pattern&nbsp;GLOB,&nbsp;using&nbsp;wildcard&nbsp;matching;&nbsp;a&nbsp;name&nbsp;suffix&nbsp;&nbsp;is&nbsp;&nbsp;either<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;the&nbsp;&nbsp;whole&nbsp;name,&nbsp;or&nbsp;a&nbsp;trailing&nbsp;part&nbsp;that&nbsp;starts&nbsp;with&nbsp;a&nbsp;non-slash<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;character&nbsp;immediately&nbsp;after&nbsp;a&nbsp;&nbsp;slash&nbsp;&nbsp;(/)&nbsp;&nbsp;in&nbsp;&nbsp;the&nbsp;&nbsp;name.&nbsp;&nbsp;&nbsp;When<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;searching&nbsp;&nbsp;recursively,&nbsp;skip&nbsp;any&nbsp;subfile&nbsp;whose&nbsp;base&nbsp;name&nbsp;matches<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;GLOB;&nbsp;the&nbsp;base&nbsp;name&nbsp;is&nbsp;the&nbsp;part&nbsp;after&nbsp;the&nbsp;last&nbsp;slash.&nbsp;&nbsp;A&nbsp;pattern<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;can&nbsp;use&nbsp;*,&nbsp;?,&nbsp;and&nbsp;[...]&nbsp;as&nbsp;wildcards,&nbsp;and&nbsp;\&nbsp;to&nbsp;quote&nbsp;a&nbsp;&nbsp;wildcard<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;or&nbsp;backslash&nbsp;character&nbsp;literally.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;--exclude-from=FILE<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Skip&nbsp;&nbsp;files&nbsp;&nbsp;whose&nbsp;&nbsp;base&nbsp;name&nbsp;matches&nbsp;any&nbsp;of&nbsp;the&nbsp;file-name&nbsp;globs<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;read&nbsp;from&nbsp;FILE&nbsp;&nbsp;(using&nbsp;&nbsp;wildcard&nbsp;&nbsp;matching&nbsp;&nbsp;as&nbsp;&nbsp;described&nbsp;&nbsp;under<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;--exclude).<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;--exclude-dir=GLOB<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Skip&nbsp;&nbsp;any&nbsp;command-line&nbsp;directory&nbsp;with&nbsp;a&nbsp;name&nbsp;suffix&nbsp;that&nbsp;matches<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;the&nbsp;&nbsp;pattern&nbsp;&nbsp;GLOB.&nbsp;&nbsp;&nbsp;When&nbsp;&nbsp;searching&nbsp;&nbsp;recursively,&nbsp;&nbsp;&nbsp;skip&nbsp;&nbsp;&nbsp;any<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;subdirectory&nbsp;whose&nbsp;base&nbsp;name&nbsp;matches&nbsp;GLOB.&nbsp;&nbsp;Ignore&nbsp;any&nbsp;redundant<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;trailing&nbsp;slashes&nbsp;in&nbsp;GLOB.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-I&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Process&nbsp;&nbsp;a&nbsp;&nbsp;binary&nbsp;&nbsp;file&nbsp;as&nbsp;if&nbsp;it&nbsp;did&nbsp;not&nbsp;contain&nbsp;matching&nbsp;data;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;this&nbsp;is&nbsp;equivalent&nbsp;to&nbsp;the&nbsp;--binary-files=without-match&nbsp;option.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;--include=GLOB<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Search&nbsp;only&nbsp;files&nbsp;whose&nbsp;base&nbsp;name&nbsp;matches&nbsp;GLOB&nbsp;&nbsp;(using&nbsp;&nbsp;wildcard<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;matching&nbsp;&nbsp;&nbsp;as&nbsp;&nbsp;described&nbsp;&nbsp;under&nbsp;&nbsp;--exclude).&nbsp;&nbsp;&nbsp;If&nbsp;&nbsp;contradictory<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;--include&nbsp;and&nbsp;--exclude&nbsp;options&nbsp;are&nbsp;given,&nbsp;the&nbsp;last&nbsp;matching&nbsp;one<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;wins.&nbsp;&nbsp;If&nbsp;no&nbsp;--include&nbsp;or&nbsp;--exclude&nbsp;options&nbsp;&nbsp;match,&nbsp;&nbsp;a&nbsp;&nbsp;file&nbsp;&nbsp;is<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;included&nbsp;unless&nbsp;the&nbsp;first&nbsp;such&nbsp;option&nbsp;is&nbsp;--include.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-r,&nbsp;--recursive<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Read&nbsp;&nbsp;all&nbsp;&nbsp;files&nbsp;&nbsp;under&nbsp;&nbsp;each&nbsp;&nbsp;directory,&nbsp;recursively,&nbsp;following<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;symbolic&nbsp;links&nbsp;only&nbsp;if&nbsp;they&nbsp;are&nbsp;on&nbsp;the&nbsp;command&nbsp;line.&nbsp;&nbsp;Note&nbsp;&nbsp;that<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if&nbsp;&nbsp;&nbsp;no&nbsp;&nbsp;file&nbsp;&nbsp;operand&nbsp;&nbsp;is&nbsp;&nbsp;given,&nbsp;&nbsp;grep&nbsp;&nbsp;searches&nbsp;&nbsp;the&nbsp;&nbsp;working<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;directory.&nbsp;&nbsp;This&nbsp;is&nbsp;equivalent&nbsp;to&nbsp;the&nbsp;-d&nbsp;recurse&nbsp;option.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-R,&nbsp;--dereference-recursive<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Read&nbsp;all&nbsp;files&nbsp;under&nbsp;each&nbsp;directory,&nbsp;&nbsp;recursively.&nbsp;&nbsp;&nbsp;Follow&nbsp;&nbsp;all<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;symbolic&nbsp;links,&nbsp;unlike&nbsp;-r.<br>
+<br>
+&nbsp;&nbsp;&nbsp;Other&nbsp;Options<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;--line-buffered<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Use&nbsp;&nbsp;line&nbsp;&nbsp;buffering&nbsp;&nbsp;on&nbsp;&nbsp;output.&nbsp;&nbsp;&nbsp;This&nbsp;can&nbsp;cause&nbsp;a&nbsp;performance<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;penalty.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-U,&nbsp;--binary<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Treat&nbsp;the&nbsp;file(s)&nbsp;as&nbsp;binary.&nbsp;&nbsp;By&nbsp;default,&nbsp;under&nbsp;MS-DOS&nbsp;&nbsp;and&nbsp;&nbsp;MS-<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Windows,&nbsp;&nbsp;grep&nbsp;&nbsp;guesses&nbsp;&nbsp;whether&nbsp;&nbsp;a&nbsp;&nbsp;file&nbsp;&nbsp;is&nbsp;&nbsp;text&nbsp;or&nbsp;binary&nbsp;as<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;described&nbsp;for&nbsp;the&nbsp;--binary-files&nbsp;option.&nbsp;&nbsp;If&nbsp;&nbsp;grep&nbsp;&nbsp;decides&nbsp;&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;file&nbsp;&nbsp;is&nbsp;&nbsp;a&nbsp;&nbsp;text&nbsp;&nbsp;file,&nbsp;&nbsp;it&nbsp;&nbsp;strips&nbsp;&nbsp;the&nbsp;CR&nbsp;characters&nbsp;from&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;original&nbsp;file&nbsp;contents&nbsp;(to&nbsp;make&nbsp;regular&nbsp;expressions&nbsp;with&nbsp;^&nbsp;and&nbsp;$<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;work&nbsp;&nbsp;correctly).&nbsp;&nbsp;&nbsp;Specifying&nbsp;&nbsp;-U&nbsp;&nbsp;overrules&nbsp;&nbsp;this&nbsp;&nbsp;&nbsp;guesswork,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;causing&nbsp;&nbsp;all&nbsp;&nbsp;files&nbsp;&nbsp;to&nbsp;&nbsp;be&nbsp;&nbsp;read&nbsp;&nbsp;and&nbsp;&nbsp;passed&nbsp;&nbsp;to&nbsp;&nbsp;the&nbsp;matching<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;mechanism&nbsp;verbatim;&nbsp;if&nbsp;the&nbsp;file&nbsp;is&nbsp;a&nbsp;text&nbsp;file&nbsp;with&nbsp;CR/LF&nbsp;&nbsp;pairs<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;at&nbsp;&nbsp;&nbsp;the&nbsp;&nbsp;end&nbsp;&nbsp;of&nbsp;&nbsp;each&nbsp;&nbsp;line,&nbsp;&nbsp;this&nbsp;&nbsp;will&nbsp;&nbsp;cause&nbsp;&nbsp;some&nbsp;&nbsp;regular<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;expressions&nbsp;to&nbsp;fail.&nbsp;&nbsp;This&nbsp;option&nbsp;has&nbsp;&nbsp;no&nbsp;&nbsp;effect&nbsp;&nbsp;on&nbsp;&nbsp;platforms<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;other&nbsp;than&nbsp;MS-DOS&nbsp;and&nbsp;MS-Windows.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-z,&nbsp;--null-data<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Treat&nbsp;&nbsp;input&nbsp;&nbsp;and&nbsp;&nbsp;output&nbsp;&nbsp;data&nbsp;&nbsp;as&nbsp;&nbsp;sequences&nbsp;&nbsp;of&nbsp;&nbsp;lines,&nbsp;&nbsp;each<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;terminated&nbsp;by&nbsp;a&nbsp;zero&nbsp;byte&nbsp;(the&nbsp;ASCII&nbsp;NUL&nbsp;character)&nbsp;instead&nbsp;of&nbsp;a<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;newline.&nbsp;&nbsp;Like&nbsp;the&nbsp;-Z&nbsp;or&nbsp;--null&nbsp;option,&nbsp;this&nbsp;option&nbsp;can&nbsp;be&nbsp;&nbsp;used<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;with&nbsp;commands&nbsp;like&nbsp;sort&nbsp;-z&nbsp;to&nbsp;process&nbsp;arbitrary&nbsp;file&nbsp;names.<br>
+<br>
+REGULAR&nbsp;EXPRESSIONS<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A&nbsp;&nbsp;regular&nbsp;&nbsp;expression&nbsp;&nbsp;is&nbsp;&nbsp;a&nbsp;&nbsp;pattern&nbsp;that&nbsp;describes&nbsp;a&nbsp;set&nbsp;of&nbsp;strings.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Regular&nbsp;&nbsp;expressions&nbsp;&nbsp;are&nbsp;&nbsp;&nbsp;constructed&nbsp;&nbsp;&nbsp;analogously&nbsp;&nbsp;&nbsp;to&nbsp;&nbsp;&nbsp;arithmetic<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;expressions,&nbsp;by&nbsp;using&nbsp;various&nbsp;operators&nbsp;to&nbsp;combine&nbsp;smaller&nbsp;expressions.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;grep&nbsp;understands&nbsp;three&nbsp;different&nbsp;versions&nbsp;of&nbsp;regular&nbsp;expression&nbsp;syntax:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;“basic”&nbsp;&nbsp;(BRE),&nbsp;“extended”&nbsp;(ERE)&nbsp;and&nbsp;“perl”&nbsp;(PCRE).&nbsp;&nbsp;In&nbsp;GNU&nbsp;grep,&nbsp;basic<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;and&nbsp;extended&nbsp;regular&nbsp;expressions&nbsp;are&nbsp;merely&nbsp;different&nbsp;notations&nbsp;for&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;same&nbsp;pattern-matching&nbsp;functionality.&nbsp;&nbsp;In&nbsp;other&nbsp;&nbsp;implementations,&nbsp;&nbsp;basic<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;regular&nbsp;&nbsp;expressions&nbsp;are&nbsp;ordinarily&nbsp;less&nbsp;powerful&nbsp;than&nbsp;extended,&nbsp;though<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;occasionally&nbsp;it&nbsp;is&nbsp;the&nbsp;other&nbsp;way&nbsp;&nbsp;around.&nbsp;&nbsp;&nbsp;The&nbsp;&nbsp;following&nbsp;&nbsp;description<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;applies&nbsp;&nbsp;to&nbsp;extended&nbsp;regular&nbsp;expressions;&nbsp;differences&nbsp;for&nbsp;basic&nbsp;regular<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;expressions&nbsp;&nbsp;are&nbsp;&nbsp;summarized&nbsp;&nbsp;&nbsp;afterwards.&nbsp;&nbsp;&nbsp;&nbsp;Perl-compatible&nbsp;&nbsp;&nbsp;regular<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;expressions&nbsp;&nbsp;&nbsp;have&nbsp;&nbsp;different&nbsp;&nbsp;functionality,&nbsp;&nbsp;and&nbsp;&nbsp;are&nbsp;&nbsp;documented&nbsp;&nbsp;in<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;pcre2syntax(3)&nbsp;and&nbsp;pcre2pattern(3),&nbsp;but&nbsp;work&nbsp;only&nbsp;if&nbsp;&nbsp;PCRE&nbsp;&nbsp;support&nbsp;&nbsp;is<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;enabled.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The&nbsp;&nbsp;fundamental&nbsp;building&nbsp;blocks&nbsp;are&nbsp;the&nbsp;regular&nbsp;expressions&nbsp;that&nbsp;match<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a&nbsp;single&nbsp;character.&nbsp;&nbsp;Most&nbsp;characters,&nbsp;including&nbsp;all&nbsp;letters&nbsp;and&nbsp;digits,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;are&nbsp;regular&nbsp;expressions&nbsp;that&nbsp;match&nbsp;themselves.&nbsp;&nbsp;Any&nbsp;meta-character&nbsp;with<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;special&nbsp;meaning&nbsp;may&nbsp;be&nbsp;quoted&nbsp;by&nbsp;preceding&nbsp;it&nbsp;with&nbsp;a&nbsp;backslash.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The&nbsp;period&nbsp;.&nbsp;matches&nbsp;any&nbsp;single&nbsp;character.&nbsp;&nbsp;It&nbsp;is&nbsp;&nbsp;unspecified&nbsp;&nbsp;whether<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;it&nbsp;matches&nbsp;an&nbsp;encoding&nbsp;error.<br>
+<br>
+&nbsp;&nbsp;&nbsp;Character&nbsp;Classes&nbsp;and&nbsp;Bracket&nbsp;Expressions<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A&nbsp;&nbsp;bracket&nbsp;&nbsp;expression&nbsp;is&nbsp;a&nbsp;list&nbsp;of&nbsp;characters&nbsp;enclosed&nbsp;by&nbsp;[&nbsp;and&nbsp;].&nbsp;&nbsp;It<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;matches&nbsp;any&nbsp;single&nbsp;character&nbsp;in&nbsp;that&nbsp;list.&nbsp;&nbsp;If&nbsp;the&nbsp;first&nbsp;&nbsp;character&nbsp;&nbsp;of<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;the&nbsp;&nbsp;list&nbsp;is&nbsp;the&nbsp;caret&nbsp;^&nbsp;then&nbsp;it&nbsp;matches&nbsp;any&nbsp;character&nbsp;not&nbsp;in&nbsp;the&nbsp;list;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;it&nbsp;is&nbsp;unspecified&nbsp;whether&nbsp;it&nbsp;matches&nbsp;an&nbsp;encoding&nbsp;error.&nbsp;&nbsp;&nbsp;For&nbsp;&nbsp;example,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;the&nbsp;regular&nbsp;expression&nbsp;[0123456789]&nbsp;matches&nbsp;any&nbsp;single&nbsp;digit.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Within&nbsp;&nbsp;a&nbsp;&nbsp;bracket&nbsp;&nbsp;expression,&nbsp;&nbsp;a&nbsp;&nbsp;range&nbsp;&nbsp;expression&nbsp;&nbsp;consists&nbsp;&nbsp;of&nbsp;two<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;characters&nbsp;separated&nbsp;by&nbsp;a&nbsp;hyphen.&nbsp;&nbsp;It&nbsp;matches&nbsp;any&nbsp;single&nbsp;character&nbsp;that<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;sorts&nbsp;&nbsp;between&nbsp;&nbsp;the&nbsp;&nbsp;two&nbsp;&nbsp;characters,&nbsp;&nbsp;inclusive,&nbsp;&nbsp;using&nbsp;&nbsp;the&nbsp;&nbsp;locale's<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;collating&nbsp;&nbsp;sequence&nbsp;&nbsp;and&nbsp;&nbsp;character&nbsp;set.&nbsp;&nbsp;For&nbsp;example,&nbsp;in&nbsp;the&nbsp;default&nbsp;C<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;locale,&nbsp;[a-d]&nbsp;is&nbsp;equivalent&nbsp;to&nbsp;[abcd].&nbsp;&nbsp;Many&nbsp;locales&nbsp;sort&nbsp;characters&nbsp;in<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;dictionary&nbsp;&nbsp;order,&nbsp;&nbsp;and&nbsp;&nbsp;in&nbsp;&nbsp;these&nbsp;&nbsp;locales&nbsp;&nbsp;[a-d]&nbsp;&nbsp;is&nbsp;&nbsp;typically&nbsp;&nbsp;&nbsp;not<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;equivalent&nbsp;to&nbsp;[abcd];&nbsp;it&nbsp;might&nbsp;be&nbsp;equivalent&nbsp;to&nbsp;[aBbCcDd],&nbsp;for&nbsp;example.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;To&nbsp;&nbsp;obtain&nbsp;&nbsp;the&nbsp;&nbsp;traditional&nbsp;interpretation&nbsp;of&nbsp;bracket&nbsp;expressions,&nbsp;you<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;can&nbsp;use&nbsp;the&nbsp;C&nbsp;locale&nbsp;by&nbsp;setting&nbsp;the&nbsp;LC_ALL&nbsp;environment&nbsp;variable&nbsp;to&nbsp;&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;value&nbsp;C.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Finally,&nbsp;&nbsp;certain&nbsp;&nbsp;named&nbsp;&nbsp;classes&nbsp;&nbsp;of&nbsp;&nbsp;characters&nbsp;are&nbsp;predefined&nbsp;within<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;bracket&nbsp;expressions,&nbsp;as&nbsp;follows.&nbsp;&nbsp;Their&nbsp;names&nbsp;are&nbsp;self&nbsp;explanatory,&nbsp;and<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;they&nbsp;&nbsp;are&nbsp;&nbsp;[:alnum:],&nbsp;&nbsp;[:alpha:],&nbsp;&nbsp;[:blank:],&nbsp;&nbsp;&nbsp;[:cntrl:],&nbsp;&nbsp;&nbsp;[:digit:],<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[:graph:],&nbsp;&nbsp;[:lower:],&nbsp;&nbsp;[:print:],&nbsp;[:punct:],&nbsp;[:space:],&nbsp;[:upper:],&nbsp;and<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[:xdigit:].&nbsp;&nbsp;For&nbsp;example,&nbsp;[[:alnum:]]&nbsp;&nbsp;means&nbsp;&nbsp;the&nbsp;&nbsp;character&nbsp;&nbsp;class&nbsp;&nbsp;of<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;numbers&nbsp;&nbsp;and&nbsp;&nbsp;letters&nbsp;in&nbsp;the&nbsp;current&nbsp;locale.&nbsp;&nbsp;In&nbsp;the&nbsp;C&nbsp;locale&nbsp;and&nbsp;ASCII<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;character&nbsp;set&nbsp;encoding,&nbsp;this&nbsp;is&nbsp;the&nbsp;same&nbsp;as&nbsp;&nbsp;[0-9A-Za-z].&nbsp;&nbsp;&nbsp;(Note&nbsp;&nbsp;that<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;the&nbsp;&nbsp;brackets&nbsp;&nbsp;in&nbsp;these&nbsp;class&nbsp;names&nbsp;are&nbsp;part&nbsp;of&nbsp;the&nbsp;symbolic&nbsp;names,&nbsp;and<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;must&nbsp;be&nbsp;included&nbsp;in&nbsp;addition&nbsp;to&nbsp;the&nbsp;&nbsp;brackets&nbsp;&nbsp;delimiting&nbsp;&nbsp;the&nbsp;&nbsp;bracket<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;expression.)&nbsp;&nbsp;&nbsp;Most&nbsp;&nbsp;meta-characters&nbsp;&nbsp;lose&nbsp;their&nbsp;special&nbsp;meaning&nbsp;inside<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;bracket&nbsp;expressions.&nbsp;&nbsp;To&nbsp;include&nbsp;a&nbsp;literal&nbsp;]&nbsp;&nbsp;place&nbsp;&nbsp;it&nbsp;&nbsp;first&nbsp;&nbsp;in&nbsp;&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;list.&nbsp;&nbsp;&nbsp;Similarly,&nbsp;&nbsp;to&nbsp;include&nbsp;a&nbsp;literal&nbsp;^&nbsp;place&nbsp;it&nbsp;anywhere&nbsp;but&nbsp;first.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Finally,&nbsp;to&nbsp;include&nbsp;a&nbsp;literal&nbsp;-&nbsp;place&nbsp;it&nbsp;last.<br>
+<br>
+&nbsp;&nbsp;&nbsp;Anchoring<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The&nbsp;caret&nbsp;^&nbsp;and&nbsp;the&nbsp;dollar&nbsp;sign&nbsp;$&nbsp;are&nbsp;meta-characters&nbsp;that&nbsp;respectively<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;match&nbsp;the&nbsp;empty&nbsp;string&nbsp;at&nbsp;the&nbsp;beginning&nbsp;and&nbsp;end&nbsp;of&nbsp;a&nbsp;line.<br>
+<br>
+&nbsp;&nbsp;&nbsp;The&nbsp;Backslash&nbsp;Character&nbsp;and&nbsp;Special&nbsp;Expressions<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The&nbsp;symbols&nbsp;\&lt;&nbsp;and&nbsp;\&gt;&nbsp;&nbsp;respectively&nbsp;&nbsp;match&nbsp;&nbsp;the&nbsp;&nbsp;empty&nbsp;&nbsp;string&nbsp;&nbsp;at&nbsp;&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;beginning&nbsp;and&nbsp;end&nbsp;of&nbsp;a&nbsp;word.&nbsp;&nbsp;The&nbsp;symbol&nbsp;\b&nbsp;matches&nbsp;the&nbsp;empty&nbsp;string&nbsp;at<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;the&nbsp;&nbsp;edge&nbsp;&nbsp;of&nbsp;a&nbsp;word,&nbsp;and&nbsp;\B&nbsp;matches&nbsp;the&nbsp;empty&nbsp;string&nbsp;provided&nbsp;it's&nbsp;not<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;at&nbsp;the&nbsp;edge&nbsp;of&nbsp;a&nbsp;word.&nbsp;&nbsp;The&nbsp;symbol&nbsp;\w&nbsp;is&nbsp;a&nbsp;synonym&nbsp;for&nbsp;[_[:alnum:]]&nbsp;and<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\W&nbsp;is&nbsp;a&nbsp;synonym&nbsp;for&nbsp;[^_[:alnum:]].<br>
+<br>
+&nbsp;&nbsp;&nbsp;Repetition<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A&nbsp;regular&nbsp;expression&nbsp;may&nbsp;be&nbsp;&nbsp;followed&nbsp;&nbsp;by&nbsp;&nbsp;one&nbsp;&nbsp;of&nbsp;&nbsp;several&nbsp;&nbsp;repetition<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;operators:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;?&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The&nbsp;preceding&nbsp;item&nbsp;is&nbsp;optional&nbsp;and&nbsp;matched&nbsp;at&nbsp;most&nbsp;once.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The&nbsp;preceding&nbsp;item&nbsp;will&nbsp;be&nbsp;matched&nbsp;zero&nbsp;or&nbsp;more&nbsp;times.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The&nbsp;preceding&nbsp;item&nbsp;will&nbsp;be&nbsp;matched&nbsp;one&nbsp;or&nbsp;more&nbsp;times.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{n}&nbsp;&nbsp;&nbsp;&nbsp;The&nbsp;preceding&nbsp;item&nbsp;is&nbsp;matched&nbsp;exactly&nbsp;n&nbsp;times.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{n,}&nbsp;&nbsp;&nbsp;The&nbsp;preceding&nbsp;item&nbsp;is&nbsp;matched&nbsp;n&nbsp;or&nbsp;more&nbsp;times.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{,m}&nbsp;&nbsp;&nbsp;The&nbsp;&nbsp;preceding&nbsp;&nbsp;item&nbsp;&nbsp;is&nbsp;matched&nbsp;at&nbsp;most&nbsp;m&nbsp;times.&nbsp;&nbsp;This&nbsp;is&nbsp;a&nbsp;GNU<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;extension.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{n,m}&nbsp;&nbsp;The&nbsp;preceding&nbsp;item&nbsp;is&nbsp;matched&nbsp;at&nbsp;least&nbsp;n&nbsp;&nbsp;times,&nbsp;&nbsp;but&nbsp;&nbsp;not&nbsp;&nbsp;more<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;than&nbsp;m&nbsp;times.<br>
+<br>
+&nbsp;&nbsp;&nbsp;Concatenation<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Two&nbsp;&nbsp;regular&nbsp;&nbsp;expressions&nbsp;&nbsp;may&nbsp;&nbsp;be&nbsp;&nbsp;concatenated;&nbsp;the&nbsp;resulting&nbsp;regular<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;expression&nbsp;matches&nbsp;any&nbsp;string&nbsp;formed&nbsp;by&nbsp;&nbsp;concatenating&nbsp;&nbsp;two&nbsp;&nbsp;substrings<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;that&nbsp;respectively&nbsp;match&nbsp;the&nbsp;concatenated&nbsp;expressions.<br>
+<br>
+&nbsp;&nbsp;&nbsp;Alternation<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Two&nbsp;&nbsp;regular&nbsp;&nbsp;expressions&nbsp;&nbsp;may&nbsp;&nbsp;be&nbsp;&nbsp;joined&nbsp;by&nbsp;the&nbsp;infix&nbsp;operator&nbsp;|;&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;resulting&nbsp;&nbsp;regular&nbsp;&nbsp;expression&nbsp;&nbsp;matches&nbsp;&nbsp;any&nbsp;&nbsp;string&nbsp;&nbsp;matching&nbsp;&nbsp;&nbsp;either<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;alternate&nbsp;expression.<br>
+<br>
+&nbsp;&nbsp;&nbsp;Precedence<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Repetition&nbsp;&nbsp;takes&nbsp;&nbsp;precedence&nbsp;&nbsp;over&nbsp;&nbsp;concatenation,&nbsp;which&nbsp;in&nbsp;turn&nbsp;takes<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;precedence&nbsp;over&nbsp;alternation.&nbsp;&nbsp;A&nbsp;whole&nbsp;expression&nbsp;&nbsp;may&nbsp;&nbsp;be&nbsp;&nbsp;enclosed&nbsp;&nbsp;in<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;parentheses&nbsp;&nbsp;&nbsp;to&nbsp;&nbsp;&nbsp;override&nbsp;&nbsp;&nbsp;these&nbsp;&nbsp;&nbsp;precedence&nbsp;&nbsp;&nbsp;rules&nbsp;&nbsp;&nbsp;and&nbsp;&nbsp;form&nbsp;&nbsp;a<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;subexpression.<br>
+<br>
+&nbsp;&nbsp;&nbsp;Back-references&nbsp;and&nbsp;Subexpressions<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The&nbsp;back-reference&nbsp;\n,&nbsp;where&nbsp;n&nbsp;is&nbsp;a&nbsp;single&nbsp;digit,&nbsp;matches&nbsp;the&nbsp;substring<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;previously&nbsp;matched&nbsp;&nbsp;by&nbsp;&nbsp;the&nbsp;&nbsp;nth&nbsp;&nbsp;parenthesized&nbsp;&nbsp;subexpression&nbsp;&nbsp;of&nbsp;&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;regular&nbsp;expression.<br>
+<br>
+&nbsp;&nbsp;&nbsp;Basic&nbsp;vs&nbsp;Extended&nbsp;Regular&nbsp;Expressions<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;In&nbsp;&nbsp;basic&nbsp;&nbsp;regular&nbsp;expressions&nbsp;the&nbsp;meta-characters&nbsp;?,&nbsp;+,&nbsp;{,&nbsp;|,&nbsp;(,&nbsp;and&nbsp;)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;lose&nbsp;their&nbsp;special&nbsp;meaning;&nbsp;instead&nbsp;use&nbsp;the&nbsp;&nbsp;backslashed&nbsp;&nbsp;versions&nbsp;&nbsp;\?,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\+,&nbsp;\{,&nbsp;\|,&nbsp;\(,&nbsp;and&nbsp;\).<br>
+<br>
+EXIT&nbsp;STATUS<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Normally&nbsp;the&nbsp;exit&nbsp;status&nbsp;is&nbsp;0&nbsp;if&nbsp;a&nbsp;line&nbsp;is&nbsp;selected,&nbsp;1&nbsp;if&nbsp;no&nbsp;lines&nbsp;were<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;selected,&nbsp;and&nbsp;2&nbsp;if&nbsp;an&nbsp;error&nbsp;occurred.&nbsp;&nbsp;However,&nbsp;if&nbsp;the&nbsp;-q&nbsp;or&nbsp;--quiet&nbsp;or<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;--silent&nbsp;&nbsp;is&nbsp;&nbsp;used&nbsp;and&nbsp;a&nbsp;line&nbsp;is&nbsp;selected,&nbsp;the&nbsp;exit&nbsp;status&nbsp;is&nbsp;0&nbsp;even&nbsp;if<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;an&nbsp;error&nbsp;occurred.<br>
+<br>
+ENVIRONMENT<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The&nbsp;&nbsp;behavior&nbsp;&nbsp;of&nbsp;&nbsp;grep&nbsp;&nbsp;is&nbsp;&nbsp;affected&nbsp;&nbsp;by&nbsp;&nbsp;the&nbsp;&nbsp;following&nbsp;&nbsp;&nbsp;environment<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;variables.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The&nbsp;&nbsp;locale&nbsp;&nbsp;for&nbsp;&nbsp;category&nbsp;&nbsp;LC_foo&nbsp;&nbsp;is&nbsp;specified&nbsp;by&nbsp;examining&nbsp;the&nbsp;three<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;environment&nbsp;variables&nbsp;LC_ALL,&nbsp;LC_foo,&nbsp;LANG,&nbsp;in&nbsp;that&nbsp;order.&nbsp;&nbsp;&nbsp;The&nbsp;&nbsp;first<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;of&nbsp;&nbsp;these&nbsp;&nbsp;variables&nbsp;that&nbsp;is&nbsp;set&nbsp;specifies&nbsp;the&nbsp;locale.&nbsp;&nbsp;For&nbsp;example,&nbsp;if<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;LC_ALL&nbsp;is&nbsp;not&nbsp;set,&nbsp;but&nbsp;LC_MESSAGES&nbsp;is&nbsp;set&nbsp;to&nbsp;pt_BR,&nbsp;then&nbsp;the&nbsp;&nbsp;Brazilian<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Portuguese&nbsp;&nbsp;locale&nbsp;&nbsp;is&nbsp;used&nbsp;for&nbsp;the&nbsp;LC_MESSAGES&nbsp;category.&nbsp;&nbsp;The&nbsp;C&nbsp;locale<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;is&nbsp;used&nbsp;if&nbsp;none&nbsp;of&nbsp;these&nbsp;environment&nbsp;variables&nbsp;are&nbsp;set,&nbsp;if&nbsp;&nbsp;the&nbsp;&nbsp;locale<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;catalog&nbsp;&nbsp;is&nbsp;&nbsp;not&nbsp;&nbsp;installed,&nbsp;&nbsp;or&nbsp;if&nbsp;grep&nbsp;was&nbsp;not&nbsp;compiled&nbsp;with&nbsp;national<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;language&nbsp;support&nbsp;(NLS).&nbsp;&nbsp;The&nbsp;shell&nbsp;command&nbsp;locale&nbsp;-a&nbsp;lists&nbsp;locales&nbsp;that<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;are&nbsp;currently&nbsp;available.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;GREP_COLORS<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Controls&nbsp;how&nbsp;the&nbsp;--color&nbsp;option&nbsp;highlights&nbsp;output.&nbsp;&nbsp;Its&nbsp;value&nbsp;is<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a&nbsp;&nbsp;colon-separated&nbsp;&nbsp;list&nbsp;&nbsp;of&nbsp;&nbsp;capabilities&nbsp;&nbsp;that&nbsp;&nbsp;&nbsp;defaults&nbsp;&nbsp;&nbsp;to<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ms=01;31:mc=01;31:sl=:cx=:fn=35:ln=32:bn=32:se=36&nbsp;&nbsp;with&nbsp;&nbsp;the&nbsp;&nbsp;rv<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;and&nbsp;ne&nbsp;boolean&nbsp;capabilities&nbsp;omitted&nbsp;&nbsp;(i.e.,&nbsp;&nbsp;false).&nbsp;&nbsp;&nbsp;Supported<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;capabilities&nbsp;are&nbsp;as&nbsp;follows.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;sl=&nbsp;&nbsp;&nbsp;&nbsp;SGR&nbsp;&nbsp;substring&nbsp;&nbsp;for&nbsp;&nbsp;whole&nbsp;selected&nbsp;lines&nbsp;(i.e.,&nbsp;matching<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;lines&nbsp;when&nbsp;the&nbsp;-v&nbsp;command-line&nbsp;option&nbsp;is&nbsp;omitted,&nbsp;or&nbsp;non-<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;matching&nbsp;lines&nbsp;when&nbsp;-v&nbsp;is&nbsp;&nbsp;specified).&nbsp;&nbsp;&nbsp;If&nbsp;&nbsp;however&nbsp;&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;boolean&nbsp;&nbsp;rv&nbsp;capability&nbsp;and&nbsp;the&nbsp;-v&nbsp;command-line&nbsp;option&nbsp;are<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;both&nbsp;specified,&nbsp;it&nbsp;&nbsp;applies&nbsp;&nbsp;to&nbsp;&nbsp;context&nbsp;&nbsp;matching&nbsp;&nbsp;lines<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;instead.&nbsp;&nbsp;&nbsp;The&nbsp;&nbsp;default&nbsp;&nbsp;is&nbsp;&nbsp;empty&nbsp;&nbsp;(i.e.,&nbsp;the&nbsp;terminal's<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;default&nbsp;color&nbsp;pair).<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;cx=&nbsp;&nbsp;&nbsp;&nbsp;SGR&nbsp;substring&nbsp;for&nbsp;whole&nbsp;context&nbsp;lines&nbsp;(i.e.,&nbsp;non-matching<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;lines&nbsp;when&nbsp;the&nbsp;-v&nbsp;&nbsp;command-line&nbsp;&nbsp;option&nbsp;&nbsp;is&nbsp;&nbsp;omitted,&nbsp;&nbsp;or<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;matching&nbsp;&nbsp;lines&nbsp;&nbsp;when&nbsp;&nbsp;-v&nbsp;&nbsp;is&nbsp;specified).&nbsp;&nbsp;If&nbsp;however&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;boolean&nbsp;rv&nbsp;capability&nbsp;and&nbsp;the&nbsp;-v&nbsp;command-line&nbsp;option&nbsp;&nbsp;are<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;both&nbsp;specified,&nbsp;it&nbsp;applies&nbsp;to&nbsp;selected&nbsp;non-matching&nbsp;lines<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;instead.&nbsp;&nbsp;&nbsp;The&nbsp;&nbsp;default&nbsp;&nbsp;is&nbsp;&nbsp;empty&nbsp;&nbsp;(i.e.,&nbsp;the&nbsp;terminal's<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;default&nbsp;color&nbsp;pair).<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;rv&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Boolean&nbsp;value&nbsp;that&nbsp;reverses&nbsp;(swaps)&nbsp;the&nbsp;meanings&nbsp;&nbsp;of&nbsp;&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;sl=&nbsp;&nbsp;and&nbsp;cx=&nbsp;capabilities&nbsp;when&nbsp;the&nbsp;-v&nbsp;command-line&nbsp;option<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;is&nbsp;specified.&nbsp;&nbsp;The&nbsp;default&nbsp;is&nbsp;false&nbsp;(i.e.,&nbsp;the&nbsp;capability<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;is&nbsp;omitted).<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;mt=01;31<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;SGR&nbsp;substring&nbsp;for&nbsp;matching&nbsp;non-empty&nbsp;text&nbsp;in&nbsp;any&nbsp;matching<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;line&nbsp;(i.e.,&nbsp;a&nbsp;selected&nbsp;&nbsp;line&nbsp;&nbsp;when&nbsp;&nbsp;the&nbsp;&nbsp;-v&nbsp;&nbsp;command-line<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;option&nbsp;&nbsp;&nbsp;is&nbsp;&nbsp;omitted,&nbsp;&nbsp;or&nbsp;&nbsp;a&nbsp;&nbsp;context&nbsp;&nbsp;line&nbsp;&nbsp;when&nbsp;&nbsp;-v&nbsp;&nbsp;is<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;specified).&nbsp;&nbsp;Setting&nbsp;this&nbsp;is&nbsp;equivalent&nbsp;to&nbsp;&nbsp;setting&nbsp;&nbsp;both<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ms=&nbsp;&nbsp;and&nbsp;mc=&nbsp;at&nbsp;once&nbsp;to&nbsp;the&nbsp;same&nbsp;value.&nbsp;&nbsp;The&nbsp;default&nbsp;is&nbsp;a<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;bold&nbsp;&nbsp;red&nbsp;&nbsp;text&nbsp;&nbsp;foreground&nbsp;&nbsp;&nbsp;over&nbsp;&nbsp;&nbsp;the&nbsp;&nbsp;&nbsp;current&nbsp;&nbsp;&nbsp;line<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;background.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ms=01;31<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;SGR&nbsp;&nbsp;substring&nbsp;&nbsp;for&nbsp;matching&nbsp;non-empty&nbsp;text&nbsp;in&nbsp;a&nbsp;selected<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;line.&nbsp;&nbsp;(This&nbsp;is&nbsp;only&nbsp;used&nbsp;when&nbsp;the&nbsp;-v&nbsp;command-line&nbsp;option<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;is&nbsp;omitted.)&nbsp;&nbsp;The&nbsp;effect&nbsp;&nbsp;of&nbsp;&nbsp;the&nbsp;&nbsp;sl=&nbsp;&nbsp;(or&nbsp;&nbsp;cx=&nbsp;&nbsp;if&nbsp;&nbsp;rv)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;capability&nbsp;&nbsp;remains&nbsp;&nbsp;active&nbsp;&nbsp;when&nbsp;&nbsp;this&nbsp;&nbsp;kicks&nbsp;&nbsp;in.&nbsp;&nbsp;&nbsp;The<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;default&nbsp;is&nbsp;a&nbsp;bold&nbsp;red&nbsp;text&nbsp;foreground&nbsp;&nbsp;over&nbsp;&nbsp;the&nbsp;&nbsp;current<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;line&nbsp;background.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;mc=01;31<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;SGR&nbsp;&nbsp;substring&nbsp;&nbsp;for&nbsp;&nbsp;matching&nbsp;non-empty&nbsp;text&nbsp;in&nbsp;a&nbsp;context<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;line.&nbsp;&nbsp;(This&nbsp;is&nbsp;only&nbsp;used&nbsp;when&nbsp;the&nbsp;-v&nbsp;command-line&nbsp;option<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;is&nbsp;specified.)&nbsp;&nbsp;The&nbsp;effect&nbsp;of&nbsp;the&nbsp;&nbsp;cx=&nbsp;&nbsp;(or&nbsp;&nbsp;sl=&nbsp;&nbsp;if&nbsp;&nbsp;rv)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;capability&nbsp;&nbsp;remains&nbsp;&nbsp;active&nbsp;&nbsp;when&nbsp;&nbsp;this&nbsp;&nbsp;kicks&nbsp;&nbsp;in.&nbsp;&nbsp;&nbsp;The<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;default&nbsp;is&nbsp;a&nbsp;bold&nbsp;red&nbsp;text&nbsp;foreground&nbsp;&nbsp;over&nbsp;&nbsp;the&nbsp;&nbsp;current<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;line&nbsp;background.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;fn=35&nbsp;&nbsp;SGR&nbsp;&nbsp;substring&nbsp;for&nbsp;file&nbsp;names&nbsp;prefixing&nbsp;any&nbsp;content&nbsp;line.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The&nbsp;&nbsp;default&nbsp;&nbsp;is&nbsp;&nbsp;a&nbsp;&nbsp;magenta&nbsp;&nbsp;text&nbsp;&nbsp;foreground&nbsp;&nbsp;over&nbsp;&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;terminal's&nbsp;default&nbsp;background.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ln=32&nbsp;&nbsp;SGR&nbsp;&nbsp;substring&nbsp;&nbsp;for&nbsp;&nbsp;line&nbsp;&nbsp;numbers&nbsp;&nbsp;prefixing&nbsp;any&nbsp;content<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;line.&nbsp;&nbsp;The&nbsp;default&nbsp;is&nbsp;a&nbsp;green&nbsp;text&nbsp;&nbsp;foreground&nbsp;&nbsp;over&nbsp;&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;terminal's&nbsp;default&nbsp;background.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;bn=32&nbsp;&nbsp;SGR&nbsp;&nbsp;substring&nbsp;&nbsp;for&nbsp;&nbsp;byte&nbsp;&nbsp;offsets&nbsp;&nbsp;prefixing&nbsp;any&nbsp;content<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;line.&nbsp;&nbsp;The&nbsp;default&nbsp;is&nbsp;a&nbsp;green&nbsp;text&nbsp;&nbsp;foreground&nbsp;&nbsp;over&nbsp;&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;terminal's&nbsp;default&nbsp;background.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;se=36&nbsp;&nbsp;SGR&nbsp;&nbsp;substring&nbsp;&nbsp;for&nbsp;&nbsp;separators&nbsp;that&nbsp;are&nbsp;inserted&nbsp;between<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;selected&nbsp;line&nbsp;fields&nbsp;(:),&nbsp;between&nbsp;&nbsp;context&nbsp;&nbsp;line&nbsp;&nbsp;fields,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(-),&nbsp;&nbsp;and&nbsp;&nbsp;between&nbsp;&nbsp;groups&nbsp;of&nbsp;adjacent&nbsp;lines&nbsp;when&nbsp;nonzero<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;context&nbsp;is&nbsp;specified&nbsp;(--).&nbsp;&nbsp;The&nbsp;default&nbsp;is&nbsp;&nbsp;a&nbsp;&nbsp;cyan&nbsp;&nbsp;text<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;foreground&nbsp;over&nbsp;the&nbsp;terminal's&nbsp;default&nbsp;background.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ne&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Boolean&nbsp;&nbsp;value&nbsp;&nbsp;that&nbsp;prevents&nbsp;clearing&nbsp;to&nbsp;the&nbsp;end&nbsp;of&nbsp;line<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;using&nbsp;Erase&nbsp;in&nbsp;Line&nbsp;(EL)&nbsp;to&nbsp;Right&nbsp;&nbsp;(\33[K)&nbsp;&nbsp;each&nbsp;&nbsp;time&nbsp;&nbsp;a<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;colorized&nbsp;&nbsp;item&nbsp;&nbsp;ends.&nbsp;&nbsp;&nbsp;This&nbsp;&nbsp;is&nbsp;&nbsp;needed&nbsp;on&nbsp;terminals&nbsp;on<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;which&nbsp;EL&nbsp;is&nbsp;not&nbsp;supported.&nbsp;&nbsp;It&nbsp;&nbsp;is&nbsp;&nbsp;otherwise&nbsp;&nbsp;useful&nbsp;&nbsp;on<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;terminals&nbsp;&nbsp;for&nbsp;&nbsp;which&nbsp;&nbsp;the&nbsp;back_color_erase&nbsp;(bce)&nbsp;boolean<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;terminfo&nbsp;capability&nbsp;&nbsp;does&nbsp;&nbsp;not&nbsp;&nbsp;apply,&nbsp;&nbsp;when&nbsp;&nbsp;the&nbsp;&nbsp;chosen<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;highlight&nbsp;colors&nbsp;do&nbsp;not&nbsp;affect&nbsp;the&nbsp;background,&nbsp;or&nbsp;when&nbsp;EL<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;is&nbsp;&nbsp;too&nbsp;&nbsp;slow&nbsp;or&nbsp;causes&nbsp;too&nbsp;much&nbsp;flicker.&nbsp;&nbsp;The&nbsp;default&nbsp;is<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;false&nbsp;(i.e.,&nbsp;the&nbsp;capability&nbsp;is&nbsp;omitted).<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Note&nbsp;that&nbsp;boolean&nbsp;capabilities&nbsp;have&nbsp;&nbsp;no&nbsp;&nbsp;=...&nbsp;&nbsp;part.&nbsp;&nbsp;&nbsp;They&nbsp;&nbsp;are<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;omitted&nbsp;(i.e.,&nbsp;false)&nbsp;by&nbsp;default&nbsp;and&nbsp;become&nbsp;true&nbsp;when&nbsp;specified.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;See&nbsp;&nbsp;&nbsp;the&nbsp;&nbsp;&nbsp;Select&nbsp;&nbsp;&nbsp;Graphic&nbsp;&nbsp;Rendition&nbsp;&nbsp;(SGR)&nbsp;&nbsp;section&nbsp;&nbsp;in&nbsp;&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;documentation&nbsp;of&nbsp;the&nbsp;text&nbsp;terminal&nbsp;that&nbsp;is&nbsp;&nbsp;used&nbsp;&nbsp;for&nbsp;&nbsp;permitted<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;values&nbsp;&nbsp;&nbsp;and&nbsp;&nbsp;their&nbsp;&nbsp;meaning&nbsp;&nbsp;as&nbsp;&nbsp;character&nbsp;&nbsp;attributes.&nbsp;&nbsp;&nbsp;These<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;substring&nbsp;values&nbsp;are&nbsp;integers&nbsp;in&nbsp;decimal&nbsp;representation&nbsp;and&nbsp;&nbsp;can<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;be&nbsp;&nbsp;concatenated&nbsp;with&nbsp;semicolons.&nbsp;&nbsp;grep&nbsp;takes&nbsp;care&nbsp;of&nbsp;assembling<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;the&nbsp;result&nbsp;into&nbsp;a&nbsp;&nbsp;complete&nbsp;&nbsp;SGR&nbsp;&nbsp;sequence&nbsp;&nbsp;(\33[...m).&nbsp;&nbsp;&nbsp;Common<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;values&nbsp;to&nbsp;concatenate&nbsp;include&nbsp;1&nbsp;for&nbsp;bold,&nbsp;4&nbsp;for&nbsp;underline,&nbsp;5&nbsp;for<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;blink,&nbsp;&nbsp;7&nbsp;for&nbsp;inverse,&nbsp;39&nbsp;for&nbsp;default&nbsp;foreground&nbsp;color,&nbsp;30&nbsp;to&nbsp;37<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;for&nbsp;foreground&nbsp;colors,&nbsp;90&nbsp;to&nbsp;97&nbsp;&nbsp;for&nbsp;&nbsp;16-color&nbsp;&nbsp;mode&nbsp;&nbsp;foreground<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;colors,&nbsp;&nbsp;38;5;0&nbsp;&nbsp;to&nbsp;&nbsp;38;5;255&nbsp;&nbsp;for&nbsp;&nbsp;88-color&nbsp;and&nbsp;256-color&nbsp;modes<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;foreground&nbsp;colors,&nbsp;49&nbsp;for&nbsp;default&nbsp;background&nbsp;color,&nbsp;40&nbsp;to&nbsp;47&nbsp;for<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;background&nbsp;colors,&nbsp;100&nbsp;&nbsp;to&nbsp;&nbsp;107&nbsp;&nbsp;for&nbsp;&nbsp;16-color&nbsp;&nbsp;mode&nbsp;&nbsp;background<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;colors,&nbsp;&nbsp;and&nbsp;48;5;0&nbsp;to&nbsp;48;5;255&nbsp;for&nbsp;88-color&nbsp;and&nbsp;256-color&nbsp;modes<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;background&nbsp;colors.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;LC_ALL,&nbsp;LC_COLLATE,&nbsp;LANG<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;These&nbsp;variables&nbsp;specify&nbsp;the&nbsp;locale&nbsp;for&nbsp;the&nbsp;LC_COLLATE&nbsp;&nbsp;category,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;which&nbsp;&nbsp;determines&nbsp;the&nbsp;collating&nbsp;sequence&nbsp;used&nbsp;to&nbsp;interpret&nbsp;range<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;expressions&nbsp;like&nbsp;[a-z].<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;LC_ALL,&nbsp;LC_CTYPE,&nbsp;LANG<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;These&nbsp;variables&nbsp;specify&nbsp;the&nbsp;locale&nbsp;for&nbsp;&nbsp;the&nbsp;&nbsp;LC_CTYPE&nbsp;&nbsp;category,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;which&nbsp;&nbsp;determines&nbsp;the&nbsp;type&nbsp;of&nbsp;characters,&nbsp;e.g.,&nbsp;which&nbsp;characters<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;are&nbsp;whitespace.&nbsp;&nbsp;This&nbsp;category&nbsp;&nbsp;also&nbsp;&nbsp;determines&nbsp;&nbsp;the&nbsp;&nbsp;character<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;encoding,&nbsp;&nbsp;that&nbsp;&nbsp;is,&nbsp;whether&nbsp;text&nbsp;is&nbsp;encoded&nbsp;in&nbsp;UTF-8,&nbsp;ASCII,&nbsp;or<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;some&nbsp;other&nbsp;encoding.&nbsp;&nbsp;In&nbsp;the&nbsp;C&nbsp;or&nbsp;POSIX&nbsp;locale,&nbsp;&nbsp;all&nbsp;&nbsp;characters<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;are&nbsp;&nbsp;encoded&nbsp;&nbsp;as&nbsp;&nbsp;a&nbsp;&nbsp;single&nbsp;&nbsp;byte&nbsp;&nbsp;and&nbsp;&nbsp;every&nbsp;&nbsp;byte&nbsp;&nbsp;is&nbsp;&nbsp;a&nbsp;valid<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;character.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;LC_ALL,&nbsp;LC_MESSAGES,&nbsp;LANG<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;These&nbsp;variables&nbsp;specify&nbsp;the&nbsp;locale&nbsp;for&nbsp;the&nbsp;LC_MESSAGES&nbsp;category,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;which&nbsp;determines&nbsp;the&nbsp;language&nbsp;that&nbsp;grep&nbsp;uses&nbsp;for&nbsp;messages.&nbsp;&nbsp;&nbsp;The<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;default&nbsp;C&nbsp;locale&nbsp;uses&nbsp;American&nbsp;English&nbsp;messages.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;POSIXLY_CORRECT<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;If&nbsp;&nbsp;set,&nbsp;grep&nbsp;behaves&nbsp;as&nbsp;POSIX&nbsp;requires;&nbsp;otherwise,&nbsp;grep&nbsp;behaves<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;more&nbsp;like&nbsp;other&nbsp;GNU&nbsp;programs.&nbsp;&nbsp;POSIX&nbsp;requires&nbsp;that&nbsp;options&nbsp;&nbsp;that<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;follow&nbsp;&nbsp;file&nbsp;&nbsp;names&nbsp;&nbsp;must&nbsp;&nbsp;be&nbsp;treated&nbsp;as&nbsp;file&nbsp;names;&nbsp;by&nbsp;default,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;such&nbsp;options&nbsp;are&nbsp;permuted&nbsp;to&nbsp;the&nbsp;front&nbsp;of&nbsp;the&nbsp;operand&nbsp;&nbsp;list&nbsp;&nbsp;and<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;are&nbsp;&nbsp;treated&nbsp;as&nbsp;options.&nbsp;&nbsp;Also,&nbsp;POSIX&nbsp;requires&nbsp;that&nbsp;unrecognized<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;options&nbsp;be&nbsp;diagnosed&nbsp;as&nbsp;“illegal”,&nbsp;but&nbsp;since&nbsp;they&nbsp;are&nbsp;not&nbsp;really<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;against&nbsp;the&nbsp;law&nbsp;the&nbsp;default&nbsp;is&nbsp;to&nbsp;diagnose&nbsp;them&nbsp;as&nbsp;“invalid”.<br>
+<br>
+NOTES<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This&nbsp;man&nbsp;page&nbsp;is&nbsp;maintained&nbsp;only&nbsp;fitfully;&nbsp;the&nbsp;&nbsp;full&nbsp;&nbsp;documentation&nbsp;&nbsp;is<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;often&nbsp;more&nbsp;up-to-date.<br>
+<br>
+COPYRIGHT<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Copyright&nbsp;1998-2000,&nbsp;2002,&nbsp;2005-2023&nbsp;Free&nbsp;Software&nbsp;Foundation,&nbsp;Inc.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This&nbsp;is&nbsp;free&nbsp;software;&nbsp;see&nbsp;the&nbsp;source&nbsp;for&nbsp;copying&nbsp;conditions.&nbsp;&nbsp;There&nbsp;is<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;NO&nbsp;&nbsp;warranty;&nbsp;&nbsp;not&nbsp;even&nbsp;for&nbsp;MERCHANTABILITY&nbsp;or&nbsp;FITNESS&nbsp;FOR&nbsp;A&nbsp;PARTICULAR<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;PURPOSE.<br>
+<br>
+BUGS<br>
+&nbsp;&nbsp;&nbsp;Reporting&nbsp;Bugs<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Email&nbsp;bug&nbsp;reports&nbsp;to&nbsp;the&nbsp;bug-reporting&nbsp;address&nbsp;⟨bug-grep@gnu.org⟩.&nbsp;&nbsp;&nbsp;An<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;email&nbsp;&nbsp;archive&nbsp;&nbsp;⟨https://lists.gnu.org/mailman/listinfo/bug-grep⟩&nbsp;and&nbsp;a<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;bug&nbsp;&nbsp;tracker&nbsp;&nbsp;&nbsp;⟨https://debbugs.gnu.org/cgi/pkgreport.cgi?package=grep⟩<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;are&nbsp;available.<br>
+<br>
+&nbsp;&nbsp;&nbsp;Known&nbsp;Bugs<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large&nbsp;&nbsp;repetition&nbsp;&nbsp;counts&nbsp;&nbsp;in&nbsp;the&nbsp;{n,m}&nbsp;construct&nbsp;may&nbsp;cause&nbsp;grep&nbsp;to&nbsp;use<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;lots&nbsp;of&nbsp;memory.&nbsp;&nbsp;In&nbsp;addition,&nbsp;certain&nbsp;other&nbsp;obscure&nbsp;regular&nbsp;expressions<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;require&nbsp;exponential&nbsp;time&nbsp;and&nbsp;space,&nbsp;and&nbsp;may&nbsp;cause&nbsp;grep&nbsp;to&nbsp;&nbsp;run&nbsp;&nbsp;out&nbsp;&nbsp;of<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;memory.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Back-references&nbsp;are&nbsp;very&nbsp;slow,&nbsp;and&nbsp;may&nbsp;require&nbsp;exponential&nbsp;time.<br>
+<br>
+EXAMPLE<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The&nbsp;&nbsp;following&nbsp;&nbsp;example&nbsp;&nbsp;outputs&nbsp;&nbsp;the&nbsp;location&nbsp;and&nbsp;contents&nbsp;of&nbsp;any&nbsp;line<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;containing&nbsp;“f”&nbsp;and&nbsp;ending&nbsp;in&nbsp;“.c”,&nbsp;within&nbsp;all&nbsp;files&nbsp;in&nbsp;the&nbsp;current&nbsp;&nbsp;di‐<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;rectory&nbsp;whose&nbsp;names&nbsp;contain&nbsp;“g”&nbsp;and&nbsp;end&nbsp;in&nbsp;“.h”.&nbsp;&nbsp;The&nbsp;-n&nbsp;option&nbsp;outputs<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;line&nbsp;&nbsp;numbers,&nbsp;&nbsp;the&nbsp;&nbsp;--&nbsp;&nbsp;argument&nbsp;treats&nbsp;expansions&nbsp;of&nbsp;“*g*.h”&nbsp;starting<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;with&nbsp;“-”&nbsp;as&nbsp;file&nbsp;names&nbsp;not&nbsp;options,&nbsp;and&nbsp;the&nbsp;empty&nbsp;file&nbsp;/dev/null&nbsp;causes<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;file&nbsp;names&nbsp;to&nbsp;be&nbsp;output&nbsp;even&nbsp;if&nbsp;only&nbsp;one&nbsp;file&nbsp;name&nbsp;happens&nbsp;to&nbsp;be&nbsp;of&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;form&nbsp;“*g*.h”.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$&nbsp;grep&nbsp;-n&nbsp;--&nbsp;'f.*\.c$'&nbsp;*g*.h&nbsp;/dev/null<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;argmatch.h:1:/*&nbsp;definitions&nbsp;and&nbsp;prototypes&nbsp;for&nbsp;argmatch.c<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The&nbsp;only&nbsp;line&nbsp;that&nbsp;matches&nbsp;is&nbsp;line&nbsp;1&nbsp;of&nbsp;argmatch.h.&nbsp;&nbsp;Note&nbsp;that&nbsp;the&nbsp;reg‐<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ular&nbsp;expression&nbsp;syntax&nbsp;used&nbsp;in&nbsp;the&nbsp;pattern&nbsp;differs&nbsp;&nbsp;from&nbsp;&nbsp;the&nbsp;&nbsp;globbing<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;syntax&nbsp;that&nbsp;the&nbsp;shell&nbsp;uses&nbsp;to&nbsp;match&nbsp;file&nbsp;names.<br>
+<br>
+SEE&nbsp;ALSO<br>
+&nbsp;&nbsp;&nbsp;Regular&nbsp;Manual&nbsp;Pages<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;awk(1),&nbsp;&nbsp;cmp(1),&nbsp;&nbsp;diff(1),&nbsp;find(1),&nbsp;perl(1),&nbsp;sed(1),&nbsp;sort(1),&nbsp;xargs(1),<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;read(2),&nbsp;&nbsp;pcre2(3),&nbsp;&nbsp;&nbsp;pcre2syntax(3),&nbsp;&nbsp;&nbsp;pcre2pattern(3),&nbsp;&nbsp;&nbsp;terminfo(5),<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;glob(7),&nbsp;regex(7)<br>
+<br>
+&nbsp;&nbsp;&nbsp;Full&nbsp;Documentation<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A&nbsp;complete&nbsp;manual&nbsp;⟨https://www.gnu.org/software/grep/manual/⟩&nbsp;is&nbsp;avail‐<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;able.&nbsp;&nbsp;&nbsp;If&nbsp;&nbsp;the&nbsp;&nbsp;info&nbsp;&nbsp;and&nbsp;grep&nbsp;programs&nbsp;are&nbsp;properly&nbsp;installed&nbsp;at&nbsp;your<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;site,&nbsp;the&nbsp;command<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;info&nbsp;grep<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;should&nbsp;give&nbsp;you&nbsp;access&nbsp;to&nbsp;the&nbsp;complete&nbsp;manual.<br>
+<br>
+GNU&nbsp;grep&nbsp;3.11&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2019-12-29&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;GREP(1)</div></div>
+            
+                            
+      </div>
+    </div>
+  </div>
+  
+</div>
+<script>
+var activetab = 0;
+function submitTryit(n) {
+  var actionpage = "";
+  var a = [], b = [], cc, j;
+      if (window.editor) {
+      window.editor.save();
+    }
+    var text = document.getElementById("textareaCode").value;
+  var ifr = document.createElement("iframe");
+  ifr.setAttribute("frameborder", "0");
+  ifr.setAttribute("class", "iframeResult");
+  ifr.setAttribute("name", "iframeResult_0");  
+  ifr.setAttribute("id", "iframeResult_0");    
+    document.getElementById("iframewrapper").innerHTML = "";
+    document.getElementById("iframewrapper").appendChild(ifr);
+    
+    
+actionpage = 'https://try.w3schools.com/try_bash.php';  document.getElementById("iframeResult_" + activetab).addEventListener("load", hideSpinner);
+  displaySpinner(activetab);
+  var t=text;
+  t=t.replace(/=/gi,"w3equalsign");
+  t=t.replace(/\+/gi,"w3plussign");    
+  var pos=t.search(/script/i);
+  while (pos > 0) {
+    t = t.substring(0,pos) + "w3" + t.substr(pos,3) + "w3" + t.substr(pos+3,3) + "tag" + t.substr(pos+6);
+    pos=t.search(/script/i);
+  }
+    
+  document.getElementById("code").value=t;
+      document.getElementById("codeForm").action = actionpage + "?x=" + Math.random();      
+    document.getElementById('codeForm').method = "post";
+  document.getElementById('codeForm').acceptCharset = "utf-8";
+  document.getElementById('codeForm').target = "iframeResult_" + activetab;
+  document.getElementById("codeForm").submit();
+    
+}
+
+function hideSpinner() {
+  document.getElementById("runloadercontainer").style.display = "none";
+}
+function displaySpinner(n) {
+  var i, c, w, h, r, top;
+  i = document.getElementById("iframeResult_" + n);
+  w = w3_getStyleValue(i, "width");
+  h = w3_getStyleValue(i, "height");
+  c = document.getElementById("runloadercontainer");
+  c.style.width = w;
+  c.style.height = h;
+  c.style.display = "block";
+  w = Number(w.replace("px", "")) / 5;
+  r = document.getElementById("runloader");
+  r.style.width = w + "px";
+  r.style.height = w + "px";
+  h = w3_getStyleValue(r, "height");
+  h = Number(h.replace("px", "")) / 2;
+  top = w3_getStyleValue(c, "height");
+  top = Number(top.replace("px", "")) / 2;
+  top = top - h
+  r.style.top = top + "px";
+}
+
+var currentStack=true;
+if ((window.screen.availWidth <= 768 && window.innerHeight > window.innerWidth) || "" == " horizontal") {restack(true);}
+function restack(horizontal) {
+    var tc, ic, t, i, c, f, sv, sh, d, b, height, flt, width;
+    tc = document.getElementById("textareacontainer");
+    ic = document.getElementById("iframecontainer");
+    t = document.getElementById("textarea");
+    i = document.getElementById("iframe");
+    c = document.getElementById("container");    
+    sv = document.getElementById("stackV");
+    sh = document.getElementById("stackH");
+    b = document.getElementsByClassName("localhostoutercontainer");
+    tc.className = tc.className.replace("horizontal", "");
+    ic.className = ic.className.replace("horizontal", "");        
+    t.className = t.className.replace("horizontal", "");        
+    i.className = i.className.replace("horizontal", "");        
+    c.className = c.className.replace("horizontal", "");                        
+    if (b[0]) {b[0].className = b[0].className.replace("horizontal", "")};
+    if (sv) {sv.className = sv.className.replace("horizontal", "")};
+    if (sv) {sh.className = sh.className.replace("horizontal", "")};
+    stack = "";
+    if (horizontal) {
+        tc.className = tc.className + " horizontal";
+        ic.className = ic.className + " horizontal";        
+        t.className = t.className + " horizontal";        
+        i.className = i.className + " horizontal";                
+        c.className = c.className + " horizontal";                
+        if (sv) {sv.className = sv.className + " horizontal"};
+        if (sv) {sh.className = sh.className + " horizontal"};
+        if (b[0]) {b[0].className = b[0].className + " horizontal"};        
+        stack = " horizontal";
+        document.getElementById("textareacontainer").style.height = "50%";
+        document.getElementById("iframecontainer").style.height = "50%";
+        document.getElementById("textareacontainer").style.width = "100%";
+        document.getElementById("iframecontainer").style.width = "100%";
+        currentStack=false;
+    } else {
+        document.getElementById("textareacontainer").style.height = "100%";
+        document.getElementById("iframecontainer").style.height = "100%";
+        document.getElementById("textareacontainer").style.width = "50%";
+        document.getElementById("iframecontainer").style.width = "50%";
+        currentStack=true;        
+    }
+    fixDragBtn();
+    showFrameSize();
+    
+}
+function showFrameSize() {
+  var t;
+  var width, height;
+  width = Number(w3_getStyleValue(document.getElementsByClassName("iframeResult")[activetab], "width").replace("px", "")).toFixed();
+  height = Number(w3_getStyleValue(document.getElementsByClassName("iframeResult")[activetab], "height").replace("px", "")).toFixed();
+  document.getElementById("framesize").innerHTML = "Result Size: <span>" + width + " x " + height + "</span>";
+}
+var dragging = false;
+var stack;
+var sidebarwidth = 0;
+function fixDragBtn() {
+  var textareawidth, leftpadding, dragleft, containertop, buttonwidth
+  var containertop = Number(w3_getStyleValue(document.getElementById("container"), "top").replace("px", ""));
+  if (stack != " horizontal") {
+    document.getElementById("dragbar").style.width = "5px";    
+    textareasize = Number(w3_getStyleValue(document.getElementById("textareawrapper"), "width").replace("px", ""));
+    leftpadding = Number(w3_getStyleValue(document.getElementById("textarea"), "padding-left").replace("px", ""));
+    buttonwidth = Number(w3_getStyleValue(document.getElementById("dragbar"), "width").replace("px", ""));
+    textareaheight = w3_getStyleValue(document.getElementById("textareawrapper"), "height");
+    dragleft = textareasize + leftpadding + (leftpadding / 2) - (buttonwidth / 2);
+    document.getElementById("dragbar").style.top = containertop + "px";
+    document.getElementById("dragbar").style.left = dragleft + "px";
+    document.getElementById("dragbar").style.height = textareaheight;
+    document.getElementById("dragbar").style.cursor = "col-resize";
+    
+  } else {
+    document.getElementById("dragbar").style.height = "5px";
+    if (window.getComputedStyle) {
+        textareawidth = window.getComputedStyle(document.getElementById("textareawrapper"),null).getPropertyValue("height");
+        textareaheight = window.getComputedStyle(document.getElementById("textareawrapper"),null).getPropertyValue("width");
+        leftpadding = window.getComputedStyle(document.getElementById("textarea"),null).getPropertyValue("padding-top");
+        buttonwidth = window.getComputedStyle(document.getElementById("dragbar"),null).getPropertyValue("height");
+    } else {
+        dragleft = document.getElementById("textareawrapper").currentStyle["width"];
+    }
+    textareawidth = Number(textareawidth.replace("px", ""));
+    leftpadding = Number(leftpadding .replace("px", ""));
+    buttonwidth = Number(buttonwidth .replace("px", ""));
+    dragleft = containertop + textareawidth + leftpadding + (leftpadding / 2);
+    document.getElementById("dragbar").style.top = dragleft + "px";
+    document.getElementById("dragbar").style.left = "5px";
+    document.getElementById("dragbar").style.width = textareaheight;
+    document.getElementById("dragbar").style.cursor = "row-resize";        
+  }
+
+  if (window.w3TryitLangSync) { w3TryitLangSync(); }
+}
+function dragstart(e) {
+  e.preventDefault();
+  dragging = true;
+  var main = document.getElementById("iframecontainer");
+}
+function dragmove(e) {
+  if (dragging) 
+  {
+    document.getElementById("shield").style.display = "block";        
+    if (stack != " horizontal") {
+      if (document.getElementById("sidebar")) {
+        sidebarwidth = Number(w3_getStyleValue(document.getElementById("sidebar"), "width").replace("px", ""));
+        if (!sidebarwidth) sidebarwidth = 0;
+      }
+      var percentage = (e.pageX / (window.innerWidth - (sidebarwidth + 15))) * 100;
+      if (percentage > 5 && percentage < 98) {
+        var mainPercentage = 100-percentage;
+        document.getElementById("textareacontainer").style.width = percentage + "%";
+        document.getElementById("iframecontainer").style.width = mainPercentage + "%";
+        fixDragBtn();
+      }
+    } else {
+      var containertop = Number(w3_getStyleValue(document.getElementById("container"), "top").replace("px", ""));
+      var percentage = ((e.pageY - containertop + 20) / (window.innerHeight - containertop + 20)) * 100;
+      if (percentage > 5 && percentage < 98) {
+        var mainPercentage = 100-percentage;
+        document.getElementById("textareacontainer").style.height = percentage + "%";
+        document.getElementById("iframecontainer").style.height = mainPercentage + "%";
+        fixDragBtn();
+      }
+    }
+    showFrameSize();    
+    
+  }
+}
+function dragend() {
+  document.getElementById("shield").style.display = "none";
+  dragging = false;
+  var vend = navigator.vendor;
+  if (window.editor && vend.indexOf("Apple") == -1) {
+      window.editor.refresh();
+  }
+}
+if (window.addEventListener) {              
+  document.getElementById("dragbar").addEventListener("mousedown", function(e) {dragstart(e);});
+  document.getElementById("dragbar").addEventListener("touchstart", function(e) {dragstart(e);});
+  window.addEventListener("mousemove", function(e) {dragmove(e);});
+  window.addEventListener("touchmove", function(e) {dragmove(e);});
+  window.addEventListener("mouseup", dragend);
+  window.addEventListener("touchend", dragend);
+  window.addEventListener("load", fixDragBtn);
+  window.addEventListener("load", showFrameSize);
+  window.addEventListener("load", addKeyboardShortcut);    
+  
+}
+
+function addKeyboardShortcut() {
+  window.addEventListener("keydown", addRunShortcut);
+}
+
+function addRunShortcut() {
+  if (event.ctrlKey && event.altKey && (event.key == "r" || event.key == "R")) {
+    document.getElementById("runbtn").click();
+  }
+
+  if (event.ctrlKey && event.altKey && (event.key == "o" || event.key == "O")) {
+    restack(currentStack);
+  }
+  if (event.ctrlKey && event.altKey && (event.key == "d" || event.key == "D")) {
+    retheme();
+  }
+  if (event.ctrlKey && event.altKey && (event.key == "a" || event.key == "A")) {
+    spaceIt.showDialog();
+  }
+  if (event.ctrlKey && event.altKey && (event.key == "p" || event.key == "P")) {
+    window.open("https://spaces.w3schools.com/");
+  }
+}
+
+
+function retheme() {
+  var cc = document.body.className;
+  if (cc.indexOf("darktheme") > -1) {
+    document.body.className = cc.replace("darktheme", "");
+    if (opener) {opener.document.body.className = cc.replace("darktheme", "");}
+    localStorage.setItem("preferredmode", "light");
+  } else {
+    document.body.className += " darktheme";
+    if (opener) {opener.document.body.className += " darktheme";}
+    localStorage.setItem("preferredmode", "dark");
+  }
+}
+(
+function setThemeMode() {
+  var x = localStorage.getItem("preferredmode");
+  if (x == "dark") {
+    document.body.className += " darktheme";
+  }
+})();
+function colorcoding() {
+  var ua = navigator.userAgent;
+  //Opera Mini refreshes the page when trying to edit the textarea.
+  if (ua && ua.toUpperCase().indexOf("OPERA MINI") > -1) { return false; }
+  window.editor = CodeMirror.fromTextArea(document.getElementById("textareaCode"), {
+  mode: "text/x-sh",
+  lineWrapping: true,
+  smartIndent: false,
+  htmlMode: true,
+  autocorrect: false,      
+  addModeClass: true,
+    });
+}
+colorcoding();
+function clickTab(x, n) {
+  var resultdivs = [];
+  activetab = n;
+    document.getElementById(x).style.display = "block";  
+  document.getElementById(x + "tab").className += " tabselected";
+}
+function w3_getStyleValue(elmnt,style) {
+    if (window.getComputedStyle) {
+        return window.getComputedStyle(elmnt,null).getPropertyValue(style);
+    } else {
+        return elmnt.currentStyle[style];
+    }
+}
+function openMenu() {
+    var x = document.getElementById("navbarDropMenu");
+    var y = document.getElementById("menuOverlay");
+    var z = document.getElementById("menuButton");
+    if (z.className.indexOf("w3-text-gray") == -1) {
+        z.className += " w3-text-gray";
+    } else { 
+        z.className = z.className.replace(" w3-text-gray", "");
+    }
+    if (z.className.indexOf("w3-gray") == -1) {
+        z.className += " w3-gray";
+    } else { 
+        z.className = z.className.replace(" w3-gray", "");
+    }
+    if (x.className.indexOf("w3-show") == -1) {
+        x.className += " w3-show";
+    } else { 
+        x.className = x.className.replace(" w3-show", "");
+    }
+    if (y.className.indexOf("w3-show") == -1) {
+        y.className += " w3-show";
+    } else { 
+        y.className = y.className.replace(" w3-show", "");
+    }
+
+}
+// When the user clicks anywhere outside of the modal, close it
+window.onclick = function(event) {
+    if (event.target == document.getElementById("menuOverlay")) {
+        openMenu();
+    }
+}
+function setCodewindowHeight() {
+  var i;
+  var txw = document.getElementById("textareawrapper");
+  var txwh = w3_getStyleValue(txw,"height");
+  var qwsa = document.getElementsByClassName("codewindow");
+  for (i = 0; i < qwsa.length; i++) {
+    qwsa[i].style.height = txwh;
+    qwsa[i].style.setProperty("overflow", "auto", "important");
+  }
+}
+function docReady(fn) {
+  document.addEventListener("DOMContentLoaded", fn);
+  if (document.readyState === "interactive" || document.readyState === "complete" ) {
+    fn();
+  }
+}
+w3TryitLangs.build({
+  mount: document.getElementsByClassName("trytopnav")[0],
+  track: document.getElementById("textareawrapper"),
+  current: w3TryitLangs.keyForPage("Bash")
+});
+uic_prov_al();
+</script>
+</body>
+
+<!-- Mirrored from www.w3schools.com/bash/trybash.php?filename=demo_bash_man_grep by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 12:34:19 GMT -->
+</html>

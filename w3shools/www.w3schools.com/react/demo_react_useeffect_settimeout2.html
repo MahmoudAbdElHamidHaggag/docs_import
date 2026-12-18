@@ -1,0 +1,13 @@
+<div id="root">
+    <h1>I've rendered <span id="count">0</span> times!</h1>
+</div>
+
+<script>
+let n = 0;
+
+window.setTimeout(function () {
+    n++;
+    document.getElementById("count").innerHTML = n;
+}, 1000);
+
+</script>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_anim_matchedgeometry_cards.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+<head>
+<meta charset="utf-8" />
+<title>Matched Geometry: Card to Detail (Result)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+  body{font-family:-apple-system,system-ui,Segoe UI,Roboto,Arial,sans-serif;margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center}
+  .wrap{display:flex;flex-direction:column;gap:12px;width:320px}
+  .card{border-radius:12px;background:rgba(10,132,255,.1);height:60px;transition:all .4s cubic-bezier(.2,.8,.2,1);display:flex;align-items:center;justify-content:center}
+  .card.expanded{height:160px;border-radius:16px}
+  button{appearance:none;border:none;background:#0a84ff;color:#fff;border-radius:8px;padding:8px 12px;cursor:pointer}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div id="card" class="card">Card</div>
+    <button id="btn">Open</button>
+  </div>
+<script>
+(function(){
+  const card=document.getElementById('card');
+  const btn=document.getElementById('btn');
+  let open=false; function render(){ card.classList.toggle('expanded', open); card.textContent=open?'Detail':'Card'; btn.textContent=open?'Close':'Open'; }
+  btn.onclick=()=>{ open=!open; render(); };
+  render();
+})();
+</script>
+</body>
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_anim_matchedgeometry_cards.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+</html>

@@ -1,0 +1,49 @@
+<span id="myspan">Loading...</span>
+<div id="root">
+  <div>
+    <header style="background: rgb(0, 123, 255); color: white; padding: 20px; text-align: center; margin-bottom: 20px;">
+      <h1>My Website</h1>
+      <nav style="margin-top: 10px;">
+        <a href="#" style="color: white; margin-right: 20px;">Home</a>
+        <a href="#" style="color: white; margin-right: 20px;">About</a>
+        <a href="#" style="color: white;">Contact</a>
+      </nav>
+    </header>
+    <div style="display: flex;">
+      <aside style="width: 200px; background: rgb(248, 249, 250); padding: 20px; border-radius: 8px;">
+        <h2>Categories</h2>
+        <ul style="list-style: none; padding: 0px; margin: 0px;">
+          <li style="margin-bottom: 10px;"><a href="#" style="color: rgb(51, 51, 51); text-decoration: none;">Technology</a></li>
+            <li style="margin-bottom: 10px;"><a href="#" style="color: rgb(51, 51, 51); text-decoration: none;">Science</a></li>
+            <li style="margin-bottom: 10px;"><a href="#" style="color: rgb(51, 51, 51); text-decoration: none;">Sports</a></li>
+            <li><a href="#" style="color: rgb(51, 51, 51); text-decoration: none;">Entertainment</a></li>
+          </ul>
+        </aside>
+        <main style="flex: 1 1 0%; padding: 20px; background: white; border-radius: 8px; margin-left: 20px;">
+          <h2>Welcome to Our Site</h2>
+          <article style="margin-bottom: 20px;">
+            <h3>Latest News</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+          </article>
+          <article>
+            <h3>Featured Content</h3>
+            <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+          </article>
+        </main>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  const span = document.getElementById('myspan');
+  const div = document.getElementById('root');
+
+  span.style.display = 'block';
+  div.style.display = 'none';
+
+  setTimeout(() => {
+    span.style.display = 'none';
+    div.style.display = 'block';
+  }, 300);
+</script>

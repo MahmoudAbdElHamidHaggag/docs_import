@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_mapkit_basic.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+<head>
+<meta charset="utf-8" />
+<title>MapKit: Basic Map (Result)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; margin: 0; padding: 16px; }
+  .map { width: 100%; max-width: 640px; height: 360px; background: #e5e7eb; border:1px solid #cbd5e1; border-radius:8px; display:flex; align-items:center; justify-content:center; color:#475569; margin-bottom: 8px; }
+  .row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+  input[type=text] { padding:8px; border:1px solid #ccc; border-radius:6px; }
+  button { padding:8px 12px; border:1px solid #ccc; background:#fff; cursor:pointer; border-radius:6px; }
+</style>
+</head>
+<body>
+<h2>Basic Map (simulated)</h2>
+<div id="map" class="map">Map region: 37.3349, -122.0090 (Δ 0.05)</div>
+<div class="row">
+  <label>Lat <input id="lat" type="text" value="37.3349" /></label>
+  <label>Lng <input id="lng" type="text" value="-122.0090" /></label>
+  <label>Δ <input id="span" type="text" value="0.05" /></label>
+  <button id="apply">Apply</button>
+</div>
+<script>
+(function(){
+  const map = document.getElementById('map');
+  function render(){
+    const lat = document.getElementById('lat').value;
+    const lng = document.getElementById('lng').value;
+    const span = document.getElementById('span').value;
+    map.textContent = `Map region: ${lat}, ${lng} (Δ ${span})`;
+  }
+  document.getElementById('apply').addEventListener('click', render);
+})();
+</script>
+</body>
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_mapkit_basic.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+</html>

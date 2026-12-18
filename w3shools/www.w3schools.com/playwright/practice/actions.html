@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from www.w3schools.com/playwright/practice/actions.html by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 12:36:53 GMT -->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Actions | Playwright Practice</title>
+<link rel="stylesheet" href="practice.css">
+<style>
+.board{display:flex;gap:16px;margin-top:8px}
+.column{flex:1;min-height:120px;border:2px dashed #ccc;border-radius:8px;padding:10px}
+.column h3{margin:0 0 8px;font-size:16px}
+.card{padding:8px 10px;margin-bottom:8px;background:#e7e9eb;border-radius:5px;cursor:grab}
+.tip{border-bottom:1px dotted #282a35;cursor:help}
+section{margin-bottom:28px}
+section h2{font-size:20px;margin-bottom:8px}
+</style>
+</head>
+<body>
+<header><nav><a href="index-2.html">Practice Home</a><a href="login.html">Login</a><a href="todo.html">Todo</a><a href="form.html">Form</a><a href="shop.html">Shop</a></nav></header>
+<main>
+<h1>Actions</h1>
+
+<section>
+<h2>Clicks</h2>
+<p><button type="button" id="clicker">Click me</button></p>
+<p data-testid="click-result">Not clicked yet</p>
+</section>
+
+<section>
+<h2>Hover</h2>
+<p><span class="tip" id="tip-target" tabindex="0">Hover over me</span></p>
+<p id="tooltip" role="tooltip" class="msg ok" hidden>Tooltips appear when you hover.</p>
+</section>
+
+<section>
+<h2>Notes</h2>
+<label for="notes">Notes</label>
+<textarea id="notes" rows="3"></textarea>
+<p><button type="button" id="save" disabled>Save note</button></p>
+<p data-testid="note-status" role="status">No note saved</p>
+</section>
+
+<section>
+<h2>Drag and drop</h2>
+<div class="board">
+<div class="column" id="todo-col" aria-label="To do"><h3>To do</h3><div class="card" draggable="true" id="card-1">Write tests</div><div class="card" draggable="true" id="card-2">Run tests</div></div>
+<div class="column" id="done-col" aria-label="Done"><h3>Done</h3></div>
+</div>
+<p data-testid="done-count">0 cards done</p>
+</section>
+
+<section>
+<h2>Images and icons</h2>
+<p><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48'%3E%3Ccircle cx='24' cy='24' r='22' fill='%2304aa6d'/%3E%3C/svg%3E" alt="Green circle" width="48" height="48"></p>
+<p><span title="Notes saved today" data-testid="saved-total">0</span> notes saved today</p>
+</section>
+</main>
+<script>
+(function () {
+  var clicker = document.getElementById('clicker');
+  var result = document.querySelector('[data-testid=click-result]');
+  clicker.addEventListener('click', function () { result.textContent = 'Clicked'; });
+  clicker.addEventListener('dblclick', function () { result.textContent = 'Double-clicked'; });
+  clicker.addEventListener('contextmenu', function (e) { e.preventDefault(); result.textContent = 'Right-clicked'; });
+
+  var tipTarget = document.getElementById('tip-target');
+  var tooltip = document.getElementById('tooltip');
+  tipTarget.addEventListener('mouseenter', function () { tooltip.hidden = false; });
+  tipTarget.addEventListener('mouseleave', function () { tooltip.hidden = true; });
+  tipTarget.addEventListener('focus', function () { tooltip.hidden = false; });
+  tipTarget.addEventListener('blur', function () { tooltip.hidden = true; });
+
+  var notes = document.getElementById('notes');
+  var save = document.getElementById('save');
+  var status = document.querySelector('[data-testid=note-status]');
+  var total = document.querySelector('[data-testid=saved-total]');
+  var saved = 0;
+  function saveNote() {
+    var text = notes.value.trim();
+    if (!text) return;
+    saved++;
+    total.textContent = saved;
+    status.textContent = 'Note saved: ' + text;
+    notes.value = '';
+    save.disabled = true;
+  }
+  notes.addEventListener('input', function () { save.disabled = !notes.value.trim(); });
+  notes.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) { e.preventDefault(); saveNote(); }
+  });
+  save.addEventListener('click', saveNote);
+
+  var done = document.getElementById('done-col');
+  var doneCount = document.querySelector('[data-testid=done-count]');
+  document.querySelectorAll('.card').forEach(function (card) {
+    card.addEventListener('dragstart', function (e) { e.dataTransfer.setData('text/plain', card.id); });
+  });
+  done.addEventListener('dragover', function (e) { e.preventDefault(); });
+  done.addEventListener('drop', function (e) {
+    e.preventDefault();
+    var card = document.getElementById(e.dataTransfer.getData('text/plain'));
+    if (!card) return;
+    done.appendChild(card);
+    var n = done.querySelectorAll('.card').length;
+    doneCount.textContent = n + (n === 1 ? ' card done' : ' cards done');
+  });
+})();
+</script>
+</body>
+
+<!-- Mirrored from www.w3schools.com/playwright/practice/actions.html by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 12:36:53 GMT -->
+</html>

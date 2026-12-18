@@ -1,0 +1,45 @@
+<h3>Lists with trackBy</h3>
+<ul id="list"></ul>
+<button id="rename">Rename first</button>
+<button id="shuffle">Shuffle</button>
+<button id="add">Add item</button>
+<script>
+  (function(){
+    var list = document.getElementById('list');
+    var btnRename = document.getElementById('rename');
+    var btnShuffle = document.getElementById('shuffle');
+    var btnAdd = document.getElementById('add');
+    var items = [
+      { id: 1, name: 'Angular' },
+      { id: 2, name: 'React' },
+      { id: 3, name: 'Vue' }
+    ];
+    var nextId = 4;
+    function render(){
+      list.innerHTML = '';
+      items.forEach(function(it, i){
+        var li = document.createElement('li');
+        li.textContent = (i + 1) + '. ' + it.name + ' (id: ' + it.id + ')';
+        list.appendChild(li);
+      });
+    }
+    btnRename.addEventListener('click', function(){
+      items = items.map(function(it, i){ return i === 0 ? { id: it.id, name: it.name + ' *' } : it; });
+      render();
+    });
+    btnShuffle.addEventListener('click', function(){
+      var arr = items.slice();
+      for (var i = arr.length - 1; i > 0; i--) {
+        var j = Math.floor(Math.random() * (i + 1));
+        var tmp = arr[i]; arr[i] = arr[j]; arr[j] = tmp;
+      }
+      items = arr;
+      render();
+    });
+    btnAdd.addEventListener('click', function(){
+      items = items.concat({ id: nextId++, name: 'New ' + Date.now() });
+      render();
+    });
+    render();
+  })();
+  </script>

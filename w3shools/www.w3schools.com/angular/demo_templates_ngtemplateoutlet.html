@@ -1,0 +1,39 @@
+<h3>Templates with ngTemplateOutlet</h3>
+<label>Type:</label>
+<select id="tplType">
+  <option value="info" selected>info</option>
+  <option value="warning">warning</option>
+  <option value="success">success</option>
+</select>
+<div style="margin:8px 0;display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+  <label for="msg">Message:</label>
+  <input id="msg" value="Hello">
+  <button id="resetMsg" type="button">Reset</button>
+  <style>
+    .box{padding:8px;border-radius:4px;border:1px solid}
+    .info{background:#eef6ff;border-color:#93c5fd;color:#1e40af}
+    .warning{background:#fff7ed;border-color:#fbbf24;color:#b45309}
+    .success{background:#ecfdf5;border-color:#34d399;color:#065f46}
+  </style>
+</div>
+<div id="preview" class="box info">Info: Hello</div>
+<script>
+  (function(){
+    const typeSel = document.getElementById('tplType');
+    const msg = document.getElementById('msg');
+    const preview = document.getElementById('preview');
+    const reset = document.getElementById('resetMsg');
+
+    function render(){
+      const t = typeSel.value;
+      const m = msg.value || '';
+      preview.className = `box ${t}`;
+      const label = t.charAt(0).toUpperCase() + t.slice(1);
+      preview.textContent = `${label}: ${m}`;
+    }
+    typeSel.addEventListener('change', render);
+    msg.addEventListener('input', render);
+    reset.addEventListener('click', ()=>{ msg.value = 'Hello'; typeSel.value = 'info'; render(); });
+    render();
+  })();
+</script>

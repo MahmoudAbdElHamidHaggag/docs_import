@@ -1,0 +1,23 @@
+<h3>Lists</h3>
+<ul id="list"></ul>
+<button id="add">Add Item</button>
+<script>
+  (function(){
+    var list = document.getElementById('list');
+    var add = document.getElementById('add');
+    var items = ['Angular','React','Vue'];
+    function render(){
+      list.innerHTML = '';
+      items.forEach(function(it, i){
+        var li = document.createElement('li');
+        li.textContent = (i + 1) + '. ' + it;
+        list.appendChild(li);
+      });
+    }
+    add.addEventListener('click', function(){
+      items = items.concat('Svelte');
+      render();
+    });
+    render();
+  })();
+  </script>

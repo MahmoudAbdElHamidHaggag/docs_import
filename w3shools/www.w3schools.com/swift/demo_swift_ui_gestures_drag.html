@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_gestures_drag.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+<head>
+<meta charset="utf-8" />
+<title>SwiftUI Gestures: Drag (Demo Result)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+  :root { --system-blue:#0a84ff; }
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; margin: 0; padding: 16px; }
+  .stage { position: relative; height: 200px; border: 1px dashed #ccc; border-radius: 8px; overflow: hidden; }
+  .card { position: absolute; left: calc(50% - 60px); top: calc(50% - 24px); width: 120px; height: 48px; background: rgba(59,130,246,.12); border: 1px solid rgba(59,130,246,.35); border-radius: 8px; display:flex; align-items:center; justify-content:center; cursor: grab; user-select:none; transition: transform 0.2s ease; }
+  .reset { appearance:none; background:transparent; border:none; color:var(--system-blue); font-size:17px; padding:8px 12px; border-radius:8px; cursor:pointer; margin-top: 12px; }
+</style>
+</head>
+<body>
+<h2>Drag the card; it springs back on release</h2>
+<div class="stage" id="stage">
+  <div class="card" id="card">Drag me</div>
+</div>
+<button class="reset" id="reset">Reset</button>
+<script>
+(function(){
+  const card = document.getElementById('card');
+  let origin = {x: 0, y: 0}; // relative translation
+  let drag = {x: 0, y: 0};
+  let start = null;
+
+  function apply(){
+    card.style.transform = `translate(${drag.x}px, ${drag.y}px)`;
+  }
+
+  function onDown(e){
+    start = { x: (e.touches? e.touches[0].clientX : e.clientX) - drag.x,
+              y: (e.touches? e.touches[0].clientY : e.clientY) - drag.y };
+    card.style.transition = 'none';
+    card.style.cursor = 'grabbing';
+    window.addEventListener('mousemove', onMove);
+    window.addEventListener('mouseup', onUp);
+    window.addEventListener('touchmove', onMove, {passive:false});
+    window.addEventListener('touchend', onUp);
+  }
+  function onMove(e){
+    if(!start) return; if(e.touches) e.preventDefault();
+    const x = (e.touches? e.touches[0].clientX : e.clientX) - start.x;
+    const y = (e.touches? e.touches[0].clientY : e.clientY) - start.y;
+    drag = {x, y};
+    apply();
+  }
+  function onUp(){
+    start = null;
+    card.style.cursor = 'grab';
+    // spring back (simulated)
+    card.style.transition = 'transform 300ms cubic-bezier(.2,.8,.2,1)';
+    drag = {x:0, y:0};
+    apply();
+    window.removeEventListener('mousemove', onMove);
+    window.removeEventListener('mouseup', onUp);
+    window.removeEventListener('touchmove', onMove);
+    window.removeEventListener('touchend', onUp);
+  }
+
+  card.addEventListener('mousedown', onDown);
+  card.addEventListener('touchstart', onDown, {passive:false});
+
+  document.getElementById('reset').addEventListener('click', ()=>{
+    drag = {x:0,y:0}; apply();
+  });
+})();
+</script>
+</body>
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_gestures_drag.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+</html>

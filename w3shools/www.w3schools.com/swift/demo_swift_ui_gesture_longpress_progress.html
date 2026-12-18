@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_gesture_longpress_progress.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+<head>
+<meta charset="utf-8" />
+<title>Long Press Progress (Result)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+  :root { --green:#34c759; --gray:#8e8e93; --blue:#0a84ff; }
+  body { font-family:-apple-system,system-ui,Segoe UI,Roboto,Arial,sans-serif; margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center; }
+  .dot { width:80px; height:80px; border-radius:50%; background:var(--gray); transition: transform .15s ease; display:flex; align-items:center; justify-content:center; color:#fff; }
+  .dot.on { background:var(--green); }
+  .hint { margin-top:8px; color:#555; font-size:14px; text-align:center; }
+</style>
+</head>
+<body>
+  <div style="text-align:center">
+    <div id="dot" class="dot">•</div>
+    <div class="hint">Press and hold to complete (0.6s)</div>
+  </div>
+<script>
+(function(){
+  const dot = document.getElementById('dot');
+  let pressTimer=null; let pressing=false; let done=false;
+  function start(){
+    pressing=true;
+    dot.style.transform='scale(0.9)';
+    clearTimeout(pressTimer);
+    pressTimer=setTimeout(()=>{ done=!done; dot.classList.toggle('on', done); }, 600);
+  }
+  function end(){ pressing=false; dot.style.transform='scale(1)'; clearTimeout(pressTimer); }
+  dot.addEventListener('mousedown', start);
+  document.addEventListener('mouseup', end);
+  dot.addEventListener('touchstart', e=>{ e.preventDefault(); start(); }, {passive:false});
+  document.addEventListener('touchend', end);
+})();
+</script>
+</body>
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_gesture_longpress_progress.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+</html>

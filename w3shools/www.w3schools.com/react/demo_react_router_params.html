@@ -1,0 +1,20 @@
+<div id="root">
+  <nav>
+    <a onclick="navigate('Emil')" href="#" data-discover="true">Emil</a> |
+    <a onclick="navigate('Tobias')" href="#" data-discover="true">Tobias</a> |
+    <a onclick="navigate('Linus')" href="#" data-discover="true">Linus</a>
+  </nav>
+  <div id="content">
+    
+  </div>
+</div>
+
+<script>
+  function navigate(page) {
+    const content = document.getElementById('content');
+    content.innerHTML = '<h1>Hello, ' + page + '</h1>';
+    const url = parent.document.getElementById('test92');
+    url.innerHTML = "/" + page;
+  }
+</script>
+

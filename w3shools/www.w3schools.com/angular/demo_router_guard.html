@@ -1,0 +1,42 @@
+<h3>Route Guard (canActivate)</h3>
+<div class="toolbar">
+  <button id="authBtn">Log in</button>
+  <span id="status" class="status">Status: Logged out</span>
+</div>
+<nav>
+  <a href="#" id="home" class="active">Home</a>
+  <a href="#" id="protected">Protected</a>
+</nav>
+<p id="view">Home (public). Login to access protected route.</p>
+<style>
+  nav a { text-decoration:none; padding:2px 6px; border-radius:4px; }
+  nav a.active { color:#fff; background:#9333ea; }
+  .toolbar { display:flex; gap:10px; align-items:center; margin-bottom:6px; }
+  .status { color:#555; }
+  </style>
+<script>
+  (function(){
+    var authed = false;
+    var route = 'home';
+    var view = document.getElementById('view');
+    var status = document.getElementById('status');
+    var authBtn = document.getElementById('authBtn');
+    var links = { home: document.getElementById('home'), protected: document.getElementById('protected') };
+    function render(){
+      authBtn.textContent = authed ? 'Log out' : 'Log in';
+      status.textContent = 'Status: ' + (authed ? 'Logged in' : 'Logged out');
+      links.home.classList.toggle('active', route==='home');
+      links.protected.classList.toggle('active', route==='protected');
+      if(route==='home'){
+        view.textContent = 'Home (public). Login to access protected route.';
+      } else {
+        view.textContent = authed ? 'Protected content.' : 'Access denied. Please log in.';
+      }
+    }
+    function go(r){ route = r; render(); }
+    links.home.addEventListener('click', function(e){ e.preventDefault(); go('home'); });
+    links.protected.addEventListener('click', function(e){ e.preventDefault(); go('protected'); });
+    authBtn.addEventListener('click', function(){ authed = !authed; render(); });
+    render();
+  })();
+  </script>

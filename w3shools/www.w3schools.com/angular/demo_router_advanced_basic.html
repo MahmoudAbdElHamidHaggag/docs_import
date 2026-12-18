@@ -1,0 +1,22 @@
+<nav>
+  <a href="#" id="home" class="active">Home</a> | <a href="#" id="secret">Secret</a>
+  </nav>
+<p id="view">Home</p>
+<style>
+  nav a { text-decoration:none; padding:2px 6px; border-radius:4px; }
+  nav a.active { color:#fff; background:#7c3aed; }
+  </style>
+<script>
+  (function(){
+    var links = { home: document.getElementById('home'), secret: document.getElementById('secret') };
+    var view = document.getElementById('view');
+    function go(route){
+      links.home.classList.toggle('active', route==='home');
+      links.secret.classList.toggle('active', route==='secret');
+      view.textContent = route==='home' ? 'Home' : 'Secret';
+    }
+    links.home.addEventListener('click', function(e){ e.preventDefault(); go('home'); });
+    links.secret.addEventListener('click', function(e){ e.preventDefault(); go('secret'); });
+    go('home');
+  })();
+  </script>

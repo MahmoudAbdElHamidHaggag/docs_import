@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_forms.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+<head>
+<meta charset="utf-8" />
+<title>SwiftUI Forms (Demo Result)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; margin: 0; padding: 16px; }
+  form { display: grid; gap: 10px; max-width: 420px; }
+  fieldset { border:1px solid #ddd; border-radius:8px; padding:12px; }
+  legend { font-weight: 600; }
+  input[type=text] { padding:8px; border:1px solid #ccc; border-radius:6px; width:100%; }
+  label { display:flex; align-items:center; gap:8px; }
+  .out { margin-top:12px; }
+</style>
+</head>
+<body>
+<form id="f">
+  <fieldset>
+    <legend>Profile</legend>
+    <label>Name <input id="name" type="text" placeholder="Name"></label>
+  </fieldset>
+  <fieldset>
+    <legend>Preferences</legend>
+    <label><input id="notif" type="checkbox" checked> Notifications</label>
+    <label>Count <input id="count" type="range" min="1" max="10" value="1"> <span id="countVal">1</span></label>
+  </fieldset>
+</form>
+<div class="out" id="out"></div>
+<script>
+(function(){
+  const name = document.getElementById('name');
+  const notif = document.getElementById('notif');
+  const count = document.getElementById('count');
+  const countVal = document.getElementById('countVal');
+  const out = document.getElementById('out');
+  function render(){
+    countVal.textContent = count.value;
+    out.textContent = `Name: ${name.value || '(empty)'} | Notifications: ${notif.checked} | Count: ${count.value}`;
+  }
+  name.addEventListener('input', render);
+  notif.addEventListener('change', render);
+  count.addEventListener('input', render);
+  render();
+})();
+</script>
+</body>
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_forms.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+</html>

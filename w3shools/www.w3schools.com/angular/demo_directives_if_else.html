@@ -1,0 +1,30 @@
+<h3>ngIf with else</h3>
+<button id="login">Log in</button>
+<p id="authMsg">Please log in to continue.</p>
+<hr>
+<h4>ngIf then/else syntax</h4>
+<button id="toggle">Toggle Access (granted)</button>
+<p id="accessMsg" style="color: seagreen">Access granted.</p>
+<script>
+  (function(){
+    var loggedIn = false;
+    var access = true;
+    var loginBtn = document.getElementById('login');
+    var authMsg = document.getElementById('authMsg');
+    var toggleBtn = document.getElementById('toggle');
+    var accessMsg = document.getElementById('accessMsg');
+    function renderAuth(){
+      loginBtn.textContent = loggedIn ? 'Log out' : 'Log in';
+      authMsg.textContent = loggedIn ? 'Welcome back!' : 'Please log in to continue.';
+    }
+    function renderAccess(){
+      toggleBtn.textContent = 'Toggle Access (' + (access ? 'granted' : 'denied') + ')';
+      accessMsg.textContent = access ? 'Access granted.' : 'Access denied.';
+      accessMsg.style.color = access ? 'seagreen' : 'crimson';
+    }
+    loginBtn.addEventListener('click', function(){ loggedIn = !loggedIn; renderAuth(); });
+    toggleBtn.addEventListener('click', function(){ access = !access; renderAccess(); });
+    renderAuth();
+    renderAccess();
+  })();
+  </script>

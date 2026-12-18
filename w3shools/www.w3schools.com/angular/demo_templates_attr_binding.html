@@ -1,0 +1,22 @@
+<h3>Attribute binding (attr.) concept</h3>
+<button id="btn" aria-label="Toggle label">Toggle label</button>
+<table border="1" style="margin-top:8px">
+  <tr><th>A</th><th>B</th><th>C</th></tr>
+  <tr>
+    <td id="cell" colspan="2">Row 1</td>
+    <td>Cell</td>
+  </tr>
+</table>
+<script>
+(function(){
+  let wide = true;
+  const btn = document.getElementById('btn');
+  const cell = document.getElementById('cell');
+  function render(){
+    btn.setAttribute('aria-label', wide ? 'Collapse' : 'Expand');
+    cell.setAttribute('colspan', wide ? '2' : '1');
+  }
+  btn.addEventListener('click', ()=>{ wide = !wide; render(); });
+  render();
+})();
+</script>

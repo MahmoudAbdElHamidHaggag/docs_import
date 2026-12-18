@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_gesture_tap_double.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+<head>
+<meta charset="utf-8" />
+<title>Double Tap (Result)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+  :root { --system-blue:#0a84ff; --panel:#d6e7ff; }
+  body { font-family:-apple-system, system-ui, Segoe UI, Roboto, Arial, sans-serif; margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center; }
+  .stack { display:flex; flex-direction:column; gap:12px; align-items:center; }
+  .panel { width:160px; height:80px; border-radius:8px; background:rgba(10,132,255,.12); display:flex; align-items:center; justify-content:center; user-select:none; }
+  .btn { color:var(--system-blue); font-size:14px; }
+</style>
+</head>
+<body>
+  <div class="stack">
+    <div id="count" class="btn">Double taps: 0</div>
+    <div id="area" class="panel"><span>Double tap me</span></div>
+  </div>
+<script>
+(function(){
+  const area = document.getElementById('area');
+  const countEl = document.getElementById('count');
+  let count = 0;
+  // Use dblclick for simplicity across desktop; on touch, many browsers synthesize dblclick.
+  area.addEventListener('dblclick', ()=>{
+    count += 1;
+    countEl.textContent = 'Double taps: ' + count;
+  });
+})();
+</script>
+</body>
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_gesture_tap_double.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+</html>

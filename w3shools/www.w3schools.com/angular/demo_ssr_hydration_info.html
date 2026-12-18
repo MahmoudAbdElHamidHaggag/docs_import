@@ -1,0 +1,35 @@
+<h3>SSR & Hydration</h3>
+<p>Is Browser: true</p>
+<p id="hydrated">Hydrated: false</p>
+<div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:6px 0;">
+  <button id="btnHydrate">Hydrate</button>
+  <button id="btnInc" disabled>+1</button>
+  <button id="btnDec" disabled>-1</button>
+  <span id="ssrCount" style="margin-left:8px;">Count: 0</span>
+  <style>
+    .muted{opacity:.6}
+  </style>
+</div>
+<script>
+  (function(){
+    let isHydrated = false;
+    let count = 0;
+    const hydrated = document.getElementById('hydrated');
+    const inc = document.getElementById('btnInc');
+    const dec = document.getElementById('btnDec');
+    const hydrateBtn = document.getElementById('btnHydrate');
+    const out = document.getElementById('ssrCount');
+
+    function render(){
+      hydrated.textContent = `Hydrated: ${isHydrated}`;
+      out.textContent = `Count: ${count}`;
+      inc.disabled = !isHydrated;
+      dec.disabled = !isHydrated;
+      out.classList.toggle('muted', !isHydrated);
+    }
+    hydrateBtn.addEventListener('click', ()=>{ isHydrated = true; render(); });
+    inc.addEventListener('click', ()=>{ count++; render(); });
+    dec.addEventListener('click', ()=>{ count--; render(); });
+    render();
+  })();
+</script>

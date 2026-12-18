@@ -1,0 +1,24 @@
+<div id="root">
+  <span id="myspan">Loading...</span>
+  <div id="mydiv" style="display: none;">
+    <h2>My Favorite Fruits</h2>
+    <ul>
+      <li>Apple</li>
+      <li>Banana</li>
+      <li>Cherry</li>
+    </ul>
+  </div>
+</div>
+
+<script>
+  const span = document.getElementById('myspan');
+  const div = document.getElementById('mydiv');
+
+  span.style.display = 'block';
+  div.style.display = 'none';
+
+  setTimeout(() => {
+    span.style.display = 'none';
+    div.style.display = 'block';
+  }, 2000);
+</script>

@@ -1,0 +1,47 @@
+<h3>Event Filtering (keyup.enter)</h3>
+<div class="toolbar">
+  <input id="draft" type="text" placeholder="Add item and press Enter">
+  <button id="add">Add</button>
+  <button id="clear">Clear</button>
+  <span style="margin-left:8px;color:#666">Last key: <span id="lastKey"></span></span>
+</div>
+<ul id="list"></ul>
+<style>
+  .toolbar { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+  ul { margin-top: 10px; }
+  li { line-height: 1.8; }
+  input[type="text"] { padding: 6px 8px; }
+  </style>
+<script>
+  (function(){
+    var draft = document.getElementById('draft');
+    var addBtn = document.getElementById('add');
+    var clearBtn = document.getElementById('clear');
+    var lastKey = document.getElementById('lastKey');
+    var list = document.getElementById('list');
+    var items = ['Buy milk', 'Learn Angular'];
+    function render(){
+      list.innerHTML = '';
+      items.forEach(function(it, i){
+        var li = document.createElement('li');
+        li.textContent = (i + 1) + '. ' + it;
+        list.appendChild(li);
+      });
+      clearBtn.disabled = items.length === 0;
+    }
+    function add(){
+      var v = (draft.value || '').trim();
+      if (!v) return;
+      items = items.concat(v);
+      draft.value = '';
+      render();
+    }
+    draft.addEventListener('keyup', function(e){
+      lastKey.textContent = e && e.key ? e.key : '';
+      if (e && e.key === 'Enter') add();
+    });
+    addBtn.addEventListener('click', add);
+    clearBtn.addEventListener('click', function(){ items = []; render(); });
+    render();
+  })();
+  </script>

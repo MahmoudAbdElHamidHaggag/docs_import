@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from www.w3schools.com/playwright/practice/todo.html by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 12:36:53 GMT -->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Todo List | Playwright Practice</title>
+<link rel="stylesheet" href="practice.css">
+</head>
+<body>
+<header><nav><a href="index-2.html">Practice Home</a><a href="login.html">Login</a><a href="todo.html">Todo</a><a href="form.html">Form</a><a href="shop.html">Shop</a></nav></header>
+<main>
+<h1>Todo List</h1>
+<form id="add-form">
+<label for="new-todo">New todo</label>
+<input type="text" id="new-todo" placeholder="What needs to be done?">
+<p><button type="submit">Add</button></p>
+</form>
+<div class="filters" role="group" aria-label="Filter">
+<button type="button" class="secondary" data-filter="all" aria-pressed="true">All</button>
+<button type="button" class="secondary" data-filter="active" aria-pressed="false">Active</button>
+<button type="button" class="secondary" data-filter="done" aria-pressed="false">Done</button>
+</div>
+<ul class="todo-list" aria-label="Todos"></ul>
+<p id="count" data-testid="todo-count">0 items left</p>
+</main>
+<script>
+(function () {
+  var todos = [];
+  var filter = 'all';
+  var list = document.querySelector('.todo-list');
+  function render() {
+    list.innerHTML = '';
+    todos.forEach(function (t, i) {
+      if (filter === 'active' && t.done) return;
+      if (filter === 'done' && !t.done) return;
+      var li = document.createElement('li');
+      if (t.done) li.className = 'done';
+      var box = document.createElement('input');
+      box.type = 'checkbox';
+      box.checked = t.done;
+      box.setAttribute('aria-label', 'Complete ' + t.text);
+      box.addEventListener('change', function () { t.done = box.checked; render(); });
+      var span = document.createElement('span');
+      span.textContent = t.text;
+      var del = document.createElement('button');
+      del.type = 'button';
+      del.className = 'danger';
+      del.textContent = 'Delete';
+      del.setAttribute('aria-label', 'Delete ' + t.text);
+      del.addEventListener('click', function () { todos.splice(i, 1); render(); });
+      li.appendChild(box);
+      li.appendChild(span);
+      li.appendChild(del);
+      list.appendChild(li);
+    });
+    var left = todos.filter(function (t) { return !t.done; }).length;
+    document.getElementById('count').textContent = left + (left === 1 ? ' item left' : ' items left');
+  }
+  document.getElementById('add-form').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var input = document.getElementById('new-todo');
+    var text = input.value.trim();
+    if (!text) return;
+    todos.push({ text: text, done: false });
+    input.value = '';
+    render();
+  });
+  document.querySelectorAll('.filters button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      filter = b.getAttribute('data-filter');
+      document.querySelectorAll('.filters button').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      render();
+    });
+  });
+  render();
+})();
+</script>
+</body>
+
+<!-- Mirrored from www.w3schools.com/playwright/practice/todo.html by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 12:36:53 GMT -->
+</html>

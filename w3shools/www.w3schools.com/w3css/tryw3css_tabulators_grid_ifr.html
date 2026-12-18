@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<title>W3.CSS</title>
+
+<!-- Mirrored from www.w3schools.com/w3css/tryw3css_tabulators_grid_ifr.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 11:25:23 GMT -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="6/w3.css">
+<style>
+.city {display:none;}
+</style>
+<body>
+
+<div class="w3-flex">
+
+<a href="#" class="tablink w3-button w3-bottombar w3-border-red w3-hover-light-grey"
+style="flex:1" onclick="openCity(event, 'London')">London
+</a>
+
+<a href="#" class="tablink w3-button w3-bottombar w3-hover-light-grey"
+style="flex:1" onclick="openCity(event, 'Paris')"> Paris </a>
+
+<a href="#" class="tablink w3-button w3-bottombar w3-hover-light-grey"
+style="flex:1" onclick="openCity(event, 'Tokyo')">Tokyo </a>
+
+</div>
+
+<div id="London" class="w3-container city" style="display:none">
+  <h2>London</h2>
+  <p>London is the capital city of England.</p>
+</div>
+
+<div id="Paris" class="w3-container city" style="display:none">
+  <h2>Paris</h2>
+  <p>Paris is the capital city of France.</p>
+</div>
+
+<div id="Tokyo" class="w3-container city" style="display:none">
+  <h2>Tokyo</h2>
+  <p>Tokyo is the capital city of Japan.</p>
+</div>
+
+<script>
+function openCity(evt, cityName) {
+  const cities = document.querySelectorAll(".city");
+  const tablinks = document.querySelectorAll(".tablink");
+
+  cities.forEach(city => {
+    city.style.display = "none";
+  });
+
+  tablinks.forEach(tablink => {
+    tablink.classList.remove("w3-border-red");
+  });
+
+  document.getElementById(cityName).style.display = "block";
+  evt.currentTarget.classList.add("w3-border-red");
+}
+</script>
+
+</body>
+
+<!-- Mirrored from www.w3schools.com/w3css/tryw3css_tabulators_grid_ifr.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 11:25:23 GMT -->
+</html> 

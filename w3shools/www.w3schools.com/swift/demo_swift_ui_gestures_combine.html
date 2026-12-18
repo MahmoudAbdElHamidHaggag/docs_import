@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_gestures_combine.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+<head>
+<meta charset="utf-8" />
+<title>SwiftUI Gestures: Combined (Demo Result)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; margin: 0; padding: 16px; }
+  .stage { height: 160px; border-radius: 8px; display:flex; align-items:center; justify-content:center; color:#fff; user-select:none; }
+  .purple { background:#7c3aed; }
+  .orange { background:#f97316; }
+  .panel { margin-top: 12px; color:#333; }
+  .panel b { display:inline-block; min-width: 60px; }
+</style>
+</head>
+<body>
+<h2>Tap counts increase while dragging switches color</h2>
+<div id="stage" class="stage purple">taps: <span id="count">0</span></div>
+<div class="panel">
+  <p><b>Hint:</b> Click to add taps. Click and drag to toggle orange while dragging (reverts on release).</p>
+</div>
+<script>
+(function(){
+  const stage = document.getElementById('stage');
+  const countEl = document.getElementById('count');
+  let taps = 0;
+  let dragging = false;
+
+  stage.addEventListener('click', ()=>{ taps++; countEl.textContent = String(taps); });
+  function toOrange(){ stage.classList.remove('purple'); stage.classList.add('orange'); }
+  function toPurple(){ stage.classList.remove('orange'); stage.classList.add('purple'); }
+
+  function down(){ dragging = true; toOrange(); }
+  function up(){ dragging = false; toPurple(); }
+
+  stage.addEventListener('mousedown', down);
+  window.addEventListener('mouseup', up);
+  stage.addEventListener('touchstart', (e)=>{ e.preventDefault(); down(); }, {passive:false});
+  window.addEventListener('touchend', up);
+})();
+</script>
+</body>
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_gestures_combine.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+</html>

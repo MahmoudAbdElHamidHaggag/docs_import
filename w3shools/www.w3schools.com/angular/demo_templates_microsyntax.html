@@ -1,0 +1,21 @@
+<h3>Structural directives micro-syntax</h3>
+<button id="toggle">Toggle</button>
+<div id="ok">OK</div>
+<div id="other" style="display:none">Not OK</div>
+<ul id="list"></ul>
+<script>
+(function(){
+  let ok = true;
+  const items = ['A','B','C'];
+  const okEl = document.getElementById('ok');
+  const otherEl = document.getElementById('other');
+  const list = document.getElementById('list');
+  function render(){
+    okEl.style.display = ok ? '' : 'none';
+    otherEl.style.display = ok ? 'none' : '';
+    list.innerHTML = items.map((it,i)=>`<li>${i} - ${it}</li>`).join('');
+  }
+  document.getElementById('toggle').addEventListener('click', ()=>{ ok = !ok; render(); });
+  render();
+})();
+</script>

@@ -1,0 +1,18 @@
+<div id="root">
+  <form>
+    <p>Select your favorite fruit:</p>
+    <label><input type="radio" value="apple" checked="" name="fruit"> Apple</label>
+    <br>
+    <label><input type="radio" value="banana" name="fruit" checked=""> Banana</label>
+    <br>
+    <label><input type="radio" value="cherry" name="fruit"> Cherry</label>
+    <br>
+    <button type="button" onclick="favfruit()">Submit</button>
+  </form>
+</div>
+
+<script>
+function favfruit() {
+  alert('Your favorite fruit is: ' + document.querySelector('input[name="fruit"]:checked').value);
+}
+</script>

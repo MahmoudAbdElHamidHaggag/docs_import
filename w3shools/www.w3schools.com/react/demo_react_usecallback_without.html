@@ -1,0 +1,19 @@
+<div id="root">
+    <div>
+        <h2>Without useCallback:</h2>
+        <p>Count 1: 0</p>
+        <p>Count 2: 0</p>
+        <button onclick="handleClick()">Button 1</button>
+        <button onclick="handleClick()">Button 2</button>
+    </div>
+</div>
+
+<script>
+    function handleClick() {
+        alert("Parent rendered");
+        alert("Child Button 1 rendered");
+        alert("Child Button 2 rendered");
+    }
+</script>
+
+

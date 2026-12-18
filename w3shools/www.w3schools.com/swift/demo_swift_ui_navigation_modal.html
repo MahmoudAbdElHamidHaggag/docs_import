@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_navigation_modal.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+<head>
+<meta charset="utf-8" />
+<title>SwiftUI Navigation: Modal & Alert (Result)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+  :root { --system-blue:#0a84ff; }
+  body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;margin:0;padding:16px}
+  button{appearance:none;background:transparent;border:none;color:var(--system-blue);font-size:17px;padding:8px 12px;border-radius:8px;cursor:pointer}
+  .row{display:flex;gap:8px}
+  .sheet{position:fixed;inset:0;background:rgba(0,0,0,.3);display:none;align-items:flex-end}
+  .panel{background:#fff;width:100%;max-width:520px;margin:0 auto;border-top-left-radius:12px;border-top-right-radius:12px;padding:16px}
+  .alert{margin-top:12px;color:#111827}
+</style>
+</head>
+<body>
+<div class="row">
+  <button id="showSheet">Show Sheet</button>
+  <button id="showAlert">Show Alert</button>
+</div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Sheet">
+  <div class="panel">
+    <p>Hello from a sheet!</p>
+    <button id="close">Close</button>
+  </div>
+</div>
+<p class="alert" id="alert" aria-live="polite"></p>
+<script>
+(function(){
+  const sheet = document.getElementById('sheet');
+  const alertP = document.getElementById('alert');
+  document.getElementById('showSheet').addEventListener('click', ()=>{ sheet.style.display='flex'; });
+  document.getElementById('close').addEventListener('click', ()=>{ sheet.style.display='none'; });
+  document.getElementById('showAlert').addEventListener('click', ()=>{ alertP.textContent = 'Are you sure? [Cancel] [OK]'; });
+})();
+</script>
+</body>
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_navigation_modal.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+</html>

@@ -1,0 +1,31 @@
+<h3>ngIf with then/else</h3>
+<p>Use <code>ngIf</code> with <code>then</code> and <code>else</code> templates to handle loading and error states.</p>
+<div class="toolbar" style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+  <button id="start">Start Loading</button>
+  <button id="setErr">Set Error</button>
+  <button id="reset">Reset</button>
+  <span id="state" style="margin-left:8px;color:#666">loading=false error=false</span>
+  <span style="color:#999">(Reset clears both)</span>
+</div>
+<p id="view">Content loaded successfully.</p>
+<script>
+  (function(){
+    var loading = false, error = false;
+    var view = document.getElementById('view');
+    var state = document.getElementById('state');
+    function render(){
+      state.textContent = 'loading=' + loading + ' error=' + error;
+      if (loading) {
+        view.textContent = 'Loading...';
+      } else if (error) {
+        view.textContent = 'Something went wrong.';
+      } else {
+        view.textContent = 'Content loaded successfully.';
+      }
+    }
+    document.getElementById('start').addEventListener('click', function(){ loading = true; error = false; render(); });
+    document.getElementById('setErr').addEventListener('click', function(){ loading = false; error = true; render(); });
+    document.getElementById('reset').addEventListener('click', function(){ loading = false; error = false; render(); });
+    render();
+  })();
+  </script>

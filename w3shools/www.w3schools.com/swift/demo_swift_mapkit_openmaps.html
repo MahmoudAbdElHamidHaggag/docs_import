@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_mapkit_openmaps.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+<head>
+<meta charset="utf-8" />
+<title>MapKit: Open in Maps (Result)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; margin: 0; padding: 16px; }
+  .row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+  input[type=text] { padding:8px; border:1px solid #ccc; border-radius:6px; }
+  button { padding:8px 12px; border:1px solid #ccc; background:#fff; cursor:pointer; border-radius:6px; }
+  .note { margin-top: 12px; color:#374151; }
+</style>
+</head>
+<body>
+<h2>Open destination in Apple Maps (simulated)</h2>
+<div class="row">
+  <label>Lat <input id="lat" type="text" value="37.3349" /></label>
+  <label>Lng <input id="lng" type="text" value="-122.0090" /></label>
+  <button id="open">Open in Maps</button>
+</div>
+<p class="note" id="note"></p>
+<script>
+(function(){
+  const note = document.getElementById('note');
+  document.getElementById('open').addEventListener('click', ()=>{
+    const lat = document.getElementById('lat').value.trim();
+    const lng = document.getElementById('lng').value.trim();
+    const url = `https://maps.apple.com/?daddr=${encodeURIComponent(lat)},${encodeURIComponent(lng)}&dirflg=d`;
+    note.innerHTML = `Would open Apple Maps with driving directions to <b>${lat}, ${lng}</b>.<br><a href="${url}" target="_blank" rel="noopener">Open URL</a>`;
+  });
+})();
+</script>
+</body>
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_mapkit_openmaps.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+</html>

@@ -1,0 +1,23 @@
+<div id="root">
+  <div style="padding: 20px; border: 2px solid black; margin: 20px;" onclick="divClick()">
+    <h2>Div Clicked: <span id="divClickCount">0</span></h2>
+    <h2>Button Clicked: <span id="buttonClickCount">0</span></h2>
+    <p>The floating button is rendered outside this box using a portal,
+      but its clicks still bubble up to this parent div!</p>
+      <p>Try to click the div element as well, to see the count increase</p>
+    </div>
+  </div>
+
+
+<button onclick="buttonClick()" style="position: fixed; bottom: 20px; right: 20px; padding: 10px; background: blue; color: white;">Floating Button</button>
+
+<script>
+function divClick() {
+  document.getElementById('divClickCount').innerHTML = parseInt(document.getElementById('divClickCount').innerHTML) + 1;
+}
+
+function buttonClick() {
+  document.getElementById('buttonClickCount').innerHTML = parseInt(document.getElementById('buttonClickCount').innerHTML) + 1;
+  divClick();
+}
+</script>

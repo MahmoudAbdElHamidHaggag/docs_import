@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_binding_basic.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+<head>
+<meta charset="utf-8" />
+<title>SwiftUI @Binding (Result)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+  :root { --system-blue: #0a84ff; }
+  body { font-family: -apple-system, system-ui, Segoe UI, Roboto, Arial, sans-serif; margin:0; min-height:100vh; background:#fff; color:#000; display:flex; align-items:center; justify-content:center; }
+  .stack { display:flex; flex-direction:column; gap:12px; width:min(420px, 90vw); }
+  input { padding:8px 10px; border:1px solid #ccc; border-radius:8px; font-size:16px; }
+  .label { font-size:17px; }
+</style>
+</head>
+<body>
+  <div class="stack">
+    <div class="label" id="nameLabel">Kai</div>
+    <input id="nameInput" placeholder="Enter" value="Kai" />
+  </div>
+<script>
+(function(){
+  const input = document.getElementById('nameInput');
+  const label = document.getElementById('nameLabel');
+  input.addEventListener('input', ()=>{ label.textContent = input.value; });
+})();
+</script>
+</body>
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_binding_basic.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+</html>

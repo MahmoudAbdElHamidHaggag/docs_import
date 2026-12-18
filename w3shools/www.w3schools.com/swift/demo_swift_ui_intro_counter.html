@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_intro_counter.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+<head>
+<meta charset="utf-8" />
+<title>SwiftUI Intro: Counter (Result)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+  :root { --system-blue: #0a84ff; }
+  body { font-family: -apple-system, system-ui, Segoe UI, Roboto, Arial, sans-serif; margin:0; min-height:100vh; background:#fff; color:#000; display:flex; align-items:center; justify-content:center; }
+  .stack { display:flex; flex-direction:column; align-items:center; gap:12px; }
+  #label { font-size:17px; }
+  .btn { appearance:none; background:transparent; border:none; color:var(--system-blue); font-size:17px; padding:8px 12px; border-radius:8px; cursor:pointer; }
+  .btn:active { opacity:.6; }
+  /* No outer frame or borders to match SwiftUI feel */
+  </style>
+</head>
+<body>
+  <div class="stack">
+    <div id="label" role="status" aria-live="polite">Count: 0</div>
+    <button id="inc" class="btn">Increment</button>
+  </div>
+<script>
+(function(){
+  let count = 0;
+  const label = document.getElementById('label');
+  document.getElementById('inc').addEventListener('click', ()=>{
+    count += 1;
+    label.textContent = 'Count: ' + count;
+  });
+})();
+</script>
+</body>
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_intro_counter.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_gesture_drag_bounds.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+<head>
+<meta charset="utf-8" />
+<title>Drag Within Bounds (Result)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+  body{font-family:-apple-system,system-ui,Segoe UI,Roboto,Arial,sans-serif;margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center}
+  .wrap{width:280px;height:160px;border:1px solid rgba(0,0,0,.2);border-radius:12px;position:relative}
+  .dot{width:44px;height:44px;border-radius:50%;background:rgba(10,132,255,.2);position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);cursor:grab}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div id="dot" class="dot"></div>
+  </div>
+<script>
+(function(){
+  const dot=document.getElementById('dot');
+  const wrap=dot.parentElement;
+  let dragging=false, sx=0, sy=0, ox=0, oy=0;
+  function down(e){dragging=true;dot.style.cursor='grabbing';const p=e.touches?e.touches[0]:e;sx=p.clientX;sy=p.clientY;const m=getComputedStyle(dot).transform;
+    const mt=m==='none'?[0,0]:m.match(/matrix\([^,]+,[^,]+,[^,]+,[^,]+,([^,]+),([^\)]+)\)/);ox=mt?parseFloat(mt[1]):0;oy=mt?parseFloat(mt[2]):0;}
+  function move(e){if(!dragging) return;const p=e.touches?e.touches[0]:e;const dx=p.clientX-sx, dy=p.clientY-sy;let nx=ox+dx, ny=oy+dy;
+    const maxX=(wrap.clientWidth-44)/2, maxY=(wrap.clientHeight-44)/2;
+    nx=Math.max(-maxX, Math.min(maxX, nx)); ny=Math.max(-maxY, Math.min(maxY, ny));
+    dot.style.transform=`translate(calc(-50% + ${nx}px), calc(-50% + ${ny}px))`;}
+  function up(){if(!dragging) return;dragging=false;dot.style.cursor='grab';dot.style.transition='transform .35s cubic-bezier(.2,.9,.2,1)';
+    dot.style.transform='translate(-50%,-50%)'; setTimeout(()=>{dot.style.transition='';},400);}
+  dot.addEventListener('mousedown',down);window.addEventListener('mousemove',move);window.addEventListener('mouseup',up);
+  dot.addEventListener('touchstart',down,{passive:false});window.addEventListener('touchmove',move,{passive:false});window.addEventListener('touchend',up);
+})();
+</script>
+</body>
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_gesture_drag_bounds.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+</html>

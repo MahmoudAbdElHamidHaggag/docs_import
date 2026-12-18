@@ -1,0 +1,28 @@
+<h3>Selectorless via *ngComponentOutlet</h3>
+<p>Clicks: <strong id="clicks">0</strong></p>
+<div id="outlet"></div>
+<script>
+  (function(){
+    var outlet = document.getElementById('outlet');
+    var clicksEl = document.getElementById('clicks');
+    var clicks = 0;
+
+    function renderActionButton(label, onClick) {
+      var btn = document.createElement('button');
+      btn.textContent = label;
+      btn.addEventListener('click', onClick);
+      return btn;
+    }
+
+    function mount() {
+      var btn = renderActionButton('Launch', function(){
+        clicks += 1;
+        clicksEl.textContent = String(clicks);
+      });
+      outlet.innerHTML = '';
+      outlet.appendChild(btn);
+    }
+
+    mount();
+  })();
+</script>

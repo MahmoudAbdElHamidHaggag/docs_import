@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_anim_transitions_asymmetric.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+<head>
+<meta charset="utf-8" />
+<title>Transitions: Asymmetric (Result)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+  body{font-family:-apple-system,system-ui,Segoe UI,Roboto,Arial,sans-serif;margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center}
+  .wrap{display:flex;flex-direction:column;gap:12px;align-items:stretch;width:320px}
+  .panel{padding:12px;background:rgba(52,199,89,.15);border-radius:8px;opacity:0;transform:translateY(8px);transition:opacity .3s ease, transform .3s ease}
+  .panel.on{opacity:1;transform:translateY(0)}
+  .panel.hide{opacity:0;transform:translateY(-8px)}
+  button{appearance:none;border:none;background:#0a84ff;color:#fff;border-radius:8px;padding:8px 12px;cursor:pointer}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <button id="btn">Show</button>
+    <div id="panel" class="panel" hidden>Panel</div>
+  </div>
+<script>
+(function(){
+  const btn=document.getElementById('btn');
+  const p=document.getElementById('panel');
+  let show=false, anim=false;
+  function showPanel(){ p.hidden=false; requestAnimationFrame(()=>{ p.classList.add('on'); }); }
+  function hidePanel(){ p.classList.remove('on'); p.classList.add('hide'); setTimeout(()=>{ p.hidden=true; p.classList.remove('hide'); }, 300); }
+  function render(){
+    if(show) showPanel(); else hidePanel();
+    btn.textContent=show? 'Hide':'Show';
+  }
+  btn.onclick=()=>{ if(anim) return; anim=true; show=!show; render(); setTimeout(()=>anim=false, 320); };
+  // init hidden state
+  p.hidden=true;
+})();
+</script>
+</body>
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_anim_transitions_asymmetric.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+</html>

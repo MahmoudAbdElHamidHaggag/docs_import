@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from www.w3schools.com/playwright/practice/login.html by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 12:36:53 GMT -->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Login | Playwright Practice</title>
+<link rel="stylesheet" href="practice.css">
+</head>
+<body>
+<header><nav><a href="index-2.html">Practice Home</a><a href="login.html">Login</a><a href="todo.html">Todo</a><a href="form.html">Form</a><a href="shop.html">Shop</a></nav></header>
+<main>
+<h1>Log in</h1>
+<div id="logged-out">
+<form id="login-form">
+<label for="username">Username</label>
+<input type="text" id="username" name="username" placeholder="Enter your username" autocomplete="username">
+<label for="password">Password</label>
+<input type="password" id="password" name="password" placeholder="Enter your password" autocomplete="current-password">
+<p><button type="submit">Log in</button></p>
+</form>
+<div id="error" class="msg error" role="alert" hidden></div>
+</div>
+<div id="logged-in" hidden>
+<p class="msg ok" data-testid="welcome">Welcome, <strong id="who"></strong>!</p>
+<p><a href="shop.html">Go to the shop</a></p>
+<p><button type="button" class="secondary" id="logout">Log out</button></p>
+</div>
+</main>
+<script>
+(function () {
+  var form = document.getElementById('login-form');
+  var error = document.getElementById('error');
+  function show() {
+    var user = null;
+    try { user = localStorage.getItem('pw-user'); } catch (e) {}
+    document.getElementById('logged-out').hidden = !!user;
+    document.getElementById('logged-in').hidden = !user;
+    document.getElementById('who').textContent = user || '';
+    document.querySelector('h1').textContent = user ? 'My account' : 'Log in';
+  }
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var u = document.getElementById('username').value.trim();
+    var p = document.getElementById('password').value;
+    if (!u || !p) {
+      error.textContent = 'Please enter username and password.';
+      error.hidden = false;
+      return;
+    }
+    setTimeout(function () {
+      if (u === 'student' && p === 'w3schools') {
+        try { localStorage.setItem('pw-user', u); } catch (e) {}
+        error.hidden = true;
+        show();
+      } else {
+        error.textContent = 'Wrong username or password.';
+        error.hidden = false;
+      }
+    }, 600);
+  });
+  document.getElementById('logout').addEventListener('click', function () {
+    try { localStorage.removeItem('pw-user'); } catch (e) {}
+    show();
+  });
+  show();
+})();
+</script>
+</body>
+
+<!-- Mirrored from www.w3schools.com/playwright/practice/login.html by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 12:36:53 GMT -->
+</html>

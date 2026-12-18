@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_mapkit_markers.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+<head>
+<meta charset="utf-8" />
+<title>MapKit: Markers (Result)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; margin: 0; padding: 16px; }
+  .map { width: 100%; max-width: 640px; height: 360px; background: #e5e7eb; border:1px solid #cbd5e1; border-radius:8px; position: relative; margin-bottom: 8px; }
+  .marker { position:absolute; width: 10px; height: 10px; background:#ef4444; border:2px solid #fff; box-shadow: 0 0 0 1px #ef4444; border-radius:50%; transform: translate(-50%, -50%); }
+  .label { position:absolute; background:#fff; border:1px solid #cbd5e1; padding:2px 6px; border-radius:6px; font-size:12px; transform: translate(-50%, -180%); white-space:nowrap; }
+  .row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+  input[type=text] { padding:8px; border:1px solid #ccc; border-radius:6px; width: 160px; }
+  button { padding:8px 12px; border:1px solid #ccc; background:#fff; cursor:pointer; border-radius:6px; }
+</style>
+</head>
+<body>
+<h2>Markers around a region (simulated)</h2>
+<div id="map" class="map"></div>
+<div class="row">
+  <label>Park <input id="pLat" type="text" value="37.3349" /> <input id="pLng" type="text" value="-122.0090" /></label>
+  <label>Cafe <input id="cLat" type="text" value="37.3327" /> <input id="cLng" type="text" value="-122.0053" /></label>
+  <button id="render">Render</button>
+</div>
+<script>
+(function(){
+  const map = document.getElementById('map');
+  function pct(val, min, max){ return (val - min) / (max - min) * 100; }
+  function render(){
+    map.innerHTML = '';
+    // Simulate a small bounding box around Apple Park
+    const minLat = 37.3300, maxLat = 37.3385;
+    const minLng = -122.0125, maxLng = -122.0020;
+    const points = [
+      {name:'Park', lat: parseFloat(document.getElementById('pLat').value), lng: parseFloat(document.getElementById('pLng').value)},
+      {name:'Cafe', lat: parseFloat(document.getElementById('cLat').value), lng: parseFloat(document.getElementById('cLng').value)},
+    ];
+    points.forEach(p=>{
+      const y = 100 - pct(p.lat, minLat, maxLat);
+      const x = pct(p.lng, minLng, maxLng);
+      const dot = document.createElement('div');
+      dot.className = 'marker';
+      dot.style.left = x + '%';
+      dot.style.top = y + '%';
+      const lab = document.createElement('div');
+      lab.className = 'label';
+      lab.textContent = p.name;
+      dot.appendChild(lab);
+      map.appendChild(dot);
+    });
+  }
+  document.getElementById('render').addEventListener('click', render);
+  render();
+})();
+</script>
+</body>
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_mapkit_markers.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+</html>

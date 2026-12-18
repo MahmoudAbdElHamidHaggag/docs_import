@@ -1,0 +1,22 @@
+<h3>OnChanges</h3>
+<label>Text: <input id="inp" value="Hello" placeholder="Type to change @Input" /></label>
+<p>Child received: <strong id="child">Hello</strong></p>
+<p>Last change: <span id="delta">∅ -> Hello</span></p>
+<script>
+  (function(){
+    var inp = document.getElementById('inp');
+    var child = document.getElementById('child');
+    var delta = document.getElementById('delta');
+    var prev = '';
+    function render(){
+      var curr = (inp.value || '').trim();
+      child.textContent = curr || '∅';
+      var from = prev ? prev : '∅';
+      var to = curr ? curr : '∅';
+      delta.textContent = from + ' -> ' + to;
+      prev = curr;
+    }
+    inp.addEventListener('input', render);
+    render();
+  })();
+  </script>

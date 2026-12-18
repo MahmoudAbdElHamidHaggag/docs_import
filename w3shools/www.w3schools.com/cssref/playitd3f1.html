@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<!-- Mirrored from www.w3schools.com/cssref/playit.php?filename=playcss_cursor&preval=all-scroll by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 12:41:42 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<head>
+<meta name="viewport" content="width=device-width">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script data-cfasync=false data-no-optimize=1 data-wpmeteor-nooptimize=true nowprocket>window.FAST_CMP_OPTIONS={domainUid:"849c868d-5fd6-58f9-8963-b1468ae3b279",countryCode:"NO",jurisdiction:"tcfeuv2",customOpener: true,policyUrl:"https://www.w3schools.com/about/about_privacy.asp",displaySynchronous:!1,publisherName:"W3Schools",publisherLogo:function(r){return r.createElement("img",{src:"https://www.w3schools.com/images/w3schools_logo_500_04AA6D.webp",height:"40"})},bootstrap:{excludedIABVendors:[],excludedGoogleVendors:[]},custom:{vendors:[]},},function(){var o={484:function(r){window.FAST_CMP_T0=Date.now(),window.FAST_CMP_QUEUE={},window.FAST_CMP_QUEUE_ID=0,r.exports={name:"light",handler:function(){var r=Array.prototype.slice.call(arguments);if(!r.length)return Object.values(window.FAST_CMP_QUEUE);"ping"===r[0]?"function"==typeof r[2]&&r[2]({cmpLoaded:!1,cmpStatus:"stub",apiVersion:"2.0",cmpId:parseInt("388",10)}):window.FAST_CMP_QUEUE[window.FAST_CMP_QUEUE_ID++]=r}}}},n={};function e(r){return(e="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(r){return typeof r}:function(r){return r&&"function"==typeof Symbol&&r.constructor===Symbol&&r!==Symbol.prototype?"symbol":typeof r})(r)}var r,a=function r(e){var a=n[e];if(void 0!==a)return a.exports;var t=n[e]={exports:{}};return o[e](t,t.exports,r),t.exports}(484),i="__tcfapiLocator",c=window,t=c;for(;t;){try{if(t.frames[i]){r=t;break}}catch(o){}if(t===c.top)break;t=t.parent}if("custom"!==c.FAST_CMP_HANDLER)for(var s in r?(c.__tcfapi=a.handler,c.FAST_CMP_HANDLER=a.name):(function r(){var e=c.document,a=!!c.frames[i];if(!a)if(e.body){var t=e.createElement("iframe");t.style.cssText="display:none",t.name=i,e.body.appendChild(t)}else setTimeout(r,5);return!a}(),c.__tcfapi=a.handler,c.FAST_CMP_HANDLER=a.name,c.addEventListener("message",function(t){var o="string"==typeof t.data,r={};if(o)try{r=JSON.parse(t.data)}catch(t){}else r=t.data;var n="object"===e(r)?r.__tcfapiCall:null;n&&window.__tcfapi(n.command,n.version,function(r,e){var a={__tcfapiReturn:{returnValue:r,success:e,callId:n.callId}};t&&t.source&&t.source.postMessage&&t.source.postMessage(o?JSON.stringify(a):a,"*")},n.parameter)},!1)),window.FAST_CMP_QUEUE||{})c.__tcfapi.apply(null,window.FAST_CMP_QUEUE[s])}()</script>
+<script data-cfasync=false data-no-optimize=1 data-wpmeteor-nooptimize=true nowprocket async charset=UTF-8 src=https://static.fastcmp.com/fast-cmp-stub.js></script><script src="../lib/uic6421.js?v=1.0.12"></script>
+<script data-cfasync="false" type="text/javascript">
+  var subjectFolder = location.pathname;
+  subjectFolder = subjectFolder.replace("../index.html", "");
+  subjectFolder = subjectFolder.substr(0, subjectFolder.indexOf("../index.html"));
+</script>
+<script src="../lib/uic_prov.v1.5.6.js"></script>
+<script data-cfasync="false" type="text/javascript">
+uic_prov_pre("tryit","",subjectFolder);
+</script>
+<meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+<link rel="stylesheet" type="text/css" href="../trystyle.css" />
+<title>W3Schools CSS cursor demonstration</title>
+<!-- Google Tag Manager -->
+<script>
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KTCFC3S');
+</script>
+<link rel="stylesheet" href="../lib/sparteoc924.css?v=1.0.6">
+<!-- End Google Tag Manager -->
+<script data-cfasync="false" type="text/javascript">
+if (window.addEventListener) {              
+    window.addEventListener("resize", browserResize);
+} else if (window.attachEvent) {                 
+    window.attachEvent("onresize", browserResize);
+}
+var xbeforeResize = window.innerWidth;
+
+function browserResize() {
+    var afterResize = window.innerWidth;
+    if ((xbeforeResize < (970) && afterResize >= (970)) || (xbeforeResize >= (970) && afterResize < (970)) ||
+        (xbeforeResize < (728) && afterResize >= (728)) || (xbeforeResize >= (728) && afterResize < (728)) ||
+        (xbeforeResize < (468) && afterResize >= (468)) ||(xbeforeResize >= (468) && afterResize < (468))) {
+        xbeforeResize = afterResize;
+        uic_prov_run();
+    }
+    if (window.screen.availWidth <= 768) {
+      restack(window.innerHeight > window.innerWidth);
+    }
+}
+var fileID = "";
+</script>
+<script type="text/javascript">
+ <!--
+ function playit_onload()
+ {
+ var preval=""
+ preval=document.getElementById("preselectedValue").value
+ if (preval!="")
+  {
+  change_position(preval)
+  var x=document.getElementsByTagName("input")
+  var l=x.length
+  for (i=0;i<l;i++)
+   {
+   if (x[i].value==preval)
+    {
+    x[i].checked=true
+    }
+   }
+   document.getElementById("container").style.display="block";
+   }
+ }
+ 
+ function click_position(obj)
+ {
+ change_position(obj.value)
+ }
+ 
+ function change_position(val)
+ {
+    var s="demoDIV";
+      document.getElementById(s).style.cursor=val;
+ 
+ var x="cursor:<span id='enlargecssprop'>" + val + "</span>";
+ var y=`###CSSPROP###;`;
+ var z=y.replace("###CSSPROP###",x);
+    document.getElementById("styleDIV").innerHTML="div {\n&nbsp;&nbsp;&nbsp;&nbsp;" + z + "}";
+  }
+if (!String.prototype.trim) {
+   String.prototype.trim=function(){return this.replace(/^\s+|\s+$/g, '');};
+} 
+ //-->
+ </script>
+<style> 
+body {
+ font-family:verdana;
+ font-size:14px;
+}
+.container {
+ width:100%;
+ max-width:974px;
+ min-width:0;
+ background-color:#f1f1f1;
+    box-shadow:0 1px 3px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.24);
+    margin:auto;
+    left:0;
+    right:0;
+    height:auto;
+    bottom:auto;
+    display:none}
+.codecontainer {
+    width:50%;
+    float:left;
+}
+.codecontainer .radio {
+ line-height:2;
+}
+.resultcontainer {
+    width:48%;
+    float:left;
+}
+.playit {
+    background-color:#ffffff;
+    padding:15px;
+    margin:15px;
+    margin-top:0;
+    font-family:Consolas,'Courier New', Courier, monospace;
+    font-size:16px;
+}
+#enlargecssprop {
+ font-weight:bold;
+ color:#000000;
+}
+#demoDIV {
+ margin-left:10px;
+ margin-top:3px;
+ margin-right:15px;
+ background-color:#ffffff;
+ border:1px solid #c3c3c3;
+ height:280px;
+ 
+  cursor:auto;
+  
+}
+#styleDIV {
+ font-family:consolas,Courier new;
+ font-size:14px;
+ margin-left:10px;
+ margin-right:15px;
+ background-color:#ffffff;
+ padding:10px;
+ color:#222222;
+ text-align:left;
+ }
+div.demoHeader {
+ font-size:24px;
+ margin-top:15px;
+ margin-left:15px;
+ margin-bottom:15px;
+ color:#555555;
+}
+div.playitFooter {
+ font-size:14px;
+ color:#555555;
+ padding:15px;
+}
+#pfooter {
+ margin:15px;
+}
+@media screen and (max-width: 728px) {
+    .codecontainer {
+        width:100%;
+        text-align:center;
+    }
+    .resultcontainer {
+        width:100%;
+        text-align:center;
+    }
+    .playitFooter {
+     display:none;
+    }
+    .container {
+     top:60px;
+    }
+}
+ 
+  </style>
+</head>
+<body class="darktheme">
+<div id='tryitLeaderboard'>
+<!-- TryitLeaderboard -->
+</div>
+
+ <div id="container" class="container">
+ 
+  <div class="codecontainer">
+    <div class="demoHeader">CSS Property:</div>
+    <form class="playit" action="javascript:return false;">
+                cursor:<br><br>
+    <input type="hidden" id="preselectedValue" value="all-scroll" />
+            <div class="radio"><input autocomplete="off" type="radio" name="radio_position" onclick="click_position(this)" id="value_1" value="alias" /><label for="value_1">alias</label></div>
+            <div class="radio"><input autocomplete="off" type="radio" name="radio_position" onclick="click_position(this)" id="value_2" value="all-scroll" /><label for="value_2">all-scroll</label></div>
+            <div class="radio"><input autocomplete="off" type="radio" name="radio_position" onclick="click_position(this)" id="value_3" value="auto" /><label for="value_3">auto</label></div>
+            <div class="radio"><input autocomplete="off" type="radio" name="radio_position" onclick="click_position(this)" id="value_4" value="cell" /><label for="value_4">cell</label></div>
+            <div class="radio"><input autocomplete="off" type="radio" name="radio_position" onclick="click_position(this)" id="value_5" value="context-menu" /><label for="value_5">context-menu</label></div>
+            <div class="radio"><input autocomplete="off" type="radio" name="radio_position" onclick="click_position(this)" id="value_6" value="col-resize" /><label for="value_6">col-resize</label></div>
+            <div class="radio"><input autocomplete="off" type="radio" name="radio_position" onclick="click_position(this)" id="value_7" value="copy" /><label for="value_7">copy</label></div>
+            <div class="radio"><input autocomplete="off" type="radio" name="radio_position" onclick="click_position(this)" id="value_8" value="crosshair" /><label for="value_8">crosshair</label></div>
+            <div class="radio"><input autocomplete="off" type="radio" name="radio_position" onclick="click_position(this)" id="value_9" value="default" /><label for="value_9">default</label></div>
+            <div class="radio"><input autocomplete="off" type="radio" name="radio_position" onclick="click_position(this)" id="value_10" value="e-resize" /><label for="value_10">e-resize</label></div>
+            <div class="radio"><input autocomplete="off" type="radio" name="radio_position" onclick="click_position(this)" id="value_11" value="ew-resize" /><label for="value_11">ew-resize</label></div>
+            <div class="radio"><input autocomplete="off" type="radio" name="radio_position" onclick="click_position(this)" id="value_12" value="grab" /><label for="value_12">grab</label></div>
+            <div class="radio"><input autocomplete="off" type="radio" name="radio_position" onclick="click_position(this)" id="value_13" value="grabbing" /><label for="value_13">grabbing</label></div>
+            <div class="radio"><input autocomplete="off" type="radio" name="radio_position" onclick="click_position(this)" id="value_14" value="help" /><label for="value_14">help</label></div>
+            <div class="radio"><input autocomplete="off" type="radio" name="radio_position" onclick="click_position(this)" id="value_15" value="move" /><label for="value_15">move</label></div>
+            <div class="radio"><input autocomplete="off" type="radio" name="radio_position" onclick="click_position(this)" id="value_16" value="n-resize" /><label for="value_16">n-resize</label></div>
+            <div class="radio"><input autocomplete="off" type="radio" name="radio_position" onclick="click_position(this)" id="value_17" value="ne-resize" /><label for="value_17">ne-resize</label></div>
+            <div class="radio"><input autocomplete="off" type="radio" name="radio_position" onclick="click_position(this)" id="value_18" value="nesw-resize" /><label for="value_18">nesw-resize</label></div>
+            <div class="radio"><input autocomplete="off" type="radio" name="radio_position" onclick="click_position(this)" id="value_19" value="ns-resize" /><label for="value_19">ns-resize</label></div>
+            <div class="radio"><input autocomplete="off" type="radio" name="radio_position" onclick="click_position(this)" id="value_20" value="nw-resize" /><label for="value_20">nw-resize</label></div>
+            <div class="radio"><input autocomplete="off" type="radio" name="radio_position" onclick="click_position(this)" id="value_21" value="nwse-resize" /><label for="value_21">nwse-resize</label></div>
+            <div class="radio"><input autocomplete="off" type="radio" name="radio_position" onclick="click_position(this)" id="value_22" value="no-drop" /><label for="value_22">no-drop</label></div>
+            <div class="radio"><input autocomplete="off" type="radio" name="radio_position" onclick="click_position(this)" id="value_23" value="none" /><label for="value_23">none</label></div>
+            <div class="radio"><input autocomplete="off" type="radio" name="radio_position" onclick="click_position(this)" id="value_24" value="not-allowed" /><label for="value_24">not-allowed</label></div>
+            <div class="radio"><input autocomplete="off" type="radio" name="radio_position" onclick="click_position(this)" id="value_25" value="pointer" /><label for="value_25">pointer</label></div>
+            <div class="radio"><input autocomplete="off" type="radio" name="radio_position" onclick="click_position(this)" id="value_26" value="progress" /><label for="value_26">progress</label></div>
+            <div class="radio"><input autocomplete="off" type="radio" name="radio_position" onclick="click_position(this)" id="value_27" value="row-resize" /><label for="value_27">row-resize</label></div>
+            <div class="radio"><input autocomplete="off" type="radio" name="radio_position" onclick="click_position(this)" id="value_28" value="s-resize" /><label for="value_28">s-resize</label></div>
+            <div class="radio"><input autocomplete="off" type="radio" name="radio_position" onclick="click_position(this)" id="value_29" value="se-resize" /><label for="value_29">se-resize</label></div>
+            <div class="radio"><input autocomplete="off" type="radio" name="radio_position" onclick="click_position(this)" id="value_30" value="sw-resize" /><label for="value_30">sw-resize</label></div>
+            <div class="radio"><input autocomplete="off" type="radio" name="radio_position" onclick="click_position(this)" id="value_31" value="text" /><label for="value_31">text</label></div>
+            <div class="radio"><input autocomplete="off" type="radio" name="radio_position" onclick="click_position(this)" id="value_32" value="url(myBall.cur),auto" /><label for="value_32">url(myBall.cur),auto</label></div>
+            <div class="radio"><input autocomplete="off" type="radio" name="radio_position" onclick="click_position(this)" id="value_33" value="vertical-text" /><label for="value_33">vertical-text</label></div>
+            <div class="radio"><input autocomplete="off" type="radio" name="radio_position" onclick="click_position(this)" id="value_34" value="w-resize" /><label for="value_34">w-resize</label></div>
+            <div class="radio"><input autocomplete="off" type="radio" name="radio_position" onclick="click_position(this)" id="value_35" value="wait" /><label for="value_35">wait</label></div>
+            <div class="radio"><input autocomplete="off" type="radio" name="radio_position" onclick="click_position(this)" id="value_36" value="zoom-in" /><label for="value_36">zoom-in</label></div>
+            <div class="radio"><input autocomplete="off" type="radio" name="radio_position" onclick="click_position(this)" id="value_37" value="zoom-out" /><label for="value_37">zoom-out</label></div>
+            <div class="radio"><input autocomplete="off" type="radio" name="radio_position" onclick="click_position(this)" id="value_38" value="initial" /><label for="value_38">initial</label></div>
+       
+    </form>
+    <div id="pfooter"></div>
+  </div>
+  <div class="resultcontainer">
+   <div class="demoHeader">Result:</div>
+ 
+   <div id="demoParent">
+    <div id="demoDIV"><div>
+  <p>Mouse over this area to see the cursor result.</p>
+  </div></div>
+   </div>
+   <div class="demoHeader">CSS Code:</div>
+   <pre id="styleDIV">
+div {
+    
+  cursor:<span id='enlargecssprop'>auto;</span>
+      }
+</pre>
+  </div>
+  <div style="clear:both;"></div>
+ 
+  <div class="playitFooter" style="float:left;">Click the property values   above to see the result</div>
+  <div class="playitFooter" style="text-align:right;">
+   <a style="color:#555555" href="../index.html">
+   W3Schools.com</a> - Play it
+  </div>
+  <div style="clear:both;"></div>
+</div>
+<script type="text/javascript">
+playit_onload()
+function docReady(fn) {
+  document.addEventListener("DOMContentLoaded", fn);
+  if (document.readyState === "interactive" || document.readyState === "complete" ) {
+    fn();
+  }
+}
+uic_prov_al();
+</script>
+ </body>
+
+<!-- Mirrored from www.w3schools.com/cssref/playit.php?filename=playcss_cursor&preval=all-scroll by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 12:41:42 GMT -->
+</html>

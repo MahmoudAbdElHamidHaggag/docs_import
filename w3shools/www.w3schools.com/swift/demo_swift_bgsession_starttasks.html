@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_bgsession_starttasks.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+<head>
+<meta charset="utf-8" />
+<title>Background URLSession: Start Tasks (Demo Result)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; margin: 0; padding: 16px; }
+  label { display:block; margin:8px 0 4px; }
+  input[type=text] { padding:8px; border:1px solid #ccc; border-radius:6px; width:100%; max-width:620px; }
+  .row { display:flex; gap:8px; flex-wrap:wrap; margin-top:8px; }
+  button { padding:8px 12px; border:1px solid #ccc; background:#fff; cursor:pointer; border-radius:6px; }
+  .log { margin-top:12px; padding:12px; background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; min-height: 120px; white-space: pre-wrap; }
+</style>
+</head>
+<body>
+<h2>Queue background-friendly download and upload (simulated)</h2>
+<label>Download URL</label>
+<input id="dl" type="text" value="https://example.com/large.zip" />
+<label>Upload File (path)</label>
+<input id="file" type="text" value="/path/to/file.dat" />
+<div class="row">
+  <button id="startDl">Start Download</button>
+  <button id="startUp">Start Upload</button>
+</div>
+<div id="log" class="log" aria-live="polite"></div>
+<script>
+(function(){
+  const log = document.getElementById('log');
+  function add(msg){ log.textContent += msg + "\n"; }
+  document.getElementById('startDl').addEventListener('click', ()=>{
+    const url = document.getElementById('dl').value.trim();
+    add('Scheduled background download: ' + url);
+  });
+  document.getElementById('startUp').addEventListener('click', ()=>{
+    const f = document.getElementById('file').value.trim();
+    add('Scheduled background upload: ' + f + ' -> https://example.com/upload');
+  });
+})();
+</script>
+</body>
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_bgsession_starttasks.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+</html>

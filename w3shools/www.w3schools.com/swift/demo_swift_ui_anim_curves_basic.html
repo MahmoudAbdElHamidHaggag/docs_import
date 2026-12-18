@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_anim_curves_basic.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+<head>
+<meta charset="utf-8" />
+<title>Curves: EaseIn vs EaseOut (Result)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+  body{font-family:-apple-system,system-ui,Segoe UI,Roboto,Arial,sans-serif;margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center}
+  .wrap{display:flex;flex-direction:column;gap:12px}
+  .track{width:260px;height:24px;background:#f3f3f3;border-radius:12px;position:relative}
+  .dot{width:24px;height:24px;border-radius:50%;background:#0a84ff;position:absolute;left:0;top:0}
+  .row{display:flex;gap:8px}
+  button{appearance:none;border:none;background:#0a84ff;color:#fff;border-radius:8px;padding:8px 12px;cursor:pointer}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="track"><div id="dot" class="dot"></div></div>
+    <div class="row">
+      <button id="easein">EaseIn</button>
+      <button id="easeout">EaseOut</button>
+    </div>
+  </div>
+<script>
+(function(){
+  const dot=document.getElementById('dot');
+  function move(to, easing){
+    dot.style.transition=`transform 1s ${easing}`;
+    dot.style.transform=`translateX(${to}px)`;
+  }
+  document.getElementById('easein').onclick=()=>move(240,'ease-in');
+  document.getElementById('easeout').onclick=()=>move(0,'ease-out');
+})();
+</script>
+</body>
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_anim_curves_basic.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+</html>

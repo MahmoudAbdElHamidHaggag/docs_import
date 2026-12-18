@@ -1,0 +1,18 @@
+<div id="root">
+  <div>
+    <input id="input" type="text" oninput="search()">
+    <p><span id="results">Search results for: </span></p>
+  </div>  
+</div>
+
+<script>
+function search() {
+  const input = document.getElementById('input').value;
+  const results = document.getElementById('results');
+  results.innerHTML = "Loading...";
+  window.setTimeout(function () {
+    results.innerHTML = "Search results for: " + input;
+  }, 50);
+}
+</script>
+

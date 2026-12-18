@@ -1,0 +1,24 @@
+<h3>Conditional Rendering with ngSwitch</h3>
+<label>
+  Status:
+  <select id="status">
+    <option value="loading">loading</option>
+    <option value="success">success</option>
+    <option value="error">error</option>
+  </select>
+</label>
+<p id="view">Loading...</p>
+<script>
+  (function(){
+    var select = document.getElementById('status');
+    var view = document.getElementById('view');
+    function render(){
+      var v = select.value;
+      if (v === 'loading') view.textContent = 'Loading...';
+      else if (v === 'success') view.textContent = 'Success! Data loaded.';
+      else view.textContent = 'Error: Something went wrong.';
+    }
+    select.addEventListener('change', render);
+    render();
+  })();
+  </script>

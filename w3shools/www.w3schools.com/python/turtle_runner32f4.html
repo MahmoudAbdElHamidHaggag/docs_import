@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<!-- Mirrored from www.w3schools.com/python/turtle_runner.htm?v=20261120 by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:02:11 GMT -->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turtle</title>
+<style>
+html, body {
+  margin: 0;
+  height: 100%;
+  background: #ffffff;
+  overflow: hidden;
+}
+#turtle {
+  width: 100%;
+  height: 100%;
+}
+#turtle canvas {
+  display: block;
+}
+#output {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  max-height: 40%;
+  overflow: auto;
+  margin: 0;
+  padding: 8px 12px;
+  background: #ffffff;
+  color: #000000;
+  font: 14px Consolas, Menlo, "Courier New", monospace;
+  white-space: pre-wrap;
+  display: none;
+}
+#output.error {
+  background: #fdecea;
+  color: #b00020;
+}
+</style>
+<script src="../lib/skulpt/skulpt.min5438.js?v=1.2.0"></script>
+<script src="../lib/skulpt/skulpt_stdlib5438.js?v=1.2.0"></script>
+</head>
+<body data-state="running">
+<div id="turtle"></div>
+<pre id="output"></pre>
+<script>
+(function () {
+  var code = TURTLE_CODE;
+  var output = document.getElementById("output");
+  var target = document.getElementById("turtle");
+
+  function show(text, isError) {
+    output.style.display = "block";
+    if (isError) {
+      output.className = "error";
+    }
+    output.textContent += text;
+    output.scrollTop = output.scrollHeight;
+  }
+
+  function readFile(name) {
+    if (Sk.builtinFiles === undefined || Sk.builtinFiles.files[name] === undefined) {
+      throw "File not found: '" + name + "'";
+    }
+    return Sk.builtinFiles.files[name];
+  }
+
+  Sk.configure({
+    output: function (text) { show(text, false); },
+    read: readFile,
+    __future__: Sk.python3,
+    yieldLimit: 100,
+    killableWhile: true,
+    killableFor: true
+  });
+  Sk.TurtleGraphics = Sk.TurtleGraphics || {};
+  Sk.TurtleGraphics.target = "turtle";
+  Sk.TurtleGraphics.width = Math.max(target.clientWidth, 300);
+  Sk.TurtleGraphics.height = Math.max(target.clientHeight, 300);
+
+  var prelude = [
+    "import turtle as _t",
+    "def _screen_function(name):",
+    "  def call(*args, **kwargs):",
+    "    return getattr(_t.Screen(), name)(*args, **kwargs)",
+    "  return call",
+    "for _name in ['addshape', 'bgcolor', 'bgpic', 'clearscreen', 'exitonclick', 'getshapes', 'listen', 'onkey',",
+    "              'onscreenclick', 'ontimer', 'register_shape', 'resetscreen', 'setup', 'setworldcoordinates', 'turtles']:",
+    "  if not hasattr(_t, _name):",
+    "    setattr(_t, _name, _screen_function(_name))",
+    "if not hasattr(_t, 'onkeypress'):",
+    "  _t.onkeypress = _screen_function('onkey')",
+    "class _Vec2D(tuple):",
+    "  def __repr__(self):",
+    "    return '(%.2f,%.2f)' % (self[0], self[1])",
+    "  def __str__(self):",
+    "    return self.__repr__()",
+    "_position = _t.Turtle.position",
+    "def _vec_position(self):",
+    "  return _Vec2D(_position(self))",
+    "_t.Turtle.position = _vec_position",
+    "_t.Turtle.pos = _vec_position"
+  ].join("\n");
+
+  Sk.misceval.asyncToPromise(function () {
+    return Sk.importMainWithBody("_prelude", false, prelude, true);
+  }).then(function () {
+    return Sk.misceval.asyncToPromise(function () {
+      return Sk.importMainWithBody("<stdin>", false, code, true);
+    });
+  }).then(function () {
+    document.body.setAttribute("data-state", "done");
+  }, function (err) {
+    show((output.textContent ? "\n" : "") + err.toString(), true);
+    document.body.setAttribute("data-state", "error");
+  });
+})();
+</script>
+</body>
+
+<!-- Mirrored from www.w3schools.com/python/turtle_runner.htm?v=20261120 by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:02:13 GMT -->
+</html>

@@ -1,0 +1,13 @@
+<div id="root">
+  <form>
+    <label>First name:<input type="text" id="firstname" oninput="updateName()" value="John"></label>
+    <label>Last name:<input type="text" id="lastname" oninput="updateName()" value="Doe"></label>
+    <p>Current values: <span id="currentname">John Doe</span></p>
+  </form>
+</div>
+
+<script>
+function updateName() {
+  document.getElementById("currentname").innerHTML = document.getElementById("firstname").value + " " + document.getElementById("lastname").value;
+}
+</script>

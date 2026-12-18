@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_gesture_rotation_accum.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+<head>
+<meta charset="utf-8" />
+<title>Accumulate Rotation (Result)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+  body{font-family:-apple-system,system-ui,Segoe UI,Roboto,Arial,sans-serif;margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center}
+  .wrap{display:flex;flex-direction:column;align-items:center;gap:12px}
+  .icon{font-size:48px;display:inline-block;user-select:none;cursor:grab;}
+  .angle{color:#333}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div id="icon" class="icon">🔁</div>
+    <div id="angle" class="angle">Angle: 0°</div>
+  </div>
+<script>
+(function(){
+  const icon=document.getElementById('icon');
+  const lbl=document.getElementById('angle');
+  let total=0, current=0, dragging=false, start=0, base=0;
+  function center(){ const r=icon.getBoundingClientRect(); return {x:r.left+r.width/2,y:r.top+r.height/2}; }
+  function getAngle(e){ const c=center(); const p=e.touches?e.touches[0]:e; return Math.atan2(p.clientY-c.y, p.clientX-c.x)*180/Math.PI; }
+  function render(){ icon.style.transform=`rotate(${total+current}deg)`; lbl.textContent=`Angle: ${Math.round(total+current)}°`; }
+  function down(e){ dragging=true; icon.style.cursor='grabbing'; start=getAngle(e); base=current=0; e.preventDefault(); }
+  function move(e){ if(!dragging) return; const a=getAngle(e); current=a-start; render(); }
+  function up(){ if(!dragging) return; dragging=false; icon.style.cursor='grab'; total+=current; current=0; render(); }
+  icon.addEventListener('mousedown',down); window.addEventListener('mousemove',move); window.addEventListener('mouseup',up);
+  icon.addEventListener('touchstart',down,{passive:false}); window.addEventListener('touchmove',move,{passive:false}); window.addEventListener('touchend',up);
+  render();
+})();
+</script>
+</body>
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_gesture_rotation_accum.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+</html>

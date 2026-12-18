@@ -1,0 +1,15 @@
+<div id="root">
+  <input type="text" value="" id="input" oninput="updateValue()">
+  <h2>Current Value: <span id="currentValue"></span></h2>
+  <h2>Previous Value: <span id="previousValue"></span></h2>
+</div>  
+
+<script>
+let previousValue = "";
+function updateValue() {
+  const inputValue = document.getElementById("input").value;
+  document.getElementById("currentValue").innerHTML = inputValue;
+  document.getElementById("previousValue").innerHTML = previousValue;
+  previousValue = inputValue;
+}
+</script>

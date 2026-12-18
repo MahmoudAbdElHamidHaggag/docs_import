@@ -1,0 +1,34 @@
+<h3>Router Params</h3>
+<nav>
+  <a href="#" id="home" class="active">Home</a> | <a href="#" id="p1">Product 1</a> | <a href="#" id="p2">Product 2</a>
+</nav>
+<p id="view">Home works!</p>
+<style>
+  nav a { text-decoration:none; padding:2px 6px; border-radius:4px; }
+  nav a.active { color:#fff; background:#059669; }
+  </style>
+<script>
+  (function(){
+    var links = {
+      home: document.getElementById('home'),
+      p1: document.getElementById('p1'),
+      p2: document.getElementById('p2')
+    };
+    var view = document.getElementById('view');
+    function go(route){
+      Object.values(links).forEach(function(a){ a.classList.remove('active'); });
+      if(route==='home'){
+        links.home.classList.add('active');
+        view.textContent = 'Home works!';
+      } else {
+        var id = route==='p1' ? 1 : 2;
+        (route==='p1'?links.p1:links.p2).classList.add('active');
+        view.textContent = 'Product ID: ' + id;
+      }
+    }
+    links.home.addEventListener('click', function(e){ e.preventDefault(); go('home'); });
+    links.p1.addEventListener('click', function(e){ e.preventDefault(); go('p1'); });
+    links.p2.addEventListener('click', function(e){ e.preventDefault(); go('p2'); });
+    go('home');
+  })();
+  </script>

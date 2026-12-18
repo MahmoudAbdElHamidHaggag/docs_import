@@ -1,0 +1,65 @@
+<h3>Advanced Reactive Form</h3>
+<form id="form" style="display:grid;gap:10px;max-width:420px;">
+  <label style="display:grid;gap:6px;">
+    Name
+    <input id="name" placeholder="Name">
+  </label>
+  <div>
+    <div style="display:flex;gap:8px;align-items:center;">
+      <input id="tagInput" placeholder="Tag">
+      <button id="addTag">Add Tag</button>
+    </div>
+    <ul id="tags" style="padding-left:18px;margin-top:8px"></ul>
+  </div>
+  <div style="display:flex;gap:8px;">
+    <button id="submit">Submit</button>
+    <button id="reset">Reset</button>
+  </div>
+</form>
+<pre id="out" style="background:#0f172a;color:#e2e8f0;padding:10px;border-radius:6px;white-space:pre-wrap;min-height:42px;margin:0;">{}</pre>
+<script>
+  (function(){
+    var name = document.getElementById('name');
+    var tagInput = document.getElementById('tagInput');
+    var tagsUl = document.getElementById('tags');
+    var out = document.getElementById('out');
+    var tags = [];
+    function renderTags(){
+      tagsUl.innerHTML = '';
+      tags.forEach(function(t, i){
+        var li = document.createElement('li');
+        li.style.display = 'flex';
+        li.style.alignItems = 'center';
+        li.style.gap = '6px';
+        li.textContent = t + ' ';
+        var btn = document.createElement('button');
+        btn.textContent = 'Remove';
+        btn.addEventListener('click', function(e){ e.preventDefault(); tags.splice(i,1); renderTags(); });
+        li.appendChild(btn);
+        tagsUl.appendChild(li);
+      });
+    }
+    document.getElementById('addTag').addEventListener('click', function(e){
+      e.preventDefault();
+      var v = (tagInput.value || '').trim();
+      if (!v) return;
+      tags.push(v);
+      tagInput.value = '';
+      renderTags();
+    });
+    document.getElementById('submit').addEventListener('click', function(e){
+      e.preventDefault();
+      var payload = { name: (name.value||'').trim(), tags: tags.slice() };
+      out.textContent = JSON.stringify(payload, null, 2);
+    });
+    document.getElementById('reset').addEventListener('click', function(e){
+      e.preventDefault();
+      name.value = '';
+      tagInput.value = '';
+      tags = [];
+      renderTags();
+      out.textContent = '{}';
+    });
+    renderTags();
+  })();
+  </script>

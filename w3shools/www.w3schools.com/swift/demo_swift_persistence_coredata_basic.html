@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_persistence_coredata_basic.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+<head>
+<meta charset="utf-8" />
+<title>Core Data Basic (Result)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+  body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;margin:0;padding:16px}
+  button{appearance:none;background:transparent;border:1px solid #d1d5db;padding:8px 12px;border-radius:8px;cursor:pointer}
+  ul{list-style:none;padding:0;margin:12px 0 0;max-width:420px}
+  li{padding:10px 12px;border-bottom:1px solid #e5e7eb;background:#fff}
+  li:last-child{border-bottom:none}
+</style>
+</head>
+<body>
+<button id="add">Add</button>
+<ul id="list">
+  <li>New</li>
+</ul>
+<script>
+(function(){
+  const list = document.getElementById('list');
+  document.getElementById('add').addEventListener('click', ()=>{
+    const li = document.createElement('li');
+    li.textContent = 'New';
+    list.appendChild(li);
+  });
+})();
+</script>
+</body>
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_persistence_coredata_basic.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+</html>

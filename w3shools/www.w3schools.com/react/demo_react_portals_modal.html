@@ -1,0 +1,54 @@
+<div id="root">
+  <div>
+    <h1>My App</h1>
+    <button onclick="handleOpenModal()">Open Modal</button>
+  </div>
+</div>
+
+<div id="modalcontainer">
+  <div id="modal">
+    <h2>Modal Content</h2>
+    <p>This content is rendered outside the App component!</p>
+    <button onclick="handleCloseModal()">Close</button>
+  </div>
+</div>
+
+
+<style>
+
+  #modalcontainer {
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: none;
+    align-items: center;
+    justify-content: center;
+  }
+
+  #modal {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+  }
+  
+  
+  
+</style>
+
+<script>
+function handleOpenModal() {
+  document.getElementById('modalcontainer').style.display = 'flex';
+}
+
+function handleCloseModal() {
+  document.getElementById('modalcontainer').style.display = 'none';
+}
+</script>
+
+
+
+

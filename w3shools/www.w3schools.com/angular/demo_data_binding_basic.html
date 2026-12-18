@@ -1,0 +1,21 @@
+<h3>Data Binding</h3>
+<input id="name" value="Angular" placeholder="Type your name">
+<p id="greet">Hello Angular!</p>
+<button id="countBtn">Clicked 0 times</button>
+<button disabled>Can't click me</button>
+<script>
+  (function() {
+    var nameInput = document.getElementById('name');
+    var greet = document.getElementById('greet');
+    var countBtn = document.getElementById('countBtn');
+    var count = 0;
+    nameInput.addEventListener('input', function(e){
+      var v = e && e.target ? e.target.value : '';
+      greet.textContent = 'Hello ' + v + '!';
+    });
+    countBtn.addEventListener('click', function(){
+      count++;
+      countBtn.textContent = 'Clicked ' + count + ' times';
+    });
+  })();
+  </script>

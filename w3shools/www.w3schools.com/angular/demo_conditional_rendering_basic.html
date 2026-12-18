@@ -1,0 +1,16 @@
+<h3>Conditional Rendering</h3>
+<button id="btn">Toggle</button>
+<p id="visible">Now you see me!</p>
+<p id="hidden" style="display:none">Now I'm hidden.</p>
+<script>
+  (function(){
+    var btn = document.getElementById('btn');
+    var vis = document.getElementById('visible');
+    var hid = document.getElementById('hidden');
+    btn.addEventListener('click', function(){
+      var isVisible = vis.style.display !== 'none';
+      vis.style.display = isVisible ? 'none' : '';
+      hid.style.display = isVisible ? '' : 'none';
+    });
+  })();
+  </script>

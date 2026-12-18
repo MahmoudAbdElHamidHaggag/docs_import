@@ -1,0 +1,18 @@
+<h1>Hello Angular!</h1>
+<div style="display:flex;gap:8px;align-items:center;margin:8px 0;">
+  <label>Name: <input id="name" placeholder="World"></label>
+  <button id="greet">Greet</button>
+  </div>
+<p id="out">Hello, Angular!</p>
+<script>
+  (function(){
+    var input = document.getElementById('name');
+    var out = document.getElementById('out');
+    function greet(){
+      var v = (input.value||'').trim() || 'World';
+      out.textContent = 'Hello, ' + v + '!';
+    }
+    document.getElementById('greet').addEventListener('click', function(e){ e.preventDefault(); greet(); });
+    input.addEventListener('keydown', function(e){ if (e.key === 'Enter') { e.preventDefault(); greet(); }});
+  })();
+  </script>

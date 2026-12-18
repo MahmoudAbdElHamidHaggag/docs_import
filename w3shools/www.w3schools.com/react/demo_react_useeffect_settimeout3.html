@@ -1,0 +1,14 @@
+<div id="root">
+    <p>Count: <span id="count">0</span></p>
+    <button onclick="setCount()">+</button>
+    <p>Calculation: <span id="calculation">0</span></p>
+</div>
+
+<script>
+let n = 0;
+function setCount() {
+    n++;
+    document.getElementById("count").innerHTML = n;
+    document.getElementById("calculation").innerHTML = n * 2;
+}   
+</script>

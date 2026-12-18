@@ -1,0 +1,33 @@
+<h3>Styling</h3>
+<div class="toolbar">
+  <button id="btnHighlight">Toggle Highlight</button>
+  <button id="btnBig">Toggle Big</button>
+  <button id="btnCrimson">Crimson</button>
+  <button id="btnGreen">Green</button>
+  <button id="btnBlue">Blue</button>
+</div>
+<div id="box" class="box" style="color:royalblue; border-color:royalblue">Styled box</div>
+<style>
+  .box { padding: 12px; border: 2px solid #ccc; margin-top: 8px; border-radius: 6px; }
+  .highlight { background: #fffa8b; }
+  .big { font-size: 24px; }
+  .toolbar button { margin-right: 6px; }
+  </style>
+<script>
+  (function() {
+    var box = document.getElementById('box');
+    document.getElementById('btnHighlight').addEventListener('click', function(){
+      box.classList.toggle('highlight');
+    });
+    document.getElementById('btnBig').addEventListener('click', function(){
+      box.classList.toggle('big');
+    });
+    function setColor(c){
+      box.style.color = c;
+      box.style.borderColor = c;
+    }
+    document.getElementById('btnCrimson').addEventListener('click', function(){ setColor('crimson'); });
+    document.getElementById('btnGreen').addEventListener('click', function(){ setColor('seagreen'); });
+    document.getElementById('btnBlue').addEventListener('click', function(){ setColor('royalblue'); });
+  })();
+  </script>

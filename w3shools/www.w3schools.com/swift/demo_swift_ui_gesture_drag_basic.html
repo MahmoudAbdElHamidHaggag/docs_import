@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_gesture_drag_basic.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+<head>
+<meta charset="utf-8" />
+<title>Drag to Move (Result)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+  body{font-family:-apple-system,system-ui,Segoe UI,Roboto,Arial,sans-serif;margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center}
+  .box{padding:12px;background:rgba(10,132,255,.1);border-radius:8px;cursor:grab;position:relative;user-select:none;}
+</style>
+</head>
+<body>
+  <div id="label" class="box">Drag me</div>
+<script>
+(function(){
+  const el=document.getElementById('label');
+  let startX=0,startY=0,ox=0,oy=0,drag=false;
+  function down(e){drag=true;el.style.cursor='grabbing';const p=e.touches?e.touches[0]:e;startX=p.clientX;startY=p.clientY;}
+  function move(e){if(!drag) return;const p=e.touches?e.touches[0]:e;ox=p.clientX-startX;oy=p.clientY-startY;el.style.transform=`translate(${ox}px, ${oy}px)`;}
+  function up(){if(!drag) return;drag=false;el.style.cursor='grab';el.style.transition='transform .35s cubic-bezier(.2,.9,.2,1)';el.style.transform='translate(0,0)';setTimeout(()=>{el.style.transition='';},400)}
+  el.addEventListener('mousedown',down);window.addEventListener('mousemove',move);window.addEventListener('mouseup',up);
+  el.addEventListener('touchstart',down,{passive:false});window.addEventListener('touchmove',move,{passive:false});window.addEventListener('touchend',up);
+})();
+</script>
+</body>
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_gesture_drag_basic.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+</html>

@@ -1,0 +1,29 @@
+<h3>Shared Service Across Components</h3>
+<h4>Counter A</h4>
+<p id="valA">Value: 0</p>
+<button id="aPlus">+1</button>
+<button id="aMinus">-1</button>
+<h4>Counter B</h4>
+<p id="valB">Value: 0</p>
+<button id="bPlus">+1</button>
+<button id="bMinus">-1</button>
+<p><em>Both components use the same CounterService instance.</em></p>
+<script>
+  (function(){
+    // Shared service (single instance)
+    const service = { value: 0 };
+    const aOut = document.getElementById('valA');
+    const bOut = document.getElementById('valB');
+
+    function render(){
+      aOut.textContent = `Value: ${service.value}`;
+      bOut.textContent = `Value: ${service.value}`;
+    }
+
+    document.getElementById('aPlus').addEventListener('click', ()=>{ service.value++; render(); });
+    document.getElementById('aMinus').addEventListener('click', ()=>{ service.value--; render(); });
+    document.getElementById('bPlus').addEventListener('click', ()=>{ service.value++; render(); });
+    document.getElementById('bMinus').addEventListener('click', ()=>{ service.value--; render(); });
+    render();
+  })();
+</script>

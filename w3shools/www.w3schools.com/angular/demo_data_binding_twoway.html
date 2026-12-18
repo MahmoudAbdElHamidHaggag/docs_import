@@ -1,0 +1,27 @@
+<h3>Two-way Binding (ngModel)</h3>
+<label>Name: <input id="name" placeholder="Type your name" value="Angular"></label>
+<label style="margin-left:12px">Favorite: 
+  <select id="favorite">
+    <option value="Angular">Angular</option>
+    <option value="TypeScript">TypeScript</option>
+    <option value="JavaScript">JavaScript</option>
+  </select>
+</label>
+<p id="hello">Hello Angular!</p>
+<p>Favorite: <span id="fav">Angular</span></p>
+<script>
+  (function(){
+    var name = document.getElementById('name');
+    var sel = document.getElementById('favorite');
+    var hello = document.getElementById('hello');
+    var fav = document.getElementById('fav');
+    function render(){
+      var n = name.value || 'friend';
+      hello.textContent = 'Hello ' + n + '!';
+      fav.textContent = sel.value;
+    }
+    name.addEventListener('input', render);
+    sel.addEventListener('change', render);
+    render();
+  })();
+  </script>

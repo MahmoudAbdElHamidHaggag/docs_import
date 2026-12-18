@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_anim_explicit_multi.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+<head>
+<meta charset="utf-8" />
+<title>Explicit Multi-Property Animation (Result)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+  :root { --system-blue: #0a84ff; --system-yellow: #ffd60a; }
+  body { font-family: -apple-system, system-ui, Segoe UI, Roboto, Arial, sans-serif; margin:0; min-height:100vh; background:#fff; color:#000; display:flex; align-items:center; justify-content:center; }
+  .stack { display:flex; flex-direction:column; align-items:center; gap:16px; }
+  .icon { font-size:48px; display:inline-block; transition: transform .6s ease-in-out, opacity .6s ease-in-out, color .6s ease-in-out; color:#aaa; }
+  .icon.on { transform: rotate(180deg) scale(1.3); opacity: 1; color: var(--system-yellow); }
+  .btn { appearance:none; background:transparent; border:none; color:var(--system-blue); font-size:17px; padding:8px 12px; border-radius:8px; cursor:pointer; }
+  .btn:active { opacity:.6; }
+</style>
+</head>
+<body>
+  <div class="stack">
+    <div id="icon" class="icon">⭐️</div>
+    <button id="toggle" class="btn">Animate</button>
+  </div>
+<script>
+(function(){
+  const icon = document.getElementById('icon');
+  const btn = document.getElementById('toggle');
+  let on = false;
+  btn.addEventListener('click', ()=>{
+    on = !on;
+    icon.classList.toggle('on', on);
+    btn.textContent = on ? 'Reset' : 'Animate';
+  });
+})();
+</script>
+</body>
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_anim_explicit_multi.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+</html>

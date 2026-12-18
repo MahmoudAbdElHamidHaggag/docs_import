@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_filesystem_create_remove.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+<head>
+<meta charset="utf-8" />
+<title>File System: Create/Remove (Result)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; margin: 0; padding: 16px; }
+  .row { display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+  input[type=text] { padding:8px; border:1px solid #ccc; border-radius:6px; min-width:220px; }
+  button { padding:8px 12px; border:1px solid #ccc; background:#fff; cursor:pointer; border-radius:6px; }
+  ul { list-style:none; padding:0; }
+  li { padding:8px 10px; border:1px solid #eee; border-radius:6px; margin-top:6px; display:flex; justify-content:space-between; align-items:center; }
+</style>
+</head>
+<body>
+<h2>Create and remove folders (simulated)</h2>
+<div class="row">
+  <label>Folder name <input id="fname" type="text" value="Temp" /></label>
+  <button id="create">Create</button>
+  <button id="remove">Remove</button>
+</div>
+<h3>Folders</h3>
+<ul id="list"></ul>
+<script>
+(function(){
+  const PREFIX = 'fsdir:'; // simulate folder entries
+  const list = document.getElementById('list');
+  function render(){
+    list.innerHTML = '';
+    const keys = Object.keys(localStorage).filter(k=>k.startsWith(PREFIX)).sort();
+    keys.forEach(k=>{
+      const li = document.createElement('li');
+      const name = k.substring(PREFIX.length);
+      li.textContent = name;
+      const del = document.createElement('button');
+      del.textContent = 'Delete';
+      del.addEventListener('click', ()=>{ localStorage.removeItem(k); render(); });
+      li.appendChild(del);
+      list.appendChild(li);
+    });
+  }
+  document.getElementById('create').addEventListener('click', ()=>{
+    const n = document.getElementById('fname').value.trim() || 'NewFolder';
+    localStorage.setItem(PREFIX + n, '1');
+    render();
+  });
+  document.getElementById('remove').addEventListener('click', ()=>{
+    const n = document.getElementById('fname').value.trim();
+    if (!n) return;
+    localStorage.removeItem(PREFIX + n);
+    render();
+  });
+  render();
+})();
+</script>
+</body>
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_filesystem_create_remove.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+</html>

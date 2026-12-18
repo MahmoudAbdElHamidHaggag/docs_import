@@ -1,0 +1,1812 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<!-- Mirrored from www.w3schools.com/git/trygit.php?filename=demo_git_help_commit by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 12:13:40 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<head>
+<title>W3Schools Tryit Editor</title>
+<meta name="viewport" content="width=device-width">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script data-cfasync=false data-no-optimize=1 data-wpmeteor-nooptimize=true nowprocket>window.FAST_CMP_OPTIONS={domainUid:"849c868d-5fd6-58f9-8963-b1468ae3b279",countryCode:"NO",jurisdiction:"tcfeuv2",customOpener: true,policyUrl:"https://www.w3schools.com/about/about_privacy.asp",displaySynchronous:!1,publisherName:"W3Schools",publisherLogo:function(r){return r.createElement("img",{src:"https://www.w3schools.com/images/w3schools_logo_500_04AA6D.webp",height:"40"})},bootstrap:{excludedIABVendors:[],excludedGoogleVendors:[]},custom:{vendors:[]},},function(){var o={484:function(r){window.FAST_CMP_T0=Date.now(),window.FAST_CMP_QUEUE={},window.FAST_CMP_QUEUE_ID=0,r.exports={name:"light",handler:function(){var r=Array.prototype.slice.call(arguments);if(!r.length)return Object.values(window.FAST_CMP_QUEUE);"ping"===r[0]?"function"==typeof r[2]&&r[2]({cmpLoaded:!1,cmpStatus:"stub",apiVersion:"2.0",cmpId:parseInt("388",10)}):window.FAST_CMP_QUEUE[window.FAST_CMP_QUEUE_ID++]=r}}}},n={};function e(r){return(e="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(r){return typeof r}:function(r){return r&&"function"==typeof Symbol&&r.constructor===Symbol&&r!==Symbol.prototype?"symbol":typeof r})(r)}var r,a=function r(e){var a=n[e];if(void 0!==a)return a.exports;var t=n[e]={exports:{}};return o[e](t,t.exports,r),t.exports}(484),i="__tcfapiLocator",c=window,t=c;for(;t;){try{if(t.frames[i]){r=t;break}}catch(o){}if(t===c.top)break;t=t.parent}if("custom"!==c.FAST_CMP_HANDLER)for(var s in r?(c.__tcfapi=a.handler,c.FAST_CMP_HANDLER=a.name):(function r(){var e=c.document,a=!!c.frames[i];if(!a)if(e.body){var t=e.createElement("iframe");t.style.cssText="display:none",t.name=i,e.body.appendChild(t)}else setTimeout(r,5);return!a}(),c.__tcfapi=a.handler,c.FAST_CMP_HANDLER=a.name,c.addEventListener("message",function(t){var o="string"==typeof t.data,r={};if(o)try{r=JSON.parse(t.data)}catch(t){}else r=t.data;var n="object"===e(r)?r.__tcfapiCall:null;n&&window.__tcfapi(n.command,n.version,function(r,e){var a={__tcfapiReturn:{returnValue:r,success:e,callId:n.callId}};t&&t.source&&t.source.postMessage&&t.source.postMessage(o?JSON.stringify(a):a,"*")},n.parameter)},!1)),window.FAST_CMP_QUEUE||{})c.__tcfapi.apply(null,window.FAST_CMP_QUEUE[s])}()</script>
+<script data-cfasync=false data-no-optimize=1 data-wpmeteor-nooptimize=true nowprocket async charset=UTF-8 src=https://static.fastcmp.com/fast-cmp-stub.js></script><script src="../lib/uic6421.js?v=1.0.12"></script>
+<script data-cfasync="false" type="text/javascript">
+var subjectFolder = location.pathname;
+subjectFolder = subjectFolder.replace("../index.html", "");
+if (subjectFolder.startsWith("python/index.html") == true ) {
+  if (subjectFolder.includes("../numpy/index.html") == true ) {
+    subjectFolder = "numpy/index.html"
+  } else if (subjectFolder.includes("../pandas/index.html") == true ) {
+      subjectFolder = "pandas/index.html"
+  } else if (subjectFolder.includes("../scipy/index.html") == true ) {
+      subjectFolder = "scipy/index.html"
+  }
+}
+subjectFolder = subjectFolder.substr(0, subjectFolder.indexOf("../index.html"));
+</script>
+<script src="../lib/uic_prov.v1.5.6.js"></script>
+<script data-cfasync="false" type="text/javascript">
+uic_prov_pre("tryit","",subjectFolder);
+</script>
+<meta property="og:image" content="https://www.w3schools.com/images/w3schools_logo_436_2.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="436">
+<meta property="og:image:height" content="228">
+<meta property="og:title" content="W3Schools online Git editor">
+<meta property="og:description" content="The W3Schools online code editor allows you to edit code and view the result in your browser">
+<link rel="icon" href="../favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
+<link rel="manifest" href="../site.webmanifest" crossorigin="use-credentials">
+<link rel="mask-icon" href="../safari-pinned-tab.svg" color="#04aa6d">
+<meta name="msapplication-TileColor" content="#00a300">
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="../lib/w3css/w3css.v6.0.5.css">
+<link rel="stylesheet" href="../lib/w3schools/main.v1.0.8.css">
+<link rel="stylesheet" href="../lib/tryit_langs4358.css?v=1.4.2">
+<script src="../lib/tryit_langs62b4.js?v=1.4.3"></script>
+<link rel='stylesheet' href='../lib/codemirror_multi.css'><script src='../lib/codemirror_multi.js'></script><script src='../lib/codemirror_shell.js'></script><link rel="stylesheet" href="../lib/sparteoc924.css?v=1.0.6">
+<!-- Google Tag Manager -->
+<script>
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KTCFC3S');
+</script>
+<!-- End Google Tag Manager -->
+<script data-cfasync="false" type="text/javascript">
+if (window.addEventListener) {              
+    window.addEventListener("resize", browserResize);
+} else if (window.attachEvent) {                 
+    window.attachEvent("onresize", browserResize);
+}
+var xbeforeResize = window.innerWidth;
+
+function browserResize() {
+    var afterResize = window.innerWidth;
+    if ((xbeforeResize < (970) && afterResize >= (970)) || (xbeforeResize >= (970) && afterResize < (970)) ||
+        (xbeforeResize < (728) && afterResize >= (728)) || (xbeforeResize >= (728) && afterResize < (728)) ||
+        (xbeforeResize < (468) && afterResize >= (468)) ||(xbeforeResize >= (468) && afterResize < (468))) {
+        xbeforeResize = afterResize;
+        uic_prov_run();
+    }
+    if (window.screen.availWidth <= 768) {
+      restack(window.innerHeight > window.innerWidth);
+    }
+    fixDragBtn();
+    showFrameSize();    
+    
+}
+var fileID = "";
+</script>
+<style>
+* {
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+}
+body {
+  color:#000000;
+  margin:0px;
+  font-size:100%;
+}
+.trytopnav {
+  height:48px;
+  overflow:hidden;
+  min-width:380px;
+  position:absolute;
+  width:100%;
+  top:99px;
+  background-color:#E7E9EB;
+}
+.topnav-icons {
+  margin-right:8px;
+}
+.trytopnav a,.trytopnav button {
+  color:#999999;
+}
+.w3-bar .w3-bar-item:hover {
+  color:#757575 !important;
+}
+a.w3schoolslink {
+  padding:0 !important;
+  display:inline !important;
+}
+a.w3schoolslink:hover,a.w3schoolslink:active {
+  text-decoration:underline !important;
+  background-color:transparent !important;
+}
+#dragbar{
+  position:absolute;
+  cursor: col-resize;
+  z-index:3;
+  padding:5px;
+}
+#shield {
+  display:none;
+  top:0;
+  left:0;
+  width:100%;
+  position:absolute;
+  height:100%;
+  z-index:4;
+}
+#framesize {
+  font-family: 'Montserrat', 'Source Sans Pro', sans-serif;
+  font-size: 14px;
+}
+#container {
+  background-color:#E7E9EB;
+  width:100%;
+  overflow:auto;
+  position:absolute;
+  top:144px;
+  bottom:0;
+  height:auto;
+}
+#textareacontainer, #iframecontainer {
+  float:left;
+  height:100%;
+  width:50%;
+}
+#textarea, #textarea2, #iframe {
+  height:100%;
+  width:100%;
+  padding-bottom:10px;
+  padding-top:1px;
+}
+#textarea {
+  padding-left:10px;
+  padding-right:5px;  
+}
+#iframe {
+  padding-left:5px;
+  padding-right:10px;  
+  position:relative;
+    
+    color:#ffffff;
+    font-family: consolas,"courier new",monospace;    
+  }
+#textareawrapper {
+  width:100%;
+  height:100%;
+  overflow:auto;
+    background-color: #ffffff;
+  position:relative;
+        box-shadow:0 1px 3px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.24);
+      
+}
+#iframewrapper {
+  width:100%;
+  height:100%;
+  -webkit-overflow-scrolling: touch;
+  background-color: #ffffff;
+      box-shadow:0 1px 3px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.24);
+        color:#ffffff;
+    font-family: consolas,"courier new",monospace;  
+  <? }
+  if ($tryit_type == "PHP") {?>
+    color:#ffffff;
+    font-family: "Times New Roman";
+    font-size: 16px;
+  }
+#textareaCode, #textareaCode2 {
+  background-color: #ffffff;
+  font-family: consolas,Menlo,"courier new",monospace;
+  font-size:15px;
+  height:100%;
+  width:100%;
+  padding:8px;
+  resize: none;
+  border:none;
+  line-height:normal;    
+}
+/*
+  .localhostcontainer {
+    position:absolute;
+    width:auto;
+    right:0;
+    left:0;
+    z-index:2;
+    padding:4px 12px;
+    border-bottom:1px solid #d9d9d9;
+    background-color:#E7E9EB;
+  }
+  .localhostdiv {
+    overflow:hidden;
+    font-family:arial;
+    border:1px solid #d9d9d9;
+    background-color:#fff;
+    font-size:14px;
+    padding-left:10px;
+  }
+*/
+.localhostoutercontainer {
+  position: absolute;
+  width: auto;
+  left:5px;
+  right:10px;
+  background-color: #E7E9EB;
+  height: 30px;
+  z-index: 9;
+}
+.localhostoutercontainer.horizontal {
+  left:10px;
+}
+.localhostcontainer {
+  position:relative;
+  width:auto;
+  right:0;
+  left:0;
+  z-index:2;
+  xpadding:6px 12px;
+  xxborder-bottom:1px solid #d9d9d9;
+  background-color:#F1F1F1;
+  background-color:#38444d;
+  border-top-right-radius:10px;
+  border-top-left-radius:10px;
+  overflow:hidden;
+  padding-top:4px;
+}
+.localhostdiv {
+  overflow:hidden;
+  font-family:arial;
+  color:#000;
+  background-color:#fff;
+  font-size:15px;
+  padding-left:10px;
+  border-radius:20px;
+  width:60%;
+  float:left;
+  font-family: consolas,Menlo,"courier new",monospace;  
+}
+.localhostbuttoncontainer {
+  width:20%;
+  min-width:100px;
+  color:#ffc107;
+  float:left;  
+  font-size:16px;
+  overflow:auto;
+}
+div.localhostbuttoncontainer span{
+  display:inline-block;
+  color:#ffc107;
+  position:relative;
+  padding-bottom:4px;
+  padding-left:2px;  
+}
+
+div.localhostbuttoncontainer span:first-child{
+  color:#dc3545;
+  padding-left:12px;
+
+}
+div.localhostbuttoncontainer span:last-child{
+  color:#04AA6D;
+  padding-left:2px;    
+}
+
+body.darktheme .localhostoutercontainer {
+  background-color: #38444d;
+}
+body.darktheme .localhostcontainer {
+  background-color:rgb(21,32,43)
+}
+
+body.darktheme .localhostdiv {
+  border:1px solid #595959;
+  background-color:#ffffff;
+}
+
+/**/
+
+
+
+
+
+  #filenamecontainer {
+    position:absolute;
+    text-align:center;
+    z-index:4;
+    width:100%;
+  }
+  #filenamecontainer span {
+    opacity:0.9;
+    padding:1px 6px;
+    font-family:Consolas;
+    background-color:#E7E9EB;
+    font-size:16px;
+  }
+  body.darktheme #filenamecontainer span {
+    background-color:#555555;
+    color:#E7E9EB;
+  }
+.CodeMirror.cm-s-default {
+  line-height:normal;
+  padding: 4px;
+    height:100%;
+  width:100%;
+}
+.iframeResult, #iframeSource {
+  background-color: #ffffff;
+      background-color: #000000;
+    color:#ffffff;
+    font-family: consolas,"courier new",monospace!important;      
+        height:100%;
+  width:100%;  
+}
+  iframe.iframeResult {
+    padding:0!important;
+  }
+  div.iframeResult {
+    padding:8px;
+  }
+  .iframeResult * {
+    font-family: consolas,"courier new",monospace!important;  
+  }
+#stackV {background-color:#999999;}
+#stackV:hover {background-color:#BBBBBB !important;}
+#stackV.horizontal {background-color:transparent;}
+#stackV.horizontal:hover {background-color:#BBBBBB !important;}
+#stackH.horizontal {background-color:#999999;}
+#stackH.horizontal:hover {background-color:#999999 !important;}
+#textareacontainer.horizontal,#iframecontainer.horizontal{
+  height:50%;
+  float:none;
+  width:100%;
+}
+
+#textarea.horizontal{
+  height:100%;
+  padding-left:10px;
+  padding-right:10px;
+}
+#iframe.horizontal{
+  height:100%;
+  padding-right:10px;
+  padding-bottom:10px;
+  padding-left:10px;  
+}
+#container.horizontal{
+  min-height:200px;
+  margin-left:0;
+}
+#tryitLeaderboard {
+  overflow:hidden;
+  text-align:center;
+  margin-top:5px;
+  height:90px;
+}
+.w3-dropdown-content {width:350px}
+
+#breadcrumb ul {
+  font-family:'Montserrat', 'Source Sans Pro', sans-serif;
+  list-style: none;
+  display: inline-table;
+  padding-inline-start: 1px;
+  font-size: 12px;
+  margin-block-start: 6px;
+  margin-block-end: 6px;	
+}
+#breadcrumb li {
+  display: inline;
+}
+#breadcrumb a {
+  float: left;
+  background: #E7E9EB;
+  padding: 3px 10px 3px 20px;
+  position: relative;
+  margin: 0 5px 0 0; 
+  text-decoration: none;
+  color: #555;
+}
+#breadcrumb a:after {
+  content: "";  
+  border-top: 12px solid transparent;
+  border-bottom: 12px solid transparent;
+  border-left: 12px solid #E7E9EB;
+  position: absolute; 
+  right: -12px;
+  top: 0;
+  z-index: 1;
+}
+#breadcrumb a:before {
+  content: "";  
+  border-top: 12px solid transparent;
+  border-bottom: 12px solid transparent;
+  border-left: 12px solid #fff;
+  position: absolute; 
+  left: 0; 
+  top: 0;
+}
+#breadcrumb ul li:first-child a:before {
+  display: none; 
+}
+#breadcrumb ul:last-child li{
+  padding-right: 5px;
+}
+#breadcrumb ul li a:hover {
+  background: #04AA6D;
+  color:#fff;
+}
+#breadcrumb ul li a:hover:after {
+  border-left-color: #04AA6D;
+  color:#fff;
+}
+#breadcrumb li:last-child {
+  display: inline-block!important;
+  margin-top: 3px!important;
+}
+#runbtn {
+  background-color:#04AA6D;
+  color:white;
+  font-family: 'Source Sans Pro', sans-serif;
+  font-size:18px;
+  padding:6px 25px;
+  margin-top:3px;
+  border-radius:5px;
+  word-spacing:10px;
+}
+#runbtn:hover {
+  background-color: #059862 !important;
+  color:white!important;
+}
+#getwebsitebtn {
+  background-color:#04AA6D;
+  font-family: 'Source Sans Pro', sans-serif;  
+  color: white;
+  font-size: 18px;
+  padding:6px 15px;
+  margin-top:3px;
+  margin-right: 10px;
+  display: block;
+  float: right;
+  border-radius: 5px;
+}
+#getwebsitebtn:hover {
+  background-color: #059862 !important;
+  color:white!important;
+}
+@media screen and (max-width: 727px) {
+  .trytopnav {top:70px;}
+  #container {top:116px;}
+  #breadcrumb {display:none;}
+  #tryhome  {display:block;}
+}
+@media screen and (max-width: 467px) {
+  .trytopnav {top:60px;}
+  #container {top:106px;}
+  .w3-dropdown-content {width:100%}
+}
+@media only screen and (max-device-width: 768px) {
+  #iframewrapper {overflow: auto;}
+  #container     {min-width:310px;}
+  .stack         {display:none;}
+  #tryhome       {display:block;}
+  .trytopnav     {min-width:310px;}  
+}
+  #runloadercontainer{
+    display:none;
+    position:absolute;
+    background-color:#000;
+    z-index:9;
+  }
+  #runloader{
+    margin:auto;
+    border: 10px solid #333;
+    border-top: 10px solid #04AA6D;
+    border-radius: 50%;
+    max-width: 150px;
+    max-height: 150px;
+    animation: spin 2s linear infinite;
+    position:relative;
+  }
+  @keyframes spin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+  }
+#iframewrapper {
+}
+
+/*
+  .tabs-container {
+  height:100%;
+  overflow:auto;
+  }
+  .tabs {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    background-color:#E7E9EB;
+    
+  }
+  .tab {
+    padding: 5px 10px;
+    background: #ddd;
+    width: fit-content;
+    display: inline-block;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;            
+  
+    }
+  .tab.active {
+    background: #fff;
+  }
+  
+  .tab-pane {
+    display: none;
+  }
+  .tab-pane.active { 
+    display: block;
+  }
+*/
+
+.tabitem, #resttab {
+  position:absolute;
+  z-index:2;
+  font-family: Consolas, 'Source Code Pro', Menlo, Monaco, 'Andale Mono', 'Ubuntu Mono', monospace;
+  padding:4px 15px;  
+  width:70px;
+  cursor:pointer;
+}
+/*  
+#progqcstab {
+  width:120px;
+  left:0;
+}
+#prog2qcstab {
+  width:100px;
+  left:120px;
+}
+#childtemplatetab {
+  width:150px;
+  left:220px;
+}
+*/
+.tabitem {
+  background-color:lightgray;  
+  color:#000;
+  border-top-left-radius:5px;
+  border-top-right-radius:5px;
+  border: 1px solid #E7E9EB;
+  border-bottom:none;
+}
+#resttab {
+  cursor:default;
+  z-index:1;
+  background-color:#E7E9EB;
+  border-bottom: 1px solid #E7E9EB;
+  width:100%;
+  left:0px;
+}
+.tabitem.tabselected{
+  background-color:#ffffff;  
+  border: 1px solid #ffffff;
+}
+.tabitem:hover {
+  background-color:#bfbfbf;;
+}
+.tabitem.tabselected:hover {
+  background-color:#ffffff;;
+}
+
+.darktheme .tabitem {
+  background-color: #4b5b68;
+  color: #ffffff !important;
+  border: 1px solid #444;
+  border-bottom-color:rgb(21,32,43);
+}
+.darktheme .tabitem.tabselected{
+  background-color:rgb(21,32,43);  
+  border: 1px solid rgb(21,32,43);
+}
+.darktheme .tabitem:hover {
+  background-color: #404e59;
+}
+.darktheme .tabitem.tabselected:hover{
+  background-color:rgb(21,32,43);  
+}
+.darktheme #resttab {
+  background-color:#38444d;
+  border-bottom: 1px solid #38444d;  
+}
+
+
+/**/
+
+
+.fa {
+  padding: 10px 10px!important;
+}
+a.topnav-icons, a.topnav-icons.fa-home, a.topnav-icons.fa-menu, button.topnav-icons.fa-adjust {
+    font-size: 28px!important;
+}
+.darktheme #breadcrumb li {
+  color:#fff;
+}
+.darktheme #breadcrumb a {
+  background:#616161;
+  background-color:#38444d;  
+  color: #ddd;
+}	
+.darktheme #breadcrumb a:after {
+  border-left: 12px solid #616161;
+  border-left: 12px solid #38444d; 
+}
+.darktheme #breadcrumb a:before {
+  border-left: 12px solid rgb(40, 44, 52);
+  border-left: 12px solid #1d2a35;  
+}
+.darktheme .currentcrumb {
+  color:#ddd;
+}
+
+body.darktheme {
+  background-color:rgb(40, 44, 52);
+  background-color:#1d2a35;
+}
+body.darktheme #tryitLeaderboard{
+  background-color:rgb(40, 44, 52);
+  background-color:#1d2a35;  
+}
+body.darktheme .trytopnav{
+  background-color:#616161;
+  background-color:#38444d;
+  color:#dddddd;
+}
+body.darktheme #container {
+  background-color:#616161;
+  background-color:#38444d;
+}
+body.darktheme .trytopnav a {
+  color:#dddddd;
+}
+body.darktheme #textareaCode {
+  background-color:rgb(40, 44, 52);
+  color:#fff;
+}
+
+body.darktheme #textareawrapper {
+  background-color:rgb(21,32,43);
+}
+body.darktheme .tabs {
+    background-color:#38444d;
+  }
+body.darktheme .tab {
+    background: rgb(21,32,43);
+    color:#fff;
+    opacity:0.5;
+    }
+body.darktheme .tab.active {
+    background: rgb(21,32,43);
+    color:#fff;    
+    opacity:1;
+  }
+
+body.darktheme ::-webkit-scrollbar {width:12px;height:3px;}
+body.darktheme ::-webkit-scrollbar-track-piece {background-color:#000;}
+body.darktheme ::-webkit-scrollbar-thumb {height:50px;background-color: #616161; background-color:#38444d;}
+body.darktheme ::-webkit-scrollbar-thumb:hover {background-color: #aaaaaa;background-color: #4b5b68}
+
+/*
+#file1filetab, #resttab {
+  position:absolute;
+  z-index:2;
+  font-family:arial;
+  padding:4px 12px;
+}
+#file1filetab {
+  width:auto;
+  left:0;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;            
+}
+#resttab {
+  z-index:1;
+  background-color:#E7E9EB;
+  width:100%;
+  left:0px;
+}
+*/
+/*
+.tabitem {
+  background-color:#eaeaea;
+}
+
+.tabitem.tabselected{ 
+  background-color:#fff;
+.darktheme .tabitem {
+  background-color:#444;
+}
+.darktheme .tabitem.tabselected{
+  background-color:rgb(21,32,43);
+}
+.darktheme #resttab {
+  background-color:#38444d;
+}
+}*/
+.darktheme #file1filetab {
+  border-right:1px solid rgb(21,32,43);
+}
+.resultdiv {
+  display:none;
+}
+.resultheader {
+  display:none;
+  position:absolute;
+  top:-30px;
+  background:#000;
+  color:#ddd;
+  padding:5px 10px;
+  border-top-left-radius:10px;
+  border-top-right-radius:10px; 
+  font-family: Verdana, sans serif;
+}
+</style>
+<!--[if lt IE 8]>
+<style>
+#textareacontainer, #iframecontainer {width:48%;}
+#container {height:500px;}
+#textarea, #iframe {width:90%;height:450px;}
+#textareaCode, #textareaCode2, .iframeResult, .codewindow {height:450px;}
+.stack {display:none;}
+</style>
+<![endif]-->
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KTCFC3S"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div id='tryitLeaderboard'>
+<!-- TryitLeaderboard -->
+</div>
+<div class="trytopnav">
+<div class="w3-bar" style="overflow:auto">
+  <a id="tryhome" href="../index.html" target="_blank" title="w3schools.com Home" class="w3-button w3-bar-item topnav-icons fa fa-home ga-tryit" style="margin-top:-2px;"></a>
+  <a href="javascript:void(0);" onclick="openMenu()" id="menuButton" title="Open Menu" class="w3-dropdown-click w3-button w3-bar-item topnav-icons fa fa-menu ga-tryit" style="margin-top:-2px;"></a>
+  <a href="javascript:void(0);" onclick="restack(currentStack)" title="Change Orientation" class="w3-button w3-bar-item w3-hide-small topnav-icons fa fa-rotate ga-tryit" style="margin-top:-2px;"></a>
+  <a href="javascript:void(0);" onclick="retheme()" title="Change Theme" class="w3-button w3-bar-item topnav-icons fa fa-adjust ga-tryit" style="margin-top:-2px;"></a>
+  <button id="runbtn" class="w3-button w3-bar-item w3-hover-white w3-hover-text-green ga-tryit" onclick="submitTryit(1);uic_prov_run();">Run &#10095;</button>
+  <a id="getwebsitebtn" class="w3-button w3-bar-item w3-hover-white w3-hover-text-green w3-hide-small ga-tryit" href="../spaces/index-2.html" target="_blank">Get your<span class='w3-hide-medium'> own</span> website</a>
+  <!--<span class="w3-right w3-hide-small xxw3-hide-medium" style="padding:8px 8px 8px 8px;display:block"></span>-->
+  <span class="w3-right w3-hide-small" style="padding:8px 16px 8px 0;display:block;float:right;font-size:16px;margin-top:4px"><span id="framesize"></span></span>
+</div>
+
+</div>
+
+<div id="shield"></div>
+
+<a href="javascript:void(0)" id="dragbar"></a>
+<div id="container">
+<div id="navbarDropMenu" class="w3-dropdown-content w3-bar-block w3-border" style="z-index:5">
+<!--<span onclick="openMenu()" class="w3-button w3-display-topright w3-transparent ws-hover-black" title="Close Menu" style="font-weight:bold;padding-top:10px;padding-bottom:11px;">&times;</span>-->
+  <div class="w3-bar-block">
+    <a class="w3-bar-item w3-button ga-tryit" href='javascript:void(0);' title="Run Code" onclick="openMenu();submitTryit(1);uic_prov_run();"><span style="display:inline-block;font-size:26px;margin-left:15px;margin-right:22px">&#10095;</span><span style="position:relative;top:-4px;left:2px;">Run Code <span style="float:right;font-size:10px;color:#333;margin-top:18px;">Ctrl+Alt+R</span></span></a>  
+    <a class="w3-bar-item w3-button ga-tryit" href='javascript:void(0);' title="Change Orientaton" onclick="openMenu();restack(currentStack)"><i class="fa fa-rotate" style="font-size:26px;margin-left:-4px;margin-right:8px"></i><span style="position:relative;top:-4px;left:2px;">Change Orientation  <span style="float:right;font-size:10px;color:#333;margin-top:18px;">Ctrl+Alt+O</span></span></a>
+    <a class="w3-bar-item w3-button ga-tryit" href='javascript:void(0);' title="Change Theme" onclick="openMenu();retheme()"><i class="fa fa-adjust" style="font-size:26px;margin-right:8px"></i><span style="position:relative;top:-4px;left:2px;">Change Theme  <span style="float:right;font-size:10px;color:#333;margin-top:18px;">Ctrl+Alt+D</span></span></a>
+    <a id="langMenuItem" class="w3-bar-item w3-button ga-tryit" style="display:none" href="javascript:void(0);" title="Change Language" aria-haspopup="true" aria-expanded="false" onclick="w3TryitLangOpen();"><span id="langMenuItemIcon"></span><span id="langMenuItemLabel">Change Language</span></a>
+    <a class="w3-bar-item w3-button ga-tryit" style="height: 62px;padding-top: 18px;" href='https://spaces.w3schools.com/' target="_blank" title="Go to Spaces"><img style="margin-left:9px;margin-right:15px;margin-bottom: 8px;" src="../images/spaces-icon-tryit.svg" loading="lazy" /><span style="position:relative;top:-4px;left:2px;">Go to Spaces <span style="float:right;font-size:10px;color:#333;margin-top:8px;">Ctrl+Alt+P</span></span></a>    
+  </div>
+  <footer class="w3-container w3-small ws-grey">
+  <p><a style="display:inline;padding:0;" href="../about/about_privacy.html" target="_blank" onclick="openMenu();" class="w3-hover-none ws-hover-text-green ga-tryit">Privacy policy</a> and 
+  <a style="display:inline;padding:0;" href="../about/about_copyright.html" target="_blank" onclick="openMenu();" class="w3-hover-none ws-hover-text-green ga-tryit">Copyright 1999-2026</a></p>
+  </footer>
+</div>
+<div id="menuOverlay" class="w3-overlay w3-transparent" style="cursor:pointer;z-index:4"></div>
+  <div id="textareacontainer">
+    <div id="textarea">
+      <div id="textareawrapper">
+                                          <textarea autocomplete="off" id="textareaCode" wrap="logical" spellcheck="false">git help commit</textarea>
+              <form id="codeForm" autocomplete="off" style="margin:0px;display:none;">
+                <input type="hidden" name="code" id="code" />
+              </form>
+                            
+                
+       </div>
+    </div>
+  </div>
+  <div id="iframecontainer">
+    <div id="iframe">
+              <div id="runloadercontainer"><div id="runloader"></div></div>
+                        <div id="iframewrapper">
+          
+              
+          
+            <div class='iframeResult' style='position:relative;white-space:nowrap;overflow:auto;' id='resultdiv_0'><div>GIT-COMMIT(1)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Git&nbsp;Manual&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;GIT-COMMIT(1)<br>
+<br>
+NAME<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;git-commit&nbsp;-&nbsp;Record&nbsp;changes&nbsp;to&nbsp;the&nbsp;repository<br>
+<br>
+SYNOPSIS<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;git&nbsp;commit&nbsp;[-a&nbsp;|&nbsp;--interactive&nbsp;|&nbsp;--patch]&nbsp;[-s]&nbsp;[-v]&nbsp;[-u&lt;mode&gt;]&nbsp;[--amend]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[--dry-run]&nbsp;[(-c&nbsp;|&nbsp;-C&nbsp;|&nbsp;--squash)&nbsp;&lt;commit&gt;&nbsp;|&nbsp;--fixup&nbsp;[(amend|reword):]&lt;commit&gt;)]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-F&nbsp;&lt;file&gt;&nbsp;|&nbsp;-m&nbsp;&lt;msg&gt;]&nbsp;[--reset-author]&nbsp;[--allow-empty]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[--allow-empty-message]&nbsp;[--no-verify]&nbsp;[-e]&nbsp;[--author=&lt;author&gt;]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[--date=&lt;date&gt;]&nbsp;[--cleanup=&lt;mode&gt;]&nbsp;[--[no-]status]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-i&nbsp;|&nbsp;-o]&nbsp;[--pathspec-from-file=&lt;file&gt;&nbsp;[--pathspec-file-nul]]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[(--trailer&nbsp;&lt;token&gt;[(=|:)&lt;value&gt;])...]&nbsp;[-S[&lt;keyid&gt;]]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[--]&nbsp;[&lt;pathspec&gt;...]<br>
+<br>
+DESCRIPTION<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Create&nbsp;a&nbsp;new&nbsp;commit&nbsp;containing&nbsp;the&nbsp;current&nbsp;contents&nbsp;of&nbsp;the&nbsp;index&nbsp;and<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;the&nbsp;given&nbsp;log&nbsp;message&nbsp;describing&nbsp;the&nbsp;changes.&nbsp;The&nbsp;new&nbsp;commit&nbsp;is&nbsp;a<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;direct&nbsp;child&nbsp;of&nbsp;HEAD,&nbsp;usually&nbsp;the&nbsp;tip&nbsp;of&nbsp;the&nbsp;current&nbsp;branch,&nbsp;and&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;branch&nbsp;is&nbsp;updated&nbsp;to&nbsp;point&nbsp;to&nbsp;it&nbsp;(unless&nbsp;no&nbsp;branch&nbsp;is&nbsp;associated&nbsp;with<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;the&nbsp;working&nbsp;tree,&nbsp;in&nbsp;which&nbsp;case&nbsp;HEAD&nbsp;is&nbsp;"detached"&nbsp;as&nbsp;described&nbsp;in&nbsp;git-<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;checkout(1)).<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The&nbsp;content&nbsp;to&nbsp;be&nbsp;committed&nbsp;can&nbsp;be&nbsp;specified&nbsp;in&nbsp;several&nbsp;ways:<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.&nbsp;by&nbsp;using&nbsp;git-add(1)&nbsp;to&nbsp;incrementally&nbsp;"add"&nbsp;changes&nbsp;to&nbsp;the&nbsp;index<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;before&nbsp;using&nbsp;the&nbsp;commit&nbsp;command&nbsp;(Note:&nbsp;even&nbsp;modified&nbsp;files&nbsp;must&nbsp;be<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"added");<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.&nbsp;by&nbsp;using&nbsp;git-rm(1)&nbsp;to&nbsp;remove&nbsp;files&nbsp;from&nbsp;the&nbsp;working&nbsp;tree&nbsp;and&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;index,&nbsp;again&nbsp;before&nbsp;using&nbsp;the&nbsp;commit&nbsp;command;<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.&nbsp;by&nbsp;listing&nbsp;files&nbsp;as&nbsp;arguments&nbsp;to&nbsp;the&nbsp;commit&nbsp;command&nbsp;(without<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;--interactive&nbsp;or&nbsp;--patch&nbsp;switch),&nbsp;in&nbsp;which&nbsp;case&nbsp;the&nbsp;commit&nbsp;will<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ignore&nbsp;changes&nbsp;staged&nbsp;in&nbsp;the&nbsp;index,&nbsp;and&nbsp;instead&nbsp;record&nbsp;the&nbsp;current<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;content&nbsp;of&nbsp;the&nbsp;listed&nbsp;files&nbsp;(which&nbsp;must&nbsp;already&nbsp;be&nbsp;known&nbsp;to&nbsp;Git);<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.&nbsp;by&nbsp;using&nbsp;the&nbsp;-a&nbsp;switch&nbsp;with&nbsp;the&nbsp;commit&nbsp;command&nbsp;to&nbsp;automatically<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"add"&nbsp;changes&nbsp;from&nbsp;all&nbsp;known&nbsp;files&nbsp;(i.e.&nbsp;all&nbsp;files&nbsp;that&nbsp;are&nbsp;already<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;listed&nbsp;in&nbsp;the&nbsp;index)&nbsp;and&nbsp;to&nbsp;automatically&nbsp;"rm"&nbsp;files&nbsp;in&nbsp;the&nbsp;index<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;that&nbsp;have&nbsp;been&nbsp;removed&nbsp;from&nbsp;the&nbsp;working&nbsp;tree,&nbsp;and&nbsp;then&nbsp;perform&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;actual&nbsp;commit;<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.&nbsp;by&nbsp;using&nbsp;the&nbsp;--interactive&nbsp;or&nbsp;--patch&nbsp;switches&nbsp;with&nbsp;the&nbsp;commit<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;command&nbsp;to&nbsp;decide&nbsp;one&nbsp;by&nbsp;one&nbsp;which&nbsp;files&nbsp;or&nbsp;hunks&nbsp;should&nbsp;be&nbsp;part&nbsp;of<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;the&nbsp;commit&nbsp;in&nbsp;addition&nbsp;to&nbsp;contents&nbsp;in&nbsp;the&nbsp;index,&nbsp;before&nbsp;finalizing<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;the&nbsp;operation.&nbsp;See&nbsp;the&nbsp;“Interactive&nbsp;Mode”&nbsp;section&nbsp;of&nbsp;git-add(1)&nbsp;to<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;learn&nbsp;how&nbsp;to&nbsp;operate&nbsp;these&nbsp;modes.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The&nbsp;--dry-run&nbsp;option&nbsp;can&nbsp;be&nbsp;used&nbsp;to&nbsp;obtain&nbsp;a&nbsp;summary&nbsp;of&nbsp;what&nbsp;is<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;included&nbsp;by&nbsp;any&nbsp;of&nbsp;the&nbsp;above&nbsp;for&nbsp;the&nbsp;next&nbsp;commit&nbsp;by&nbsp;giving&nbsp;the&nbsp;same&nbsp;set<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;of&nbsp;parameters&nbsp;(options&nbsp;and&nbsp;paths).<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;If&nbsp;you&nbsp;make&nbsp;a&nbsp;commit&nbsp;and&nbsp;then&nbsp;find&nbsp;a&nbsp;mistake&nbsp;immediately&nbsp;after&nbsp;that,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;you&nbsp;can&nbsp;recover&nbsp;from&nbsp;it&nbsp;with&nbsp;git&nbsp;reset.<br>
+<br>
+OPTIONS<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-a,&nbsp;--all<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tell&nbsp;the&nbsp;command&nbsp;to&nbsp;automatically&nbsp;stage&nbsp;files&nbsp;that&nbsp;have&nbsp;been<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;modified&nbsp;and&nbsp;deleted,&nbsp;but&nbsp;new&nbsp;files&nbsp;you&nbsp;have&nbsp;not&nbsp;told&nbsp;Git&nbsp;about&nbsp;are<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;not&nbsp;affected.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-p,&nbsp;--patch<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Use&nbsp;the&nbsp;interactive&nbsp;patch&nbsp;selection&nbsp;interface&nbsp;to&nbsp;choose&nbsp;which<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;changes&nbsp;to&nbsp;commit.&nbsp;See&nbsp;git-add(1)&nbsp;for&nbsp;details.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-C&nbsp;&lt;commit&gt;,&nbsp;--reuse-message=&lt;commit&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Take&nbsp;an&nbsp;existing&nbsp;commit&nbsp;object,&nbsp;and&nbsp;reuse&nbsp;the&nbsp;log&nbsp;message&nbsp;and&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;authorship&nbsp;information&nbsp;(including&nbsp;the&nbsp;timestamp)&nbsp;when&nbsp;creating&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;commit.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-c&nbsp;&lt;commit&gt;,&nbsp;--reedit-message=&lt;commit&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Like&nbsp;-C,&nbsp;but&nbsp;with&nbsp;-c&nbsp;the&nbsp;editor&nbsp;is&nbsp;invoked,&nbsp;so&nbsp;that&nbsp;the&nbsp;user&nbsp;can<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;further&nbsp;edit&nbsp;the&nbsp;commit&nbsp;message.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;--fixup=[(amend|reword):]&lt;commit&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Create&nbsp;a&nbsp;new&nbsp;commit&nbsp;which&nbsp;"fixes&nbsp;up"&nbsp;&lt;commit&gt;&nbsp;when&nbsp;applied&nbsp;with&nbsp;git<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;rebase&nbsp;--autosquash.&nbsp;Plain&nbsp;--fixup=&lt;commit&gt;&nbsp;creates&nbsp;a&nbsp;"fixup!"<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;commit&nbsp;which&nbsp;changes&nbsp;the&nbsp;content&nbsp;of&nbsp;&lt;commit&gt;&nbsp;but&nbsp;leaves&nbsp;its&nbsp;log<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;message&nbsp;untouched.&nbsp;&nbsp;--fixup=amend:&lt;commit&gt;&nbsp;is&nbsp;similar&nbsp;but&nbsp;creates<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;an&nbsp;"amend!"&nbsp;commit&nbsp;which&nbsp;also&nbsp;replaces&nbsp;the&nbsp;log&nbsp;message&nbsp;of&nbsp;&lt;commit&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;with&nbsp;the&nbsp;log&nbsp;message&nbsp;of&nbsp;the&nbsp;"amend!"&nbsp;commit.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;--fixup=reword:&lt;commit&gt;&nbsp;creates&nbsp;an&nbsp;"amend!"&nbsp;commit&nbsp;which&nbsp;replaces<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;the&nbsp;log&nbsp;message&nbsp;of&nbsp;&lt;commit&gt;&nbsp;with&nbsp;its&nbsp;own&nbsp;log&nbsp;message&nbsp;but&nbsp;makes&nbsp;no<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;changes&nbsp;to&nbsp;the&nbsp;content&nbsp;of&nbsp;&lt;commit&gt;.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The&nbsp;commit&nbsp;created&nbsp;by&nbsp;plain&nbsp;--fixup=&lt;commit&gt;&nbsp;has&nbsp;a&nbsp;subject&nbsp;composed<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;of&nbsp;"fixup!"&nbsp;followed&nbsp;by&nbsp;the&nbsp;subject&nbsp;line&nbsp;from&nbsp;&lt;commit&gt;,&nbsp;and&nbsp;is<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;recognized&nbsp;specially&nbsp;by&nbsp;git&nbsp;rebase&nbsp;--autosquash.&nbsp;The&nbsp;-m&nbsp;option&nbsp;may<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;be&nbsp;used&nbsp;to&nbsp;supplement&nbsp;the&nbsp;log&nbsp;message&nbsp;of&nbsp;the&nbsp;created&nbsp;commit,&nbsp;but<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;the&nbsp;additional&nbsp;commentary&nbsp;will&nbsp;be&nbsp;thrown&nbsp;away&nbsp;once&nbsp;the&nbsp;"fixup!"<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;commit&nbsp;is&nbsp;squashed&nbsp;into&nbsp;&lt;commit&gt;&nbsp;by&nbsp;git&nbsp;rebase&nbsp;--autosquash.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The&nbsp;commit&nbsp;created&nbsp;by&nbsp;--fixup=amend:&lt;commit&gt;&nbsp;is&nbsp;similar&nbsp;but&nbsp;its<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;subject&nbsp;is&nbsp;instead&nbsp;prefixed&nbsp;with&nbsp;"amend!".&nbsp;The&nbsp;log&nbsp;message&nbsp;of<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;commit&gt;&nbsp;is&nbsp;copied&nbsp;into&nbsp;the&nbsp;log&nbsp;message&nbsp;of&nbsp;the&nbsp;"amend!"&nbsp;commit&nbsp;and<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;opened&nbsp;in&nbsp;an&nbsp;editor&nbsp;so&nbsp;it&nbsp;can&nbsp;be&nbsp;refined.&nbsp;When&nbsp;git&nbsp;rebase<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;--autosquash&nbsp;squashes&nbsp;the&nbsp;"amend!"&nbsp;commit&nbsp;into&nbsp;&lt;commit&gt;,&nbsp;the&nbsp;log<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;message&nbsp;of&nbsp;&lt;commit&gt;&nbsp;is&nbsp;replaced&nbsp;by&nbsp;the&nbsp;refined&nbsp;log&nbsp;message&nbsp;from&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"amend!"&nbsp;commit.&nbsp;It&nbsp;is&nbsp;an&nbsp;error&nbsp;for&nbsp;the&nbsp;"amend!"&nbsp;commit’s&nbsp;log<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;message&nbsp;to&nbsp;be&nbsp;empty&nbsp;unless&nbsp;--allow-empty-message&nbsp;is&nbsp;specified.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;--fixup=reword:&lt;commit&gt;&nbsp;is&nbsp;shorthand&nbsp;for&nbsp;--fixup=amend:&lt;commit&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;--only.&nbsp;It&nbsp;creates&nbsp;an&nbsp;"amend!"&nbsp;commit&nbsp;with&nbsp;only&nbsp;a&nbsp;log&nbsp;message<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(ignoring&nbsp;any&nbsp;changes&nbsp;staged&nbsp;in&nbsp;the&nbsp;index).&nbsp;When&nbsp;squashed&nbsp;by&nbsp;git<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;rebase&nbsp;--autosquash,&nbsp;it&nbsp;replaces&nbsp;the&nbsp;log&nbsp;message&nbsp;of&nbsp;&lt;commit&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;without&nbsp;making&nbsp;any&nbsp;other&nbsp;changes.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Neither&nbsp;"fixup!"&nbsp;nor&nbsp;"amend!"&nbsp;commits&nbsp;change&nbsp;authorship&nbsp;of&nbsp;&lt;commit&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;when&nbsp;applied&nbsp;by&nbsp;git&nbsp;rebase&nbsp;--autosquash.&nbsp;See&nbsp;git-rebase(1)&nbsp;for<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;details.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;--squash=&lt;commit&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Construct&nbsp;a&nbsp;commit&nbsp;message&nbsp;for&nbsp;use&nbsp;with&nbsp;rebase&nbsp;--autosquash.&nbsp;The<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;commit&nbsp;message&nbsp;subject&nbsp;line&nbsp;is&nbsp;taken&nbsp;from&nbsp;the&nbsp;specified&nbsp;commit&nbsp;with<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a&nbsp;prefix&nbsp;of&nbsp;"squash!&nbsp;".&nbsp;Can&nbsp;be&nbsp;used&nbsp;with&nbsp;additional&nbsp;commit&nbsp;message<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;options&nbsp;(-m/-c/-C/-F).&nbsp;See&nbsp;git-rebase(1)&nbsp;for&nbsp;details.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;--reset-author<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;When&nbsp;used&nbsp;with&nbsp;-C/-c/--amend&nbsp;options,&nbsp;or&nbsp;when&nbsp;committing&nbsp;after&nbsp;a<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;conflicting&nbsp;cherry-pick,&nbsp;declare&nbsp;that&nbsp;the&nbsp;authorship&nbsp;of&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;resulting&nbsp;commit&nbsp;now&nbsp;belongs&nbsp;to&nbsp;the&nbsp;committer.&nbsp;This&nbsp;also&nbsp;renews&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;author&nbsp;timestamp.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;--short<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;When&nbsp;doing&nbsp;a&nbsp;dry-run,&nbsp;give&nbsp;the&nbsp;output&nbsp;in&nbsp;the&nbsp;short-format.&nbsp;See&nbsp;git-<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;status(1)&nbsp;for&nbsp;details.&nbsp;Implies&nbsp;--dry-run.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;--branch<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Show&nbsp;the&nbsp;branch&nbsp;and&nbsp;tracking&nbsp;info&nbsp;even&nbsp;in&nbsp;short-format.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;--porcelain<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;When&nbsp;doing&nbsp;a&nbsp;dry-run,&nbsp;give&nbsp;the&nbsp;output&nbsp;in&nbsp;a&nbsp;porcelain-ready&nbsp;format.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;See&nbsp;git-status(1)&nbsp;for&nbsp;details.&nbsp;Implies&nbsp;--dry-run.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;--long<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;When&nbsp;doing&nbsp;a&nbsp;dry-run,&nbsp;give&nbsp;the&nbsp;output&nbsp;in&nbsp;the&nbsp;long-format.&nbsp;Implies<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;--dry-run.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-z,&nbsp;--null<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;When&nbsp;showing&nbsp;short&nbsp;or&nbsp;porcelain&nbsp;status&nbsp;output,&nbsp;print&nbsp;the&nbsp;filename<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;verbatim&nbsp;and&nbsp;terminate&nbsp;the&nbsp;entries&nbsp;with&nbsp;NUL,&nbsp;instead&nbsp;of&nbsp;LF.&nbsp;If&nbsp;no<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;format&nbsp;is&nbsp;given,&nbsp;implies&nbsp;the&nbsp;--porcelain&nbsp;output&nbsp;format.&nbsp;Without&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-z&nbsp;option,&nbsp;filenames&nbsp;with&nbsp;"unusual"&nbsp;characters&nbsp;are&nbsp;quoted&nbsp;as<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;explained&nbsp;for&nbsp;the&nbsp;configuration&nbsp;variable&nbsp;core.quotePath&nbsp;(see&nbsp;git-<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;config(1)).<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-F&nbsp;&lt;file&gt;,&nbsp;--file=&lt;file&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Take&nbsp;the&nbsp;commit&nbsp;message&nbsp;from&nbsp;the&nbsp;given&nbsp;file.&nbsp;Use&nbsp;-&nbsp;to&nbsp;read&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;message&nbsp;from&nbsp;the&nbsp;standard&nbsp;input.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;--author=&lt;author&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Override&nbsp;the&nbsp;commit&nbsp;author.&nbsp;Specify&nbsp;an&nbsp;explicit&nbsp;author&nbsp;using&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;standard&nbsp;A&nbsp;U&nbsp;Thor&nbsp;&lt;author@example.com&gt;&nbsp;format.&nbsp;Otherwise&nbsp;&lt;author&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;is&nbsp;assumed&nbsp;to&nbsp;be&nbsp;a&nbsp;pattern&nbsp;and&nbsp;is&nbsp;used&nbsp;to&nbsp;search&nbsp;for&nbsp;an&nbsp;existing<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;commit&nbsp;by&nbsp;that&nbsp;author&nbsp;(i.e.&nbsp;rev-list&nbsp;--all&nbsp;-i&nbsp;--author=&lt;author&gt;);<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;the&nbsp;commit&nbsp;author&nbsp;is&nbsp;then&nbsp;copied&nbsp;from&nbsp;the&nbsp;first&nbsp;such&nbsp;commit&nbsp;found.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;--date=&lt;date&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Override&nbsp;the&nbsp;author&nbsp;date&nbsp;used&nbsp;in&nbsp;the&nbsp;commit.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-m&nbsp;&lt;msg&gt;,&nbsp;--message=&lt;msg&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Use&nbsp;the&nbsp;given&nbsp;&lt;msg&gt;&nbsp;as&nbsp;the&nbsp;commit&nbsp;message.&nbsp;If&nbsp;multiple&nbsp;-m&nbsp;options<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;are&nbsp;given,&nbsp;their&nbsp;values&nbsp;are&nbsp;concatenated&nbsp;as&nbsp;separate&nbsp;paragraphs.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The&nbsp;-m&nbsp;option&nbsp;is&nbsp;mutually&nbsp;exclusive&nbsp;with&nbsp;-c,&nbsp;-C,&nbsp;and&nbsp;-F.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-t&nbsp;&lt;file&gt;,&nbsp;--template=&lt;file&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;When&nbsp;editing&nbsp;the&nbsp;commit&nbsp;message,&nbsp;start&nbsp;the&nbsp;editor&nbsp;with&nbsp;the&nbsp;contents<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;in&nbsp;the&nbsp;given&nbsp;file.&nbsp;The&nbsp;commit.template&nbsp;configuration&nbsp;variable&nbsp;is<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;often&nbsp;used&nbsp;to&nbsp;give&nbsp;this&nbsp;option&nbsp;implicitly&nbsp;to&nbsp;the&nbsp;command.&nbsp;This<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;mechanism&nbsp;can&nbsp;be&nbsp;used&nbsp;by&nbsp;projects&nbsp;that&nbsp;want&nbsp;to&nbsp;guide&nbsp;participants<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;with&nbsp;some&nbsp;hints&nbsp;on&nbsp;what&nbsp;to&nbsp;write&nbsp;in&nbsp;the&nbsp;message&nbsp;in&nbsp;what&nbsp;order.&nbsp;If<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;the&nbsp;user&nbsp;exits&nbsp;the&nbsp;editor&nbsp;without&nbsp;editing&nbsp;the&nbsp;message,&nbsp;the&nbsp;commit<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;is&nbsp;aborted.&nbsp;This&nbsp;has&nbsp;no&nbsp;effect&nbsp;when&nbsp;a&nbsp;message&nbsp;is&nbsp;given&nbsp;by&nbsp;other<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;means,&nbsp;e.g.&nbsp;with&nbsp;the&nbsp;-m&nbsp;or&nbsp;-F&nbsp;options.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-s,&nbsp;--signoff,&nbsp;--no-signoff<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Add&nbsp;a&nbsp;Signed-off-by&nbsp;trailer&nbsp;by&nbsp;the&nbsp;committer&nbsp;at&nbsp;the&nbsp;end&nbsp;of&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;commit&nbsp;log&nbsp;message.&nbsp;The&nbsp;meaning&nbsp;of&nbsp;a&nbsp;signoff&nbsp;depends&nbsp;on&nbsp;the&nbsp;project<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;to&nbsp;which&nbsp;you’re&nbsp;committing.&nbsp;For&nbsp;example,&nbsp;it&nbsp;may&nbsp;certify&nbsp;that&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;committer&nbsp;has&nbsp;the&nbsp;rights&nbsp;to&nbsp;submit&nbsp;the&nbsp;work&nbsp;under&nbsp;the&nbsp;project’s<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;license&nbsp;or&nbsp;agrees&nbsp;to&nbsp;some&nbsp;contributor&nbsp;representation,&nbsp;such&nbsp;as&nbsp;a<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Developer&nbsp;Certificate&nbsp;of&nbsp;Origin.&nbsp;(See<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;http://developercertificate.org&nbsp;for&nbsp;the&nbsp;one&nbsp;used&nbsp;by&nbsp;the&nbsp;Linux<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;kernel&nbsp;and&nbsp;Git&nbsp;projects.)&nbsp;Consult&nbsp;the&nbsp;documentation&nbsp;or&nbsp;leadership<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;of&nbsp;the&nbsp;project&nbsp;to&nbsp;which&nbsp;you’re&nbsp;contributing&nbsp;to&nbsp;understand&nbsp;how&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;signoffs&nbsp;are&nbsp;used&nbsp;in&nbsp;that&nbsp;project.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The&nbsp;--no-signoff&nbsp;option&nbsp;can&nbsp;be&nbsp;used&nbsp;to&nbsp;countermand&nbsp;an&nbsp;earlier<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;--signoff&nbsp;option&nbsp;on&nbsp;the&nbsp;command&nbsp;line.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;--trailer&nbsp;&lt;token&gt;[(=|:)&lt;value&gt;]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Specify&nbsp;a&nbsp;(&lt;token&gt;,&nbsp;&lt;value&gt;)&nbsp;pair&nbsp;that&nbsp;should&nbsp;be&nbsp;applied&nbsp;as&nbsp;a<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;trailer.&nbsp;(e.g.&nbsp;&nbsp;git&nbsp;commit&nbsp;--trailer&nbsp;"Signed-off-by:C&nbsp;O&nbsp;Mitter&nbsp;\<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;committer@example.com&gt;"&nbsp;--trailer&nbsp;"Helped-by:C&nbsp;O&nbsp;Mitter&nbsp;\<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;committer@example.com&gt;"&nbsp;will&nbsp;add&nbsp;the&nbsp;"Signed-off-by"&nbsp;trailer&nbsp;and<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;the&nbsp;"Helped-by"&nbsp;trailer&nbsp;to&nbsp;the&nbsp;commit&nbsp;message.)&nbsp;The&nbsp;trailer.*<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;configuration&nbsp;variables&nbsp;(git-interpret-trailers(1))&nbsp;can&nbsp;be&nbsp;used&nbsp;to<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;define&nbsp;if&nbsp;a&nbsp;duplicated&nbsp;trailer&nbsp;is&nbsp;omitted,&nbsp;where&nbsp;in&nbsp;the&nbsp;run&nbsp;of<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;trailers&nbsp;each&nbsp;trailer&nbsp;would&nbsp;appear,&nbsp;and&nbsp;other&nbsp;details.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-n,&nbsp;--[no-]verify<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;By&nbsp;default,&nbsp;the&nbsp;pre-commit&nbsp;and&nbsp;commit-msg&nbsp;hooks&nbsp;are&nbsp;run.&nbsp;When&nbsp;any<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;of&nbsp;--no-verify&nbsp;or&nbsp;-n&nbsp;is&nbsp;given,&nbsp;these&nbsp;are&nbsp;bypassed.&nbsp;See&nbsp;also<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;githooks(5).<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;--allow-empty<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Usually&nbsp;recording&nbsp;a&nbsp;commit&nbsp;that&nbsp;has&nbsp;the&nbsp;exact&nbsp;same&nbsp;tree&nbsp;as&nbsp;its&nbsp;sole<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;parent&nbsp;commit&nbsp;is&nbsp;a&nbsp;mistake,&nbsp;and&nbsp;the&nbsp;command&nbsp;prevents&nbsp;you&nbsp;from<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;making&nbsp;such&nbsp;a&nbsp;commit.&nbsp;This&nbsp;option&nbsp;bypasses&nbsp;the&nbsp;safety,&nbsp;and&nbsp;is<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;primarily&nbsp;for&nbsp;use&nbsp;by&nbsp;foreign&nbsp;SCM&nbsp;interface&nbsp;scripts.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;--allow-empty-message<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Like&nbsp;--allow-empty&nbsp;this&nbsp;command&nbsp;is&nbsp;primarily&nbsp;for&nbsp;use&nbsp;by&nbsp;foreign&nbsp;SCM<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;interface&nbsp;scripts.&nbsp;It&nbsp;allows&nbsp;you&nbsp;to&nbsp;create&nbsp;a&nbsp;commit&nbsp;with&nbsp;an&nbsp;empty<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;commit&nbsp;message&nbsp;without&nbsp;using&nbsp;plumbing&nbsp;commands&nbsp;like&nbsp;git-commit-<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;tree(1).<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;--cleanup=&lt;mode&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This&nbsp;option&nbsp;determines&nbsp;how&nbsp;the&nbsp;supplied&nbsp;commit&nbsp;message&nbsp;should&nbsp;be<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;cleaned&nbsp;up&nbsp;before&nbsp;committing.&nbsp;The&nbsp;&lt;mode&gt;&nbsp;can&nbsp;be&nbsp;strip,&nbsp;whitespace,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;verbatim,&nbsp;scissors&nbsp;or&nbsp;default.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;strip<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Strip&nbsp;leading&nbsp;and&nbsp;trailing&nbsp;empty&nbsp;lines,&nbsp;trailing&nbsp;whitespace,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;commentary&nbsp;and&nbsp;collapse&nbsp;consecutive&nbsp;empty&nbsp;lines.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;whitespace<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Same&nbsp;as&nbsp;strip&nbsp;except&nbsp;#commentary&nbsp;is&nbsp;not&nbsp;removed.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;verbatim<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Do&nbsp;not&nbsp;change&nbsp;the&nbsp;message&nbsp;at&nbsp;all.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;scissors<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Same&nbsp;as&nbsp;whitespace&nbsp;except&nbsp;that&nbsp;everything&nbsp;from&nbsp;(and&nbsp;including)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;the&nbsp;line&nbsp;found&nbsp;below&nbsp;is&nbsp;truncated,&nbsp;if&nbsp;the&nbsp;message&nbsp;is&nbsp;to&nbsp;be<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;edited.&nbsp;"#"&nbsp;can&nbsp;be&nbsp;customized&nbsp;with&nbsp;core.commentChar.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#&nbsp;------------------------&nbsp;&gt;8&nbsp;------------------------<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;default<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Same&nbsp;as&nbsp;strip&nbsp;if&nbsp;the&nbsp;message&nbsp;is&nbsp;to&nbsp;be&nbsp;edited.&nbsp;Otherwise<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;whitespace.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The&nbsp;default&nbsp;can&nbsp;be&nbsp;changed&nbsp;by&nbsp;the&nbsp;commit.cleanup&nbsp;configuration<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;variable&nbsp;(see&nbsp;git-config(1)).<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-e,&nbsp;--edit<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The&nbsp;message&nbsp;taken&nbsp;from&nbsp;file&nbsp;with&nbsp;-F,&nbsp;command&nbsp;line&nbsp;with&nbsp;-m,&nbsp;and&nbsp;from<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;commit&nbsp;object&nbsp;with&nbsp;-C&nbsp;are&nbsp;usually&nbsp;used&nbsp;as&nbsp;the&nbsp;commit&nbsp;log&nbsp;message<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;unmodified.&nbsp;This&nbsp;option&nbsp;lets&nbsp;you&nbsp;further&nbsp;edit&nbsp;the&nbsp;message&nbsp;taken<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;from&nbsp;these&nbsp;sources.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;--no-edit<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Use&nbsp;the&nbsp;selected&nbsp;commit&nbsp;message&nbsp;without&nbsp;launching&nbsp;an&nbsp;editor.&nbsp;For<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;example,&nbsp;git&nbsp;commit&nbsp;--amend&nbsp;--no-edit&nbsp;amends&nbsp;a&nbsp;commit&nbsp;without<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;changing&nbsp;its&nbsp;commit&nbsp;message.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;--amend<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Replace&nbsp;the&nbsp;tip&nbsp;of&nbsp;the&nbsp;current&nbsp;branch&nbsp;by&nbsp;creating&nbsp;a&nbsp;new&nbsp;commit.&nbsp;The<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;recorded&nbsp;tree&nbsp;is&nbsp;prepared&nbsp;as&nbsp;usual&nbsp;(including&nbsp;the&nbsp;effect&nbsp;of&nbsp;the&nbsp;-i<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;and&nbsp;-o&nbsp;options&nbsp;and&nbsp;explicit&nbsp;pathspec),&nbsp;and&nbsp;the&nbsp;message&nbsp;from&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;original&nbsp;commit&nbsp;is&nbsp;used&nbsp;as&nbsp;the&nbsp;starting&nbsp;point,&nbsp;instead&nbsp;of&nbsp;an&nbsp;empty<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;message,&nbsp;when&nbsp;no&nbsp;other&nbsp;message&nbsp;is&nbsp;specified&nbsp;from&nbsp;the&nbsp;command&nbsp;line<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;via&nbsp;options&nbsp;such&nbsp;as&nbsp;-m,&nbsp;-F,&nbsp;-c,&nbsp;etc.&nbsp;The&nbsp;new&nbsp;commit&nbsp;has&nbsp;the&nbsp;same<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;parents&nbsp;and&nbsp;author&nbsp;as&nbsp;the&nbsp;current&nbsp;one&nbsp;(the&nbsp;--reset-author&nbsp;option<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;can&nbsp;countermand&nbsp;this).<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;It&nbsp;is&nbsp;a&nbsp;rough&nbsp;equivalent&nbsp;for:<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$&nbsp;git&nbsp;reset&nbsp;--soft&nbsp;HEAD^<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$&nbsp;...&nbsp;do&nbsp;something&nbsp;else&nbsp;to&nbsp;come&nbsp;up&nbsp;with&nbsp;the&nbsp;right&nbsp;tree&nbsp;...<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$&nbsp;git&nbsp;commit&nbsp;-c&nbsp;ORIG_HEAD<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;but&nbsp;can&nbsp;be&nbsp;used&nbsp;to&nbsp;amend&nbsp;a&nbsp;merge&nbsp;commit.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;You&nbsp;should&nbsp;understand&nbsp;the&nbsp;implications&nbsp;of&nbsp;rewriting&nbsp;history&nbsp;if&nbsp;you<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;amend&nbsp;a&nbsp;commit&nbsp;that&nbsp;has&nbsp;already&nbsp;been&nbsp;published.&nbsp;(See&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"RECOVERING&nbsp;FROM&nbsp;UPSTREAM&nbsp;REBASE"&nbsp;section&nbsp;in&nbsp;git-rebase(1).)<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;--no-post-rewrite<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bypass&nbsp;the&nbsp;post-rewrite&nbsp;hook.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-i,&nbsp;--include<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Before&nbsp;making&nbsp;a&nbsp;commit&nbsp;out&nbsp;of&nbsp;staged&nbsp;contents&nbsp;so&nbsp;far,&nbsp;stage&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;contents&nbsp;of&nbsp;paths&nbsp;given&nbsp;on&nbsp;the&nbsp;command&nbsp;line&nbsp;as&nbsp;well.&nbsp;This&nbsp;is<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;usually&nbsp;not&nbsp;what&nbsp;you&nbsp;want&nbsp;unless&nbsp;you&nbsp;are&nbsp;concluding&nbsp;a&nbsp;conflicted<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;merge.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-o,&nbsp;--only<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Make&nbsp;a&nbsp;commit&nbsp;by&nbsp;taking&nbsp;the&nbsp;updated&nbsp;working&nbsp;tree&nbsp;contents&nbsp;of&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;paths&nbsp;specified&nbsp;on&nbsp;the&nbsp;command&nbsp;line,&nbsp;disregarding&nbsp;any&nbsp;contents&nbsp;that<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;have&nbsp;been&nbsp;staged&nbsp;for&nbsp;other&nbsp;paths.&nbsp;This&nbsp;is&nbsp;the&nbsp;default&nbsp;mode&nbsp;of<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;operation&nbsp;of&nbsp;git&nbsp;commit&nbsp;if&nbsp;any&nbsp;paths&nbsp;are&nbsp;given&nbsp;on&nbsp;the&nbsp;command&nbsp;line,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;in&nbsp;which&nbsp;case&nbsp;this&nbsp;option&nbsp;can&nbsp;be&nbsp;omitted.&nbsp;If&nbsp;this&nbsp;option&nbsp;is<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;specified&nbsp;together&nbsp;with&nbsp;--amend,&nbsp;then&nbsp;no&nbsp;paths&nbsp;need&nbsp;to&nbsp;be<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;specified,&nbsp;which&nbsp;can&nbsp;be&nbsp;used&nbsp;to&nbsp;amend&nbsp;the&nbsp;last&nbsp;commit&nbsp;without<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;committing&nbsp;changes&nbsp;that&nbsp;have&nbsp;already&nbsp;been&nbsp;staged.&nbsp;If&nbsp;used&nbsp;together<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;with&nbsp;--allow-empty&nbsp;paths&nbsp;are&nbsp;also&nbsp;not&nbsp;required,&nbsp;and&nbsp;an&nbsp;empty&nbsp;commit<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;will&nbsp;be&nbsp;created.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;--pathspec-from-file=&lt;file&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Pathspec&nbsp;is&nbsp;passed&nbsp;in&nbsp;&lt;file&gt;&nbsp;instead&nbsp;of&nbsp;commandline&nbsp;args.&nbsp;If&nbsp;&lt;file&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;is&nbsp;exactly&nbsp;-&nbsp;then&nbsp;standard&nbsp;input&nbsp;is&nbsp;used.&nbsp;Pathspec&nbsp;elements&nbsp;are<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;separated&nbsp;by&nbsp;LF&nbsp;or&nbsp;CR/LF.&nbsp;Pathspec&nbsp;elements&nbsp;can&nbsp;be&nbsp;quoted&nbsp;as<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;explained&nbsp;for&nbsp;the&nbsp;configuration&nbsp;variable&nbsp;core.quotePath&nbsp;(see&nbsp;git-<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;config(1)).&nbsp;See&nbsp;also&nbsp;--pathspec-file-nul&nbsp;and&nbsp;global<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;--literal-pathspecs.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;--pathspec-file-nul<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Only&nbsp;meaningful&nbsp;with&nbsp;--pathspec-from-file.&nbsp;Pathspec&nbsp;elements&nbsp;are<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;separated&nbsp;with&nbsp;NUL&nbsp;character&nbsp;and&nbsp;all&nbsp;other&nbsp;characters&nbsp;are&nbsp;taken<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;literally&nbsp;(including&nbsp;newlines&nbsp;and&nbsp;quotes).<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-u[&lt;mode&gt;],&nbsp;--untracked-files[=&lt;mode&gt;]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Show&nbsp;untracked&nbsp;files.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The&nbsp;mode&nbsp;parameter&nbsp;is&nbsp;optional&nbsp;(defaults&nbsp;to&nbsp;all),&nbsp;and&nbsp;is&nbsp;used&nbsp;to<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;specify&nbsp;the&nbsp;handling&nbsp;of&nbsp;untracked&nbsp;files;&nbsp;when&nbsp;-u&nbsp;is&nbsp;not&nbsp;used,&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;default&nbsp;is&nbsp;normal,&nbsp;i.e.&nbsp;show&nbsp;untracked&nbsp;files&nbsp;and&nbsp;directories.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The&nbsp;possible&nbsp;options&nbsp;are:<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp;no&nbsp;-&nbsp;Show&nbsp;no&nbsp;untracked&nbsp;files<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp;normal&nbsp;-&nbsp;Shows&nbsp;untracked&nbsp;files&nbsp;and&nbsp;directories<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp;all&nbsp;-&nbsp;Also&nbsp;shows&nbsp;individual&nbsp;files&nbsp;in&nbsp;untracked&nbsp;directories.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The&nbsp;default&nbsp;can&nbsp;be&nbsp;changed&nbsp;using&nbsp;the&nbsp;status.showUntrackedFiles<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;configuration&nbsp;variable&nbsp;documented&nbsp;in&nbsp;git-config(1).<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-v,&nbsp;--verbose<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Show&nbsp;unified&nbsp;diff&nbsp;between&nbsp;the&nbsp;HEAD&nbsp;commit&nbsp;and&nbsp;what&nbsp;would&nbsp;be<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;committed&nbsp;at&nbsp;the&nbsp;bottom&nbsp;of&nbsp;the&nbsp;commit&nbsp;message&nbsp;template&nbsp;to&nbsp;help&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;user&nbsp;describe&nbsp;the&nbsp;commit&nbsp;by&nbsp;reminding&nbsp;what&nbsp;changes&nbsp;the&nbsp;commit&nbsp;has.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Note&nbsp;that&nbsp;this&nbsp;diff&nbsp;output&nbsp;doesn’t&nbsp;have&nbsp;its&nbsp;lines&nbsp;prefixed&nbsp;with&nbsp;#.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This&nbsp;diff&nbsp;will&nbsp;not&nbsp;be&nbsp;a&nbsp;part&nbsp;of&nbsp;the&nbsp;commit&nbsp;message.&nbsp;See&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;commit.verbose&nbsp;configuration&nbsp;variable&nbsp;in&nbsp;git-config(1).<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;If&nbsp;specified&nbsp;twice,&nbsp;show&nbsp;in&nbsp;addition&nbsp;the&nbsp;unified&nbsp;diff&nbsp;between&nbsp;what<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;would&nbsp;be&nbsp;committed&nbsp;and&nbsp;the&nbsp;worktree&nbsp;files,&nbsp;i.e.&nbsp;the&nbsp;unstaged<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;changes&nbsp;to&nbsp;tracked&nbsp;files.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-q,&nbsp;--quiet<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Suppress&nbsp;commit&nbsp;summary&nbsp;message.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;--dry-run<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Do&nbsp;not&nbsp;create&nbsp;a&nbsp;commit,&nbsp;but&nbsp;show&nbsp;a&nbsp;list&nbsp;of&nbsp;paths&nbsp;that&nbsp;are&nbsp;to&nbsp;be<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;committed,&nbsp;paths&nbsp;with&nbsp;local&nbsp;changes&nbsp;that&nbsp;will&nbsp;be&nbsp;left&nbsp;uncommitted<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;and&nbsp;paths&nbsp;that&nbsp;are&nbsp;untracked.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;--status<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Include&nbsp;the&nbsp;output&nbsp;of&nbsp;git-status(1)&nbsp;in&nbsp;the&nbsp;commit&nbsp;message&nbsp;template<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;when&nbsp;using&nbsp;an&nbsp;editor&nbsp;to&nbsp;prepare&nbsp;the&nbsp;commit&nbsp;message.&nbsp;Defaults&nbsp;to&nbsp;on,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;but&nbsp;can&nbsp;be&nbsp;used&nbsp;to&nbsp;override&nbsp;configuration&nbsp;variable&nbsp;commit.status.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;--no-status<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Do&nbsp;not&nbsp;include&nbsp;the&nbsp;output&nbsp;of&nbsp;git-status(1)&nbsp;in&nbsp;the&nbsp;commit&nbsp;message<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;template&nbsp;when&nbsp;using&nbsp;an&nbsp;editor&nbsp;to&nbsp;prepare&nbsp;the&nbsp;default&nbsp;commit<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;message.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-S[&lt;keyid&gt;],&nbsp;--gpg-sign[=&lt;keyid&gt;],&nbsp;--no-gpg-sign<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;GPG-sign&nbsp;commits.&nbsp;The&nbsp;keyid&nbsp;argument&nbsp;is&nbsp;optional&nbsp;and&nbsp;defaults&nbsp;to<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;the&nbsp;committer&nbsp;identity;&nbsp;if&nbsp;specified,&nbsp;it&nbsp;must&nbsp;be&nbsp;stuck&nbsp;to&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;option&nbsp;without&nbsp;a&nbsp;space.&nbsp;&nbsp;--no-gpg-sign&nbsp;is&nbsp;useful&nbsp;to&nbsp;countermand<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;both&nbsp;commit.gpgSign&nbsp;configuration&nbsp;variable,&nbsp;and&nbsp;earlier&nbsp;--gpg-sign.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;--<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Do&nbsp;not&nbsp;interpret&nbsp;any&nbsp;more&nbsp;arguments&nbsp;as&nbsp;options.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;pathspec&gt;...<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;When&nbsp;pathspec&nbsp;is&nbsp;given&nbsp;on&nbsp;the&nbsp;command&nbsp;line,&nbsp;commit&nbsp;the&nbsp;contents&nbsp;of<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;the&nbsp;files&nbsp;that&nbsp;match&nbsp;the&nbsp;pathspec&nbsp;without&nbsp;recording&nbsp;the&nbsp;changes<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;already&nbsp;added&nbsp;to&nbsp;the&nbsp;index.&nbsp;The&nbsp;contents&nbsp;of&nbsp;these&nbsp;files&nbsp;are&nbsp;also<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;staged&nbsp;for&nbsp;the&nbsp;next&nbsp;commit&nbsp;on&nbsp;top&nbsp;of&nbsp;what&nbsp;have&nbsp;been&nbsp;staged&nbsp;before.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;For&nbsp;more&nbsp;details,&nbsp;see&nbsp;the&nbsp;pathspec&nbsp;entry&nbsp;in&nbsp;gitglossary(7).<br>
+<br>
+EXAMPLES<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;When&nbsp;recording&nbsp;your&nbsp;own&nbsp;work,&nbsp;the&nbsp;contents&nbsp;of&nbsp;modified&nbsp;files&nbsp;in&nbsp;your<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;working&nbsp;tree&nbsp;are&nbsp;temporarily&nbsp;stored&nbsp;to&nbsp;a&nbsp;staging&nbsp;area&nbsp;called&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"index"&nbsp;with&nbsp;git&nbsp;add.&nbsp;A&nbsp;file&nbsp;can&nbsp;be&nbsp;reverted&nbsp;back,&nbsp;only&nbsp;in&nbsp;the&nbsp;index<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;but&nbsp;not&nbsp;in&nbsp;the&nbsp;working&nbsp;tree,&nbsp;to&nbsp;that&nbsp;of&nbsp;the&nbsp;last&nbsp;commit&nbsp;with&nbsp;git<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;restore&nbsp;--staged&nbsp;&lt;file&gt;,&nbsp;which&nbsp;effectively&nbsp;reverts&nbsp;git&nbsp;add&nbsp;and&nbsp;prevents<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;the&nbsp;changes&nbsp;to&nbsp;this&nbsp;file&nbsp;from&nbsp;participating&nbsp;in&nbsp;the&nbsp;next&nbsp;commit.&nbsp;After<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;building&nbsp;the&nbsp;state&nbsp;to&nbsp;be&nbsp;committed&nbsp;incrementally&nbsp;with&nbsp;these&nbsp;commands,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;git&nbsp;commit&nbsp;(without&nbsp;any&nbsp;pathname&nbsp;parameter)&nbsp;is&nbsp;used&nbsp;to&nbsp;record&nbsp;what&nbsp;has<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;been&nbsp;staged&nbsp;so&nbsp;far.&nbsp;This&nbsp;is&nbsp;the&nbsp;most&nbsp;basic&nbsp;form&nbsp;of&nbsp;the&nbsp;command.&nbsp;An<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;example:<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$&nbsp;edit&nbsp;hello.c<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$&nbsp;git&nbsp;rm&nbsp;goodbye.c<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$&nbsp;git&nbsp;add&nbsp;hello.c<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$&nbsp;git&nbsp;commit<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Instead&nbsp;of&nbsp;staging&nbsp;files&nbsp;after&nbsp;each&nbsp;individual&nbsp;change,&nbsp;you&nbsp;can&nbsp;tell&nbsp;git<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;commit&nbsp;to&nbsp;notice&nbsp;the&nbsp;changes&nbsp;to&nbsp;the&nbsp;files&nbsp;whose&nbsp;contents&nbsp;are&nbsp;tracked&nbsp;in<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;your&nbsp;working&nbsp;tree&nbsp;and&nbsp;do&nbsp;corresponding&nbsp;git&nbsp;add&nbsp;and&nbsp;git&nbsp;rm&nbsp;for&nbsp;you.&nbsp;That<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;is,&nbsp;this&nbsp;example&nbsp;does&nbsp;the&nbsp;same&nbsp;as&nbsp;the&nbsp;earlier&nbsp;example&nbsp;if&nbsp;there&nbsp;is&nbsp;no<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;other&nbsp;change&nbsp;in&nbsp;your&nbsp;working&nbsp;tree:<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$&nbsp;edit&nbsp;hello.c<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$&nbsp;rm&nbsp;goodbye.c<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$&nbsp;git&nbsp;commit&nbsp;-a<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The&nbsp;command&nbsp;git&nbsp;commit&nbsp;-a&nbsp;first&nbsp;looks&nbsp;at&nbsp;your&nbsp;working&nbsp;tree,&nbsp;notices<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;that&nbsp;you&nbsp;have&nbsp;modified&nbsp;hello.c&nbsp;and&nbsp;removed&nbsp;goodbye.c,&nbsp;and&nbsp;performs<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;necessary&nbsp;git&nbsp;add&nbsp;and&nbsp;git&nbsp;rm&nbsp;for&nbsp;you.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;After&nbsp;staging&nbsp;changes&nbsp;to&nbsp;many&nbsp;files,&nbsp;you&nbsp;can&nbsp;alter&nbsp;the&nbsp;order&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;changes&nbsp;are&nbsp;recorded&nbsp;in,&nbsp;by&nbsp;giving&nbsp;pathnames&nbsp;to&nbsp;git&nbsp;commit.&nbsp;When<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;pathnames&nbsp;are&nbsp;given,&nbsp;the&nbsp;command&nbsp;makes&nbsp;a&nbsp;commit&nbsp;that&nbsp;only&nbsp;records&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;changes&nbsp;made&nbsp;to&nbsp;the&nbsp;named&nbsp;paths:<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$&nbsp;edit&nbsp;hello.c&nbsp;hello.h<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$&nbsp;git&nbsp;add&nbsp;hello.c&nbsp;hello.h<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$&nbsp;edit&nbsp;Makefile<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$&nbsp;git&nbsp;commit&nbsp;Makefile<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This&nbsp;makes&nbsp;a&nbsp;commit&nbsp;that&nbsp;records&nbsp;the&nbsp;modification&nbsp;to&nbsp;Makefile.&nbsp;The<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;changes&nbsp;staged&nbsp;for&nbsp;hello.c&nbsp;and&nbsp;hello.h&nbsp;are&nbsp;not&nbsp;included&nbsp;in&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;resulting&nbsp;commit.&nbsp;However,&nbsp;their&nbsp;changes&nbsp;are&nbsp;not&nbsp;lost&nbsp;—&nbsp;they&nbsp;are&nbsp;still<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;staged&nbsp;and&nbsp;merely&nbsp;held&nbsp;back.&nbsp;After&nbsp;the&nbsp;above&nbsp;sequence,&nbsp;if&nbsp;you&nbsp;do:<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$&nbsp;git&nbsp;commit<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;this&nbsp;second&nbsp;commit&nbsp;would&nbsp;record&nbsp;the&nbsp;changes&nbsp;to&nbsp;hello.c&nbsp;and&nbsp;hello.h&nbsp;as<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;expected.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;After&nbsp;a&nbsp;merge&nbsp;(initiated&nbsp;by&nbsp;git&nbsp;merge&nbsp;or&nbsp;git&nbsp;pull)&nbsp;stops&nbsp;because&nbsp;of<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;conflicts,&nbsp;cleanly&nbsp;merged&nbsp;paths&nbsp;are&nbsp;already&nbsp;staged&nbsp;to&nbsp;be&nbsp;committed&nbsp;for<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;you,&nbsp;and&nbsp;paths&nbsp;that&nbsp;conflicted&nbsp;are&nbsp;left&nbsp;in&nbsp;unmerged&nbsp;state.&nbsp;You&nbsp;would<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;have&nbsp;to&nbsp;first&nbsp;check&nbsp;which&nbsp;paths&nbsp;are&nbsp;conflicting&nbsp;with&nbsp;git&nbsp;status&nbsp;and<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;after&nbsp;fixing&nbsp;them&nbsp;manually&nbsp;in&nbsp;your&nbsp;working&nbsp;tree,&nbsp;you&nbsp;would&nbsp;stage&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;result&nbsp;as&nbsp;usual&nbsp;with&nbsp;git&nbsp;add:<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$&nbsp;git&nbsp;status&nbsp;|&nbsp;grep&nbsp;unmerged<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;unmerged:&nbsp;hello.c<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$&nbsp;edit&nbsp;hello.c<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$&nbsp;git&nbsp;add&nbsp;hello.c<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;After&nbsp;resolving&nbsp;conflicts&nbsp;and&nbsp;staging&nbsp;the&nbsp;result,&nbsp;git&nbsp;ls-files&nbsp;-u&nbsp;would<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;stop&nbsp;mentioning&nbsp;the&nbsp;conflicted&nbsp;path.&nbsp;When&nbsp;you&nbsp;are&nbsp;done,&nbsp;run&nbsp;git&nbsp;commit<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;to&nbsp;finally&nbsp;record&nbsp;the&nbsp;merge:<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$&nbsp;git&nbsp;commit<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;As&nbsp;with&nbsp;the&nbsp;case&nbsp;to&nbsp;record&nbsp;your&nbsp;own&nbsp;changes,&nbsp;you&nbsp;can&nbsp;use&nbsp;-a&nbsp;option&nbsp;to<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;save&nbsp;typing.&nbsp;One&nbsp;difference&nbsp;is&nbsp;that&nbsp;during&nbsp;a&nbsp;merge&nbsp;resolution,&nbsp;you<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;cannot&nbsp;use&nbsp;git&nbsp;commit&nbsp;with&nbsp;pathnames&nbsp;to&nbsp;alter&nbsp;the&nbsp;order&nbsp;the&nbsp;changes&nbsp;are<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;committed,&nbsp;because&nbsp;the&nbsp;merge&nbsp;should&nbsp;be&nbsp;recorded&nbsp;as&nbsp;a&nbsp;single&nbsp;commit.&nbsp;In<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;fact,&nbsp;the&nbsp;command&nbsp;refuses&nbsp;to&nbsp;run&nbsp;when&nbsp;given&nbsp;pathnames&nbsp;(but&nbsp;see&nbsp;-i<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;option).<br>
+<br>
+COMMIT&nbsp;INFORMATION<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Author&nbsp;and&nbsp;committer&nbsp;information&nbsp;is&nbsp;taken&nbsp;from&nbsp;the&nbsp;following<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;environment&nbsp;variables,&nbsp;if&nbsp;set:<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;GIT_AUTHOR_NAME<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;GIT_AUTHOR_EMAIL<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;GIT_AUTHOR_DATE<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;GIT_COMMITTER_NAME<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;GIT_COMMITTER_EMAIL<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;GIT_COMMITTER_DATE<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(nb&nbsp;"&lt;",&nbsp;"&gt;"&nbsp;and&nbsp;"\n"s&nbsp;are&nbsp;stripped)<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The&nbsp;author&nbsp;and&nbsp;committer&nbsp;names&nbsp;are&nbsp;by&nbsp;convention&nbsp;some&nbsp;form&nbsp;of&nbsp;a<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;personal&nbsp;name&nbsp;(that&nbsp;is,&nbsp;the&nbsp;name&nbsp;by&nbsp;which&nbsp;other&nbsp;humans&nbsp;refer&nbsp;to&nbsp;you),<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;although&nbsp;Git&nbsp;does&nbsp;not&nbsp;enforce&nbsp;or&nbsp;require&nbsp;any&nbsp;particular&nbsp;form.&nbsp;Arbitrary<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Unicode&nbsp;may&nbsp;be&nbsp;used,&nbsp;subject&nbsp;to&nbsp;the&nbsp;constraints&nbsp;listed&nbsp;above.&nbsp;This&nbsp;name<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;has&nbsp;no&nbsp;effect&nbsp;on&nbsp;authentication;&nbsp;for&nbsp;that,&nbsp;see&nbsp;the&nbsp;credential.username<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;variable&nbsp;in&nbsp;git-config(1).<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;In&nbsp;case&nbsp;(some&nbsp;of)&nbsp;these&nbsp;environment&nbsp;variables&nbsp;are&nbsp;not&nbsp;set,&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;information&nbsp;is&nbsp;taken&nbsp;from&nbsp;the&nbsp;configuration&nbsp;items&nbsp;user.name&nbsp;and<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;user.email,&nbsp;or,&nbsp;if&nbsp;not&nbsp;present,&nbsp;the&nbsp;environment&nbsp;variable&nbsp;EMAIL,&nbsp;or,&nbsp;if<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;that&nbsp;is&nbsp;not&nbsp;set,&nbsp;system&nbsp;user&nbsp;name&nbsp;and&nbsp;the&nbsp;hostname&nbsp;used&nbsp;for&nbsp;outgoing<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;mail&nbsp;(taken&nbsp;from&nbsp;/etc/mailname&nbsp;and&nbsp;falling&nbsp;back&nbsp;to&nbsp;the&nbsp;fully&nbsp;qualified<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;hostname&nbsp;when&nbsp;that&nbsp;file&nbsp;does&nbsp;not&nbsp;exist).<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The&nbsp;author.name&nbsp;and&nbsp;committer.name&nbsp;and&nbsp;their&nbsp;corresponding&nbsp;email<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;options&nbsp;override&nbsp;user.name&nbsp;and&nbsp;user.email&nbsp;if&nbsp;set&nbsp;and&nbsp;are&nbsp;overridden<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;themselves&nbsp;by&nbsp;the&nbsp;environment&nbsp;variables.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The&nbsp;typical&nbsp;usage&nbsp;is&nbsp;to&nbsp;set&nbsp;just&nbsp;the&nbsp;user.name&nbsp;and&nbsp;user.email<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;variables;&nbsp;the&nbsp;other&nbsp;options&nbsp;are&nbsp;provided&nbsp;for&nbsp;more&nbsp;complex&nbsp;use&nbsp;cases.<br>
+<br>
+DATE&nbsp;FORMATS<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The&nbsp;GIT_AUTHOR_DATE&nbsp;and&nbsp;GIT_COMMITTER_DATE&nbsp;environment&nbsp;variables<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;support&nbsp;the&nbsp;following&nbsp;date&nbsp;formats:<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Git&nbsp;internal&nbsp;format<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;It&nbsp;is&nbsp;&lt;unix-timestamp&gt;&nbsp;&lt;time-zone-offset&gt;,&nbsp;where&nbsp;&lt;unix-timestamp&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;is&nbsp;the&nbsp;number&nbsp;of&nbsp;seconds&nbsp;since&nbsp;the&nbsp;UNIX&nbsp;epoch.&nbsp;&nbsp;&lt;time-zone-offset&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;is&nbsp;a&nbsp;positive&nbsp;or&nbsp;negative&nbsp;offset&nbsp;from&nbsp;UTC.&nbsp;For&nbsp;example&nbsp;CET&nbsp;(which<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;is&nbsp;1&nbsp;hour&nbsp;ahead&nbsp;of&nbsp;UTC)&nbsp;is&nbsp;+0100.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;RFC&nbsp;2822<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The&nbsp;standard&nbsp;email&nbsp;format&nbsp;as&nbsp;described&nbsp;by&nbsp;RFC&nbsp;2822,&nbsp;for&nbsp;example<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Thu,&nbsp;07&nbsp;Apr&nbsp;2005&nbsp;22:13:13&nbsp;+0200.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ISO&nbsp;8601<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Time&nbsp;and&nbsp;date&nbsp;specified&nbsp;by&nbsp;the&nbsp;ISO&nbsp;8601&nbsp;standard,&nbsp;for&nbsp;example<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2005-04-07T22:13:13.&nbsp;The&nbsp;parser&nbsp;accepts&nbsp;a&nbsp;space&nbsp;instead&nbsp;of&nbsp;the&nbsp;T<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;character&nbsp;as&nbsp;well.&nbsp;Fractional&nbsp;parts&nbsp;of&nbsp;a&nbsp;second&nbsp;will&nbsp;be&nbsp;ignored,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;for&nbsp;example&nbsp;2005-04-07T22:13:13.019&nbsp;will&nbsp;be&nbsp;treated&nbsp;as<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2005-04-07T22:13:13.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Note<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;In&nbsp;addition,&nbsp;the&nbsp;date&nbsp;part&nbsp;is&nbsp;accepted&nbsp;in&nbsp;the&nbsp;following<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;formats:&nbsp;YYYY.MM.DD,&nbsp;MM/DD/YYYY&nbsp;and&nbsp;DD.MM.YYYY.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;In&nbsp;addition&nbsp;to&nbsp;recognizing&nbsp;all&nbsp;date&nbsp;formats&nbsp;above,&nbsp;the&nbsp;--date&nbsp;option<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;will&nbsp;also&nbsp;try&nbsp;to&nbsp;make&nbsp;sense&nbsp;of&nbsp;other,&nbsp;more&nbsp;human-centric&nbsp;date&nbsp;formats,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;such&nbsp;as&nbsp;relative&nbsp;dates&nbsp;like&nbsp;"yesterday"&nbsp;or&nbsp;"last&nbsp;Friday&nbsp;at&nbsp;noon".<br>
+<br>
+DISCUSSION<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Though&nbsp;not&nbsp;required,&nbsp;it’s&nbsp;a&nbsp;good&nbsp;idea&nbsp;to&nbsp;begin&nbsp;the&nbsp;commit&nbsp;message&nbsp;with<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a&nbsp;single&nbsp;short&nbsp;(no&nbsp;more&nbsp;than&nbsp;50&nbsp;characters)&nbsp;line&nbsp;summarizing&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;change,&nbsp;followed&nbsp;by&nbsp;a&nbsp;blank&nbsp;line&nbsp;and&nbsp;then&nbsp;a&nbsp;more&nbsp;thorough&nbsp;description.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The&nbsp;text&nbsp;up&nbsp;to&nbsp;the&nbsp;first&nbsp;blank&nbsp;line&nbsp;in&nbsp;a&nbsp;commit&nbsp;message&nbsp;is&nbsp;treated&nbsp;as<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;the&nbsp;commit&nbsp;title,&nbsp;and&nbsp;that&nbsp;title&nbsp;is&nbsp;used&nbsp;throughout&nbsp;Git.&nbsp;For&nbsp;example,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;git-format-patch(1)&nbsp;turns&nbsp;a&nbsp;commit&nbsp;into&nbsp;email,&nbsp;and&nbsp;it&nbsp;uses&nbsp;the&nbsp;title&nbsp;on<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;the&nbsp;Subject&nbsp;line&nbsp;and&nbsp;the&nbsp;rest&nbsp;of&nbsp;the&nbsp;commit&nbsp;in&nbsp;the&nbsp;body.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Git&nbsp;is&nbsp;to&nbsp;some&nbsp;extent&nbsp;character&nbsp;encoding&nbsp;agnostic.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp;The&nbsp;contents&nbsp;of&nbsp;the&nbsp;blob&nbsp;objects&nbsp;are&nbsp;uninterpreted&nbsp;sequences&nbsp;of<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;bytes.&nbsp;There&nbsp;is&nbsp;no&nbsp;encoding&nbsp;translation&nbsp;at&nbsp;the&nbsp;core&nbsp;level.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp;Path&nbsp;names&nbsp;are&nbsp;encoded&nbsp;in&nbsp;UTF-8&nbsp;normalization&nbsp;form&nbsp;C.&nbsp;This&nbsp;applies<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;to&nbsp;tree&nbsp;objects,&nbsp;the&nbsp;index&nbsp;file,&nbsp;ref&nbsp;names,&nbsp;as&nbsp;well&nbsp;as&nbsp;path&nbsp;names<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;in&nbsp;command&nbsp;line&nbsp;arguments,&nbsp;environment&nbsp;variables&nbsp;and&nbsp;config&nbsp;files<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(.git/config&nbsp;(see&nbsp;git-config(1)),&nbsp;gitignore(5),&nbsp;gitattributes(5)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;and&nbsp;gitmodules(5)).<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Note&nbsp;that&nbsp;Git&nbsp;at&nbsp;the&nbsp;core&nbsp;level&nbsp;treats&nbsp;path&nbsp;names&nbsp;simply&nbsp;as<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;sequences&nbsp;of&nbsp;non-NUL&nbsp;bytes,&nbsp;there&nbsp;are&nbsp;no&nbsp;path&nbsp;name&nbsp;encoding<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;conversions&nbsp;(except&nbsp;on&nbsp;Mac&nbsp;and&nbsp;Windows).&nbsp;Therefore,&nbsp;using&nbsp;non-ASCII<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;path&nbsp;names&nbsp;will&nbsp;mostly&nbsp;work&nbsp;even&nbsp;on&nbsp;platforms&nbsp;and&nbsp;file&nbsp;systems&nbsp;that<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;use&nbsp;legacy&nbsp;extended&nbsp;ASCII&nbsp;encodings.&nbsp;However,&nbsp;repositories&nbsp;created<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;on&nbsp;such&nbsp;systems&nbsp;will&nbsp;not&nbsp;work&nbsp;properly&nbsp;on&nbsp;UTF-8-based&nbsp;systems&nbsp;(e.g.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Linux,&nbsp;Mac,&nbsp;Windows)&nbsp;and&nbsp;vice&nbsp;versa.&nbsp;Additionally,&nbsp;many&nbsp;Git-based<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;tools&nbsp;simply&nbsp;assume&nbsp;path&nbsp;names&nbsp;to&nbsp;be&nbsp;UTF-8&nbsp;and&nbsp;will&nbsp;fail&nbsp;to&nbsp;display<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;other&nbsp;encodings&nbsp;correctly.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp;Commit&nbsp;log&nbsp;messages&nbsp;are&nbsp;typically&nbsp;encoded&nbsp;in&nbsp;UTF-8,&nbsp;but&nbsp;other<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;extended&nbsp;ASCII&nbsp;encodings&nbsp;are&nbsp;also&nbsp;supported.&nbsp;This&nbsp;includes<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ISO-8859-x,&nbsp;CP125x&nbsp;and&nbsp;many&nbsp;others,&nbsp;but&nbsp;not&nbsp;UTF-16/32,&nbsp;EBCDIC&nbsp;and<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;CJK&nbsp;multi-byte&nbsp;encodings&nbsp;(GBK,&nbsp;Shift-JIS,&nbsp;Big5,&nbsp;EUC-x,&nbsp;CP9xx&nbsp;etc.).<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Although&nbsp;we&nbsp;encourage&nbsp;that&nbsp;the&nbsp;commit&nbsp;log&nbsp;messages&nbsp;are&nbsp;encoded&nbsp;in<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;UTF-8,&nbsp;both&nbsp;the&nbsp;core&nbsp;and&nbsp;Git&nbsp;Porcelain&nbsp;are&nbsp;designed&nbsp;not&nbsp;to&nbsp;force&nbsp;UTF-8<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;on&nbsp;projects.&nbsp;If&nbsp;all&nbsp;participants&nbsp;of&nbsp;a&nbsp;particular&nbsp;project&nbsp;find&nbsp;it&nbsp;more<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;convenient&nbsp;to&nbsp;use&nbsp;legacy&nbsp;encodings,&nbsp;Git&nbsp;does&nbsp;not&nbsp;forbid&nbsp;it.&nbsp;However,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;there&nbsp;are&nbsp;a&nbsp;few&nbsp;things&nbsp;to&nbsp;keep&nbsp;in&nbsp;mind.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.&nbsp;git&nbsp;commit&nbsp;and&nbsp;git&nbsp;commit-tree&nbsp;issue&nbsp;a&nbsp;warning&nbsp;if&nbsp;the&nbsp;commit&nbsp;log<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;message&nbsp;given&nbsp;to&nbsp;it&nbsp;does&nbsp;not&nbsp;look&nbsp;like&nbsp;a&nbsp;valid&nbsp;UTF-8&nbsp;string,&nbsp;unless<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;you&nbsp;explicitly&nbsp;say&nbsp;your&nbsp;project&nbsp;uses&nbsp;a&nbsp;legacy&nbsp;encoding.&nbsp;The&nbsp;way&nbsp;to<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;say&nbsp;this&nbsp;is&nbsp;to&nbsp;have&nbsp;i18n.commitEncoding&nbsp;in&nbsp;.git/config&nbsp;file,&nbsp;like<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;this:<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[i18n]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;commitEncoding&nbsp;=&nbsp;ISO-8859-1<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Commit&nbsp;objects&nbsp;created&nbsp;with&nbsp;the&nbsp;above&nbsp;setting&nbsp;record&nbsp;the&nbsp;value&nbsp;of<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i18n.commitEncoding&nbsp;in&nbsp;their&nbsp;encoding&nbsp;header.&nbsp;This&nbsp;is&nbsp;to&nbsp;help&nbsp;other<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;people&nbsp;who&nbsp;look&nbsp;at&nbsp;them&nbsp;later.&nbsp;Lack&nbsp;of&nbsp;this&nbsp;header&nbsp;implies&nbsp;that&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;commit&nbsp;log&nbsp;message&nbsp;is&nbsp;encoded&nbsp;in&nbsp;UTF-8.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.&nbsp;git&nbsp;log,&nbsp;git&nbsp;show,&nbsp;git&nbsp;blame&nbsp;and&nbsp;friends&nbsp;look&nbsp;at&nbsp;the&nbsp;encoding<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;header&nbsp;of&nbsp;a&nbsp;commit&nbsp;object,&nbsp;and&nbsp;try&nbsp;to&nbsp;re-code&nbsp;the&nbsp;log&nbsp;message&nbsp;into<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;UTF-8&nbsp;unless&nbsp;otherwise&nbsp;specified.&nbsp;You&nbsp;can&nbsp;specify&nbsp;the&nbsp;desired<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;output&nbsp;encoding&nbsp;with&nbsp;i18n.logOutputEncoding&nbsp;in&nbsp;.git/config&nbsp;file,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;like&nbsp;this:<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[i18n]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;logOutputEncoding&nbsp;=&nbsp;ISO-8859-1<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;If&nbsp;you&nbsp;do&nbsp;not&nbsp;have&nbsp;this&nbsp;configuration&nbsp;variable,&nbsp;the&nbsp;value&nbsp;of<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i18n.commitEncoding&nbsp;is&nbsp;used&nbsp;instead.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Note&nbsp;that&nbsp;we&nbsp;deliberately&nbsp;chose&nbsp;not&nbsp;to&nbsp;re-code&nbsp;the&nbsp;commit&nbsp;log&nbsp;message<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;when&nbsp;a&nbsp;commit&nbsp;is&nbsp;made&nbsp;to&nbsp;force&nbsp;UTF-8&nbsp;at&nbsp;the&nbsp;commit&nbsp;object&nbsp;level,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;because&nbsp;re-coding&nbsp;to&nbsp;UTF-8&nbsp;is&nbsp;not&nbsp;necessarily&nbsp;a&nbsp;reversible&nbsp;operation.<br>
+<br>
+ENVIRONMENT&nbsp;AND&nbsp;CONFIGURATION&nbsp;VARIABLES<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The&nbsp;editor&nbsp;used&nbsp;to&nbsp;edit&nbsp;the&nbsp;commit&nbsp;log&nbsp;message&nbsp;will&nbsp;be&nbsp;chosen&nbsp;from&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;GIT_EDITOR&nbsp;environment&nbsp;variable,&nbsp;the&nbsp;core.editor&nbsp;configuration<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;variable,&nbsp;the&nbsp;VISUAL&nbsp;environment&nbsp;variable,&nbsp;or&nbsp;the&nbsp;EDITOR&nbsp;environment<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;variable&nbsp;(in&nbsp;that&nbsp;order).&nbsp;See&nbsp;git-var(1)&nbsp;for&nbsp;details.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Everything&nbsp;above&nbsp;this&nbsp;line&nbsp;in&nbsp;this&nbsp;section&nbsp;isn’t&nbsp;included&nbsp;from&nbsp;the&nbsp;git-<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;config(1)&nbsp;documentation.&nbsp;The&nbsp;content&nbsp;that&nbsp;follows&nbsp;is&nbsp;the&nbsp;same&nbsp;as&nbsp;what’s<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;found&nbsp;there:<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;commit.cleanup<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This&nbsp;setting&nbsp;overrides&nbsp;the&nbsp;default&nbsp;of&nbsp;the&nbsp;--cleanup&nbsp;option&nbsp;in&nbsp;git<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;commit.&nbsp;See&nbsp;git-commit(1)&nbsp;for&nbsp;details.&nbsp;Changing&nbsp;the&nbsp;default&nbsp;can&nbsp;be<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;useful&nbsp;when&nbsp;you&nbsp;always&nbsp;want&nbsp;to&nbsp;keep&nbsp;lines&nbsp;that&nbsp;begin&nbsp;with&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;comment&nbsp;character&nbsp;#&nbsp;in&nbsp;your&nbsp;log&nbsp;message,&nbsp;in&nbsp;which&nbsp;case&nbsp;you&nbsp;would&nbsp;do<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;git&nbsp;config&nbsp;commit.cleanup&nbsp;whitespace&nbsp;(note&nbsp;that&nbsp;you&nbsp;will&nbsp;have&nbsp;to<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;remove&nbsp;the&nbsp;help&nbsp;lines&nbsp;that&nbsp;begin&nbsp;with&nbsp;#&nbsp;in&nbsp;the&nbsp;commit&nbsp;log&nbsp;template<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;yourself,&nbsp;if&nbsp;you&nbsp;do&nbsp;this).<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;commit.gpgSign<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A&nbsp;boolean&nbsp;to&nbsp;specify&nbsp;whether&nbsp;all&nbsp;commits&nbsp;should&nbsp;be&nbsp;GPG&nbsp;signed.&nbsp;Use<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;of&nbsp;this&nbsp;option&nbsp;when&nbsp;doing&nbsp;operations&nbsp;such&nbsp;as&nbsp;rebase&nbsp;can&nbsp;result&nbsp;in&nbsp;a<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;large&nbsp;number&nbsp;of&nbsp;commits&nbsp;being&nbsp;signed.&nbsp;It&nbsp;may&nbsp;be&nbsp;convenient&nbsp;to&nbsp;use<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;an&nbsp;agent&nbsp;to&nbsp;avoid&nbsp;typing&nbsp;your&nbsp;GPG&nbsp;passphrase&nbsp;several&nbsp;times.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;commit.status<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A&nbsp;boolean&nbsp;to&nbsp;enable/disable&nbsp;inclusion&nbsp;of&nbsp;status&nbsp;information&nbsp;in&nbsp;the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;commit&nbsp;message&nbsp;template&nbsp;when&nbsp;using&nbsp;an&nbsp;editor&nbsp;to&nbsp;prepare&nbsp;the&nbsp;commit<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;message.&nbsp;Defaults&nbsp;to&nbsp;true.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;commit.template<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Specify&nbsp;the&nbsp;pathname&nbsp;of&nbsp;a&nbsp;file&nbsp;to&nbsp;use&nbsp;as&nbsp;the&nbsp;template&nbsp;for&nbsp;new<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;commit&nbsp;messages.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;commit.verbose<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A&nbsp;boolean&nbsp;or&nbsp;int&nbsp;to&nbsp;specify&nbsp;the&nbsp;level&nbsp;of&nbsp;verbosity&nbsp;with&nbsp;git&nbsp;commit.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;See&nbsp;git-commit(1).<br>
+<br>
+HOOKS<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This&nbsp;command&nbsp;can&nbsp;run&nbsp;commit-msg,&nbsp;prepare-commit-msg,&nbsp;pre-commit,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;post-commit&nbsp;and&nbsp;post-rewrite&nbsp;hooks.&nbsp;See&nbsp;githooks(5)&nbsp;for&nbsp;more<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;information.<br>
+<br>
+FILES<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$GIT_DIR/COMMIT_EDITMSG<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This&nbsp;file&nbsp;contains&nbsp;the&nbsp;commit&nbsp;message&nbsp;of&nbsp;a&nbsp;commit&nbsp;in&nbsp;progress.&nbsp;If<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;git&nbsp;commit&nbsp;exits&nbsp;due&nbsp;to&nbsp;an&nbsp;error&nbsp;before&nbsp;creating&nbsp;a&nbsp;commit,&nbsp;any<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;commit&nbsp;message&nbsp;that&nbsp;has&nbsp;been&nbsp;provided&nbsp;by&nbsp;the&nbsp;user&nbsp;(e.g.,&nbsp;in&nbsp;an<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;editor&nbsp;session)&nbsp;will&nbsp;be&nbsp;available&nbsp;in&nbsp;this&nbsp;file,&nbsp;but&nbsp;will&nbsp;be<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;overwritten&nbsp;by&nbsp;the&nbsp;next&nbsp;invocation&nbsp;of&nbsp;git&nbsp;commit.<br>
+<br>
+SEE&nbsp;ALSO<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;git-add(1),&nbsp;git-rm(1),&nbsp;git-mv(1),&nbsp;git-merge(1),&nbsp;git-commit-tree(1)<br>
+<br>
+GIT<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Part&nbsp;of&nbsp;the&nbsp;git(1)&nbsp;suite<br>
+<br>
+Git&nbsp;2.43.0&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;05/20/2024&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;GIT-COMMIT(1)</div></div>
+            
+                            
+      </div>
+    </div>
+  </div>
+  
+</div>
+<script>
+var activetab = 0;
+function submitTryit(n) {
+  var actionpage = "";
+  var a = [], b = [], cc, j;
+      if (window.editor) {
+      window.editor.save();
+    }
+    var text = document.getElementById("textareaCode").value;
+  var ifr = document.createElement("iframe");
+  ifr.setAttribute("frameborder", "0");
+  ifr.setAttribute("class", "iframeResult");
+  ifr.setAttribute("name", "iframeResult_0");  
+  ifr.setAttribute("id", "iframeResult_0");    
+    document.getElementById("iframewrapper").innerHTML = "";
+    document.getElementById("iframewrapper").appendChild(ifr);
+    
+    
+actionpage = 'https://try.w3schools.com/try_bash.php';  document.getElementById("iframeResult_" + activetab).addEventListener("load", hideSpinner);
+  displaySpinner(activetab);
+  var t=text;
+  t=t.replace(/=/gi,"w3equalsign");
+  t=t.replace(/\+/gi,"w3plussign");    
+  var pos=t.search(/script/i);
+  while (pos > 0) {
+    t = t.substring(0,pos) + "w3" + t.substr(pos,3) + "w3" + t.substr(pos+3,3) + "tag" + t.substr(pos+6);
+    pos=t.search(/script/i);
+  }
+    
+  document.getElementById("code").value=t;
+      document.getElementById("codeForm").action = actionpage + "?x=" + Math.random();      
+    document.getElementById('codeForm').method = "post";
+  document.getElementById('codeForm').acceptCharset = "utf-8";
+  document.getElementById('codeForm').target = "iframeResult_" + activetab;
+  document.getElementById("codeForm").submit();
+    
+}
+
+function hideSpinner() {
+  document.getElementById("runloadercontainer").style.display = "none";
+}
+function displaySpinner(n) {
+  var i, c, w, h, r, top;
+  i = document.getElementById("iframeResult_" + n);
+  w = w3_getStyleValue(i, "width");
+  h = w3_getStyleValue(i, "height");
+  c = document.getElementById("runloadercontainer");
+  c.style.width = w;
+  c.style.height = h;
+  c.style.display = "block";
+  w = Number(w.replace("px", "")) / 5;
+  r = document.getElementById("runloader");
+  r.style.width = w + "px";
+  r.style.height = w + "px";
+  h = w3_getStyleValue(r, "height");
+  h = Number(h.replace("px", "")) / 2;
+  top = w3_getStyleValue(c, "height");
+  top = Number(top.replace("px", "")) / 2;
+  top = top - h
+  r.style.top = top + "px";
+}
+
+var currentStack=true;
+if ((window.screen.availWidth <= 768 && window.innerHeight > window.innerWidth) || "" == " horizontal") {restack(true);}
+function restack(horizontal) {
+    var tc, ic, t, i, c, f, sv, sh, d, b, height, flt, width;
+    tc = document.getElementById("textareacontainer");
+    ic = document.getElementById("iframecontainer");
+    t = document.getElementById("textarea");
+    i = document.getElementById("iframe");
+    c = document.getElementById("container");    
+    sv = document.getElementById("stackV");
+    sh = document.getElementById("stackH");
+    b = document.getElementsByClassName("localhostoutercontainer");
+    tc.className = tc.className.replace("horizontal", "");
+    ic.className = ic.className.replace("horizontal", "");        
+    t.className = t.className.replace("horizontal", "");        
+    i.className = i.className.replace("horizontal", "");        
+    c.className = c.className.replace("horizontal", "");                        
+    if (b[0]) {b[0].className = b[0].className.replace("horizontal", "")};
+    if (sv) {sv.className = sv.className.replace("horizontal", "")};
+    if (sv) {sh.className = sh.className.replace("horizontal", "")};
+    stack = "";
+    if (horizontal) {
+        tc.className = tc.className + " horizontal";
+        ic.className = ic.className + " horizontal";        
+        t.className = t.className + " horizontal";        
+        i.className = i.className + " horizontal";                
+        c.className = c.className + " horizontal";                
+        if (sv) {sv.className = sv.className + " horizontal"};
+        if (sv) {sh.className = sh.className + " horizontal"};
+        if (b[0]) {b[0].className = b[0].className + " horizontal"};        
+        stack = " horizontal";
+        document.getElementById("textareacontainer").style.height = "50%";
+        document.getElementById("iframecontainer").style.height = "50%";
+        document.getElementById("textareacontainer").style.width = "100%";
+        document.getElementById("iframecontainer").style.width = "100%";
+        currentStack=false;
+    } else {
+        document.getElementById("textareacontainer").style.height = "100%";
+        document.getElementById("iframecontainer").style.height = "100%";
+        document.getElementById("textareacontainer").style.width = "50%";
+        document.getElementById("iframecontainer").style.width = "50%";
+        currentStack=true;        
+    }
+    fixDragBtn();
+    showFrameSize();
+    
+}
+function showFrameSize() {
+  var t;
+  var width, height;
+  width = Number(w3_getStyleValue(document.getElementsByClassName("iframeResult")[activetab], "width").replace("px", "")).toFixed();
+  height = Number(w3_getStyleValue(document.getElementsByClassName("iframeResult")[activetab], "height").replace("px", "")).toFixed();
+  document.getElementById("framesize").innerHTML = "Result Size: <span>" + width + " x " + height + "</span>";
+}
+var dragging = false;
+var stack;
+var sidebarwidth = 0;
+function fixDragBtn() {
+  var textareawidth, leftpadding, dragleft, containertop, buttonwidth
+  var containertop = Number(w3_getStyleValue(document.getElementById("container"), "top").replace("px", ""));
+  if (stack != " horizontal") {
+    document.getElementById("dragbar").style.width = "5px";    
+    textareasize = Number(w3_getStyleValue(document.getElementById("textareawrapper"), "width").replace("px", ""));
+    leftpadding = Number(w3_getStyleValue(document.getElementById("textarea"), "padding-left").replace("px", ""));
+    buttonwidth = Number(w3_getStyleValue(document.getElementById("dragbar"), "width").replace("px", ""));
+    textareaheight = w3_getStyleValue(document.getElementById("textareawrapper"), "height");
+    dragleft = textareasize + leftpadding + (leftpadding / 2) - (buttonwidth / 2);
+    document.getElementById("dragbar").style.top = containertop + "px";
+    document.getElementById("dragbar").style.left = dragleft + "px";
+    document.getElementById("dragbar").style.height = textareaheight;
+    document.getElementById("dragbar").style.cursor = "col-resize";
+    
+  } else {
+    document.getElementById("dragbar").style.height = "5px";
+    if (window.getComputedStyle) {
+        textareawidth = window.getComputedStyle(document.getElementById("textareawrapper"),null).getPropertyValue("height");
+        textareaheight = window.getComputedStyle(document.getElementById("textareawrapper"),null).getPropertyValue("width");
+        leftpadding = window.getComputedStyle(document.getElementById("textarea"),null).getPropertyValue("padding-top");
+        buttonwidth = window.getComputedStyle(document.getElementById("dragbar"),null).getPropertyValue("height");
+    } else {
+        dragleft = document.getElementById("textareawrapper").currentStyle["width"];
+    }
+    textareawidth = Number(textareawidth.replace("px", ""));
+    leftpadding = Number(leftpadding .replace("px", ""));
+    buttonwidth = Number(buttonwidth .replace("px", ""));
+    dragleft = containertop + textareawidth + leftpadding + (leftpadding / 2);
+    document.getElementById("dragbar").style.top = dragleft + "px";
+    document.getElementById("dragbar").style.left = "5px";
+    document.getElementById("dragbar").style.width = textareaheight;
+    document.getElementById("dragbar").style.cursor = "row-resize";        
+  }
+
+  if (window.w3TryitLangSync) { w3TryitLangSync(); }
+}
+function dragstart(e) {
+  e.preventDefault();
+  dragging = true;
+  var main = document.getElementById("iframecontainer");
+}
+function dragmove(e) {
+  if (dragging) 
+  {
+    document.getElementById("shield").style.display = "block";        
+    if (stack != " horizontal") {
+      if (document.getElementById("sidebar")) {
+        sidebarwidth = Number(w3_getStyleValue(document.getElementById("sidebar"), "width").replace("px", ""));
+        if (!sidebarwidth) sidebarwidth = 0;
+      }
+      var percentage = (e.pageX / (window.innerWidth - (sidebarwidth + 15))) * 100;
+      if (percentage > 5 && percentage < 98) {
+        var mainPercentage = 100-percentage;
+        document.getElementById("textareacontainer").style.width = percentage + "%";
+        document.getElementById("iframecontainer").style.width = mainPercentage + "%";
+        fixDragBtn();
+      }
+    } else {
+      var containertop = Number(w3_getStyleValue(document.getElementById("container"), "top").replace("px", ""));
+      var percentage = ((e.pageY - containertop + 20) / (window.innerHeight - containertop + 20)) * 100;
+      if (percentage > 5 && percentage < 98) {
+        var mainPercentage = 100-percentage;
+        document.getElementById("textareacontainer").style.height = percentage + "%";
+        document.getElementById("iframecontainer").style.height = mainPercentage + "%";
+        fixDragBtn();
+      }
+    }
+    showFrameSize();    
+    
+  }
+}
+function dragend() {
+  document.getElementById("shield").style.display = "none";
+  dragging = false;
+  var vend = navigator.vendor;
+  if (window.editor && vend.indexOf("Apple") == -1) {
+      window.editor.refresh();
+  }
+}
+if (window.addEventListener) {              
+  document.getElementById("dragbar").addEventListener("mousedown", function(e) {dragstart(e);});
+  document.getElementById("dragbar").addEventListener("touchstart", function(e) {dragstart(e);});
+  window.addEventListener("mousemove", function(e) {dragmove(e);});
+  window.addEventListener("touchmove", function(e) {dragmove(e);});
+  window.addEventListener("mouseup", dragend);
+  window.addEventListener("touchend", dragend);
+  window.addEventListener("load", fixDragBtn);
+  window.addEventListener("load", showFrameSize);
+  window.addEventListener("load", addKeyboardShortcut);    
+  
+}
+
+function addKeyboardShortcut() {
+  window.addEventListener("keydown", addRunShortcut);
+}
+
+function addRunShortcut() {
+  if (event.ctrlKey && event.altKey && (event.key == "r" || event.key == "R")) {
+    document.getElementById("runbtn").click();
+  }
+
+  if (event.ctrlKey && event.altKey && (event.key == "o" || event.key == "O")) {
+    restack(currentStack);
+  }
+  if (event.ctrlKey && event.altKey && (event.key == "d" || event.key == "D")) {
+    retheme();
+  }
+  if (event.ctrlKey && event.altKey && (event.key == "a" || event.key == "A")) {
+    spaceIt.showDialog();
+  }
+  if (event.ctrlKey && event.altKey && (event.key == "p" || event.key == "P")) {
+    window.open("https://spaces.w3schools.com/");
+  }
+}
+
+
+function retheme() {
+  var cc = document.body.className;
+  if (cc.indexOf("darktheme") > -1) {
+    document.body.className = cc.replace("darktheme", "");
+    if (opener) {opener.document.body.className = cc.replace("darktheme", "");}
+    localStorage.setItem("preferredmode", "light");
+  } else {
+    document.body.className += " darktheme";
+    if (opener) {opener.document.body.className += " darktheme";}
+    localStorage.setItem("preferredmode", "dark");
+  }
+}
+(
+function setThemeMode() {
+  var x = localStorage.getItem("preferredmode");
+  if (x == "dark") {
+    document.body.className += " darktheme";
+  }
+})();
+function colorcoding() {
+  var ua = navigator.userAgent;
+  //Opera Mini refreshes the page when trying to edit the textarea.
+  if (ua && ua.toUpperCase().indexOf("OPERA MINI") > -1) { return false; }
+  window.editor = CodeMirror.fromTextArea(document.getElementById("textareaCode"), {
+  mode: "text/x-sh",
+  lineWrapping: true,
+  smartIndent: false,
+  htmlMode: true,
+  autocorrect: false,      
+  addModeClass: true,
+    });
+}
+colorcoding();
+function clickTab(x, n) {
+  var resultdivs = [];
+  activetab = n;
+    document.getElementById(x).style.display = "block";  
+  document.getElementById(x + "tab").className += " tabselected";
+}
+function w3_getStyleValue(elmnt,style) {
+    if (window.getComputedStyle) {
+        return window.getComputedStyle(elmnt,null).getPropertyValue(style);
+    } else {
+        return elmnt.currentStyle[style];
+    }
+}
+function openMenu() {
+    var x = document.getElementById("navbarDropMenu");
+    var y = document.getElementById("menuOverlay");
+    var z = document.getElementById("menuButton");
+    if (z.className.indexOf("w3-text-gray") == -1) {
+        z.className += " w3-text-gray";
+    } else { 
+        z.className = z.className.replace(" w3-text-gray", "");
+    }
+    if (z.className.indexOf("w3-gray") == -1) {
+        z.className += " w3-gray";
+    } else { 
+        z.className = z.className.replace(" w3-gray", "");
+    }
+    if (x.className.indexOf("w3-show") == -1) {
+        x.className += " w3-show";
+    } else { 
+        x.className = x.className.replace(" w3-show", "");
+    }
+    if (y.className.indexOf("w3-show") == -1) {
+        y.className += " w3-show";
+    } else { 
+        y.className = y.className.replace(" w3-show", "");
+    }
+
+}
+// When the user clicks anywhere outside of the modal, close it
+window.onclick = function(event) {
+    if (event.target == document.getElementById("menuOverlay")) {
+        openMenu();
+    }
+}
+function setCodewindowHeight() {
+  var i;
+  var txw = document.getElementById("textareawrapper");
+  var txwh = w3_getStyleValue(txw,"height");
+  var qwsa = document.getElementsByClassName("codewindow");
+  for (i = 0; i < qwsa.length; i++) {
+    qwsa[i].style.height = txwh;
+    qwsa[i].style.setProperty("overflow", "auto", "important");
+  }
+}
+function docReady(fn) {
+  document.addEventListener("DOMContentLoaded", fn);
+  if (document.readyState === "interactive" || document.readyState === "complete" ) {
+    fn();
+  }
+}
+w3TryitLangs.build({
+  mount: document.getElementsByClassName("trytopnav")[0],
+  track: document.getElementById("textareawrapper"),
+  current: w3TryitLangs.keyForPage("Git")
+});
+uic_prov_al();
+</script>
+</body>
+
+<!-- Mirrored from www.w3schools.com/git/trygit.php?filename=demo_git_help_commit by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 12:13:40 GMT -->
+</html>

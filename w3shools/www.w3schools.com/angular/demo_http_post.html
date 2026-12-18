@@ -1,0 +1,33 @@
+<h3>HTTPClient POST</h3>
+<button id="btn">Create Post</button>
+<p id="status" hidden>Sending...</p>
+<div id="result" hidden>
+  <p>Created Post ID: <span id="postId">101</span></p>
+  <p>Title: <span id="postTitle">foo</span></p>
+  
+</div>
+<p id="error" style="color:crimson" hidden>Failed to create post</p>
+<script>
+  (function() {
+    var btn = document.getElementById('btn');
+    var statusEl = document.getElementById('status');
+    var res = document.getElementById('result');
+    var err = document.getElementById('error');
+    var postId = document.getElementById('postId');
+    var postTitle = document.getElementById('postTitle');
+    btn.addEventListener('click', function() {
+      btn.disabled = true;
+      res.hidden = true;
+      err.hidden = true;
+      statusEl.hidden = false;
+      // Simulate network delay and success response
+      setTimeout(function() {
+        statusEl.hidden = true;
+        postId.textContent = '101';
+        postTitle.textContent = 'foo';
+        res.hidden = false;
+        btn.disabled = false;
+      }, 500);
+    });
+  })();
+  </script>

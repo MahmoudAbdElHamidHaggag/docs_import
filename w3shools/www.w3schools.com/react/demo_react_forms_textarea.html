@@ -1,0 +1,12 @@
+<div id="root">
+  <form>
+    <label>Write here:<textarea id="name" oninput="updateName()"></textarea></label>
+    <p>Current value: <span id="currentname"></span></p>
+  </form>
+</div>
+
+<script>
+function updateName() {
+  document.getElementById("currentname").innerHTML = document.getElementById("name").value;
+}
+</script>

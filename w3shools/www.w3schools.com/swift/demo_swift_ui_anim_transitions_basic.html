@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_anim_transitions_basic.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+<head>
+<meta charset="utf-8" />
+<title>Transitions: Opacity + Scale (Result)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+  body{font-family:-apple-system,system-ui,Segoe UI,Roboto,Arial,sans-serif;margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center}
+  .wrap{display:flex;flex-direction:column;gap:12px;align-items:center}
+  .panel{padding:12px;background:rgba(10,132,255,.1);border-radius:8px;opacity:0;transform:scale(.9);transition:opacity .35s ease, transform .35s ease}
+  .panel.on{opacity:1;transform:scale(1)}
+  button{appearance:none;border:none;background:#0a84ff;color:#fff;border-radius:8px;padding:8px 12px;cursor:pointer}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <button id="btn">Show</button>
+    <div id="panel" class="panel" hidden>Hello</div>
+  </div>
+<script>
+(function(){
+  const btn=document.getElementById('btn');
+  const p=document.getElementById('panel');
+  let show=false;
+  function render(){
+    show? p.removeAttribute('hidden') : p.setAttribute('hidden','hidden');
+    // allow hidden toggle to apply, then transition
+    requestAnimationFrame(()=>{ p.classList.toggle('on', show); });
+    btn.textContent=show? 'Hide':'Show';
+  }
+  btn.onclick=()=>{ show=!show; render(); };
+  render();
+})();
+</script>
+</body>
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_anim_transitions_basic.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+</html>

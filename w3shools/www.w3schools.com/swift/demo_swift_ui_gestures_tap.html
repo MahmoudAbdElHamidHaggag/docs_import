@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_gestures_tap.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+<head>
+<meta charset="utf-8" />
+<title>SwiftUI Gestures: Tap & Long Press (Demo)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+  :root { --green:#22c55e; --gray:#9ca3af; --system-blue:#0a84ff; }
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; margin: 0; padding: 16px; }
+  .wrap { display:flex; gap:16px; align-items:center; }
+  .circle { width: 80px; height: 80px; border-radius: 50%; background: var(--gray); display:flex; align-items:center; justify-content:center; color:#fff; user-select:none; transition: transform 150ms ease; }
+  .on { background: var(--green); }
+  .pressed { transform: scale(0.9); }
+  button { appearance:none; background:transparent; border:none; color:var(--system-blue); font-size:17px; padding:8px 12px; border-radius:8px; cursor:pointer; }
+  .note { margin-top: 12px; color: #555; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div id="circle" class="circle" tabindex="0" aria-label="circle">Tap</div>
+  <button id="reset">Reset</button>
+</div>
+<p class="note">Tip: Click to toggle green/gray. Press and hold for 500ms to see a brief scale effect.</p>
+<script>
+(function(){
+  const circle = document.getElementById('circle');
+  const reset = document.getElementById('reset');
+  let on = false;
+  let pressTimer = null;
+  let pressed = false;
+
+  function render(){
+    circle.classList.toggle('on', on);
+    circle.classList.toggle('pressed', pressed);
+  }
+
+  circle.addEventListener('click', () => {
+    on = !on; render();
+  });
+
+  function startPress(){
+    if (pressTimer) clearTimeout(pressTimer);
+    pressTimer = setTimeout(() => {
+      pressed = true; render();
+      setTimeout(() => { pressed = false; render(); }, 300);
+    }, 500);
+  }
+  function endPress(){ if (pressTimer) { clearTimeout(pressTimer); pressTimer = null; } }
+
+  circle.addEventListener('mousedown', startPress);
+  circle.addEventListener('mouseup', endPress);
+  circle.addEventListener('mouseleave', endPress);
+  circle.addEventListener('touchstart', (e)=>{ e.preventDefault(); startPress(); }, {passive:false});
+  circle.addEventListener('touchend', endPress);
+
+  reset.addEventListener('click', () => { on = false; pressed = false; render(); });
+
+  render();
+})();
+</script>
+</body>
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_gestures_tap.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+</html>

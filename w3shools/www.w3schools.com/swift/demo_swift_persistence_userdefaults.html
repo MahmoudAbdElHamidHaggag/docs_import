@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_persistence_userdefaults.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+<head>
+<meta charset="utf-8" />
+<title>UserDefaults (Result)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+  body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;margin:0;padding:16px}
+  input{padding:8px;border:1px solid #cbd5e1;border-radius:8px;width:100%;max-width:360px}
+  .greet{margin-bottom:8px}
+</style>
+</head>
+<body>
+<div class="greet" id="greet">Hello, Guest</div>
+<input id="name" type="text" placeholder="Username" />
+<script>
+(function(){
+  const KEY = 'username';
+  const input = document.getElementById('name');
+  const greet = document.getElementById('greet');
+  function render(){ const u = (input.value||'').trim(); greet.textContent = 'Hello, ' + (u || 'Guest'); }
+  function load(){ input.value = localStorage.getItem(KEY)||''; render(); }
+  function save(){ localStorage.setItem(KEY, input.value); render(); }
+  input.addEventListener('input', save);
+  load();
+})();
+</script>
+</body>
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_persistence_userdefaults.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_bgsession_config.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+<head>
+<meta charset="utf-8" />
+<title>Background URLSession: Configure (Demo Result)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; margin: 0; padding: 16px; }
+  label { display:block; margin-bottom: 8px; }
+  input[type=text] { padding:8px; border:1px solid #ccc; border-radius:6px; width:100%; max-width:480px; }
+  .out { margin-top:12px; padding:12px; background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; white-space:pre-wrap; }
+  button { margin-top: 8px; padding:8px 12px; border:1px solid #ccc; background:#fff; cursor:pointer; border-radius:6px; }
+</style>
+</head>
+<body>
+<h2>Configure background session (simulated)</h2>
+<label>Identifier <input id="ident" type="text" value="com.example.bg"></label>
+<button id="create">Create Session</button>
+<div id="out" class="out" aria-live="polite"></div>
+<script>
+(function(){
+  const out = document.getElementById('out');
+  document.getElementById('create').addEventListener('click', ()=>{
+    const id = document.getElementById('ident').value.trim() || '(none)';
+    out.textContent = 'Created background config with identifier: ' + id + '\nDelegate: URLSessionDownloadDelegate (simulated)';
+  });
+})();
+</script>
+</body>
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_bgsession_config.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+</html>

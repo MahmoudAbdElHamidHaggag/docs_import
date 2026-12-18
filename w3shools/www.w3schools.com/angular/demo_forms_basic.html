@@ -1,0 +1,24 @@
+<h3>Forms</h3>
+<form>
+  <label>
+    Name:
+    <input id="name" name="name" placeholder="Enter your name">
+  </label>
+  <button type="submit">Submit</button>
+</form>
+<p id="value">Value: </p>
+<p id="submitted" style="color:#555"></p>
+<script>
+  (function(){
+    var input = document.getElementById('name');
+    var value = document.getElementById('value');
+    var submitted = document.getElementById('submitted');
+    function render(){ value.textContent = 'Value: ' + (input.value || ''); }
+    input.addEventListener('input', render);
+    document.querySelector('form').addEventListener('submit', function(e){
+      e.preventDefault();
+      submitted.textContent = 'Submitted: ' + (input.value || '(empty)');
+    });
+    render();
+  })();
+  </script>

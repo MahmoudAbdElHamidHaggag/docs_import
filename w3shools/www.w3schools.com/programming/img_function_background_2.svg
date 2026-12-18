@@ -1,0 +1,26 @@
+<svg width="1064" height="1654" viewBox="0 0 1064 1654" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M 0 179.92 L 0 1463.78 C 0 1602.8 80.2709 1683.07 179.29 1683.07 H 804.06 C 903.079 1683.07 983.35 1602.8 983.35 1503.78 V 179.92 C 983.35 80.9012 903.079 0.6304 804.06 0.6304 H 179.29 C 80.2709 0.6304 0 80.9012 0 179.92 Z" fill="url(#paint0_radial_149_250)"/>
+<defs>
+<filter id="filter0_d_149_250" x="142.894" y="153.244" width="330.99" height="70.3574" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="2"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_149_250"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_149_250" result="shape"/>
+</filter>
+<radialGradient id="paint0_radial_149_250" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(531.68 761.84) scale(656.56 656.56)">
+<stop stop-color="white"/>
+<stop offset="0.06" stop-color="#E4E4E3" stop-opacity="0.99"/>
+<stop offset="0.2" stop-color="#AFAFAF" stop-opacity="0.96"/>
+<stop offset="0.34" stop-color="#828281" stop-opacity="0.95"/>
+<stop offset="0.47" stop-color="#5E5E5C" stop-opacity="0.93"/>
+<stop offset="0.61" stop-color="#41413F" stop-opacity="0.92"/>
+<stop offset="0.74" stop-color="#2D2D2B" stop-opacity="0.91"/>
+<stop offset="0.87" stop-color="#21211F" stop-opacity="0.9"/>
+<stop offset="1" stop-color="#1D1D1B" stop-opacity="0.9"/>
+</radialGradient>
+</defs>
+</svg>

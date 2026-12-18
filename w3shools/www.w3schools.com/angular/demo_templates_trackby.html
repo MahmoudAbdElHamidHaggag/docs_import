@@ -1,0 +1,21 @@
+<h3>TrackBy with *ngFor (concept)</h3>
+<button id="shuffle">Shuffle</button>
+<ul id="list"></ul>
+<script>
+(function(){
+  let items = [
+    { id: 1, name: 'Alpha' },
+    { id: 2, name: 'Beta' },
+    { id: 3, name: 'Gamma' }
+  ];
+  const list = document.getElementById('list');
+  function render(){
+    list.innerHTML = items.map(it=>`<li>${it.id} - ${it.name}</li>`).join('');
+  }
+  document.getElementById('shuffle').addEventListener('click', ()=>{
+    items = [...items].reverse();
+    render();
+  });
+  render();
+})();
+</script>

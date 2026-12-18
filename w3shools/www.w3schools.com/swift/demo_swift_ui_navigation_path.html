@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_navigation_path.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+<head>
+<meta charset="utf-8" />
+<title>SwiftUI Navigation: NavigationPath (Result)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+  :root { --system-blue:#0a84ff; }
+  body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;margin:0;padding:16px}
+  button{appearance:none;background:transparent;border:none;color:var(--system-blue);font-size:17px;padding:8px 12px;border-radius:8px;cursor:pointer}
+  .row{display:flex;gap:8px}
+  .panel{margin-top:12px;max-width:360px}
+</style>
+</head>
+<body>
+<div class="row">
+  <button id="go">Go to 42</button>
+  <button id="back">Back</button>
+</div>
+<div id="panel" class="panel">Path: []</div>
+<script>
+(function(){
+  const path = [];
+  const panel = document.getElementById('panel');
+  const render = ()=>{ panel.textContent = 'Path: [' + path.join(', ') + '] ' + (path.length ? '\nNumber: '+path[path.length-1] : ''); };
+  document.getElementById('go').addEventListener('click', ()=>{ path.push(42); render(); });
+  document.getElementById('back').addEventListener('click', ()=>{ if (path.length) path.pop(); render(); });
+  render();
+})();
+</script>
+</body>
+
+<!-- Mirrored from www.w3schools.com/swift/demo_swift_ui_navigation_path.htm by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 29 Nov 2026 13:19:56 GMT -->
+</html>

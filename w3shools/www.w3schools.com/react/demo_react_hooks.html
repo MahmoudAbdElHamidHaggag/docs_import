@@ -1,0 +1,13 @@
+<div id="root">
+  <h1>My favorite color is <span id="color">red</span>!</h1>
+  <button type="button" onclick="changeColor('blue')">Blue</button>
+  <button type="button" onclick="changeColor('red')">Red</button>
+  <button type="button" onclick="changeColor('pink')">Pink</button>
+  <button type="button" onclick="changeColor('green')">Green</button>
+</div>
+
+<script>
+function changeColor(color) {
+  document.getElementById('color').innerHTML = color;
+}
+</script>
