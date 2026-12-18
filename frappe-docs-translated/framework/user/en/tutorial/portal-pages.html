@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html class="scroll-pt-20" dir="rtl" lang="ar">
+<!-- Mirrored from docs.frappe.io/framework/user/en/tutorial/portal-pages by HTTrack Website Copier/3.x [XR&CO'2014], Sat, 28 Nov 2026 21:15:14 GMT -->
+<!-- Added by HTTrack --><head><meta content="text/html;charset=utf-8" http-equiv="content-type"/><!-- /Added by HTTrack -->
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>
+        
+    صفحات عرض الويب
+
+    </title>
+<meta content="صفحات عرض الويب" name="title"/><meta content="ar" name="language"/><meta content="article" property="og:type"/><meta content="صفحات عرض الويب" property="og:title"/><meta content="صفحات عرض الويب" name="twitter:title"/><meta content="summary" name="twitter:card"/>
+<link href="portal-pages.html" rel="canonical"/>
+<link href="portal-pages.md" rel="alternate" type="text/markdown"/>
+<link href="../../../../assets/wiki/css/tailwindc4ca.css?v=041ac68b7196be5e28687285e06dc4d8" rel="stylesheet"/>
+<!-- Hide x-cloak elements until Alpine loads -->
+<style>
+        [x-cloak] { display: none !important; }
+        /* Sidebar collapsed state before Alpine loads */
+        html[data-sidebar-collapsed] .wiki-sidebar { width: 0 !important; border-inline-end-width: 0 !important; }
+        html[data-sidebar-collapsed] .wiki-sidebar-toggle { inset-inline-start: 0.5rem !important; }
+        html:not([data-sidebar-collapsed]) .wiki-sidebar-toggle { inset-inline-start: calc(18rem - 0.25rem); }
+    </style>
+<!-- Theme + sidebar initialization - must run before page renders to prevent flash -->
+<script>
+        (function() {
+            // `theme` is frappe-ui's key, which the editor SPA now writes through
+            // useColorScheme; `wiki-theme` is what both surfaces used before and
+            // is still read so an existing preference survives. frappe-ui also
+            // stores 'system', which resolves against the OS.
+            let stored = null;
+            try {
+                stored = localStorage.getItem('theme') || localStorage.getItem('wiki-theme');
+            } catch(e) {}
+            const theme = stored === 'dark' || stored === 'light'
+                ? stored
+                : stored === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches
+                    ? 'dark'
+                    // Default to light theme if no preference is stored
+                    : 'light';
+            document.documentElement.setAttribute('data-theme', theme);
+
+            // Read sidebar collapsed state to prevent layout shift
+            try {
+                var sidebarState = localStorage.getItem('sidebar.isCollapsed');
+                if (sidebarState === 'true') {
+                    document.documentElement.setAttribute('data-sidebar-collapsed', '');
+                }
+            } catch(e) {}
+        })();
+
+        // CSRF token for API requests
+        window.CSRF_TOKEN = 'ed089c63c04eb32c419c3a168411814df58e80f376b14761dcf337cb';
+    </script>
+<script src="../../../../assets/wiki/js/vendor/alpinejs/plugins/persist.js"></script>
+<script src="../../../../assets/wiki/js/vendor/alpinejs/plugins/collapse.js"></script>
+<script defer="" src="../../../../assets/wiki/js/vendor/alpinejs/core.js"></script>
+<link href="../../../../assets/wiki/images/frappe-wiki-favicon.png" rel="icon"/>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head><body class="min-h-screen antialiased bg-[var(--surface-base)] text-[var(--ink-gray-9)] text-base max-w-[2000px] mx-auto" data-wiki-bare="">
+<!-- Main flex container: sidebar + content column, both below the chrome -->
+<div class="flex min-h-[calc(100vh-var(--wiki-chrome-h))]">
+<!-- Content column: main + TOC -->
+<div class="flex-1 min-w-0 flex flex-col">
+<div class="flex-1 min-w-0 flex" x-data="wikiPage">
+<!-- Main Content Area -->
+<main class="flex-1 min-w-0 px-4 py-6 lg:px-6 lg:py-8 xl:px-12 flex justify-center">
+<article :class="{ 'opacity-50': $store.navigation.loading, 'xl:!max-w-[100ch]': $store.sidebar?.isCollapsed }" class="min-w-0 w-full transition-opacity duration-300 xl:max-w-[85ch]">
+<!-- Page Header -->
+<header class="py-6 mb-6 border-b border-[var(--outline-gray-1)]">
+<div class="flex items-center justify-between gap-4">
+<h1 class="text-4xl-semibold text-[var(--ink-gray-9)]" id="wiki-page-title">صفحات عرض الويب</h1>
+<div class="flex items-center gap-2">
+<button :aria-busy="downloadInProgress" :disabled="downloadInProgress" @click="downloadPage()" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-sm-medium text-[var(--ink-gray-7)] bg-[var(--surface-base)] border border-[var(--outline-gray-2)] rounded-6 hover:bg-[var(--surface-gray-1)] transition-colors duration-200 cursor-pointer disabled:cursor-wait disabled:opacity-70">
+<template x-if="!downloadInProgress">
+<svg aria-hidden="true" class="w-4 h-4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><path d="M12 15V3"></path> <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path> <path d="m7 10 5 5 5-5"></path></svg>
+</template>
+<template x-if="downloadInProgress">
+<svg aria-hidden="true" class="w-4 h-4 animate-spin" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><path d="M12 2v4"></path> <path d="m16.2 7.8 2.9-2.9"></path> <path d="M18 12h4"></path> <path d="m16.2 16.2 2.9 2.9"></path> <path d="M12 18v4"></path> <path d="m4.9 19.1 2.9-2.9"></path> <path d="M2 12h4"></path> <path d="m4.9 4.9 2.9 2.9"></path></svg>
+</template>
+<span x-text='downloadInProgress ? "Preparing\u2026" : "Download"'></span>
+</button>
+<button @click="copyMarkdown()" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-sm-medium text-[var(--ink-gray-7)] bg-[var(--surface-base)] border border-[var(--outline-gray-2)] rounded-6 hover:bg-[var(--surface-gray-1)] transition-colors duration-200 cursor-pointer">
+<template x-if="!copied">
+<svg aria-hidden="true" class="w-4 h-4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><rect height="4" rx="1" ry="1" width="8" x="8" y="2"></rect> <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path></svg>
+</template>
+<template x-if="copied">
+<svg aria-hidden="true" class="w-4 h-4 text-green-600" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><path d="M20 6 9 17l-5-5"></path></svg>
+</template>
+<span x-text='copied ? "Copied!" : "Copy"'></span>
+</button>
+</div>
+</div>
+</header>
+<!-- Page Content -->
+<!-- prose prose-v3 mirrors the SPA editor's EditorContent defaults -->
+<div class="wiki-rendered prose prose-v3 !max-w-none text-[15px] [&amp;&gt;*:first-child]:mt-0" id="wiki-content">
+<p>صفحات عرض الويب هي صفحات الخادم المقدمة لزوار موقع الويب الخاص بك.</p>
+<p>لقد كنا نعمل حصريًا مع Desk وهي واجهة المشرف التي يمكن الوصول إليها من قبل مستخدمي النظام. عادة ما ترغب في منح وصول محدود لعملائك. في حالتنا ، نريد أن يتمكن أعضاء المكتبة من عرض المقالات المتاحة التي يمكنهم إصدارها من موقعنا على الويب. يمكن أن تساعدنا صفحات عرض الويب في تحقيق ذلك.</p>
+<p>انتقل إلى المادة DocType، وانتقل لأسفل إلى قسم عرض الويب.</p>
+<ol>
+<li>تمكين <strong>لديه عرض ويب</strong> و <strong>السماح للضيف بمشاهدة</strong></li>
+<li>أدخل <strong>مقالات</strong> في حقل الطريق</li>
+<li>أضف الحقول المسماة <strong>المسار</strong> و <strong>منشورة</strong> في جدول الحقول</li>
+<li>انقر فوق حفظ</li>
+</ol>
+<p>سيساعد الحقل المنشور في تصفية تلك المستندات التي لا يُفترض عرضها في عرض الويب ، وإلا ستواجه خطأ.</p>
+<p><img alt="" src="../../../../files/148695460-d90b4b4f-1bf5-44cb-939c-a620786dc777.png"/></p>
+<p><img alt="" src="../../../../files/148695486-f4674a7b-2d6f-42ab-a279-b17342d75e9b.png"/></p>
+<p>لقد قمنا الآن بتمكين مشاهدات الويب للمادة DocType. هذا يعني أنه يمكنك الآن عرض تفاصيل مقالة على موقع الويب الخاص بك دون تسجيل الدخول إلى Desk. دعنا نختبر هذا عن طريق إنشاء مقالة جديدة. يجب أن ترى <strong>انظر على الموقع</strong> في أعلى يسار النموذج الخاص بك. انقر عليه لعرض عرض الويب للمادة.</p>
+<h2 id="customize-web-view-template">تخصيص قالب عرض الويب</h2>
+<p>طريقة عرض الويب الافتراضية التي يتم إنشاؤها هي عظام عارية جميلة وتعمل فقط كنقطة انطلاق لنا لتخصيصها. عندما جعلنا المادة عرض ويب ، تم إنشاء ملفين HTML وهما: <code dir="ltr" lang="en">article.html</code> و <code dir="ltr" lang="en">article_row.html</code></p>
+<p>دعنا نعدل <strong>مقالة.html</strong> أولاً. يستخدم Frappe Bootstrap 4 افتراضيًا لمشاهدات الويب. لذلك ، يمكنك استخدام أي ترميز Bootstrap 4 صالح لنمط صفحاتك. أضف HTML إلى <strong>مقالة.html</strong> التالي.</p>
+<pre dir="ltr" lang="en"><code class="language-html" dir="ltr" lang="en">{% extends "templates/web.html" %}
+
+{% block page_content %}
+
+
+
+![{{ title }}]({{%20image%20}})
+
+
+{{ title }}
+===========
+
+
+By {{ author }}
+
+
+
+ 
+ {%- if status == 'Available' -%}
+ 
+ Available
+ {%- elif status == 'Issued' -%}
+ 
+ Issued
+ 
+ {%- endif -%}
+ 
+ 
+
+Publisher: **{{ publisher }}**
+ISBN: **{{ isbn }}**
+
+{{ description }}
+
+
+
+
+
+{% endblock %}
+</code></pre>
+<p>الآن ، انتقل إلى أي مقالة وانقر على <strong>انظر على الموقع</strong>. إذا كنت قد ملأت جميع حقول مقالك ، فيجب أن تشاهد صفحة مثل هذا:</p>
+<p><img alt="Article Portal Page" src="../../../../files/article-portal-page.png"/></p>
+<p>الآن ، افتح http://library.test:8000/articles. يجب أن يعرض هذا قائمة المقالات ، ولكنه أيضًا عظام عارية جميلة. دعونا تخصيص HTML.</p>
+<p>قم بتحرير <strong>articlerow.html الصفحة الرئيسية</strong> وأضف HTML التالي:</p>
+<pre dir="ltr" lang="en"><code class="language-html" dir="ltr" lang="en">
+
+![{{ doc.name }}]({{%20doc.image%20}})
+
+
+[{{ doc.name }}]({{ doc.route }})
+By {{ doc.author }}
+</code></pre>
+<p>الآن ، يجب أن تبدو قائمة المقالات أجمل. يمكنك النقر على أي مقالة لعرض تفاصيلها.</p>
+<p><img alt="Articles Portal Page" src="../../../../files/articles-portal-page.png"/></p>
+<p>عمل جيد على اتباع البرنامج التعليمي حتى الآن.</p>
+<p>التالى: <a href="whats-next.html">ما التالي؟</a></p>
+</div>
+<!-- Previous/Next Navigation — frappe-ui docs PrevNextBtns (subtle/md pills) -->
+<nav class="mt-10" id="wiki-nav-buttons">
+</nav>
+<!-- Last Updated & Feedback Widget -->
+<div class="mt-8 flex flex-col sm:flex-row sm:items-start sm:justify-between gap-4">
+<div class="text-sm text-[var(--ink-gray-5)]" data-timestamp="13-01-2026 15:35:36" id="wiki-last-updated" title="13-01-2026 15:35:36">
+                آخر تحديث 1 عام منذ
+            </div>
+</div>
+</article>
+</main>
+</div>
+<script>
+    const readerTelemetry = {"app_version": "3.5.0", "client_url": "https://pulse.m.frappe.cloud/assets/pulse/js/pulse_client.js", "enabled": true, "host": "https://pulse.m.frappe.cloud", "key": "OAN1ZcaC8vsgslu7QXQrUPDTuUgk4Pxl", "site": "frappedocs.frappe.cloud", "site_age": 975, "team": null, "user": null};
+    let readerPulse;
+
+    // Loaded on first use, so a reader who never opens the page actions menu pays nothing.
+    function capturePageAction(action) {
+        if (!readerTelemetry.enabled) return;
+        readerPulse ||= import(readerTelemetry.client_url).then(({ PulseClient }) => new PulseClient({
+            host: readerTelemetry.host,
+            apiKey: readerTelemetry.key,
+            site: readerTelemetry.site,
+            user: readerTelemetry.user,
+            team: readerTelemetry.team,
+            enabled: true,
+        }));
+        readerPulse
+            .then((client) => client.capture('page_action_used', 'wiki', { action, app_version: readerTelemetry.app_version }))
+            .catch(() => { readerPulse = undefined; });
+    }
+
+    // Initialize page content store and wikiPage component for reactive updates during navigation
+    document.addEventListener('alpine:init', () => {
+        Alpine.store('pageContent', {markdown: "Web View Pages are server rendered pages for your website visitors.\n\nWe have been exclusively working with the Desk which is the admin interface accessible by System Users. Usually you will want to give limited access to your customers. In our case, we want Library Members to be able to view available Articles that they can issue from our website. Web View Pages can help us achieve that.\n\nGo to Article doctype, and scroll down to the Web View section.\n\n1. Enable **Has Web View** and **Allow Guest to View**\n2. Enter **articles** in the Route field\n3. Add fields named **Route** and **Published** in the fields table\n4. Click on Save\n\nThe published field will help filter out those documents which are not supposed to be shown in web view, otherwise you will run into an error.\n\n![](/files/148695460-d90b4b4f-1bf5-44cb-939c-a620786dc777.png)\n\n![](/files/148695486-f4674a7b-2d6f-42ab-a279-b17342d75e9b.png)\n\n\nWe have now enabled web views for Article doctype. This means you can now view details of an Article on your website without logging into Desk. Let\u0027s test this out by creating a new Article. You should see **See on Website** at the top left of your form. Click on it to view the web view of the Article.\n\n\nCustomize Web View Template\n---------------------------\n\nThe default web view that is generated is pretty barebones and serves only as a starting point for us to customize it. When we made Article a web view, two HTML files were created namely: `article.html` and `article_row.html`\n\nLet\u0027s edit **article.html** first. Frappe uses Bootstrap 4 by default for it\u0027s web views. So, you can use any valid Bootstrap 4 markup to style your pages. Add the following HTML to **article.html**.\n\n```html\n{% extends \"templates/web.html\" %}\n\n{% block page_content %}\n\n\n\n![{{ title }}]({{ image }})\n\n\n{{ title }}\n===========\n\n\nBy {{ author }}\n\n\n\n \n {%- if status == \u0027Available\u0027 -%}\n \n Available\n {%- elif status == \u0027Issued\u0027 -%}\n \n Issued\n \n {%- endif -%}\n \n \n\nPublisher: **{{ publisher }}**\nISBN: **{{ isbn }}**\n\n{{ description }}\n\n\n\n\n\n{% endblock %}\n```\n\nNow, go to any Article and click on **See on Website**. If you have filled in all fields of your Article, you should see a page like this:\n\n![Article Portal Page](/files/article-portal-page.png)\n\nNow, open http://library.test:8000/articles. This should show the list of articles, but it is also pretty barebones. Let\u0027s customize the HTML.\n\nEdit the **article\\\\_row.html** and add the following HTML:\n\n```html\n\n\n![{{ doc.name }}]({{ doc.image }})\n\n\n[{{ doc.name }}]({{ doc.route }})\nBy {{ doc.author }}\n\n\n\n\n```\n\nNow, the articles list should look prettier. You can click on any article to view it\u0027s details.\n\n![Articles Portal Page](/files/articles-portal-page.png)\n\nGood job on following the tutorial so far.\n\nNext: [What\u0027s Next](/framework/v14/user/en/tutorial/whats-next)"
+        });
+
+        // Combined component for wiki document page (wikiDocument + tocScrollSpy)
+        Alpine.data('wikiPage', () => ({
+            // wikiDocument properties
+            copied: false,
+            downloadInProgress: false,
+
+            get markdown() {
+                return this.$store.pageContent?.markdown || '';
+            },
+
+            copyMarkdown() {
+                navigator.clipboard.writeText(this.markdown).then(() => {
+                    capturePageAction('copy');
+                    this.copied = true;
+                    setTimeout(() => {
+                        this.copied = false;
+                    }, 2000);
+                }).catch(err => {
+                    console.error('Failed to copy markdown:', err);
+                });
+            },
+
+            async downloadPage() {
+                if (this.downloadInProgress) return;
+                this.downloadInProgress = true;
+
+                // Read the route fresh each click — SPA navigation updates window.location
+                // via history.pushState, so this stays in sync with the visible page.
+                const route = window.location.pathname.replace(/^\/+/, '');
+                const url = `/api/method/wiki.frappe_wiki.doctype.wiki_document.wiki_document.download_pdf?route=${encodeURIComponent(route)}`;
+
+                try {
+                    const response = await fetch(url, { credentials: 'same-origin' });
+                    if (!response.ok) {
+                        throw new Error(`Failed to download PDF: ${response.status}`);
+                    }
+
+                    const objectUrl = URL.createObjectURL(await response.blob());
+                    const link = document.createElement('a');
+                    link.href = objectUrl;
+                    link.download = `${route.split('../../../../index.html').pop() || 'wiki-document'}.pdf`;
+                    document.body.appendChild(link);
+                    link.click();
+                    link.remove();
+                    URL.revokeObjectURL(objectUrl);
+                    capturePageAction('download');
+                } catch (err) {
+                    console.error('Failed to download PDF:', err);
+                    window.frappe?.show_alert?.({
+                        message: __('Unable to download this page right now.'),
+                        indicator: 'red'
+                    });
+                } finally {
+                    this.downloadInProgress = false;
+                }
+            },
+
+            getAIUrl(provider) {
+                const pageUrl = window.location.href;
+                const prompt = `I'm currently browsing this web page: ${pageUrl}\n\nPlease answer any questions I have based on the content of this page.`;
+                const encodedPrompt = encodeURIComponent(prompt);
+                const urls = {
+                    'claude': `https://claude.ai/new?q=${encodedPrompt}`,
+                    'openai': `https://chatgpt.com/?q=${encodedPrompt}`,
+                    't3': `https://t3.chat/new?q=${encodedPrompt}`,
+                    'perplexity': `https://www.perplexity.ai/search?q=${encodedPrompt}`
+                };
+                return urls[provider] || '#';
+            },
+
+            // tocScrollSpy properties - works with server-rendered TOC
+            headingIds: [],
+            activeId: '',
+            observer: null,
+            resizeHandler: null,
+            scrollHandler: null,
+            visibleHeadings: new Set(),
+
+            init() {
+                this.initScrollSpy();
+
+                // Register refresh callback with store for SPA navigation
+                Alpine.store('toc').setRefreshCallback(() => {
+                    this.refresh();
+                });
+            },
+
+            refresh() {
+                // Disconnect existing observer and listeners
+                if (this.observer) {
+                    this.observer.disconnect();
+                }
+                if (this.resizeHandler) {
+                    window.removeEventListener('resize', this.resizeHandler);
+                }
+                if (this.scrollHandler) {
+                    window.removeEventListener('scroll', this.scrollHandler);
+                }
+                this.visibleHeadings.clear();
+
+                // Re-initialize scroll spy
+                this.initScrollSpy();
+            },
+
+            initScrollSpy() {
+                // Get heading IDs from server-rendered TOC links
+                const tocLinks = document.querySelectorAll('[data-toc-link]');
+                this.headingIds = Array.from(tocLinks).map(link => link.dataset.tocLink);
+
+                // Add anchor links to headings in content (even if TOC is empty)
+                document
+                    .querySelectorAll(
+                        '#wiki-content h1[id], #wiki-content h2[id], #wiki-content h3[id], #wiki-content h4[id], #wiki-content h5[id], #wiki-content h6[id]',
+                    )
+                    .forEach(heading => {
+                        this.addAnchorLink(heading);
+                    });
+
+                if (this.headingIds.length === 0) return;
+
+                // Set initial active heading
+                this.activeId = this.headingIds[0];
+                this.updateTocLinkStyles();
+
+                this.setupScrollSpy();
+            },
+
+            setupScrollSpy() {
+                if (this.headingIds.length === 0) return;
+
+                this.createObserver();
+
+                // Handle scroll - needed to detect top-of-page state
+                this.scrollHandler = () => {
+                    this.updateActiveHeading();
+                };
+                window.addEventListener('scroll', this.scrollHandler, { passive: true });
+
+                // Handle resize - need to recreate observer with new document height
+                let resizeTimeout;
+                this.resizeHandler = () => {
+                    clearTimeout(resizeTimeout);
+                    resizeTimeout = setTimeout(() => {
+                        if (this.observer) {
+                            this.observer.disconnect();
+                        }
+                        this.visibleHeadings.clear();
+                        this.createObserver();
+                    }, 100);
+                };
+                window.addEventListener('resize', this.resizeHandler, { passive: true });
+            },
+
+            createObserver() {
+                // Use document height as top margin so headings STAY intersecting after scrolling past
+                // Use -66% bottom margin so headings only START intersecting in top 33% of viewport
+                const docHeight = document.documentElement.scrollHeight;
+                const options = {
+                    root: null,
+                    rootMargin: `${docHeight}px 0px -66% 0px`,
+                    threshold: 0
+                };
+
+                this.observer = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            this.visibleHeadings.add(entry.target.id);
+                        } else {
+                            this.visibleHeadings.delete(entry.target.id);
+                        }
+                    });
+
+                    this.updateActiveHeading();
+                }, options);
+
+                this.headingIds.forEach(id => {
+                    const element = document.getElementById(id);
+                    if (element) {
+                        this.observer.observe(element);
+                    }
+                });
+            },
+
+            updateActiveHeading() {
+                if (this.headingIds.length === 0) return;
+
+                let newActiveId = this.activeId;
+
+                // When at the top of the page, always highlight the first heading
+                if (window.scrollY < 100) {
+                    newActiveId = this.headingIds[0];
+                } else if (this.visibleHeadings.size === 0) {
+                    // No headings visible - keep current or set to first
+                    if (!this.activeId) {
+                        newActiveId = this.headingIds[0];
+                    }
+                } else {
+                    // Find the last visible heading in DOM order (most recently scrolled past)
+                    const visibleInOrder = this.headingIds.filter(id => this.visibleHeadings.has(id));
+                    if (visibleInOrder.length > 0) {
+                        newActiveId = visibleInOrder[visibleInOrder.length - 1];
+                    }
+                }
+
+                // Only update DOM if active heading changed
+                if (newActiveId !== this.activeId) {
+                    this.activeId = newActiveId;
+                    this.updateTocLinkStyles();
+                }
+            },
+
+            updateTocLinkStyles() {
+                // Update the active class on server-rendered TOC links
+                document.querySelectorAll('[data-toc-link]').forEach(link => {
+                    if (link.dataset.tocLink === this.activeId) {
+                        link.classList.add('active');
+                        this.keepTocLinkInView(link);
+                    } else {
+                        link.classList.remove('active');
+                    }
+                });
+            },
+
+            // A long TOC overflows its sticky nav, so keep the active link in view.
+            // Scrolled by hand: scrollIntoView would also move the page.
+            keepTocLinkInView(link) {
+                const nav = link.closest('nav');
+                if (!nav) return;
+                if (link.offsetTop < nav.scrollTop) {
+                    nav.scrollTop = link.offsetTop;
+                } else if (link.offsetTop + link.offsetHeight > nav.scrollTop + nav.clientHeight) {
+                    nav.scrollTop = link.offsetTop + link.offsetHeight - nav.clientHeight;
+                }
+            },
+
+            addAnchorLink(heading) {
+                // Skip if anchor already exists
+                if (heading.querySelector('.heading-anchor')) return;
+
+                const anchor = document.createElement('a');
+                anchor.href = `#${heading.id}`;
+                anchor.className = 'heading-anchor';
+                anchor.setAttribute('aria-label', `Link to ${heading.textContent.trim()}`);
+                anchor.textContent = '#';
+                heading.insertBefore(anchor, heading.firstChild);
+            },
+
+            destroy() {
+                if (this.observer) {
+                    this.observer.disconnect();
+                }
+                if (this.resizeHandler) {
+                    window.removeEventListener('resize', this.resizeHandler);
+                }
+                if (this.scrollHandler) {
+                    window.removeEventListener('scroll', this.scrollHandler);
+                }
+                this.visibleHeadings.clear();
+            }
+        }));
+    });
+</script>
+</div>
+</div>
+<!-- Wiki-owned highlight.js (highlight.js/lib/common — same language set as
+         the frappe-ui editor), so the public reader tokenises 1-1 with the
+         editor and the shared frappe-ui-code.css theme. -->
+<script src="../../../../assets/wiki/js/wiki-highlight.bundleb61a.js?v=e5b8d4e5cf44eddc3320f15f154bcb59"></script>
+<script src="../../../../assets/wiki/js/mermaid-loader0631.js?v=6a626addb5568f99a5bd7c697e9e8c0e"></script>
+<!-- The app's read mode imports these modules too. -->
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  if (window.hljs) {
+    document.querySelectorAll('#wiki-content pre code').forEach(function(block) {
+      window.hljs.highlightElement(block);
+    });
+  }
+  document.querySelectorAll('#wiki-content pre').forEach(function(pre) {
+    pre.setAttribute('dir', 'ltr');
+    pre.setAttribute('lang', 'en');
+    if (pre.querySelector('.local-copy-code-btn')) return;
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'local-copy-code-btn';
+    btn.textContent = 'Copy';
+    btn.addEventListener('click', function() {
+      var codeEl = pre.querySelector('code');
+      var txt = codeEl ? codeEl.innerText : pre.innerText;
+      navigator.clipboard.writeText(txt).then(function() {
+        btn.textContent = 'Copied';
+        setTimeout(function() { btn.textContent = 'Copy'; }, 1500);
+      });
+    });
+    pre.appendChild(btn);
+  });
+});
+</script>
+</body>
+<!-- Mirrored from docs.frappe.io/framework/user/en/tutorial/portal-pages by HTTrack Website Copier/3.x [XR&CO'2014], Sat, 28 Nov 2026 21:15:20 GMT -->
+</html>

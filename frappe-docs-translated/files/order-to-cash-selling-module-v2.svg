@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="760" viewBox="0 0 1600 760" role="img" aria-labelledby="title desc">
+  <title id="title">ERPNext CRM and sales cycle</title>
+  <desc id="desc">A two-lane Frappe-style process diagram. CRM progresses from Lead to Opportunity to Quotation to Customer. Sales progresses from Sales Order to Delivery Note to Sales Invoice to Payment. Dashed paths connect Quotation to Sales Order and Sales Order directly to Sales Invoice.</desc>
+  <defs>
+    <filter id="shadow" x="-10%" y="-15%" width="120%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000000" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto">
+      <path d="M0,0 L9,4.5 L0,9" fill="none" stroke="#9b9b9b" stroke-width="1.5"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="760" rx="18" fill="#f7f7f7"/>
+
+  <!-- Lane labels -->
+  <g font-family="InterVar, Inter, Arial, sans-serif" filter="url(#shadow)">
+    <rect x="28" y="128" width="270" height="92" rx="10" fill="#ffffff" stroke="#e5e7eb"/>
+    <rect x="48" y="146" width="58" height="58" rx="4" fill="#383838"/>
+    <path d="M65 184h24v-18H65zm3-15h18v12H68zm6 18h6" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="122" y="184" font-size="23" font-weight="600" fill="#4a4a4a">CRM</text>
+
+    <rect x="28" y="484" width="270" height="92" rx="10" fill="#ffffff" stroke="#e5e7eb"/>
+    <rect x="48" y="502" width="58" height="58" rx="4" fill="#383838"/>
+    <path d="M65 543v-23m0 23h25m-21-7 7-8 6 4 8-12" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="122" y="540" font-size="23" font-weight="600" fill="#4a4a4a">Sales</text>
+  </g>
+
+  <!-- Connectors -->
+  <g fill="none" stroke="#9b9b9b" stroke-width="1.6" marker-end="url(#arrow)">
+    <path d="M604 174 H636"/>
+    <path d="M904 174 H936"/>
+    <path d="M1204 174 H1236"/>
+    <path d="M604 522 H636"/>
+    <path d="M904 522 H936"/>
+    <path d="M1204 522 H1236"/>
+  </g>
+
+  <!-- Optional transitions -->
+  <g fill="none" stroke="#9b9b9b" stroke-width="1.6" stroke-dasharray="6 6" marker-end="url(#arrow)">
+    <path d="M1070 278 V356 H470 V414"/>
+    <path d="M470 630 V686 H1070 V630"/>
+  </g>
+  <g font-family="InterVar, Inter, Arial, sans-serif" font-size="12" fill="#6b7280">
+    <text x="765" y="346" text-anchor="middle">Continue from an accepted quotation</text>
+    <text x="770" y="706" text-anchor="middle">Create a Sales Invoice directly</text>
+  </g>
+
+  <!-- Reusable card symbol content is deliberately Frappe-like: gray icon tile, compact labels, subtle shadow. -->
+  <g font-family="InterVar, Inter, Arial, sans-serif" filter="url(#shadow)">
+    <!-- Lead -->
+    <g>
+      <rect x="336" y="74" width="268" height="204" rx="10" fill="#ffffff" stroke="#e2e2e2"/>
+      <rect x="354" y="94" width="54" height="54" rx="4" fill="#eeeeee"/>
+      <path d="M373 133v-27m0 2c8-5 13 5 22 0v14c-9 5-14-5-22 0" fill="none" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="354" y="184" font-size="22" font-weight="600" fill="#4a4a4a">Lead</text>
+      <text x="354" y="218" font-size="17" fill="#5f5f5f"><tspan x="354">Create and track leads</tspan><tspan x="354" dy="23">from any source</tspan></text>
+    </g>
+
+    <!-- Opportunity -->
+    <g>
+      <rect x="636" y="74" width="268" height="204" rx="10" fill="#ffffff" stroke="#e2e2e2"/>
+      <rect x="654" y="94" width="54" height="54" rx="4" fill="#eeeeee"/>
+      <path d="M676 128c-8-7-4-20 7-20s15 13 7 20c-3 2-3 5-3 7h-8c0-2 0-5-3-7zm3 13h8" fill="none" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="654" y="184" font-size="22" font-weight="600" fill="#4a4a4a">Opportunity</text>
+      <text x="654" y="218" font-size="17" fill="#5f5f5f"><tspan x="654">Convert a lead into a</tspan><tspan x="654" dy="23">potential deal</tspan></text>
+    </g>
+
+    <!-- Quotation -->
+    <g>
+      <rect x="936" y="74" width="268" height="204" rx="10" fill="#ffffff" stroke="#e2e2e2"/>
+      <rect x="954" y="94" width="54" height="54" rx="4" fill="#eeeeee"/>
+      <path d="M970 109h18v25h-18zm5 6h8m-8 6h8m-8 6h5m8-10h5v22h-17" fill="none" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="954" y="184" font-size="22" font-weight="600" fill="#4a4a4a">Quotation</text>
+      <text x="954" y="218" font-size="17" fill="#5f5f5f"><tspan x="954">Create and share</tspan><tspan x="954" dy="23">professional quotations</tspan></text>
+    </g>
+
+    <!-- Customer -->
+    <g>
+      <rect x="1236" y="74" width="268" height="204" rx="10" fill="#ffffff" stroke="#e2e2e2"/>
+      <rect x="1254" y="94" width="54" height="54" rx="4" fill="#eeeeee"/>
+      <circle cx="1281" cy="113" r="7" fill="none" stroke="#666666" stroke-width="2"/>
+      <path d="M1268 139c0-10 5-15 13-15s13 5 13 15" fill="none" stroke="#666666" stroke-width="2" stroke-linecap="round"/>
+      <text x="1254" y="184" font-size="22" font-weight="600" fill="#4a4a4a">Customer</text>
+      <text x="1254" y="218" font-size="17" fill="#5f5f5f"><tspan x="1254">Create the customer</tspan><tspan x="1254" dy="23">master</tspan></text>
+    </g>
+
+    <!-- Sales Order -->
+    <g>
+      <rect x="336" y="420" width="268" height="204" rx="10" fill="#ffffff" stroke="#e2e2e2"/>
+      <rect x="354" y="440" width="54" height="54" rx="4" fill="#eeeeee"/>
+      <path d="M369 455h22v22h-22zm5 6h12m-12 6h8m-14-3-6 5 6 5m24-10 6 5-6 5" fill="none" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="354" y="550" font-size="22" font-weight="600" fill="#4a4a4a">Sales Order</text>
+      <text x="354" y="584" font-size="17" fill="#5f5f5f"><tspan x="354">Create, confirm, and track</tspan><tspan x="354" dy="23">customer orders</tspan></text>
+    </g>
+
+    <!-- Delivery Note -->
+    <g>
+      <rect x="636" y="420" width="268" height="204" rx="10" fill="#ffffff" stroke="#e2e2e2"/>
+      <rect x="654" y="440" width="54" height="54" rx="4" fill="#eeeeee"/>
+      <path d="M672 451h17l7 7v23h-24zm17 0v8h7m-17 10h10m-10 6h7" fill="none" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="654" y="550" font-size="22" font-weight="600" fill="#4a4a4a">Delivery Note</text>
+      <text x="654" y="584" font-size="17" fill="#5f5f5f"><tspan x="654">Dispatch goods against</tspan><tspan x="654" dy="23">sales orders</tspan></text>
+    </g>
+
+    <!-- Sales Invoice -->
+    <g>
+      <rect x="936" y="420" width="268" height="204" rx="10" fill="#ffffff" stroke="#e2e2e2"/>
+      <rect x="954" y="440" width="54" height="54" rx="4" fill="#eeeeee"/>
+      <path d="M973 451h17l7 7v23h-24zm17 0v8h7m-17 10h10m-10 6h10" fill="none" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="954" y="550" font-size="22" font-weight="600" fill="#4a4a4a">Sales Invoice</text>
+      <text x="954" y="584" font-size="17" fill="#5f5f5f"><tspan x="954">Bill the customer for</tspan><tspan x="954" dy="23">delivered goods or services</tspan></text>
+    </g>
+
+    <!-- Payment -->
+    <g>
+      <rect x="1236" y="420" width="268" height="204" rx="10" fill="#ffffff" stroke="#e2e2e2"/>
+      <rect x="1254" y="440" width="54" height="54" rx="4" fill="#eeeeee"/>
+      <circle cx="1281" cy="467" r="14" fill="none" stroke="#666666" stroke-width="2"/>
+      <path d="M1286 460c-2-3-12-2-12 3 0 6 14 2 14 8 0 5-10 6-14 2m7-18v24" fill="none" stroke="#666666" stroke-width="2" stroke-linecap="round"/>
+      <text x="1254" y="550" font-size="22" font-weight="600" fill="#4a4a4a">Payment</text>
+      <text x="1254" y="584" font-size="17" fill="#5f5f5f"><tspan x="1254">Receive and reconcile</tspan><tspan x="1254" dy="23">customer payments</tspan></text>
+    </g>
+  </g>
+</svg>

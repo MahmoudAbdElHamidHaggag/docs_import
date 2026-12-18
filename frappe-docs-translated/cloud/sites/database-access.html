@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html class="scroll-pt-20" dir="rtl" lang="ar">
+<!-- Mirrored from docs.frappe.io/cloud/sites/database-access by HTTrack Website Copier/3.x [XR&CO'2014], Sat, 28 Nov 2026 21:15:38 GMT -->
+<!-- Added by HTTrack --><head><meta content="text/html;charset=utf-8" http-equiv="content-type"/><!-- /Added by HTTrack -->
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>
+        
+    الوصول إلى قاعدة البيانات
+
+    </title>
+<meta content="الوصول إلى قاعدة البيانات" name="title"/><meta content="ar" name="language"/><meta content="article" property="og:type"/><meta content="الوصول إلى قاعدة البيانات" property="og:title"/><meta content="الوصول إلى قاعدة البيانات" name="twitter:title"/><meta content="summary" name="twitter:card"/>
+<link href="database-access.html" rel="canonical"/>
+<link href="database-access.md" rel="alternate" type="text/markdown"/>
+<link href="../../assets/wiki/css/tailwindc4ca.css?v=041ac68b7196be5e28687285e06dc4d8" rel="stylesheet"/>
+<!-- Hide x-cloak elements until Alpine loads -->
+<style>
+        [x-cloak] { display: none !important; }
+        /* Sidebar collapsed state before Alpine loads */
+        html[data-sidebar-collapsed] .wiki-sidebar { width: 0 !important; border-inline-end-width: 0 !important; }
+        html[data-sidebar-collapsed] .wiki-sidebar-toggle { inset-inline-start: 0.5rem !important; }
+        html:not([data-sidebar-collapsed]) .wiki-sidebar-toggle { inset-inline-start: calc(18rem - 0.25rem); }
+    </style>
+<!-- Theme + sidebar initialization - must run before page renders to prevent flash -->
+<script>
+        (function() {
+            // `theme` is frappe-ui's key, which the editor SPA now writes through
+            // useColorScheme; `wiki-theme` is what both surfaces used before and
+            // is still read so an existing preference survives. frappe-ui also
+            // stores 'system', which resolves against the OS.
+            let stored = null;
+            try {
+                stored = localStorage.getItem('theme') || localStorage.getItem('wiki-theme');
+            } catch(e) {}
+            const theme = stored === 'dark' || stored === 'light'
+                ? stored
+                : stored === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches
+                    ? 'dark'
+                    // Default to light theme if no preference is stored
+                    : 'light';
+            document.documentElement.setAttribute('data-theme', theme);
+
+            // Read sidebar collapsed state to prevent layout shift
+            try {
+                var sidebarState = localStorage.getItem('sidebar.isCollapsed');
+                if (sidebarState === 'true') {
+                    document.documentElement.setAttribute('data-sidebar-collapsed', '');
+                }
+            } catch(e) {}
+        })();
+
+        // CSRF token for API requests
+        window.CSRF_TOKEN = '472a596853fcf6de28b4e14371ae600122990387389b3d853026d8ca';
+    </script>
+<script src="../../assets/wiki/js/vendor/alpinejs/plugins/persist.js"></script>
+<script src="../../assets/wiki/js/vendor/alpinejs/plugins/collapse.js"></script>
+<script defer="" src="../../assets/wiki/js/vendor/alpinejs/core.js"></script>
+<link href="../../assets/wiki/images/frappe-wiki-favicon.png" rel="icon"/>
+<style id="rtl-translation-overrides">
+  html[dir="rtl"] body {
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  html[dir="rtl"] pre,
+  html[dir="rtl"] pre code,
+  html[dir="rtl"] code,
+  html[dir="rtl"] kbd,
+  html[dir="rtl"] samp {
+    direction: ltr !important;
+    unicode-bidi: isolate;
+    text-align: left !important;
+  }
+  html[dir="rtl"] pre {
+    overflow-x: auto;
+    position: relative;
+  }
+  .local-copy-code-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.5rem;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid var(--outline-gray-2, #d4d4d8);
+    background: var(--surface-base, #ffffff);
+    color: var(--ink-gray-7, #3f3f46);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+  .local-copy-code-btn:hover {
+    opacity: 1;
+  }
+</style></head><body class="min-h-screen antialiased bg-[var(--surface-base)] text-[var(--ink-gray-9)] text-base max-w-[2000px] mx-auto" data-wiki-bare="">
+<!-- Main flex container: sidebar + content column, both below the chrome -->
+<div class="flex min-h-[calc(100vh-var(--wiki-chrome-h))]">
+<!-- Content column: main + TOC -->
+<div class="flex-1 min-w-0 flex flex-col">
+<div class="flex-1 min-w-0 flex" x-data="wikiPage">
+<!-- Main Content Area -->
+<main class="flex-1 min-w-0 px-4 py-6 lg:px-6 lg:py-8 xl:px-12 flex justify-center">
+<article :class="{ 'opacity-50': $store.navigation.loading, 'xl:!max-w-[100ch]': $store.sidebar?.isCollapsed }" class="min-w-0 w-full transition-opacity duration-300 xl:max-w-[85ch]">
+<!-- Page Header -->
+<header class="py-6 mb-6 border-b border-[var(--outline-gray-1)]">
+<div class="flex items-center justify-between gap-4">
+<h1 class="text-4xl-semibold text-[var(--ink-gray-9)]" id="wiki-page-title">الوصول إلى قاعدة البيانات</h1>
+<div class="flex items-center gap-2">
+<button :aria-busy="downloadInProgress" :disabled="downloadInProgress" @click="downloadPage()" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-sm-medium text-[var(--ink-gray-7)] bg-[var(--surface-base)] border border-[var(--outline-gray-2)] rounded-6 hover:bg-[var(--surface-gray-1)] transition-colors duration-200 cursor-pointer disabled:cursor-wait disabled:opacity-70">
+<template x-if="!downloadInProgress">
+<svg aria-hidden="true" class="w-4 h-4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><path d="M12 15V3"></path> <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path> <path d="m7 10 5 5 5-5"></path></svg>
+</template>
+<template x-if="downloadInProgress">
+<svg aria-hidden="true" class="w-4 h-4 animate-spin" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><path d="M12 2v4"></path> <path d="m16.2 7.8 2.9-2.9"></path> <path d="M18 12h4"></path> <path d="m16.2 16.2 2.9 2.9"></path> <path d="M12 18v4"></path> <path d="m4.9 19.1 2.9-2.9"></path> <path d="M2 12h4"></path> <path d="m4.9 4.9 2.9 2.9"></path></svg>
+</template>
+<span x-text='downloadInProgress ? "Preparing\u2026" : "Download"'></span>
+</button>
+<button @click="copyMarkdown()" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-sm-medium text-[var(--ink-gray-7)] bg-[var(--surface-base)] border border-[var(--outline-gray-2)] rounded-6 hover:bg-[var(--surface-gray-1)] transition-colors duration-200 cursor-pointer">
+<template x-if="!copied">
+<svg aria-hidden="true" class="w-4 h-4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><rect height="4" rx="1" ry="1" width="8" x="8" y="2"></rect> <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path></svg>
+</template>
+<template x-if="copied">
+<svg aria-hidden="true" class="w-4 h-4 text-green-600" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><path d="M20 6 9 17l-5-5"></path></svg>
+</template>
+<span x-text='copied ? "Copied!" : "Copy"'></span>
+</button>
+</div>
+</div>
+</header>
+<!-- Page Content -->
+<!-- prose prose-v3 mirrors the SPA editor's EditorContent defaults -->
+<div class="wiki-rendered prose prose-v3 !max-w-none text-[15px] [&amp;&gt;*:first-child]:mt-0" id="wiki-content">
+<blockquote>
+<p>الوصول إلى قاعدة البيانات متاح للمواقع على خطط 50 دولار أمريكي وما فوق</p>
+</blockquote>
+<p>سيكون لديك الآن الوصول الكامل إلى قاعدة بيانات موقعك.</p>
+<h3 id="enable-database-access">تمكين الوصول إلى قاعدة البيانات</h3>
+<p>انتقل إلى لوحة معلومات الموقع &gt;Actions&gt;Access site Database</p>
+<p><img alt="" src="../../files/FlXES5L.png"/></p>
+<p>إذا لم تكن قد استخدمت هذه الميزة من قبل ، فانقر فوق تمكين الوصول بعد تحديد نوع الوصول الذي تحتاجه. سترى الآن بيانات الاعتماد لتوصيل قاعدة البيانات الخاصة بك.</p>
+<p><img alt="Database Access Credentials" src="https://frappecloud.com/files/database-access-credentials.png"/></p>
+<h3 id="connect-to-the-database">الاتصال بقاعدة البيانات</h3>
+<h4 id="analytics-or-business-intelligence-tool">تحليلات أو أداة ذكاء الأعمال</h4>
+<p>انسخ بيانات الاعتماد الموضحة في أداة التحليلات الخاصة بك.</p>
+<p>نحن نسمح فقط باتصالات TLS. إذا كنت تواجه مشكلات أثناء الاتصال ، فيرجى التأكد من أن أداة التحليلات تستخدم SSL / TLS وشهادتنا <a href="https://frappecloud.com/files/chain.pem">سلسلة.pem</a> لـ <code dir="ltr" lang="en">*.frappe.cloud</code> (تم التوقيع عليها بواسطة <a href="https://letsencrypt.org/">دعونا تشفير</a>).</p>
+<h4 id="mariadb-command-line-client">عميل سطر الأوامر MariaDB</h4>
+<p><img alt="Database Access CLI" src="https://frappecloud.com/files/database-access-cli.png"/></p>
+<p>نسخ الأمر إلى وحدة التحكم الخاصة بك ولصق كلمة المرور عند المطالبة.</p>
+<p>ستحتاج إلى تثبيت <a href="https://mariadb.com/docs/server/connect/clients/mariadb-client/">مريادب-عميل أو ميسكل-عميل</a> على جهازك.</p>
+<blockquote>
+<p>إذا كان لديك <strong>اقرأ-اكتب</strong> وصول إلى قاعدة البيانات الخاصة بك، فإن أي تغييرات يتم إجراؤها على قاعدة البيانات الخاصة بك ستكون دائمة.</p>
+</blockquote>
+<h2 id="faq">الأسئلة الشائعة</h2>
+<h3 id="cannot-connect-to-database-from-powerbi">لا يمكن الاتصال بقاعدة البيانات من PowerBI</h3>
+<p>إذا كان الاتصال مع PowerBI لا يعمل ، فقد تستخدم MySQL Connector. نحن نستخدم MariaDB لقواعد البيانات الخاصة بنا. يرجى استخدام موصل Mariadb مع PowerBI لنفسه. يمكنك العثور على مستندات لنفس <a href="https://mariadb.com/resources/blog/getting-started-with-the-mariadb-direct-query-adapter-for-microsoft-power-bi/">هنا</a>.</p>
+<h3 id="error-when-running-query">خطأ عند تشغيل الاستعلام</h3>
+<p>في بعض الأحيان قد تحصل أخطاء مثل</p>
+<pre dir="ltr" lang="en"><code dir="ltr" lang="en">lost connection to server during query
+</code></pre>
+<p>في مثل هذه الحالات ، قد لا يظهر التطبيق الذي تتصل به بقاعدة البيانات الخطأ الدقيق الذي يرميه خادم mysql. إذا واجهت أي أخطاء عند تشغيل الاستعلامات ، فمن الأفضل تجربة نفس الاستعلام عبر <a href="https://frappecloud.com/docs/sites/database-access#mariadb-mysql-command-line-client">عميل mysql</a> في سطر الأوامر.</p>
+<p>مع الخطأ الذي تم طرحه هناك ، ستتمكن من معرفة ما حدث بالضبط ، وإذا كان هناك حاجة إلى أي شيء من نهايتنا ، يمكنك التقاط لقطة شاشة لنفسه ورفع تذكرة الدعم معه.</p>
+</div>
+<!-- Previous/Next Navigation — frappe-ui docs PrevNextBtns (subtle/md pills) -->
+<nav class="mt-10" id="wiki-nav-buttons">
+</nav>
+<!-- Last Updated & Feedback Widget -->
+<div class="mt-8 flex flex-col sm:flex-row sm:items-start sm:justify-between gap-4">
+<div class="text-sm text-[var(--ink-gray-5)]" data-timestamp="13-01-2026 15:35:34" id="wiki-last-updated" title="13-01-2026 15:35:34">
+                آخر تحديث 1 عام منذ
+            </div>
+</div>
+</article>
+</main>
+</div>
+<script>
+    const readerTelemetry = {"app_version": "3.5.0", "client_url": "https://pulse.m.frappe.cloud/assets/pulse/js/pulse_client.js", "enabled": true, "host": "https://pulse.m.frappe.cloud", "key": "OAN1ZcaC8vsgslu7QXQrUPDTuUgk4Pxl", "site": "frappedocs.frappe.cloud", "site_age": 975, "team": null, "user": null};
+    let readerPulse;
+
+    // Loaded on first use, so a reader who never opens the page actions menu pays nothing.
+    function capturePageAction(action) {
+        if (!readerTelemetry.enabled) return;
+        readerPulse ||= import(readerTelemetry.client_url).then(({ PulseClient }) => new PulseClient({
+            host: readerTelemetry.host,
+            apiKey: readerTelemetry.key,
+            site: readerTelemetry.site,
+            user: readerTelemetry.user,
+            team: readerTelemetry.team,
+            enabled: true,
+        }));
+        readerPulse
+            .then((client) => client.capture('page_action_used', 'wiki', { action, app_version: readerTelemetry.app_version }))
+            .catch(() => { readerPulse = undefined; });
+    }
+
+    // Initialize page content store and wikiPage component for reactive updates during navigation
+    document.addEventListener('alpine:init', () => {
+        Alpine.store('pageContent', {markdown: "\n\u003e Database Access is available for sites on USD 50 and above plans\n\u003e \n\u003e \n\nYou will now have complete access to your site\u0027s database.\n\n### Enable Database Access\n\nGo to Site Dashboard \u003eActions\u003eAccess site Database\n\n![](/files/FlXES5L.png)  \n\n\nIf you haven\u0027t previously used this feature click on Enable Access after selecting the type of access you need. Now you\u0027ll see credentials to connect your database.\n\n![Database Access Credentials](https://frappecloud.com/files/database-access-credentials.png)  \n\n\n### Connect to the Database\n\n#### Analytics or Business Intelligence tool\n\nCopy the credentials shown to your analytics tool.\n\nWe only allow TLS connections. If you\u0027re having issues while connecting then please ensure that the analytics tool is using SSL/TLS and our certificate [chain.pem](https://frappecloud.com/files/chain.pem) for `*.frappe.cloud` (Signed by [Let\u0027s Encrypt](https://letsencrypt.org/)).\n\n#### MariaDB command line client\n\n![Database Access CLI](https://frappecloud.com/files/database-access-cli.png)  \n\n\nCopy the command to your console and paste the password when prompted.\n\nYou will need to install [mariadb-client or mysql-client](https://mariadb.com/docs/server/connect/clients/mariadb-client/) on your machine.\n\n\n\u003e If you have **read-write** access to your database, any changes made to your database will be permanent.\n\u003e \n\u003e \n\nFAQ\n---\n\n### Cannot connect to database from PowerBI\n\nIf connecting with PowerBI doesn\u0027t work, you might be using MySQL Connector. We use MariaDB for our databases. Please use Mariadb connector with PowerBI for the same. You can find docs for the same [here](https://mariadb.com/resources/blog/getting-started-with-the-mariadb-direct-query-adapter-for-microsoft-power-bi/).\n\n### Error when running query\n\nSometimes you may get errors such as\n\n\n```\nlost connection to server during query\n```\nIn such cases, the application with which you\u0027re connecting to the database may not be showing the exact error mysql server is throwing. If you run into any errors when running queries, it\u0027s best to try the same query over [mysql client](https://frappecloud.com/docs/sites/database-access#mariadb-mysql-command-line-client) in the command line.  \n  \nWith the error thrown there, you\u0027ll be able to tell what exactly went wrong, and if anything is needed from our end, you can take a screenshot of the same and raise support ticket with it.\n\n"
+        });
+
+        // Combined component for wiki document page (wikiDocument + tocScrollSpy)
+        Alpine.data('wikiPage', () => ({
+            // wikiDocument properties
+            copied: false,
+            downloadInProgress: false,
+
+            get markdown() {
+                return this.$store.pageContent?.markdown || '';
+            },
+
+            copyMarkdown() {
+                navigator.clipboard.writeText(this.markdown).then(() => {
+                    capturePageAction('copy');
+                    this.copied = true;
+                    setTimeout(() => {
+                        this.copied = false;
+                    }, 2000);
+                }).catch(err => {
+                    console.error('Failed to copy markdown:', err);
+                });
+            },
+
+            async downloadPage() {
+                if (this.downloadInProgress) return;
+                this.downloadInProgress = true;
+
+                // Read the route fresh each click — SPA navigation updates window.location
+                // via history.pushState, so this stays in sync with the visible page.
+                const route = window.location.pathname.replace(/^\/+/, '');
+                const url = `/api/method/wiki.frappe_wiki.doctype.wiki_document.wiki_document.download_pdf?route=${encodeURIComponent(route)}`;
+
+                try {
+                    const response = await fetch(url, { credentials: 'same-origin' });
+                    if (!response.ok) {
+                        throw new Error(`Failed to download PDF: ${response.status}`);
+                    }
+
+                    const objectUrl = URL.createObjectURL(await response.blob());
+                    const link = document.createElement('a');
+                    link.href = objectUrl;
+                    link.download = `${route.split('../../index.html').pop() || 'wiki-document'}.pdf`;
+                    document.body.appendChild(link);
+                    link.click();
+                    link.remove();
+                    URL.revokeObjectURL(objectUrl);
+                    capturePageAction('download');
+                } catch (err) {
+                    console.error('Failed to download PDF:', err);
+                    window.frappe?.show_alert?.({
+                        message: __('Unable to download this page right now.'),
+                        indicator: 'red'
+                    });
+                } finally {
+                    this.downloadInProgress = false;
+                }
+            },
+
+            getAIUrl(provider) {
+                const pageUrl = window.location.href;
+                const prompt = `I'm currently browsing this web page: ${pageUrl}\n\nPlease answer any questions I have based on the content of this page.`;
+                const encodedPrompt = encodeURIComponent(prompt);
+                const urls = {
+                    'claude': `https://claude.ai/new?q=${encodedPrompt}`,
+                    'openai': `https://chatgpt.com/?q=${encodedPrompt}`,
+                    't3': `https://t3.chat/new?q=${encodedPrompt}`,
+                    'perplexity': `https://www.perplexity.ai/search?q=${encodedPrompt}`
+                };
+                return urls[provider] || '#';
+            },
+
+            // tocScrollSpy properties - works with server-rendered TOC
+            headingIds: [],
+            activeId: '',
+            observer: null,
+            resizeHandler: null,
+            scrollHandler: null,
+            visibleHeadings: new Set(),
+
+            init() {
+                this.initScrollSpy();
+
+                // Register refresh callback with store for SPA navigation
+                Alpine.store('toc').setRefreshCallback(() => {
+                    this.refresh();
+                });
+            },
+
+            refresh() {
+                // Disconnect existing observer and listeners
+                if (this.observer) {
+                    this.observer.disconnect();
+                }
+                if (this.resizeHandler) {
+                    window.removeEventListener('resize', this.resizeHandler);
+                }
+                if (this.scrollHandler) {
+                    window.removeEventListener('scroll', this.scrollHandler);
+                }
+                this.visibleHeadings.clear();
+
+                // Re-initialize scroll spy
+                this.initScrollSpy();
+            },
+
+            initScrollSpy() {
+                // Get heading IDs from server-rendered TOC links
+                const tocLinks = document.querySelectorAll('[data-toc-link]');
+                this.headingIds = Array.from(tocLinks).map(link => link.dataset.tocLink);
+
+                // Add anchor links to headings in content (even if TOC is empty)
+                document
+                    .querySelectorAll(
+                        '#wiki-content h1[id], #wiki-content h2[id], #wiki-content h3[id], #wiki-content h4[id], #wiki-content h5[id], #wiki-content h6[id]',
+                    )
+                    .forEach(heading => {
+                        this.addAnchorLink(heading);
+                    });
+
+                if (this.headingIds.length === 0) return;
+
+                // Set initial active heading
+                this.activeId = this.headingIds[0];
+                this.updateTocLinkStyles();
+
+                this.setupScrollSpy();
+            },
+
+            setupScrollSpy() {
+                if (this.headingIds.length === 0) return;
+
+                this.createObserver();
+
+                // Handle scroll - needed to detect top-of-page state
+                this.scrollHandler = () => {
+                    this.updateActiveHeading();
+                };
+                window.addEventListener('scroll', this.scrollHandler, { passive: true });
+
+                // Handle resize - need to recreate observer with new document height
+                let resizeTimeout;
+                this.resizeHandler = () => {
+                    clearTimeout(resizeTimeout);
+                    resizeTimeout = setTimeout(() => {
+                        if (this.observer) {
+                            this.observer.disconnect();
+                        }
+                        this.visibleHeadings.clear();
+                        this.createObserver();
+                    }, 100);
+                };
+                window.addEventListener('resize', this.resizeHandler, { passive: true });
+            },
+
+            createObserver() {
+                // Use document height as top margin so headings STAY intersecting after scrolling past
+                // Use -66% bottom margin so headings only START intersecting in top 33% of viewport
+                const docHeight = document.documentElement.scrollHeight;
+                const options = {
+                    root: null,
+                    rootMargin: `${docHeight}px 0px -66% 0px`,
+                    threshold: 0
+                };
+
+                this.observer = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            this.visibleHeadings.add(entry.target.id);
+                        } else {
+                            this.visibleHeadings.delete(entry.target.id);
+                        }
+                    });
+
+                    this.updateActiveHeading();
+                }, options);
+
+                this.headingIds.forEach(id => {
+                    const element = document.getElementById(id);
+                    if (element) {
+                        this.observer.observe(element);
+                    }
+                });
+            },
+
+            updateActiveHeading() {
+                if (this.headingIds.length === 0) return;
+
+                let newActiveId = this.activeId;
+
+                // When at the top of the page, always highlight the first heading
+                if (window.scrollY < 100) {
+                    newActiveId = this.headingIds[0];
+                } else if (this.visibleHeadings.size === 0) {
+                    // No headings visible - keep current or set to first
+                    if (!this.activeId) {
+                        newActiveId = this.headingIds[0];
+                    }
+                } else {
+                    // Find the last visible heading in DOM order (most recently scrolled past)
+                    const visibleInOrder = this.headingIds.filter(id => this.visibleHeadings.has(id));
+                    if (visibleInOrder.length > 0) {
+                        newActiveId = visibleInOrder[visibleInOrder.length - 1];
+                    }
+                }
+
+                // Only update DOM if active heading changed
+                if (newActiveId !== this.activeId) {
+                    this.activeId = newActiveId;
+                    this.updateTocLinkStyles();
+                }
+            },
+
+            updateTocLinkStyles() {
+                // Update the active class on server-rendered TOC links
+                document.querySelectorAll('[data-toc-link]').forEach(link => {
+                    if (link.dataset.tocLink === this.activeId) {
+                        link.classList.add('active');
+                        this.keepTocLinkInView(link);
+                    } else {
+                        link.classList.remove('active');
+                    }
+                });
+            },
+
+            // A long TOC overflows its sticky nav, so keep the active link in view.
+            // Scrolled by hand: scrollIntoView would also move the page.
+            keepTocLinkInView(link) {
+                const nav = link.closest('nav');
+                if (!nav) return;
+                if (link.offsetTop < nav.scrollTop) {
+                    nav.scrollTop = link.offsetTop;
+                } else if (link.offsetTop + link.offsetHeight > nav.scrollTop + nav.clientHeight) {
+                    nav.scrollTop = link.offsetTop + link.offsetHeight - nav.clientHeight;
+                }
+            },
+
+            addAnchorLink(heading) {
+                // Skip if anchor already exists
+                if (heading.querySelector('.heading-anchor')) return;
+
+                const anchor = document.createElement('a');
+                anchor.href = `#${heading.id}`;
+                anchor.className = 'heading-anchor';
+                anchor.setAttribute('aria-label', `Link to ${heading.textContent.trim()}`);
+                anchor.textContent = '#';
+                heading.insertBefore(anchor, heading.firstChild);
+            },
+
+            destroy() {
+                if (this.observer) {
+                    this.observer.disconnect();
+                }
+                if (this.resizeHandler) {
+                    window.removeEventListener('resize', this.resizeHandler);
+                }
+                if (this.scrollHandler) {
+                    window.removeEventListener('scroll', this.scrollHandler);
+                }
+                this.visibleHeadings.clear();
+            }
+        }));
+    });
+</script>
+</div>
+</div>
+<!-- Wiki-owned highlight.js (highlight.js/lib/common — same language set as
+         the frappe-ui editor), so the public reader tokenises 1-1 with the
+         editor and the shared frappe-ui-code.css theme. -->
+<script src="../../assets/wiki/js/wiki-highlight.bundleb61a.js?v=e5b8d4e5cf44eddc3320f15f154bcb59"></script>
+<script src="../../assets/wiki/js/mermaid-loader0631.js?v=6a626addb5568f99a5bd7c697e9e8c0e"></script>
+<!-- The app's read mode imports these modules too. -->
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  if (window.hljs) {
+    document.querySelectorAll('#wiki-content pre code').forEach(function(block) {
+      window.hljs.highlightElement(block);
+    });
+  }
+  document.querySelectorAll('#wiki-content pre').forEach(function(pre) {
+    pre.setAttribute('dir', 'ltr');
+    pre.setAttribute('lang', 'en');
+    if (pre.querySelector('.local-copy-code-btn')) return;
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'local-copy-code-btn';
+    btn.textContent = 'Copy';
+    btn.addEventListener('click', function() {
+      var codeEl = pre.querySelector('code');
+      var txt = codeEl ? codeEl.innerText : pre.innerText;
+      navigator.clipboard.writeText(txt).then(function() {
+        btn.textContent = 'Copied';
+        setTimeout(function() { btn.textContent = 'Copy'; }, 1500);
+      });
+    });
+    pre.appendChild(btn);
+  });
+});
+</script>
+</body>
+<!-- Mirrored from docs.frappe.io/cloud/sites/database-access by HTTrack Website Copier/3.x [XR&CO'2014], Sat, 28 Nov 2026 21:15:40 GMT -->
+</html>

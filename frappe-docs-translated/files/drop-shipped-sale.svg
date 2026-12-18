@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1262" height="310" viewBox="0 0 1262 310" role="img" aria-labelledby="title desc">
+  <title id="title">Drop-shipped sale in ERPNext</title>
+  <desc id="desc">Sales Order to Purchase Order to Sales Invoice to Purchase Invoice</desc>
+  <defs>
+    <filter id="shadow" x="-10%" y="-20%" width="120%" height="150%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000000" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto">
+      <path d="M0,0 L9,4.5 L0,9" fill="none" stroke="#9b9b9b" stroke-width="1.5"/>
+    </marker>
+  </defs>
+  <rect width="1262" height="310" rx="18" fill="#f7f7f7"/>
+  <text x="50" y="58" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="600" fill="#303030">Drop-shipped sale</text>
+  <g font-family="Inter, Arial, sans-serif"><path d="M300 174 H344" stroke="#9b9b9b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+      <g filter="url(#shadow)">
+        <rect x="50" y="105" width="250" height="140" rx="12" fill="#ffffff" stroke="#e2e2e2"/>
+        <rect x="70" y="125" width="42" height="42" rx="5" fill="#eeeeee"/>
+        <path d="M82 137h18v18H82zm4 5h10m-10 5h7" fill="none" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="70" y="196" font-size="22" font-weight="600" fill="#3f3f3f">Sales Order</text>
+        <text x="70" y="224" font-size="15" fill="#6b7280">Commitment</text>
+      </g>
+<path d="M604 174 H648" stroke="#9b9b9b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+      <g filter="url(#shadow)">
+        <rect x="354" y="105" width="250" height="140" rx="12" fill="#ffffff" stroke="#e2e2e2"/>
+        <rect x="374" y="125" width="42" height="42" rx="5" fill="#eeeeee"/>
+        <path d="M386 137h18v18H386zm4 5h10m-10 5h7" fill="none" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="374" y="196" font-size="22" font-weight="600" fill="#3f3f3f">Purchase Order</text>
+        <text x="374" y="224" font-size="15" fill="#6b7280">Supplier commitment</text>
+      </g>
+<path d="M908 174 H952" stroke="#9b9b9b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+      <g filter="url(#shadow)">
+        <rect x="658" y="105" width="250" height="140" rx="12" fill="#ffffff" stroke="#e2e2e2"/>
+        <rect x="678" y="125" width="42" height="42" rx="5" fill="#eeeeee"/>
+        <path d="M690 137h18v18H690zm4 5h10m-10 5h7" fill="none" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="678" y="196" font-size="22" font-weight="600" fill="#3f3f3f">Sales Invoice</text>
+        <text x="678" y="224" font-size="15" fill="#6b7280">Customer ledger</text>
+      </g>
+
+      <g filter="url(#shadow)">
+        <rect x="962" y="105" width="250" height="140" rx="12" fill="#ffffff" stroke="#e2e2e2"/>
+        <rect x="982" y="125" width="42" height="42" rx="5" fill="#eeeeee"/>
+        <path d="M994 137h18v18H994zm4 5h10m-10 5h7" fill="none" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="982" y="196" font-size="22" font-weight="600" fill="#3f3f3f">Purchase Invoice</text>
+        <text x="982" y="224" font-size="15" fill="#6b7280">Supplier ledger</text>
+      </g></g>
+</svg>
